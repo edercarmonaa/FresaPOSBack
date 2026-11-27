@@ -1,0 +1,166 @@
+{
+  "head": "24da68a0e434a12f872d6d161e1983b71f25e649",
+  "initial_files": 5271,
+  "initial_status": [
+    " M Modules/Sales/resources/views/livewire/checkout-panel.blade.php",
+    " M Modules/Sales/resources/views/livewire/correction-panel.blade.php",
+    " M Modules/Sales/resources/views/livewire/discount-panel.blade.php",
+    " M Modules/Sales/resources/views/livewire/point-of-sale.blade.php",
+    " M Modules/Sales/resources/views/livewire/sale-actions-panel.blade.php",
+    " M Modules/Sales/resources/views/pos.blade.php",
+    " M docs/ui-ux/ESTADO.md",
+    " M resources/views/layouts/app.blade.php",
+    " M tests/Feature/PosPresentationTest.php",
+    "?? docs/ui-ux/entregas/UI-08B.md",
+    "?? docs/ui-ux/entregas/UI-09.md",
+    "?? docs/ui-ux/evidencias/ui-08b/",
+    "?? docs/ui-ux/evidencias/ui-09/",
+    "?? docs/ui-ux/finanzas-pos-ui08b.md",
+    "?? docs/ui-ux/qa/ui-08b/",
+    "?? docs/ui-ux/qa/ui-09/",
+    "?? docs/ui-ux/responsive-accesibilidad-ui09.md",
+    "?? public/css/ui/accessibility.css",
+    "?? public/css/ui/pos-finance.css",
+    "?? tests/Feature/PosFinancePresentationTest.php",
+    "?? tests/Fixtures/UI08B/",
+    "?? tests/Integration/PosFinancePresentationHttpTest.php"
+  ],
+  "changed_existing_files": [
+    "docs/ui-ux/ESTADO.md",
+    "resources/views/layouts/app.blade.php",
+    "tests/Feature/BootstrapTest.php"
+  ],
+  "existing_test_files": 203,
+  "authorized_test_exception": "tests/Feature/BootstrapTest.php",
+  "other_tests_unchanged": true,
+  "protected_files_preserved": [
+    "config/session.php",
+    ".env",
+    ".env.testing",
+    "phpstan.neon",
+    "phpunit.xml",
+    "Modules/Users/config/security.php",
+    "config/filesystems.php",
+    "composer.lock",
+    "config/database.php",
+    "composer.json"
+  ],
+  "index_unchanged": true,
+  "preexisting_work_preserved": true,
+  "layout_only_local_css_instead_of_compiler": true,
+  "previous_deliveries": {
+    "ui-00": {
+      "root": "docs/ui-ux",
+      "entries": 48,
+      "preexisting_mismatches": [],
+      "authorized_live_changes": []
+    },
+    "ui-01": {
+      "root": "docs/ui-ux",
+      "entries": 117,
+      "preexisting_mismatches": [],
+      "authorized_live_changes": []
+    },
+    "ui-02": {
+      "root": ".",
+      "entries": 70,
+      "preexisting_mismatches": [
+        "public/css/ui/tokens.css",
+        "public/js/ui/theme.js",
+        "tests/Feature/DesignSystemRenderingTest.php"
+      ],
+      "authorized_live_changes": []
+    },
+    "ui-03": {
+      "root": ".",
+      "entries": 187,
+      "preexisting_mismatches": [
+        "resources/views/layouts/app.blade.php"
+      ],
+      "authorized_live_changes": [
+        "resources/views/layouts/app.blade.php"
+      ]
+    },
+    "ui-04": {
+      "root": ".",
+      "entries": 178,
+      "preexisting_mismatches": [
+        "resources/views/layouts/app.blade.php"
+      ],
+      "authorized_live_changes": [
+        "resources/views/layouts/app.blade.php"
+      ]
+    },
+    "ui-05": {
+      "root": ".",
+      "entries": 180,
+      "preexisting_mismatches": [
+        "Modules/Reports/resources/views/error.blade.php",
+        "Modules/Reports/resources/views/index.blade.php",
+        "resources/views/layouts/app.blade.php"
+      ],
+      "authorized_live_changes": [
+        "resources/views/layouts/app.blade.php"
+      ]
+    },
+    "ui-06": {
+      "root": ".",
+      "entries": 126,
+      "preexisting_mismatches": [
+        "resources/views/layouts/app.blade.php"
+      ],
+      "authorized_live_changes": [
+        "resources/views/layouts/app.blade.php"
+      ]
+    },
+    "ui-07a": {
+      "root": ".",
+      "entries": 246,
+      "preexisting_mismatches": [],
+      "authorized_live_changes": []
+    },
+    "ui-07b": {
+      "root": ".",
+      "entries": 229,
+      "preexisting_mismatches": [],
+      "authorized_live_changes": []
+    },
+    "ui-07c": {
+      "root": ".",
+      "entries": 264,
+      "preexisting_mismatches": [],
+      "authorized_live_changes": []
+    },
+    "ui-07d": {
+      "root": ".",
+      "entries": 271,
+      "preexisting_mismatches": [],
+      "authorized_live_changes": []
+    },
+    "ui-08a": {
+      "root": ".",
+      "entries": 167,
+      "preexisting_mismatches": [
+        "Modules/Sales/resources/views/livewire/point-of-sale.blade.php",
+        "Modules/Sales/resources/views/pos.blade.php",
+        "tests/Feature/PosPresentationTest.php"
+      ],
+      "authorized_live_changes": []
+    },
+    "ui-08b": {
+      "root": ".",
+      "entries": 312,
+      "preexisting_mismatches": [],
+      "authorized_live_changes": []
+    },
+    "ui-09": {
+      "root": ".",
+      "entries": 356,
+      "preexisting_mismatches": [],
+      "authorized_live_changes": [
+        "resources/views/layouts/app.blade.php"
+      ]
+    }
+  },
+  "operational_database_row_hashes_verified": false
+}

@@ -1,6 +1,6 @@
 # Estado actual de la modernización visual
 
-Actualizado: 27/11/2026. Este índice continúa el registro histórico de UI-00 sin modificar sus evidencias selladas.
+Actualizado: 30/11/2026. Este índice continúa el registro histórico de UI-00 sin modificar sus evidencias selladas.
 
 | Etapa | Estado | Evidencia |
 |---|---|---|
@@ -13,10 +13,13 @@ Actualizado: 27/11/2026. Este índice continúa el registro histórico de UI-00 
 | UI-06 | Aceptada por el responsable mediante «continua» al autorizar UI-07A | [Informe](entregas/UI-06.md), [Guía](componentes-ui06.md), [QA](qa/ui-06/README.md) |
 | UI-07A | Aceptada por el responsable mediante «continua» al autorizar Motivos | [Informe](entregas/UI-07A.md), [Guía](catalogo-ui07a.md), [QA](qa/ui-07a/README.md) |
 | UI-07B | Aceptada por el responsable mediante «continua» al autorizar Caja | [Informe](entregas/UI-07B.md), [Guía](motivos-ui07b.md), [QA](qa/ui-07b/README.md) |
-| UI-07C | Aceptada por el responsable mediante ?continua? al autorizar Reportes | [Informe](entregas/UI-07C.md), [Gu?a](caja-ui07c.md), [QA](qa/ui-07c/README.md) |
-| UI-07D | Aceptada por el responsable mediante ?continua? al autorizar UI-08A | [Informe](entregas/UI-07D.md), [Gu?a](reportes-ui07d.md), [QA](qa/ui-07d/README.md) |
-| UI-08A | Pendiente de aceptaci?n: cat?logo, mesas y resumen del POS | [Informe](entregas/UI-08A.md), [Gu?a](pos-ui08a.md), [QA](qa/ui-08a/README.md) |
-| UI-08B y siguientes | Sin iniciar; requieren autorizaci?n | Cobro y paneles financieros del POS |
+| UI-07C | Aceptada por el responsable mediante «contiua» al autorizar Reportes | [Informe](entregas/UI-07C.md), [Guía](caja-ui07c.md), [QA](qa/ui-07c/README.md) |
+| UI-07D | Aceptada por el responsable mediante «continua» al autorizar UI-08A | [Informe](entregas/UI-07D.md), [Guía](reportes-ui07d.md), [QA](qa/ui-07d/README.md) |
+| UI-08A | Aceptada por el responsable mediante «continua» al autorizar UI-08B | [Informe](entregas/UI-08A.md), [Guía](pos-ui08a.md), [QA](qa/ui-08a/README.md) |
+| UI-08B | Aceptada por el responsable mediante «continua» al autorizar UI-09 | [Informe](entregas/UI-08B.md), [Guía](finanzas-pos-ui08b.md), [QA](qa/ui-08b/README.md) |
+| UI-09 | Aceptada por el responsable mediante «continua» al autorizar UI-10 | [Informe](entregas/UI-09.md), [Guía](responsive-accesibilidad-ui09.md), [QA](qa/ui-09/README.md) |
+| UI-10 | Terminada, pendiente de aceptación; INP real y Lighthouse pendientes | [Informe](entregas/UI-10.md), [guía](rendimiento-ui10.md), [QA](qa/ui-10/README.md), [autorización](qa/ui-10/authorization.md) |
+| UI-11 | Sin iniciar; requiere autorización | Auditoría final |
 
 Revisión local de UI-01: [abrir prototipo](http://127.0.0.1:8091). La aplicación operativa continúa en http://127.0.0.1:8080.
 

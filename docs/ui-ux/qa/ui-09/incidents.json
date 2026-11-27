@@ -1,0 +1,22 @@
+[
+  {
+    "issue": "ARIA describedby apuntaba a tres mensajes ausentes cuando no había error en POS",
+    "resolution": "Destinos vacíos ocultos; excepción explícita para una prueba existente y 492 aserciones adicionales.",
+    "status": "resuelto"
+  },
+  {
+    "issue": "Mi cuenta y Administración desbordaban con fuente raíz 200 % a 320 px",
+    "resolution": "Permitir partir palabras en títulos Auth sin truncar texto o modificar formularios.",
+    "status": "resuelto"
+  },
+  {
+    "issue": "Cambio de tema producía contraste transitorio bajo en botones",
+    "resolution": "Cambiar el fondo sin transición de color; conservar otras preferencias de movimiento y medir también el estado estable.",
+    "status": "resuelto"
+  },
+  {
+    "issue": "Sonda inicial medía la casilla de 22 px, omitiendo su etiqueta activable de 44 px",
+    "resolution": "Medir la etiqueta asociada para casillas y radios; sin modificar los controles.",
+    "status": "resuelto"
+  }
+]

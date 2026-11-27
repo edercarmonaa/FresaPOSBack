@@ -1,0 +1,200 @@
+{
+  "groups": [
+    {
+      "profile": "desktop",
+      "id": "home",
+      "phase": "before",
+      "n": 6,
+      "lcp_min_ms": 212,
+      "lcp_median_ms": 264.0,
+      "lcp_max_ms": 468,
+      "cls_max": 0,
+      "script_median_ms": 11.186,
+      "heap_median_bytes": 4212874.0,
+      "transfer_median_bytes": 1043820.0,
+      "event_max_ms": 56
+    },
+    {
+      "profile": "desktop",
+      "id": "home",
+      "phase": "after",
+      "n": 6,
+      "lcp_min_ms": 92,
+      "lcp_median_ms": 150.0,
+      "lcp_max_ms": 240,
+      "cls_max": 0,
+      "script_median_ms": 9.5905,
+      "heap_median_bytes": 1893748.0,
+      "transfer_median_bytes": 1001148.0,
+      "event_max_ms": 40
+    },
+    {
+      "profile": "desktop",
+      "id": "ui-04-account",
+      "phase": "before",
+      "n": 6,
+      "lcp_min_ms": 236,
+      "lcp_median_ms": 268.0,
+      "lcp_max_ms": 400,
+      "cls_max": 0,
+      "script_median_ms": 4.093,
+      "heap_median_bytes": 4014220.0,
+      "transfer_median_bytes": 438044.0,
+      "event_max_ms": 32
+    },
+    {
+      "profile": "desktop",
+      "id": "ui-04-account",
+      "phase": "after",
+      "n": 6,
+      "lcp_min_ms": 188,
+      "lcp_median_ms": 200.0,
+      "lcp_max_ms": 220,
+      "cls_max": 0,
+      "script_median_ms": 2.2015000000000002,
+      "heap_median_bytes": 1363610.0,
+      "transfer_median_bytes": 395372.0,
+      "event_max_ms": 32
+    },
+    {
+      "profile": "desktop",
+      "id": "ui-08a-open",
+      "phase": "before",
+      "n": 6,
+      "lcp_min_ms": 288,
+      "lcp_median_ms": 360.0,
+      "lcp_max_ms": 512,
+      "cls_max": 0,
+      "script_median_ms": 26.2835,
+      "heap_median_bytes": 3853794.0,
+      "transfer_median_bytes": 1058198.0,
+      "event_max_ms": 48
+    },
+    {
+      "profile": "desktop",
+      "id": "ui-08a-open",
+      "phase": "after",
+      "n": 6,
+      "lcp_min_ms": 188,
+      "lcp_median_ms": 208.0,
+      "lcp_max_ms": 288,
+      "cls_max": 0,
+      "script_median_ms": 25.6345,
+      "heap_median_bytes": 2178278.0,
+      "transfer_median_bytes": 1015526.0,
+      "event_max_ms": 40
+    },
+    {
+      "profile": "constrained",
+      "id": "home",
+      "phase": "before",
+      "n": 6,
+      "lcp_min_ms": 1552,
+      "lcp_median_ms": 1598.0,
+      "lcp_max_ms": 1652,
+      "cls_max": 0,
+      "script_median_ms": 44.6275,
+      "heap_median_bytes": 4462458.0,
+      "transfer_median_bytes": 1043820.0,
+      "event_max_ms": 88
+    },
+    {
+      "profile": "constrained",
+      "id": "home",
+      "phase": "after",
+      "n": 6,
+      "lcp_min_ms": 788,
+      "lcp_median_ms": 844.0,
+      "lcp_max_ms": 888,
+      "cls_max": 0,
+      "script_median_ms": 47.8215,
+      "heap_median_bytes": 2207760.0,
+      "transfer_median_bytes": 1001148.0,
+      "event_max_ms": 88
+    },
+    {
+      "profile": "constrained",
+      "id": "ui-04-account",
+      "phase": "before",
+      "n": 6,
+      "lcp_min_ms": 1412,
+      "lcp_median_ms": 1496.0,
+      "lcp_max_ms": 1516,
+      "cls_max": 0.000489153301827026,
+      "script_median_ms": 22.735,
+      "heap_median_bytes": 4360372.0,
+      "transfer_median_bytes": 438044.0,
+      "event_max_ms": 88
+    },
+    {
+      "profile": "constrained",
+      "id": "ui-04-account",
+      "phase": "after",
+      "n": 6,
+      "lcp_min_ms": 920,
+      "lcp_median_ms": 942.0,
+      "lcp_max_ms": 1032,
+      "cls_max": 0.000489153301827026,
+      "script_median_ms": 12.765,
+      "heap_median_bytes": 1684276.0,
+      "transfer_median_bytes": 395372.0,
+      "event_max_ms": 72
+    },
+    {
+      "profile": "constrained",
+      "id": "ui-08a-open",
+      "phase": "before",
+      "n": 6,
+      "lcp_min_ms": 1820,
+      "lcp_median_ms": 1990.0,
+      "lcp_max_ms": 2060,
+      "cls_max": 0.0007143714708026002,
+      "script_median_ms": 112.7835,
+      "heap_median_bytes": 4077700.0,
+      "transfer_median_bytes": 1058198.0,
+      "event_max_ms": 96
+    },
+    {
+      "profile": "constrained",
+      "id": "ui-08a-open",
+      "phase": "after",
+      "n": 6,
+      "lcp_min_ms": 1108,
+      "lcp_median_ms": 1142.0,
+      "lcp_max_ms": 1236,
+      "cls_max": 0.0007143714708026002,
+      "script_median_ms": 113.4925,
+      "heap_median_bytes": 2516230.0,
+      "transfer_median_bytes": 1015526.0,
+      "event_max_ms": 88
+    }
+  ],
+  "real_user_inp_measured": false,
+  "lighthouse_executed": false,
+  "profiles": [
+    {
+      "name": "desktop",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "cpu": 1,
+      "latency": 0,
+      "download": -1,
+      "upload": -1
+    },
+    {
+      "name": "constrained",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "cpu": 4,
+      "latency": 100,
+      "download": 209715,
+      "upload": 96000
+    }
+  ],
+  "engine": "158.0.8127.37",
+  "samples": 72
+}

@@ -1,4 +1,4 @@
-<section class="pos-editor pos-spaced sale-controls" aria-label="Operaciones autorizadas de venta">
+<section class="ui-finance-panel pos-editor pos-spaced sale-controls" aria-label="Operaciones autorizadas de venta">
     <h3>Operaciones con motivo autorizado</h3>
     @if($status)<p role="status" class="pos-success">{{ $status }}</p>@endif
     @if($errors->any())<div role="alert" class="pos-error"><ul>@foreach($errors->all() as $error)<li>{{ $error }}</li>@endforeach</ul></div>@endif

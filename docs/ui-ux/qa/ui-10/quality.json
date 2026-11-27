@@ -1,0 +1,57 @@
+{
+  "baseline": {
+    "commands": {
+      "composer": 0,
+      "phpunit": 0,
+      "platform": 0,
+      "pint": 0,
+      "larastan": 0
+    },
+    "junit": {
+      "name": "C:\\Repos\\FresaPOSBack\\phpunit.xml",
+      "tests": "445",
+      "assertions": "2493",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "time": "45.185884"
+    }
+  },
+  "final": {
+    "commands": {
+      "phpunit": 0,
+      "pint": 0,
+      "larastan": 0,
+      "composer": 0,
+      "platform": 0
+    },
+    "junit": {
+      "name": "C:\\Repos\\FresaPOSBack\\phpunit.xml",
+      "tests": "445",
+      "assertions": "2496",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "time": "43.912451"
+    }
+  },
+  "http_sql": {
+    "name": "CLI Arguments",
+    "tests": "6",
+    "assertions": "89",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "time": "21.602400"
+  },
+  "pos_sql": {
+    "name": "Tests\\Integration\\PointOfSaleTest",
+    "file": "C:\\Repos\\FresaPOSBack\\tests\\Integration\\PointOfSaleTest.php",
+    "tests": "18",
+    "assertions": "214",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "time": "34.755232"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "manifest_entries": 226,
+  "new_files_including_manifest_and_check": 226,
+  "changed_existing_files": [
+    "docs/ui-ux/ESTADO.md",
+    "resources/views/layouts/app.blade.php",
+    "tests/Feature/BootstrapTest.php"
+  ],
+  "head_unchanged": true,
+  "index_unchanged": true,
+  "preexisting_work_preserved": true,
+  "protected_files_unchanged": true,
+  "test_exception_only": "tests/Feature/BootstrapTest.php",
+  "other_existing_tests_unchanged": true,
+  "previous_deliveries_preserved_with_documented_live_source_exceptions": true,
+  "report_sections": 22,
+  "missing_markdown_links": [],
+  "local_app_key_leaks": [],
+  "comparisons": 632,
+  "keyboard_checks": 84,
+  "reflow_checks": 26,
+  "performance_samples": 72,
+  "selected_tests": 469,
+  "selected_assertions": 2799,
+  "full_global_suite_executed": false,
+  "lighthouse_executed": false,
+  "real_user_inp_measured": false
+}

@@ -1,0 +1,16 @@
+{
+  "before": {
+    "samples": 10,
+    "min": 96,
+    "median": 118.0,
+    "max": 144,
+    "cls_max": 0
+  },
+  "after": {
+    "samples": 10,
+    "min": 128,
+    "median": 134.0,
+    "max": 144,
+    "cls_max": 0
+  }
+}

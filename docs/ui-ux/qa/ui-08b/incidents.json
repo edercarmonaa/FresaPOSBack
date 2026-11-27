@@ -1,0 +1,27 @@
+[
+  {
+    "issue": "Límite de uso impidió completar la revisión automática de permisos el 27/11",
+    "resolution": "La validación final rechazada no se ejecutó ni se eludió el control; se retomó con autorización del usuario el 30/11.",
+    "status": "resuelto"
+  },
+  {
+    "issue": "Sonda de Playwright consultaba isDisabled sobre fieldset",
+    "resolution": "Comprobar la propiedad nativa disabled y el estado :disabled de sus controles hijos; sin cambiar el formulario.",
+    "status": "resuelto"
+  },
+  {
+    "issue": "Texto de folio y sesión original con contraste insuficiente en modo oscuro",
+    "resolution": "Aplicar el token de texto secundario a pos-id dentro del panel; añadir medición explícita y repetir la matriz completa.",
+    "status": "resuelto"
+  },
+  {
+    "issue": "Marcadores de merge preexistentes en ESTADO.md",
+    "resolution": "Reconciliar únicamente el índice vivo con las aceptaciones registradas.",
+    "status": "resuelto"
+  },
+  {
+    "issue": "Algunos caracteres de la documentación generada por canal PowerShell aparecieron como interrogaciones",
+    "resolution": "Reescribir los textos nuevos afectados en UTF-8; los documentos y evidencias históricos permanecen intactos.",
+    "status": "resuelto"
+  }
+]

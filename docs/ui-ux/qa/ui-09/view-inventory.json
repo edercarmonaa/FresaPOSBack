@@ -1,0 +1,287 @@
+[
+  {
+    "file": "Modules/Auth/resources/views/account.blade.php",
+    "sha256": "0d3b23f8c45c713297c042b75896e2d1c0983a95fdd15176f548b45390d4d810",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Auth/resources/views/admin.blade.php",
+    "sha256": "91e7be9cfa2445cee067a4349c83c8af1daf8a0aa0f3af0e9913b49aabb7d3a9",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Auth/resources/views/livewire-login.blade.php",
+    "sha256": "bc04ffd78513fd158b05ddea02a19d0e857ddc0deb20059e5de6ebf6f40d027f",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Auth/resources/views/livewire-sessions.blade.php",
+    "sha256": "1063beed454569b7f1ef59bea8e0ccdc8130d1139206a46ac857ce0c92e90973",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Auth/resources/views/login.blade.php",
+    "sha256": "beb729966cef9baf2fcf04a2b975f4d157bec7bd94dc9fb9c567ff71ac64346b",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Auth/resources/views/password.blade.php",
+    "sha256": "8f4f15d9fb8f05b21348dd47e7018053486cb783f9176f972cf49c2b93740844",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Cash/resources/views/desk.blade.php",
+    "sha256": "cc48a9a584b58177d654bed676d0034e696d2043018b73ee793b95aec2292a3b",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Cash/resources/views/navigation.blade.php",
+    "sha256": "4965893d8006239e47fa2690a7738465aa8230328bff2dd9838df900fe8d6edc",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Cash/resources/views/livewire/cash-desk.blade.php",
+    "sha256": "a1f863520dad7051576f2b5cfc62547991d179f7c5b902b221c5554f0c29e9eb",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Cash/resources/views/livewire/closing-panel.blade.php",
+    "sha256": "b48e27391a8fc7832d8ef8b8943b8724985eb49a4c59b534d08733eca6017fd1",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Cash/resources/views/livewire/movements-panel.blade.php",
+    "sha256": "a04f200b5c8933dc5802ccb2b2e5dea32f7c0e7a0a0f245ab2b388f93fa8f077",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Catalog/resources/views/categories.blade.php",
+    "sha256": "35cfa70a8240ddcacd5e659083e8c401b628c0c08c2f060dd3642c469903a9c1",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Catalog/resources/views/field-error.blade.php",
+    "sha256": "b322e184190e264995aa6ebf47533283c78ba46d08f8ec0b0cffa026bdd38eee",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Catalog/resources/views/livewire-categories.blade.php",
+    "sha256": "30c21ee2522079552b0f454abfa256f4ac60e445c4296a0df0b885991dc2eba6",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Catalog/resources/views/livewire-products.blade.php",
+    "sha256": "45963f793cf8b7c29c97ebb94cdd9b93c8dc984ba603978be2bfd201c26b895c",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Catalog/resources/views/navigation.blade.php",
+    "sha256": "60eb0960ac2de33e609092535fd43eca9e3b05e7d989577a8074c283c1374f42",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Catalog/resources/views/pagination.blade.php",
+    "sha256": "cab58d28ca0f144c9c1ca822ea092ce752963bdb4a81b629154d925703c736f3",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Catalog/resources/views/products.blade.php",
+    "sha256": "1b8f3e7312cd5516a356df5ca41f860b2093284558b87926d72f5268f900dd3f",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Reports/resources/views/error.blade.php",
+    "sha256": "21ca61d9e20701da3d20cf1d933b6c623c34ad71cee86441dc468782a9135f7e",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Reports/resources/views/index.blade.php",
+    "sha256": "251ab426cdfe3ce8c1f16da20832c48172421e036191d32a4e11e6a9a2e80820",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Reports/resources/views/navigation.blade.php",
+    "sha256": "d70609bee8200cfff855c49d56ace398ebb11857ec6fdf96adf7ff08e9a93c8f",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Reports/resources/views/pdf.blade.php",
+    "sha256": "35d69f2df97d0a8b19277b6bee1a44630bdd00ab8c13ae58939f1c6864b8f2b4",
+    "scope": "excluded-print-export"
+  },
+  {
+    "file": "Modules/Sales/resources/views/navigation.blade.php",
+    "sha256": "5646150173bb8245066c18816f28314b8c5f19ff1211046cefa19fffcf211425",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Sales/resources/views/pos.blade.php",
+    "sha256": "203501ef0bdae119cb1b814b350392842f941fd78cd64b1cf217329584ad58ef",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Sales/resources/views/reasons-navigation.blade.php",
+    "sha256": "f88ff9ebb4e84bd0997811f2e9445094777422e9844d8fdd7afea75d5ff6ac6d",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Sales/resources/views/reasons.blade.php",
+    "sha256": "410d140c9d90ddd7d6736ded1a19663924944c9d6f68322c43ce1c628378c07c",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Sales/resources/views/livewire/checkout-panel.blade.php",
+    "sha256": "59750ae49bfcc1795cf587f55afca4b5d36bba1be0712e56fec29742a677f80d",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Sales/resources/views/livewire/correction-panel.blade.php",
+    "sha256": "a305b573baac5c84687a3d7196818e70806999a9c7fea89b81b339d052714195",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Sales/resources/views/livewire/discount-panel.blade.php",
+    "sha256": "3b524a2e1022b42c4b3baf5fee733a69c4b0aa87b706bf2cb386f150bca9ef62",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Sales/resources/views/livewire/point-of-sale.blade.php",
+    "sha256": "5966392a57eb661f689524099b5d2d41b7ed674bb71296847313186b6e327911",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Sales/resources/views/livewire/reason-administration.blade.php",
+    "sha256": "99c20b8d6c3398d85b33a31425ffa1abeec90f2483a67488e41f16f4d03d1caf",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Sales/resources/views/livewire/sale-actions-panel.blade.php",
+    "sha256": "924f5fa37bd2067fa8047fce2e787f6eb66031d0149a72ed1c05bbd8a1ef5353",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Sales/resources/views/partials/pagination.blade.php",
+    "sha256": "f1a7d836c1d895332739dcef2704564f2c312dfa6cd46b0eb8daa165e260e9ec",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Sales/resources/views/partials/styles.blade.php",
+    "sha256": "df28275a43dddc0fb44d06cc111c11cabd265784b78b228c42d789696ff6c698",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "Modules/Tickets/resources/views/error.blade.php",
+    "sha256": "0c72756bd7dff5648a2697df056d51040e1dfa4237b9497ca0d537bdbd4ae008",
+    "scope": "excluded-print-export"
+  },
+  {
+    "file": "Modules/Tickets/resources/views/receipt.blade.php",
+    "sha256": "14ff365a06e9ac4f905e19d63e8c67e3c8e4abb389a40318343e4148e8df773a",
+    "scope": "excluded-print-export"
+  },
+  {
+    "file": "resources/views/welcome.blade.php",
+    "sha256": "02247eec6fffa61805bb1ab066b5ba8cf62d91cf907a18c547d4d5ced78b488d",
+    "scope": "page-shell-or-partial"
+  },
+  {
+    "file": "resources/views/layouts/app.blade.php",
+    "sha256": "947973ff128efb22f3a7846a21fd10d1d952e078f250773c461cb4d2c23a23bf",
+    "scope": "shared-component"
+  },
+  {
+    "file": "resources/views/components/ui/admin-assets.blade.php",
+    "sha256": "fa87a95e98e5d749a837c6f0f8c324932c23212bfa69749b5d684cb5ae3f0cee",
+    "scope": "shared-component"
+  },
+  {
+    "file": "resources/views/components/ui/alert.blade.php",
+    "sha256": "a673da3ee223626dba97a9e025c87a8af7d683e8ee491c60e3346fae90293e7a",
+    "scope": "shared-component"
+  },
+  {
+    "file": "resources/views/components/ui/badge.blade.php",
+    "sha256": "e91b8b314e77eef9e461b85bed067cc5558b10b514d162c168aa6b4bcfb1f5d0",
+    "scope": "shared-component"
+  },
+  {
+    "file": "resources/views/components/ui/button.blade.php",
+    "sha256": "7da9efb20264e9ed8b002a564bdd29b6a4239154fcbf5f9fe12732e8d61b5d43",
+    "scope": "shared-component"
+  },
+  {
+    "file": "resources/views/components/ui/card.blade.php",
+    "sha256": "32d015c5ebaa240e6ad3279dd2334e1c01b0549adafd8655874599aaffaca872",
+    "scope": "shared-component"
+  },
+  {
+    "file": "resources/views/components/ui/dialog.blade.php",
+    "sha256": "31f532777e4e1063dc3cfb7bfd4785e6b809fdc63ea951c916ebbdf57a6c56fa",
+    "scope": "shared-component"
+  },
+  {
+    "file": "resources/views/components/ui/field.blade.php",
+    "sha256": "3cd7cba018cd59d49a7ccdb293c84217953cf61430957922b8d4c84d47cbe5c6",
+    "scope": "shared-component"
+  },
+  {
+    "file": "resources/views/components/ui/filters.blade.php",
+    "sha256": "a102ba65fc7399ec18231366e30d4868371f02203f87ce00bb4941371b0731d6",
+    "scope": "shared-component"
+  },
+  {
+    "file": "resources/views/components/ui/icon.blade.php",
+    "sha256": "dde5fa5365cc074d8ff53bacbf66ae6f00f7e24cc78c1a849ddfa9d3d9848db6",
+    "scope": "shared-component"
+  },
+  {
+    "file": "resources/views/components/ui/input.blade.php",
+    "sha256": "09fdd7fed8709fa245dc45b1f29ac461779b67e09809a1985e8859015988e07f",
+    "scope": "shared-component"
+  },
+  {
+    "file": "resources/views/components/ui/notification.blade.php",
+    "sha256": "3fe577b27dfc010f9457d4ac941a9ff1e69be9382169352a4ca874b9282ec48a",
+    "scope": "shared-component"
+  },
+  {
+    "file": "resources/views/components/ui/pagination.blade.php",
+    "sha256": "719d92bdb32b22dd75b4b0fe83caafb6d455f7816198c58ea2b15ddb52290a45",
+    "scope": "shared-component"
+  },
+  {
+    "file": "resources/views/components/ui/select.blade.php",
+    "sha256": "e82eb26af67a055b113f78528efefd14f49b0eaf4346ab5ed647dd66dd6eecc2",
+    "scope": "shared-component"
+  },
+  {
+    "file": "resources/views/components/ui/state.blade.php",
+    "sha256": "86d636fc202373410856b5faf7346b2c243df8d560bf8367f227a9e86db1b4f5",
+    "scope": "shared-component"
+  },
+  {
+    "file": "resources/views/components/ui/table.blade.php",
+    "sha256": "d6f689a66c57d7f067211a74319af3808a41ef878b26392889c9a49faefa112b",
+    "scope": "shared-component"
+  },
+  {
+    "file": "resources/views/components/ui/textarea.blade.php",
+    "sha256": "2d0db0e695fcabee8d4a2fb1b45a4a0853789ca23bef642c87c06055cdf2a888",
+    "scope": "shared-component"
+  },
+  {
+    "file": "resources/views/layouts/partials/header.blade.php",
+    "sha256": "07155ca274dd176f5a2c7692aa8ff8dc40804da72a1ac7602689a29a6cf7afd6",
+    "scope": "shared-component"
+  },
+  {
+    "file": "resources/views/layouts/partials/navigation.blade.php",
+    "sha256": "f37f4ee3119162a18d901bc0138611770394c2a48f8556d0cf3bc2fc3277a7b7",
+    "scope": "shared-component"
+  },
+  {
+    "file": "resources/views/layouts/partials/preferences.blade.php",
+    "sha256": "e33471648c7dabff31cda2b1fc7683bc77ddb4ed3f6bd099c6bd6d5383117693",
+    "scope": "shared-component"
+  }
+]

@@ -1,0 +1,1402 @@
+{
+  "scope": "Fixtures Blade ficticias, sin SQL ni hidratación Livewire; controles nativos y temas; no se ejecutan acciones de negocio.",
+  "engines": [
+    {
+      "engine": "chrome",
+      "version": "158.0.8127.37"
+    },
+    {
+      "engine": "edge",
+      "version": "158.0.4370.45"
+    }
+  ],
+  "screens": [
+    {
+      "engine": "chrome",
+      "state": "checkout-panel-mixed",
+      "theme": "light",
+      "width": 2560,
+      "height": 1440,
+      "screenshot": "chrome-checkout-panel-light-2560.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "checkout-panel-mixed",
+      "theme": "dark",
+      "width": 2560,
+      "height": 1440,
+      "screenshot": "chrome-checkout-panel-dark-2560.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "sale-actions-panel-remove",
+      "theme": "light",
+      "width": 2560,
+      "height": 1440,
+      "screenshot": "chrome-sale-actions-panel-light-2560.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "sale-actions-panel-remove",
+      "theme": "dark",
+      "width": 2560,
+      "height": 1440,
+      "screenshot": "chrome-sale-actions-panel-dark-2560.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "discount-panel-percent",
+      "theme": "light",
+      "width": 2560,
+      "height": 1440,
+      "screenshot": "chrome-discount-panel-light-2560.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "discount-panel-percent",
+      "theme": "dark",
+      "width": 2560,
+      "height": 1440,
+      "screenshot": "chrome-discount-panel-dark-2560.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "correction-panel-confirm",
+      "theme": "light",
+      "width": 2560,
+      "height": 1440,
+      "screenshot": "chrome-correction-panel-light-2560.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "correction-panel-confirm",
+      "theme": "dark",
+      "width": 2560,
+      "height": 1440,
+      "screenshot": "chrome-correction-panel-dark-2560.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "checkout-panel-mixed",
+      "theme": "light",
+      "width": 1920,
+      "height": 1080,
+      "screenshot": "chrome-checkout-panel-light-1920.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "checkout-panel-mixed",
+      "theme": "dark",
+      "width": 1920,
+      "height": 1080,
+      "screenshot": "chrome-checkout-panel-dark-1920.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "sale-actions-panel-remove",
+      "theme": "light",
+      "width": 1920,
+      "height": 1080,
+      "screenshot": "chrome-sale-actions-panel-light-1920.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "sale-actions-panel-remove",
+      "theme": "dark",
+      "width": 1920,
+      "height": 1080,
+      "screenshot": "chrome-sale-actions-panel-dark-1920.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "discount-panel-percent",
+      "theme": "light",
+      "width": 1920,
+      "height": 1080,
+      "screenshot": "chrome-discount-panel-light-1920.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "discount-panel-percent",
+      "theme": "dark",
+      "width": 1920,
+      "height": 1080,
+      "screenshot": "chrome-discount-panel-dark-1920.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "correction-panel-confirm",
+      "theme": "light",
+      "width": 1920,
+      "height": 1080,
+      "screenshot": "chrome-correction-panel-light-1920.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "correction-panel-confirm",
+      "theme": "dark",
+      "width": 1920,
+      "height": 1080,
+      "screenshot": "chrome-correction-panel-dark-1920.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "checkout-panel-mixed",
+      "theme": "light",
+      "width": 1366,
+      "height": 768,
+      "screenshot": "chrome-checkout-panel-light-1366.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "checkout-panel-mixed",
+      "theme": "dark",
+      "width": 1366,
+      "height": 768,
+      "screenshot": "chrome-checkout-panel-dark-1366.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "sale-actions-panel-remove",
+      "theme": "light",
+      "width": 1366,
+      "height": 768,
+      "screenshot": "chrome-sale-actions-panel-light-1366.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "sale-actions-panel-remove",
+      "theme": "dark",
+      "width": 1366,
+      "height": 768,
+      "screenshot": "chrome-sale-actions-panel-dark-1366.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "discount-panel-percent",
+      "theme": "light",
+      "width": 1366,
+      "height": 768,
+      "screenshot": "chrome-discount-panel-light-1366.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "discount-panel-percent",
+      "theme": "dark",
+      "width": 1366,
+      "height": 768,
+      "screenshot": "chrome-discount-panel-dark-1366.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "correction-panel-confirm",
+      "theme": "light",
+      "width": 1366,
+      "height": 768,
+      "screenshot": "chrome-correction-panel-light-1366.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "correction-panel-confirm",
+      "theme": "dark",
+      "width": 1366,
+      "height": 768,
+      "screenshot": "chrome-correction-panel-dark-1366.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "checkout-panel-mixed",
+      "theme": "light",
+      "width": 1024,
+      "height": 768,
+      "screenshot": "chrome-checkout-panel-light-1024.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "checkout-panel-mixed",
+      "theme": "dark",
+      "width": 1024,
+      "height": 768,
+      "screenshot": "chrome-checkout-panel-dark-1024.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "sale-actions-panel-remove",
+      "theme": "light",
+      "width": 1024,
+      "height": 768,
+      "screenshot": "chrome-sale-actions-panel-light-1024.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "sale-actions-panel-remove",
+      "theme": "dark",
+      "width": 1024,
+      "height": 768,
+      "screenshot": "chrome-sale-actions-panel-dark-1024.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "discount-panel-percent",
+      "theme": "light",
+      "width": 1024,
+      "height": 768,
+      "screenshot": "chrome-discount-panel-light-1024.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "discount-panel-percent",
+      "theme": "dark",
+      "width": 1024,
+      "height": 768,
+      "screenshot": "chrome-discount-panel-dark-1024.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "correction-panel-confirm",
+      "theme": "light",
+      "width": 1024,
+      "height": 768,
+      "screenshot": "chrome-correction-panel-light-1024.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "correction-panel-confirm",
+      "theme": "dark",
+      "width": 1024,
+      "height": 768,
+      "screenshot": "chrome-correction-panel-dark-1024.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "checkout-panel-mixed",
+      "theme": "light",
+      "width": 768,
+      "height": 1024,
+      "screenshot": "chrome-checkout-panel-light-768.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "checkout-panel-mixed",
+      "theme": "dark",
+      "width": 768,
+      "height": 1024,
+      "screenshot": "chrome-checkout-panel-dark-768.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "sale-actions-panel-remove",
+      "theme": "light",
+      "width": 768,
+      "height": 1024,
+      "screenshot": "chrome-sale-actions-panel-light-768.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "sale-actions-panel-remove",
+      "theme": "dark",
+      "width": 768,
+      "height": 1024,
+      "screenshot": "chrome-sale-actions-panel-dark-768.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "discount-panel-percent",
+      "theme": "light",
+      "width": 768,
+      "height": 1024,
+      "screenshot": "chrome-discount-panel-light-768.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "discount-panel-percent",
+      "theme": "dark",
+      "width": 768,
+      "height": 1024,
+      "screenshot": "chrome-discount-panel-dark-768.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "correction-panel-confirm",
+      "theme": "light",
+      "width": 768,
+      "height": 1024,
+      "screenshot": "chrome-correction-panel-light-768.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "correction-panel-confirm",
+      "theme": "dark",
+      "width": 768,
+      "height": 1024,
+      "screenshot": "chrome-correction-panel-dark-768.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "checkout-panel-mixed",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "screenshot": "chrome-checkout-panel-light-390.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "checkout-panel-mixed",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "screenshot": "chrome-checkout-panel-dark-390.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "sale-actions-panel-remove",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "screenshot": "chrome-sale-actions-panel-light-390.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "sale-actions-panel-remove",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "screenshot": "chrome-sale-actions-panel-dark-390.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "discount-panel-percent",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "screenshot": "chrome-discount-panel-light-390.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "discount-panel-percent",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "screenshot": "chrome-discount-panel-dark-390.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "correction-panel-confirm",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "screenshot": "chrome-correction-panel-light-390.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "correction-panel-confirm",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "screenshot": "chrome-correction-panel-dark-390.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "checkout-panel-mixed",
+      "theme": "light",
+      "width": 320,
+      "height": 844,
+      "screenshot": "chrome-checkout-panel-light-320.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "checkout-panel-mixed",
+      "theme": "dark",
+      "width": 320,
+      "height": 844,
+      "screenshot": "chrome-checkout-panel-dark-320.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "sale-actions-panel-remove",
+      "theme": "light",
+      "width": 320,
+      "height": 844,
+      "screenshot": "chrome-sale-actions-panel-light-320.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "sale-actions-panel-remove",
+      "theme": "dark",
+      "width": 320,
+      "height": 844,
+      "screenshot": "chrome-sale-actions-panel-dark-320.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "discount-panel-percent",
+      "theme": "light",
+      "width": 320,
+      "height": 844,
+      "screenshot": "chrome-discount-panel-light-320.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "discount-panel-percent",
+      "theme": "dark",
+      "width": 320,
+      "height": 844,
+      "screenshot": "chrome-discount-panel-dark-320.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "correction-panel-confirm",
+      "theme": "light",
+      "width": 320,
+      "height": 844,
+      "screenshot": "chrome-correction-panel-light-320.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "chrome",
+      "state": "correction-panel-confirm",
+      "theme": "dark",
+      "width": 320,
+      "height": 844,
+      "screenshot": "chrome-correction-panel-dark-320.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "edge",
+      "state": "checkout-panel-mixed",
+      "theme": "light",
+      "width": 1366,
+      "height": 768,
+      "screenshot": "edge-checkout-panel-light-1366.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "edge",
+      "state": "checkout-panel-mixed",
+      "theme": "dark",
+      "width": 1366,
+      "height": 768,
+      "screenshot": "edge-checkout-panel-dark-1366.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "edge",
+      "state": "sale-actions-panel-remove",
+      "theme": "light",
+      "width": 1366,
+      "height": 768,
+      "screenshot": "edge-sale-actions-panel-light-1366.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "edge",
+      "state": "sale-actions-panel-remove",
+      "theme": "dark",
+      "width": 1366,
+      "height": 768,
+      "screenshot": "edge-sale-actions-panel-dark-1366.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "edge",
+      "state": "discount-panel-percent",
+      "theme": "light",
+      "width": 1366,
+      "height": 768,
+      "screenshot": "edge-discount-panel-light-1366.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "edge",
+      "state": "discount-panel-percent",
+      "theme": "dark",
+      "width": 1366,
+      "height": 768,
+      "screenshot": "edge-discount-panel-dark-1366.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "edge",
+      "state": "correction-panel-confirm",
+      "theme": "light",
+      "width": 1366,
+      "height": 768,
+      "screenshot": "edge-correction-panel-light-1366.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "edge",
+      "state": "correction-panel-confirm",
+      "theme": "dark",
+      "width": 1366,
+      "height": 768,
+      "screenshot": "edge-correction-panel-dark-1366.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "edge",
+      "state": "checkout-panel-mixed",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "screenshot": "edge-checkout-panel-light-390.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "edge",
+      "state": "checkout-panel-mixed",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "screenshot": "edge-checkout-panel-dark-390.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "edge",
+      "state": "sale-actions-panel-remove",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "screenshot": "edge-sale-actions-panel-light-390.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "edge",
+      "state": "sale-actions-panel-remove",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "screenshot": "edge-sale-actions-panel-dark-390.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "edge",
+      "state": "discount-panel-percent",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "screenshot": "edge-discount-panel-light-390.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "edge",
+      "state": "discount-panel-percent",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "screenshot": "edge-discount-panel-dark-390.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "edge",
+      "state": "correction-panel-confirm",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "screenshot": "edge-correction-panel-light-390.png",
+      "overflow": false,
+      "small": []
+    },
+    {
+      "engine": "edge",
+      "state": "correction-panel-confirm",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "screenshot": "edge-correction-panel-dark-390.png",
+      "overflow": false,
+      "small": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "checkout-panel idle light geometry",
+      "passed": true
+    },
+    {
+      "name": "checkout-panel idle dark geometry",
+      "passed": true
+    },
+    {
+      "name": "checkout-panel cash light geometry",
+      "passed": true
+    },
+    {
+      "name": "checkout-panel cash dark geometry",
+      "passed": true
+    },
+    {
+      "name": "checkout-panel submitted light geometry",
+      "passed": true
+    },
+    {
+      "name": "checkout-panel submitted dark geometry",
+      "passed": true
+    },
+    {
+      "name": "checkout-panel pending light geometry",
+      "passed": true
+    },
+    {
+      "name": "checkout-panel pending dark geometry",
+      "passed": true
+    },
+    {
+      "name": "checkout-panel error light geometry",
+      "passed": true
+    },
+    {
+      "name": "checkout-panel error dark geometry",
+      "passed": true
+    },
+    {
+      "name": "checkout-panel zero light geometry",
+      "passed": true
+    },
+    {
+      "name": "checkout-panel zero dark geometry",
+      "passed": true
+    },
+    {
+      "name": "checkout-panel receipt light geometry",
+      "passed": true
+    },
+    {
+      "name": "checkout-panel receipt dark geometry",
+      "passed": true
+    },
+    {
+      "name": "checkout-panel receipt-zero light geometry",
+      "passed": true
+    },
+    {
+      "name": "checkout-panel receipt-zero dark geometry",
+      "passed": true
+    },
+    {
+      "name": "sale-actions-panel idle light geometry",
+      "passed": true
+    },
+    {
+      "name": "sale-actions-panel idle dark geometry",
+      "passed": true
+    },
+    {
+      "name": "sale-actions-panel cancel light geometry",
+      "passed": true
+    },
+    {
+      "name": "sale-actions-panel cancel dark geometry",
+      "passed": true
+    },
+    {
+      "name": "sale-actions-panel no-reasons light geometry",
+      "passed": true
+    },
+    {
+      "name": "sale-actions-panel no-reasons dark geometry",
+      "passed": true
+    },
+    {
+      "name": "sale-actions-panel submitted light geometry",
+      "passed": true
+    },
+    {
+      "name": "sale-actions-panel submitted dark geometry",
+      "passed": true
+    },
+    {
+      "name": "sale-actions-panel pending light geometry",
+      "passed": true
+    },
+    {
+      "name": "sale-actions-panel pending dark geometry",
+      "passed": true
+    },
+    {
+      "name": "sale-actions-panel error light geometry",
+      "passed": true
+    },
+    {
+      "name": "sale-actions-panel error dark geometry",
+      "passed": true
+    },
+    {
+      "name": "sale-actions-panel read-only light geometry",
+      "passed": true
+    },
+    {
+      "name": "sale-actions-panel read-only dark geometry",
+      "passed": true
+    },
+    {
+      "name": "sale-actions-panel closed light geometry",
+      "passed": true
+    },
+    {
+      "name": "sale-actions-panel closed dark geometry",
+      "passed": true
+    },
+    {
+      "name": "sale-actions-panel result light geometry",
+      "passed": true
+    },
+    {
+      "name": "sale-actions-panel result dark geometry",
+      "passed": true
+    },
+    {
+      "name": "discount-panel idle light geometry",
+      "passed": true
+    },
+    {
+      "name": "discount-panel idle dark geometry",
+      "passed": true
+    },
+    {
+      "name": "discount-panel fixed light geometry",
+      "passed": true
+    },
+    {
+      "name": "discount-panel fixed dark geometry",
+      "passed": true
+    },
+    {
+      "name": "discount-panel removing light geometry",
+      "passed": true
+    },
+    {
+      "name": "discount-panel removing dark geometry",
+      "passed": true
+    },
+    {
+      "name": "discount-panel submitted light geometry",
+      "passed": true
+    },
+    {
+      "name": "discount-panel submitted dark geometry",
+      "passed": true
+    },
+    {
+      "name": "discount-panel error light geometry",
+      "passed": true
+    },
+    {
+      "name": "discount-panel error dark geometry",
+      "passed": true
+    },
+    {
+      "name": "discount-panel closed light geometry",
+      "passed": true
+    },
+    {
+      "name": "discount-panel closed dark geometry",
+      "passed": true
+    },
+    {
+      "name": "discount-panel zero light geometry",
+      "passed": true
+    },
+    {
+      "name": "discount-panel zero dark geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel idle light geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel idle dark geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel read-only light geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel read-only dark geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel reopen light geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel reopen dark geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel add light geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel add dark geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel quantity light geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel quantity dark geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel item-note light geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel item-note dark geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel note light geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel note dark geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel remove light geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel remove dark geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel no-reasons light geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel no-reasons dark geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel discount light geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel discount dark geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel discount-remove light geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel discount-remove dark geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel no-difference light geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel no-difference dark geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel refund light geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel refund dark geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel discard light geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel discard dark geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel submitted light geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel submitted dark geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel error light geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel error dark geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel history light geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel history dark geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel no-confirm light geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel no-confirm dark geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel no-discount light geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel no-discount dark geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel long light geometry",
+      "passed": true
+    },
+    {
+      "name": "correction-panel long dark geometry",
+      "passed": true
+    },
+    {
+      "name": "checkout-panel light resolves theme above legacy wrapper",
+      "passed": true
+    },
+    {
+      "name": "checkout-panel dark resolves theme above legacy wrapper",
+      "passed": true
+    },
+    {
+      "name": "sale-actions-panel light resolves theme above legacy wrapper",
+      "passed": true
+    },
+    {
+      "name": "sale-actions-panel dark resolves theme above legacy wrapper",
+      "passed": true
+    },
+    {
+      "name": "correction-panel light resolves theme above legacy wrapper",
+      "passed": true
+    },
+    {
+      "name": "correction-panel dark resolves theme above legacy wrapper",
+      "passed": true
+    },
+    {
+      "name": "discount-panel light resolves theme above legacy wrapper",
+      "passed": true
+    },
+    {
+      "name": "discount-panel dark resolves theme above legacy wrapper",
+      "passed": true
+    },
+    {
+      "name": "cash and noncash fields have native labels",
+      "passed": true
+    },
+    {
+      "name": "cash received and transfer reference remain separate",
+      "passed": true
+    },
+    {
+      "name": "four decimal values remain unchanged",
+      "passed": true
+    },
+    {
+      "name": "pending fieldset remains disabled",
+      "passed": true
+    },
+    {
+      "name": "pending confirmation remains disabled",
+      "passed": true
+    },
+    {
+      "name": "pending query stays enabled",
+      "passed": true
+    },
+    {
+      "name": "submitted discount inputs remain frozen",
+      "passed": true
+    },
+    {
+      "name": "same-intent discount confirmation stays available",
+      "passed": true
+    },
+    {
+      "name": "refund confirmation remains blocked",
+      "passed": true
+    },
+    {
+      "name": "missing close permission disables prepare confirmation",
+      "passed": true
+    },
+    {
+      "name": "history opens with keyboard",
+      "passed": true
+    },
+    {
+      "name": "summary has visible focus",
+      "passed": true
+    },
+    {
+      "name": "large amounts reflow at 320",
+      "passed": true
+    },
+    {
+      "name": "200 percent text reflows at 320",
+      "passed": true
+    },
+    {
+      "name": "automatic dark theme",
+      "passed": true
+    },
+    {
+      "name": "reduced motion",
+      "passed": true
+    },
+    {
+      "name": "blocked storage still supports dark theme",
+      "passed": true
+    }
+  ],
+  "contrast": [
+    {
+      "state": "checkout-panel-mixed",
+      "theme": "light",
+      "pairs": [
+        {
+          "selector": ".ui-finance-panel",
+          "property": "color",
+          "foreground": "rgb(20, 33, 55)",
+          "background": "rgb(248, 250, 252)",
+          "ratio": 15.410284493587898,
+          "minimum": 4.5
+        },
+        {
+          "selector": ".ui-finance-panel .pos-muted",
+          "property": "color",
+          "foreground": "rgb(82, 97, 120)",
+          "background": "rgb(248, 250, 252)",
+          "ratio": 6.009592752992061,
+          "minimum": 4.5
+        },
+        {
+          "selector": ".ui-finance-panel button[type=submit]",
+          "property": "color",
+          "foreground": "rgb(255, 255, 255)",
+          "background": "rgb(29, 78, 216)",
+          "ratio": 6.701618401398807,
+          "minimum": 4.5
+        },
+        {
+          "selector": ".ui-finance-panel .pos-label",
+          "property": "color",
+          "foreground": "rgb(20, 33, 55)",
+          "background": "rgb(248, 250, 252)",
+          "ratio": 15.410284493587898,
+          "minimum": 4.5
+        },
+        {
+          "selector": "#checkout-applied-0",
+          "property": "borderTopColor",
+          "foreground": "rgb(127, 143, 165)",
+          "background": "rgb(255, 255, 255)",
+          "ratio": 3.2942664921806943,
+          "minimum": 3
+        }
+      ]
+    },
+    {
+      "state": "checkout-panel-mixed",
+      "theme": "dark",
+      "pairs": [
+        {
+          "selector": ".ui-finance-panel",
+          "property": "color",
+          "foreground": "rgb(237, 242, 250)",
+          "background": "rgb(27, 40, 59)",
+          "ratio": 13.219095223201426,
+          "minimum": 4.5
+        },
+        {
+          "selector": ".ui-finance-panel .pos-muted",
+          "property": "color",
+          "foreground": "rgb(177, 191, 210)",
+          "background": "rgb(27, 40, 59)",
+          "ratio": 7.961926825294613,
+          "minimum": 4.5
+        },
+        {
+          "selector": ".ui-finance-panel button[type=submit]",
+          "property": "color",
+          "foreground": "rgb(16, 36, 72)",
+          "background": "rgb(167, 198, 255)",
+          "ratio": 8.892618902078969,
+          "minimum": 4.5
+        },
+        {
+          "selector": ".ui-finance-panel .pos-label",
+          "property": "color",
+          "foreground": "rgb(237, 242, 250)",
+          "background": "rgb(27, 40, 59)",
+          "ratio": 13.219095223201426,
+          "minimum": 4.5
+        },
+        {
+          "selector": "#checkout-applied-0",
+          "property": "borderTopColor",
+          "foreground": "rgb(101, 123, 151)",
+          "background": "rgb(21, 31, 48)",
+          "ratio": 3.8041453230264386,
+          "minimum": 3
+        }
+      ]
+    },
+    {
+      "state": "sale-actions-panel-error",
+      "theme": "light",
+      "pairs": [
+        {
+          "selector": ".ui-finance-panel .pos-error",
+          "property": "color",
+          "foreground": "rgb(180, 35, 56)",
+          "background": "rgb(255, 240, 241)",
+          "ratio": 5.863240091705818,
+          "minimum": 4.5
+        }
+      ]
+    },
+    {
+      "state": "sale-actions-panel-error",
+      "theme": "dark",
+      "pairs": [
+        {
+          "selector": ".ui-finance-panel .pos-error",
+          "property": "color",
+          "foreground": "rgb(255, 186, 200)",
+          "background": "rgb(65, 37, 46)",
+          "ratio": 8.574848480333031,
+          "minimum": 4.5
+        }
+      ]
+    },
+    {
+      "state": "correction-panel-refund",
+      "theme": "light",
+      "pairs": [
+        {
+          "selector": ".ui-finance-panel .pos-notice",
+          "property": "color",
+          "foreground": "rgb(133, 77, 14)",
+          "background": "rgb(255, 245, 223)",
+          "ratio": 6.322099099738203,
+          "minimum": 4.5
+        },
+        {
+          "selector": ".ui-finance-panel .pos-error",
+          "property": "color",
+          "foreground": "rgb(180, 35, 56)",
+          "background": "rgb(255, 240, 241)",
+          "ratio": 5.863240091705818,
+          "minimum": 4.5
+        },
+        {
+          "selector": ".ui-finance-panel .pos-id",
+          "property": "color",
+          "foreground": "rgb(82, 97, 120)",
+          "background": "rgb(248, 250, 252)",
+          "ratio": 6.009592752992061,
+          "minimum": 4.5
+        }
+      ]
+    },
+    {
+      "state": "correction-panel-refund",
+      "theme": "dark",
+      "pairs": [
+        {
+          "selector": ".ui-finance-panel .pos-notice",
+          "property": "color",
+          "foreground": "rgb(242, 207, 131)",
+          "background": "rgb(63, 50, 26)",
+          "ratio": 8.33773465205967,
+          "minimum": 4.5
+        },
+        {
+          "selector": ".ui-finance-panel .pos-error",
+          "property": "color",
+          "foreground": "rgb(255, 186, 200)",
+          "background": "rgb(65, 37, 46)",
+          "ratio": 8.574848480333031,
+          "minimum": 4.5
+        },
+        {
+          "selector": ".ui-finance-panel .pos-id",
+          "property": "color",
+          "foreground": "rgb(177, 191, 210)",
+          "background": "rgb(27, 40, 59)",
+          "ratio": 7.961926825294613,
+          "minimum": 4.5
+        }
+      ]
+    },
+    {
+      "state": "discount-panel-percent",
+      "theme": "light",
+      "pairs": [
+        {
+          "selector": ".ui-finance-panel .pos-totals",
+          "property": "color",
+          "foreground": "rgb(20, 33, 55)",
+          "background": "rgb(248, 250, 252)",
+          "ratio": 15.410284493587898,
+          "minimum": 4.5
+        }
+      ]
+    },
+    {
+      "state": "discount-panel-percent",
+      "theme": "dark",
+      "pairs": [
+        {
+          "selector": ".ui-finance-panel .pos-totals",
+          "property": "color",
+          "foreground": "rgb(237, 242, 250)",
+          "background": "rgb(27, 40, 59)",
+          "ratio": 13.219095223201426,
+          "minimum": 4.5
+        }
+      ]
+    }
+  ],
+  "performance": [],
+  "errors": [],
+  "violations": []
+}

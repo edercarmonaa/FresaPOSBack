@@ -8,6 +8,7 @@ use Illuminate\Auth\Access\Gate as AccessGate;
 use Illuminate\Support\Facades\Blade;
 use Illuminate\Support\Facades\Gate;
 use Illuminate\Support\Facades\Schema;
+use Illuminate\Support\ViewErrorBag;
 use Modules\Users\Infrastructure\Persistence\Models\User;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\Fixtures\UI08A\FixtureData;
@@ -46,6 +47,7 @@ class PosPresentationTest extends TestCase
                 $new = Blade::render(FixtureData::source(false), $values);
                 $this->assertSame($this->contract($old), $this->contract($new), $state);
                 $this->assertStringNotContainsString('<script>alert(', $new);
+                $this->assertErrorTargets($new, $values['errors']);
             }
         }
     }
@@ -73,7 +75,36 @@ class PosPresentationTest extends TestCase
         $expected = str_replace("            @if(\$saleId && in_array('sales.close'", "            <div class=\"ui-pos-financial ui-legacy-light\">\n            @if(\$saleId && in_array('sales.close'", $expected);
         $expected = str_replace('            <div class="pos-future pos-spaced">', "            </div>\n            <div class=\"pos-future pos-spaced\">", $expected);
         $expected = str_replace('$nextTick(() => $refs.panelHeading?.focus())', '$nextTick(() => setTimeout(() => $refs.panelHeading?.focus(), 30))', $expected);
+        foreach (['saleNote' => 'pos-sale-note-error', 'quantity' => 'pos-quantity-error', 'itemNote' => 'pos-item-note-error'] as $field => $id) {
+            $before = "@error('".$field."')<p id=\"".$id.'" class="pos-field-error">{{ $message }}</p>@enderror';
+            $expected = str_replace($before, str_replace('@enderror', '@else<span id="'.$id.'" hidden></span>@enderror', $before), $expected);
+        }
         $this->assertSame($expected, $new);
+    }
+
+    private function assertErrorTargets(string $html, ViewErrorBag $errors): void
+    {
+        $document = new DOMDocument;
+        @$document->loadHTML('<?xml encoding="UTF-8">'.$html, LIBXML_NONET);
+        $dom = new DOMXPath($document);
+        foreach (['saleNote' => 'pos-sale-note', 'quantity' => 'pos-quantity', 'itemNote' => 'pos-item-note'] as $field => $id) {
+            if (! $document->getElementById($id)) {
+                continue;
+            }
+            $targets = $dom->query('//*[@id="'.$id.'-error"]');
+            $this->assertSame(1, $targets->length);
+            $target = $targets->item(0);
+            $this->assertSame(! $errors->has($field), $target->hasAttribute('hidden'));
+            $this->assertSame($errors->first($field), $target->textContent);
+            if (! $errors->has($field)) {
+                $this->assertSame('span', $target->nodeName);
+                $this->assertSame(2, $target->attributes->length);
+                $this->assertSame(0, $target->childNodes->length);
+            }
+            foreach (explode(' ', $document->getElementById($id)->getAttribute('aria-describedby')) as $reference) {
+                $this->assertNotNull($document->getElementById($reference));
+            }
+        }
     }
 
     private function contract(string $html): array
@@ -83,6 +114,10 @@ class PosPresentationTest extends TestCase
         $document = new DOMDocument;
         @$document->loadHTML('<?xml encoding="UTF-8">'.$html, LIBXML_NONET);
         $dom = new DOMXPath($document);
+        // Excepción UI-09 autorizada: solo destinos vacíos ocultos, comprobados antes por assertErrorTargets.
+        foreach ($dom->query('//span[@hidden and (@id="pos-sale-note-error" or @id="pos-quantity-error" or @id="pos-item-note-error")]') as $node) {
+            $node->parentNode->removeChild($node);
+        }
         foreach ($dom->query('//style') as $node) {
             $node->parentNode->removeChild($node);
         }

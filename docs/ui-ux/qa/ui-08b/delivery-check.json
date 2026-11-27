@@ -1,0 +1,26 @@
+{
+  "manifest_entries": 312,
+  "new_files_including_manifest_and_check": 309,
+  "changed_existing_files": [
+    "Modules/Sales/resources/views/livewire/checkout-panel.blade.php",
+    "Modules/Sales/resources/views/livewire/correction-panel.blade.php",
+    "Modules/Sales/resources/views/livewire/discount-panel.blade.php",
+    "Modules/Sales/resources/views/livewire/sale-actions-panel.blade.php",
+    "Modules/Sales/resources/views/pos.blade.php",
+    "docs/ui-ux/ESTADO.md"
+  ],
+  "head_unchanged": true,
+  "index_unchanged": true,
+  "staged_files": [],
+  "existing_tests_unchanged": true,
+  "protected_files_unchanged": true,
+  "previous_deliveries_preserved_with_preexisting_and_authorized_active_view_exceptions": true,
+  "report_sections": 22,
+  "missing_markdown_links": [],
+  "local_app_key_leaks": [],
+  "browser_checks": 113,
+  "browser_violations": [],
+  "selected_tests": 532,
+  "selected_assertions": 3022,
+  "full_global_suite_executed": false
+}

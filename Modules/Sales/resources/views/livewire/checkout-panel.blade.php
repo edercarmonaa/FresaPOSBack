@@ -1,4 +1,4 @@
-<section class="pos-spaced pos-editor" aria-label="Cobro de venta">
+<section class="ui-finance-panel pos-spaced pos-editor" aria-label="Cobro de venta">
     <h3>Cobro de venta</h3>
     @if($status !== '')<p role="status" class="pos-success">{{ $status }}</p>@endif
     @if($errors->any())<div class="pos-error" role="alert"><ul>@foreach($errors->all() as $message)<li>{{ $message }}</li>@endforeach</ul></div>@endif

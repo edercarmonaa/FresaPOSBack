@@ -1,0 +1,2266 @@
+{
+  "compiler": "@tailwindcss/browser@4.1.18",
+  "compiler_source": "https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.18",
+  "compiler_sha256": "095aecf02b90db863681ea3be03450fb14079e5de8d526ee8909986ca71843cd",
+  "license": "MIT",
+  "license_source": "https://raw.githubusercontent.com/tailwindlabs/tailwindcss/v4.1.18/LICENSE",
+  "output": "public/css/ui/tailwind.css",
+  "output_bytes": 11094,
+  "output_sha256": "1fa0eaea8a15d4416387ac12c37df30c217d2b7ef1a5c5fca3f65b5b3db540bf",
+  "candidate_count": 13769,
+  "candidates_sha256": "5bc3800802286e85f5e8ce511dd12b245e5f4a756343a39aea39c383e51aecd5",
+  "inputs": [
+    {
+      "path": "Modules/Audit/app/Application/RecordSecurityEvent.php",
+      "sha256": "c5aea07728ef682e7ff73b58f7038754babbd810053d077c36b36cbca0b08a28"
+    },
+    {
+      "path": "Modules/Audit/app/Providers/AuditServiceProvider.php",
+      "sha256": "cffa511d5b71002e10a6e1a5c908c00e58b5625f37643e1eac83aec0499cbde3"
+    },
+    {
+      "path": "Modules/Audit/app/Providers/RouteServiceProvider.php",
+      "sha256": "44a5eda31513e159a99b1aba30287eb321a98256a9d159159f3a5a43524b88f0"
+    },
+    {
+      "path": "Modules/Audit/config/config.php",
+      "sha256": "e0290cde9a905c206322c05dfcf71987d1830bacce01fa7b5258089e5caf437c"
+    },
+    {
+      "path": "Modules/Audit/database/migrations/2026_11_11_000003_create_security_events.php",
+      "sha256": "58c616ad1570c50fe68ca1f411bf2d7b5a80cd9576b9f9199c97610a869ebbd6"
+    },
+    {
+      "path": "Modules/Audit/database/migrations/2026_11_12_000004_add_catalog_change_data_to_security_events.php",
+      "sha256": "ba3e66cba2d78c2265115610f53632db3a293dcfcbd0a1193bc8315df476c668"
+    },
+    {
+      "path": "Modules/Audit/routes/web.php",
+      "sha256": "347de92a470576c5930dac8b0bf95cfce7d6d4c4cfe9f3e2e1e44e70235b6088"
+    },
+    {
+      "path": "Modules/Auth/app/Application/AttemptGuard.php",
+      "sha256": "5176042b7769d3a187ddea84a515661c3553688f1020964332c3796f874eb154"
+    },
+    {
+      "path": "Modules/Auth/app/Application/Authenticate.php",
+      "sha256": "2e295913d4d6c2cb6faf6fa00e25980f4a7007b36de6083822cd02248ac50f69"
+    },
+    {
+      "path": "Modules/Auth/app/Application/EmployeeAccess.php",
+      "sha256": "4e265bc6bb609b56d49e9b4b7c4507fc169ab1d0c0eb18fb81e5f211796185ba"
+    },
+    {
+      "path": "Modules/Auth/app/Application/SessionRegistry.php",
+      "sha256": "5a290d6e1f5e4467eaa1d1feffbed489bb34537b2b71a94f2a9407d6d9727758"
+    },
+    {
+      "path": "Modules/Auth/app/Contracts/AuthenticatedRequestAccess.php",
+      "sha256": "36d20b63947df915caf02dc72880a77c52736c1b64304c3db5aae41d4cfc4ffb"
+    },
+    {
+      "path": "Modules/Auth/app/Contracts/Authenticator.php",
+      "sha256": "20cfa3d3fad458b4274c77f14485d0f343a98b5d0368fba46eaab74d9e50b11b"
+    },
+    {
+      "path": "Modules/Auth/app/Domain/ExpiredSession.php",
+      "sha256": "043c82f24a57819209579d2d601de894056c64be389c571c0dd531432983e847"
+    },
+    {
+      "path": "Modules/Auth/app/Domain/InvalidCredentials.php",
+      "sha256": "556a146e796d768e27a09a4b2fbcbbe5bdfcaa1ed561c95b563d18204c4ff004"
+    },
+    {
+      "path": "Modules/Auth/app/Domain/InvalidPin.php",
+      "sha256": "00e7ae6c97d8b9a38adcd73ab8f120a8119923b5f044aa1d0b25bc82553125a0"
+    },
+    {
+      "path": "Modules/Auth/app/Domain/PasswordChangeRequired.php",
+      "sha256": "79f4dbb690f8c391e78f67b94d98c71ee2239927fb057c9b70aded75d2ba5205"
+    },
+    {
+      "path": "Modules/Auth/app/Http/Controllers/ApiAuthenticationController.php",
+      "sha256": "16e18653a960ab731c77635df9b047da60ddb7bf9044065dff9a1833abcaeed3"
+    },
+    {
+      "path": "Modules/Auth/app/Http/Controllers/WebAuthenticationController.php",
+      "sha256": "b6d67f6ee763c149b7f8a8050eff6f8f6bf38919ffca5a86e03515f1737fb917"
+    },
+    {
+      "path": "Modules/Auth/app/Http/InputMessages.php",
+      "sha256": "dc2431248cce48d4ff9498c4a5c8a272e3a594e768678ea26573caf73ccec86e"
+    },
+    {
+      "path": "Modules/Auth/app/Http/Livewire/Login.php",
+      "sha256": "fc845fb89a2b8646dadca4b053021fd741929ae3fe7dea9d0f4a9cd4ef553bc8"
+    },
+    {
+      "path": "Modules/Auth/app/Http/Livewire/Sessions.php",
+      "sha256": "66ca94c861d7c30438bcb7d726e60f6ebd84709144cdea0d28cd42709e7e8446"
+    },
+    {
+      "path": "Modules/Auth/app/Http/Middleware/EnsureApiAccess.php",
+      "sha256": "7f4940cba9c13f33f314a62d1f6a75c151ded1b1372be79b9e53d074b9edb78e"
+    },
+    {
+      "path": "Modules/Auth/app/Http/Middleware/EnsureWebAccess.php",
+      "sha256": "c305bad52f239592c787d20bc7c2fd489e5c7083a43081cd71b6e9008ea9f8ee"
+    },
+    {
+      "path": "Modules/Auth/app/Http/Middleware/NoStore.php",
+      "sha256": "29e5bb628c7fd7eefe763a4c7f50b7821ca9abfc6ccee4dedcedc542df48bbef"
+    },
+    {
+      "path": "Modules/Auth/app/Http/SensitiveErrors.php",
+      "sha256": "de0b3acc7e6ef53a7f3aaf948452e758d5d74880dff1ee218e856bb57cfcc094"
+    },
+    {
+      "path": "Modules/Auth/app/Infrastructure/Models/AccessSession.php",
+      "sha256": "d63fb0fec9a906366ff5bfc9ae09b3648c9e6b175016529bcfe44c963a1517ae"
+    },
+    {
+      "path": "Modules/Auth/app/Infrastructure/Models/AccessToken.php",
+      "sha256": "bf779e98463498fc66c8a506484b9d27978c97f68e8cc5814e11ac5bf916268a"
+    },
+    {
+      "path": "Modules/Auth/app/Infrastructure/Models/EmployeePin.php",
+      "sha256": "408773eb5c324644a4ed68f641dfa5227fd0756d72cd0e6be0edc85355f96fe4"
+    },
+    {
+      "path": "Modules/Auth/app/Policies/SessionPolicy.php",
+      "sha256": "96d7e1c47e0a8cabd7c5138cac2d328608028c1035654aa24a68e17aee98f78e"
+    },
+    {
+      "path": "Modules/Auth/app/Providers/AuthServiceProvider.php",
+      "sha256": "45b7f1bf79837659ed1b4d276254974177c44433ab55bf72a32b1bca568b7178"
+    },
+    {
+      "path": "Modules/Auth/app/Providers/RouteServiceProvider.php",
+      "sha256": "3405fefc95b44f95e5dea690e8c88343082c40015b0c4372ab79427f0ad2edd8"
+    },
+    {
+      "path": "Modules/Auth/config/config.php",
+      "sha256": "157fe5754041c7cd35f2d921cc59c28c724233a2b4ee85e085845f98e9555fec"
+    },
+    {
+      "path": "Modules/Auth/database/migrations/2026_11_11_000002_create_auth_access_tables.php",
+      "sha256": "1314f5fdb72b5b9f2ef00159bd58be4e992278ab5a0500ddc825f472c60bd129"
+    },
+    {
+      "path": "Modules/Auth/lang/en/access.php",
+      "sha256": "e73ff6822fb70c6a4b56a76fa0ce86871aee2fed3c09af2d7cdb99fb3a36a297"
+    },
+    {
+      "path": "Modules/Auth/lang/en/validation.php",
+      "sha256": "edaefae5b48f3b246e275f28e6145854f328c6ab6252e024f51577bfb581ef8d"
+    },
+    {
+      "path": "Modules/Auth/lang/es/access.php",
+      "sha256": "75a7cf7aec45dbc6373189ef2957c7d7845da31cfa7e1b8f1713bf0fa87ee7cb"
+    },
+    {
+      "path": "Modules/Auth/lang/es/validation.php",
+      "sha256": "3f6371774d3991c253eac300dffc7681ba479b839379f88dee5cfa7de606aec7"
+    },
+    {
+      "path": "Modules/Auth/resources/views/account.blade.php",
+      "sha256": "0d3b23f8c45c713297c042b75896e2d1c0983a95fdd15176f548b45390d4d810"
+    },
+    {
+      "path": "Modules/Auth/resources/views/admin.blade.php",
+      "sha256": "91e7be9cfa2445cee067a4349c83c8af1daf8a0aa0f3af0e9913b49aabb7d3a9"
+    },
+    {
+      "path": "Modules/Auth/resources/views/livewire-login.blade.php",
+      "sha256": "bc04ffd78513fd158b05ddea02a19d0e857ddc0deb20059e5de6ebf6f40d027f"
+    },
+    {
+      "path": "Modules/Auth/resources/views/livewire-sessions.blade.php",
+      "sha256": "1063beed454569b7f1ef59bea8e0ccdc8130d1139206a46ac857ce0c92e90973"
+    },
+    {
+      "path": "Modules/Auth/resources/views/login.blade.php",
+      "sha256": "beb729966cef9baf2fcf04a2b975f4d157bec7bd94dc9fb9c567ff71ac64346b"
+    },
+    {
+      "path": "Modules/Auth/resources/views/password.blade.php",
+      "sha256": "8f4f15d9fb8f05b21348dd47e7018053486cb783f9176f972cf49c2b93740844"
+    },
+    {
+      "path": "Modules/Auth/routes/api/v1.php",
+      "sha256": "2c6681bb8a985dd27f49f21a90dc9354884cae3303229c5d1752bfd83a9ba4bf"
+    },
+    {
+      "path": "Modules/Auth/routes/web.php",
+      "sha256": "ad8d063bc5720a7439d5e5766f52c83183078811b3bdc1b3cc31c4131cec4628"
+    },
+    {
+      "path": "Modules/Cash/app/Application/Ports/CashStore.php",
+      "sha256": "1297004be6f818a2f3b1b290491538811146588d0a98ce6aaf7f1e5266e1a60b"
+    },
+    {
+      "path": "Modules/Cash/app/Application/Services/CloseCashSession.php",
+      "sha256": "5078dc2224a6354ecab8073c3a1b3c2de8c2982a86f773777b4f642d6d0a165c"
+    },
+    {
+      "path": "Modules/Cash/app/Application/Services/ManageCash.php",
+      "sha256": "37b16162823f20d9deb3d12e6408dc045215816010df4f8b75268320386c3d8d"
+    },
+    {
+      "path": "Modules/Cash/app/Application/Services/ManageCashMovements.php",
+      "sha256": "c9c31af2277e184b61a4cda6ae589402c5dcd0b16500b9ebb9c38c7e04f2b09f"
+    },
+    {
+      "path": "Modules/Cash/app/Application/Services/ManagePaymentMethods.php",
+      "sha256": "5f255bab94044129e98ea3d61235e925ea6a77927afe4c16a6f7a7e89e126c65"
+    },
+    {
+      "path": "Modules/Cash/app/Application/Services/ProvisionCashRegister.php",
+      "sha256": "b0bab07eca2da048e8db6537f9b19df27b8f3233720c4ae62f2e6d7ea6d5d48d"
+    },
+    {
+      "path": "Modules/Cash/app/Console/ProvisionCash.php",
+      "sha256": "1fec9bda4d4f060bbc69f264e9b661c22cf69b464d15d3e42cf6d5c0c25e168d"
+    },
+    {
+      "path": "Modules/Cash/app/Console/ProvisionPaymentMethods.php",
+      "sha256": "9c0a35336379500eb2f3a9a9701ce09b69652f0f1722f945c52c3feeef5118fe"
+    },
+    {
+      "path": "Modules/Cash/app/Contracts/ActiveCashSession.php",
+      "sha256": "1407640372e9d83cc243be38bd3c00c1351feacb2a4f065685496f0cb6687b74"
+    },
+    {
+      "path": "Modules/Cash/app/Contracts/CashClosings.php",
+      "sha256": "91b35552de328f42861f46a156eeaf2cd99adea7646da613fecab91b05efe7fb"
+    },
+    {
+      "path": "Modules/Cash/app/Contracts/CashConflict.php",
+      "sha256": "6fb6efa38ab6c09ff38fc9da8d458a6a0715e6b40130de37ec3055a55cce3635"
+    },
+    {
+      "path": "Modules/Cash/app/Contracts/CashMovementSnapshot.php",
+      "sha256": "6a51562b46ef1695ee1001f16dbca0b7441f815310af30cbbebf92837eb69171"
+    },
+    {
+      "path": "Modules/Cash/app/Contracts/CashMovements.php",
+      "sha256": "09e5a98e83fde3c9373738a650784d858c8056268fa727e1f2ac66852affd3ea"
+    },
+    {
+      "path": "Modules/Cash/app/Contracts/CashOperations.php",
+      "sha256": "ba0ba624699b749caf9d05e31e1f928cb9fa832baa085d73df8f2bbcaf22a43c"
+    },
+    {
+      "path": "Modules/Cash/app/Contracts/CashReports.php",
+      "sha256": "5c3ee91ed9b359f81bddbbd90c5517281dcbecd1b9c6dd4db189116c284e8304"
+    },
+    {
+      "path": "Modules/Cash/app/Contracts/CashSessionUnavailable.php",
+      "sha256": "15acd5aadbcbfed1da4794ac4799e47434a3f0918a4411c83592c788743a93b3"
+    },
+    {
+      "path": "Modules/Cash/app/Contracts/ConfirmedSalesCash.php",
+      "sha256": "622b86acc467e6439a8adfdc8016597dccbf6c908008e966dd9033ea99e9653e"
+    },
+    {
+      "path": "Modules/Cash/app/Contracts/PaymentMethodSnapshot.php",
+      "sha256": "1a37b35d63b3f6dc7e73312aab3d57c807153451fcc76c6aa56c67c619c61a32"
+    },
+    {
+      "path": "Modules/Cash/app/Contracts/PaymentMethods.php",
+      "sha256": "93ed62fcd72151bf46c79c2beac5afe44a2c7eefe186cc3e8fc8fcba3b9ababd"
+    },
+    {
+      "path": "Modules/Cash/app/Contracts/RegisterSnapshot.php",
+      "sha256": "b86820c3653a6c68ed28614b4f9fb26b64b83ce7ca4582c0753532b8528c8e37"
+    },
+    {
+      "path": "Modules/Cash/app/Contracts/SessionSales.php",
+      "sha256": "293f3b6f0f22361d5e71cd109bf2278f5f55e62012cd0e91f83c5739d14e47d0"
+    },
+    {
+      "path": "Modules/Cash/app/Contracts/SessionSnapshot.php",
+      "sha256": "1468ad53c04fc80213118ba4f24e5def4d687893cb46804c700b797fd5934b9d"
+    },
+    {
+      "path": "Modules/Cash/app/Domain/ClosingInput.php",
+      "sha256": "17fe70a2c6b68834fc90c952be19ccefeff63581d49d9c1df97a45bc3a3b6f21"
+    },
+    {
+      "path": "Modules/Cash/app/Domain/MovementInput.php",
+      "sha256": "6781c3adf6b399b8385f38877f2ef96660f4cf9b2124341b769bb65d9569eef0"
+    },
+    {
+      "path": "Modules/Cash/app/Domain/OpeningFund.php",
+      "sha256": "a29f802707f0a6f000e85a96be38ba8b81d0a22422ccc062eda8ae514d47681a"
+    },
+    {
+      "path": "Modules/Cash/app/Http/CashAccess.php",
+      "sha256": "c1b55ea0e66604c19c581eecfd9cd017ab05c1ac0b5f2c9481ab4f4becebfdf9"
+    },
+    {
+      "path": "Modules/Cash/app/Http/Controllers/CashClosingController.php",
+      "sha256": "d99b035e97fbf53d0a85cb1a09b2ab2000e06202242feebe96ce2709e59e9fe8"
+    },
+    {
+      "path": "Modules/Cash/app/Http/Controllers/CashController.php",
+      "sha256": "3fb8b3c5584120a32e15b166bf4a26a13417ece64232a8ed0747b8b928b78b15"
+    },
+    {
+      "path": "Modules/Cash/app/Http/Controllers/CashFinanceController.php",
+      "sha256": "5becc550db41ba0c349c00cd3ecbbfdd56730b50d6fc1c9b0b8fa2d0f3e7b252"
+    },
+    {
+      "path": "Modules/Cash/app/Http/Livewire/CashClosingPanel.php",
+      "sha256": "98794ea88db27e7e737283a21b05a12db54bee8388b9f54d5b81fc572ed35541"
+    },
+    {
+      "path": "Modules/Cash/app/Http/Livewire/CashDesk.php",
+      "sha256": "40879a0c34b15713c5c0e331ab6a9e19bfb82980456d3b45a2de2b2e4e8bf6e3"
+    },
+    {
+      "path": "Modules/Cash/app/Http/Livewire/CashMovementsPanel.php",
+      "sha256": "d5b8b72745f983d51f1ffb27aa0f5b28a480d7d6d358e7dd1080dd29600416eb"
+    },
+    {
+      "path": "Modules/Cash/app/Http/Middleware/CashAccess.php",
+      "sha256": "ed7c9c9a7b19a2daba20b5cc7c296f7dd9291916bbd893b56c0795105c13ea1f"
+    },
+    {
+      "path": "Modules/Cash/app/Http/Requests/CashClosingRequest.php",
+      "sha256": "ea3d2ca8c87de7a0e85aba8e864344a34f84b70873e81c8e5e6012675374f3dc"
+    },
+    {
+      "path": "Modules/Cash/app/Http/Requests/CashFinanceRequest.php",
+      "sha256": "7909cb3a957963891cf882f0566b6484318e191983693557833a9d190dff1a10"
+    },
+    {
+      "path": "Modules/Cash/app/Http/Requests/CashRequest.php",
+      "sha256": "5ad67341d36079a5c9b6361e891e985370535bcb89a5ca34dba6d72bac61dc15"
+    },
+    {
+      "path": "Modules/Cash/app/Http/Resources/CashMovementResource.php",
+      "sha256": "8902302dee944773d705b389022b78abe3efdee04252853e76593fcc21e1de96"
+    },
+    {
+      "path": "Modules/Cash/app/Http/Resources/PaymentMethodResource.php",
+      "sha256": "e9e04cef9e1afff392d0b9525e6b1491dadc5fcf40839f65d9d5b29d3a192df7"
+    },
+    {
+      "path": "Modules/Cash/app/Http/Resources/RegisterResource.php",
+      "sha256": "b7a7dc37f19eebdedf92f4c16bd5965f363723d82383040e3b765e27a68d08d0"
+    },
+    {
+      "path": "Modules/Cash/app/Http/Resources/SessionResource.php",
+      "sha256": "5af5e738ff992d261b54707db9b6731d7af1e62b848692701a0338f0926c5104"
+    },
+    {
+      "path": "Modules/Cash/app/Infrastructure/Models/CashMovement.php",
+      "sha256": "e4892d7b2e60aa26dd8a00df3ca64b3457c268b6c7c9b86f6894b75911982140"
+    },
+    {
+      "path": "Modules/Cash/app/Infrastructure/Models/CashReconciliation.php",
+      "sha256": "ebd037eeab14cb5e2e0332f32b47d0b29d34fd5002f6fed472e4e2208d8ffc5a"
+    },
+    {
+      "path": "Modules/Cash/app/Infrastructure/Models/CashRegister.php",
+      "sha256": "6110ca781186fe253523f4a9661dc413fa99eb5163c9da55a5ad007b117a4d61"
+    },
+    {
+      "path": "Modules/Cash/app/Infrastructure/Models/CashSession.php",
+      "sha256": "9398ddb3107dfd666ae4f22c3fcfafc7968ee3c03bf8302ed001ba674c06fa5f"
+    },
+    {
+      "path": "Modules/Cash/app/Infrastructure/Models/PaymentMethod.php",
+      "sha256": "d24116494388e44a26300eb0ead9904c4229b0985ada9fdf6bb57eaa415dc7e6"
+    },
+    {
+      "path": "Modules/Cash/app/Infrastructure/Persistence/ClosingStore.php",
+      "sha256": "050b16704317feca3258ac4cc2993f7060abf5dc015d130456b6574e940818a0"
+    },
+    {
+      "path": "Modules/Cash/app/Infrastructure/Persistence/EloquentCashStore.php",
+      "sha256": "1b0f8ee26ee2eae08e76adfe5c9b45757298956cde51615f9e2621a6da06fe3b"
+    },
+    {
+      "path": "Modules/Cash/app/Infrastructure/Persistence/FinancialStore.php",
+      "sha256": "c86dd27aefd4fd1b0dbfd1e8804dabbe5baf4cce3036206ae5254ba663555b79"
+    },
+    {
+      "path": "Modules/Cash/app/Infrastructure/Persistence/ReadCashReports.php",
+      "sha256": "287883620eefd6d9db9e1e29128fc4d1810aa025cd25cfc3ed0c783de33aa344"
+    },
+    {
+      "path": "Modules/Cash/app/Infrastructure/Seeders/CashRegisterSeeder.php",
+      "sha256": "82fe7ce21270c252bfbabd9f74d76b40c584f6a1493ea12dd412a73b885d3fa2"
+    },
+    {
+      "path": "Modules/Cash/app/Policies/CashPolicy.php",
+      "sha256": "2802893d1eda4860251cd2a97c169b462e2d28480f7ca7dea7779a87ef36dfca"
+    },
+    {
+      "path": "Modules/Cash/app/Providers/CashServiceProvider.php",
+      "sha256": "00fce0d52f2b813f5c9a01361af39c5c9a9b747e3a72e42f13ca222f6121b723"
+    },
+    {
+      "path": "Modules/Cash/app/Providers/RouteServiceProvider.php",
+      "sha256": "d404f6f0e6aa1e05bdc01f4d98a165aa0b3d2081226bc27aac1ced7eaf56eab5"
+    },
+    {
+      "path": "Modules/Cash/config/config.php",
+      "sha256": "967993c584377a45f403784734c6c59e7c622ae46795df4eca63abb73e2024e0"
+    },
+    {
+      "path": "Modules/Cash/database/migrations/2026_11_17_000007_create_cash_tables.php",
+      "sha256": "427b53fd8a77a9a287b193368123a40170a46d6c70751547e0f876c03932fb33"
+    },
+    {
+      "path": "Modules/Cash/database/migrations/2026_11_17_000010_create_cash_financial_tables.php",
+      "sha256": "97d79e2c41c01f045079d1cf19ae1971b15e9f68cd7fa90b61fd645fc1b8eb91"
+    },
+    {
+      "path": "Modules/Cash/database/migrations/2026_11_18_000013_create_cash_reconciliations.php",
+      "sha256": "3580aecb87ff15e26d37319404a27cec05052b2d2832f8f51ac75212a603ac7f"
+    },
+    {
+      "path": "Modules/Cash/resources/views/desk.blade.php",
+      "sha256": "cc48a9a584b58177d654bed676d0034e696d2043018b73ee793b95aec2292a3b"
+    },
+    {
+      "path": "Modules/Cash/resources/views/livewire/cash-desk.blade.php",
+      "sha256": "a1f863520dad7051576f2b5cfc62547991d179f7c5b902b221c5554f0c29e9eb"
+    },
+    {
+      "path": "Modules/Cash/resources/views/livewire/closing-panel.blade.php",
+      "sha256": "b48e27391a8fc7832d8ef8b8943b8724985eb49a4c59b534d08733eca6017fd1"
+    },
+    {
+      "path": "Modules/Cash/resources/views/livewire/movements-panel.blade.php",
+      "sha256": "a04f200b5c8933dc5802ccb2b2e5dea32f7c0e7a0a0f245ab2b388f93fa8f077"
+    },
+    {
+      "path": "Modules/Cash/resources/views/navigation.blade.php",
+      "sha256": "4965893d8006239e47fa2690a7738465aa8230328bff2dd9838df900fe8d6edc"
+    },
+    {
+      "path": "Modules/Cash/routes/api/v1.php",
+      "sha256": "72080e7f12950c84a3d01ca1668d6ebb53b48a57ad561765a9d1f3903755993e"
+    },
+    {
+      "path": "Modules/Cash/routes/web.php",
+      "sha256": "880529f0d49299a8ec6fe5e734adb8fc7aa4c675d2b498f62c421e1a723c5dfe"
+    },
+    {
+      "path": "Modules/Catalog/app/Application/CatalogInput.php",
+      "sha256": "7b7507abefa47191b40db14d3e849742b97c9ec1fba6b1bfa58acf41a00854a9"
+    },
+    {
+      "path": "Modules/Catalog/app/Application/ImageChange.php",
+      "sha256": "963c6e06eef5998276b666d6873f7dfcdd760f9f00ff3c6104c2677a7bb1afbf"
+    },
+    {
+      "path": "Modules/Catalog/app/Application/Ports/CategoryRepository.php",
+      "sha256": "20653e0b74d58bb1ad1bc2fcaf5a280f71367f07a73ad25be865b0e1d5bd515c"
+    },
+    {
+      "path": "Modules/Catalog/app/Application/Ports/ImageProcessor.php",
+      "sha256": "43e9797e3a1398dce6051bdd906daf12951129ae9b0ee97514dd5274635b59a6"
+    },
+    {
+      "path": "Modules/Catalog/app/Application/Ports/ProductImageFiles.php",
+      "sha256": "b75a17f9ddb49ee472d4fc3b9ca1fd4fb722011eeb88b0f146156764bf28bf06"
+    },
+    {
+      "path": "Modules/Catalog/app/Application/Ports/ProductRepository.php",
+      "sha256": "b95cdd4d05a475fb69ff893d7299d1899c9b2e3dbc78c38a0cefe8b1bf6c4031"
+    },
+    {
+      "path": "Modules/Catalog/app/Application/Services/ManageCatalog.php",
+      "sha256": "8f90075d7c72db3fc8eb9a88ea7affe3b7d7c968a5b141eb4074bc27a2d10de4"
+    },
+    {
+      "path": "Modules/Catalog/app/Application/Services/ManageProductImages.php",
+      "sha256": "0a4234fd98143748e16cd6ee00ae1945f86a8de08da6d3ae286ac92dc07ab5d2"
+    },
+    {
+      "path": "Modules/Catalog/app/Console/ReconcileProductImages.php",
+      "sha256": "69fb553b075319c2625f65b1f9e02db58a09055844ed8faea777b951dfa7e93e"
+    },
+    {
+      "path": "Modules/Catalog/app/Contracts/CatalogAdministration.php",
+      "sha256": "f40e8173b8e702c4d1652e394cf08ef37aced4f58e0e9b5cacd6a77e00e60462"
+    },
+    {
+      "path": "Modules/Catalog/app/Contracts/CatalogPage.php",
+      "sha256": "2d35234a1eece594c165c38f5a23a34fb941b5b7d94336b27f545de103de24b7"
+    },
+    {
+      "path": "Modules/Catalog/app/Contracts/CatalogReader.php",
+      "sha256": "1ac8f560d92c1a55992ce05d34d12a3c7dbe073a5bd50e550d988f6d173aa1b2"
+    },
+    {
+      "path": "Modules/Catalog/app/Contracts/CategoryQuery.php",
+      "sha256": "0c47f9bece95cc1e84987fbc2661a250f388fa1f08e7281a147ae9f1222670ec"
+    },
+    {
+      "path": "Modules/Catalog/app/Contracts/CategorySnapshot.php",
+      "sha256": "bfcfb88e940d4a3c7eecf8d68c4f584d3a0dd7e5e79c13b288bf41eb5433e1f8"
+    },
+    {
+      "path": "Modules/Catalog/app/Contracts/ImageReference.php",
+      "sha256": "15ea6940a9df160be5b441c060ebf87c83efb64f7378c03d5dd80dc097c2b1f7"
+    },
+    {
+      "path": "Modules/Catalog/app/Contracts/ProductQuery.php",
+      "sha256": "ec3ac20d060ce5a0a08b2fa65bb377f553e921963ff8b1deb3a96b782ee941a9"
+    },
+    {
+      "path": "Modules/Catalog/app/Contracts/ProductSnapshot.php",
+      "sha256": "496c117f56e738b363fac003a0c5384ec4eff77470c6561bbb15cf5f0dd3caf5"
+    },
+    {
+      "path": "Modules/Catalog/app/Contracts/SaleProductSnapshot.php",
+      "sha256": "7c9de6d7e3569f02b17db20fe64ada57edb21dea5c18e15c88ee588e4f5dd6ac"
+    },
+    {
+      "path": "Modules/Catalog/app/Domain/CatalogConflict.php",
+      "sha256": "3e5420143318c454925917811458fde1b7252858194b3b3fa5170fa501a3ee04"
+    },
+    {
+      "path": "Modules/Catalog/app/Domain/CatalogText.php",
+      "sha256": "934ebe24cc947c015681576fe125df2f11209deda2b8ba2cf26c9745c1584605"
+    },
+    {
+      "path": "Modules/Catalog/app/Domain/Price.php",
+      "sha256": "ff7932d10a2480faa88a9c6b33edb49e00b3b8b4d462ac18d211a9cd3fa49bea"
+    },
+    {
+      "path": "Modules/Catalog/app/Http/CatalogAccess.php",
+      "sha256": "3da51c5afa4b0eb007004af0b01369e5127adea2b942dd6c3ea9523505c37bea"
+    },
+    {
+      "path": "Modules/Catalog/app/Http/CatalogFilters.php",
+      "sha256": "ef7844eef9bed1932da5776292fd7fc65d5e026874af38859a34c633a34fb262"
+    },
+    {
+      "path": "Modules/Catalog/app/Http/CatalogPresentation.php",
+      "sha256": "eb4743ff0483a898b4587eaaf50fd40988e62c1d7eb3d17e3d8d4cd45b634ef0"
+    },
+    {
+      "path": "Modules/Catalog/app/Http/CatalogValidation.php",
+      "sha256": "367f90ad5bc673ebbc3602f715670c0cd2912cb3f5886ff05c7008772520f6e2"
+    },
+    {
+      "path": "Modules/Catalog/app/Http/Controllers/CategoryController.php",
+      "sha256": "faa505f8c0d7813a07685e425204d4150d96b6de7fce7b27a7984d2f10fd8645"
+    },
+    {
+      "path": "Modules/Catalog/app/Http/Controllers/ProductController.php",
+      "sha256": "a17f137b3d1dcf3267ecb669ddc82685e8d637c06fe073f4f56a555bb2fda085"
+    },
+    {
+      "path": "Modules/Catalog/app/Http/Livewire/CatalogScreen.php",
+      "sha256": "3e292b75758b3d5dfd1b14a4384a2263addfb942ba63d803ef628ea8bcbdec19"
+    },
+    {
+      "path": "Modules/Catalog/app/Http/Livewire/Categories.php",
+      "sha256": "63d1e752aed30599c9a68b481c0ac888fc118ced71841f14223e0ccaba058375"
+    },
+    {
+      "path": "Modules/Catalog/app/Http/Livewire/Products.php",
+      "sha256": "779e602fab39699a0ed7cf98b4408a60a104e0049b260d71a24ebc71f2ce3261"
+    },
+    {
+      "path": "Modules/Catalog/app/Http/Middleware/CatalogAdminAccess.php",
+      "sha256": "4ec2ba0b89bd9d994b30a0a1ea86cf3dacbffa1f3ba26c9071dcbace89815fe8"
+    },
+    {
+      "path": "Modules/Catalog/app/Http/Middleware/CatalogImageUploadAccess.php",
+      "sha256": "a736086562e394f857a90bdfc7d705eafc705238943013b0353cf41d96e62b92"
+    },
+    {
+      "path": "Modules/Catalog/app/Http/Requests/CatalogListRequest.php",
+      "sha256": "88a8a7dcdfe6d6faad9a9c288f6c5280a0f5740a9e5019b1b60b7691dd5805c8"
+    },
+    {
+      "path": "Modules/Catalog/app/Http/Requests/CatalogWriteRequest.php",
+      "sha256": "5cc16d014d7cbcb22ed272b92a423a519c73940c36fdb6cd81ecb4aa11ee7e07"
+    },
+    {
+      "path": "Modules/Catalog/app/Http/Requests/CategoryRequest.php",
+      "sha256": "2b78dc59df83cfa03c5bb38fc4b7d7a2ca392ac5aff48a76cd60f8f38a79ab84"
+    },
+    {
+      "path": "Modules/Catalog/app/Http/Requests/ProductImageRequest.php",
+      "sha256": "89e7e5337bc95b30d6974180881b42f8e15fde40455942b99d9310a35432aee7"
+    },
+    {
+      "path": "Modules/Catalog/app/Http/Requests/ProductRequest.php",
+      "sha256": "988218638c1f2e3063728447f60363494563965ce22072cdaf268cab2c9450e3"
+    },
+    {
+      "path": "Modules/Catalog/app/Http/Requests/StatusRequest.php",
+      "sha256": "e4a6530aaab03ed466df931a1819e303ed77fe1a4f08402f3f940c91795613a6"
+    },
+    {
+      "path": "Modules/Catalog/app/Http/Resources/CategoryResource.php",
+      "sha256": "648f1bff9e5c83c624b795612fa71d56de16b9f8b68e5b673268ef8f2591eb94"
+    },
+    {
+      "path": "Modules/Catalog/app/Http/Resources/ProductResource.php",
+      "sha256": "fd7d2c765c16a03d8deddf9ca9dfde18a39035097a919c1d8406c8ddd063f331"
+    },
+    {
+      "path": "Modules/Catalog/app/Infrastructure/Images/FilesystemProductImages.php",
+      "sha256": "240dfbef8a09ca2a7ee954848fcfa0beba7ce74ecc6f8f341c83bbbe411dc9c9"
+    },
+    {
+      "path": "Modules/Catalog/app/Infrastructure/Images/GdImageProcessor.php",
+      "sha256": "9c61fd611509d5e53c191f80003d73fa4e0fdd30c1a925fa5ad1b8b9df498eb3"
+    },
+    {
+      "path": "Modules/Catalog/app/Infrastructure/Models/Category.php",
+      "sha256": "7b7e6c40873f483c19b6f37577ec9891eaf00908480278a1fc130d58e2d1f068"
+    },
+    {
+      "path": "Modules/Catalog/app/Infrastructure/Models/Product.php",
+      "sha256": "f06b4cb48c0e419122e572a3f363d6d2c7b9c97043d81ffd7c3568b1870161f6"
+    },
+    {
+      "path": "Modules/Catalog/app/Infrastructure/Persistence/CatalogQueries.php",
+      "sha256": "adf63827e26634117ecac75845f896fa87a508a292916bf7177fde3d7808dd1b"
+    },
+    {
+      "path": "Modules/Catalog/app/Infrastructure/Persistence/EloquentCategoryRepository.php",
+      "sha256": "eda2266de582ac83b2015c067843d2c83b03e4b20737bb65fd3afbbaf7893235"
+    },
+    {
+      "path": "Modules/Catalog/app/Infrastructure/Persistence/EloquentProductRepository.php",
+      "sha256": "c7f45c69be5d6b4c6e321595c35a411213c52f1fe67d8a19a12356f8dff37921"
+    },
+    {
+      "path": "Modules/Catalog/app/Policies/CatalogPolicy.php",
+      "sha256": "98e8c05d3ad6fee1daa91544d1c819a4a4b091aecde6d96150024ca50585208e"
+    },
+    {
+      "path": "Modules/Catalog/app/Providers/CatalogServiceProvider.php",
+      "sha256": "6271c21597204bdf046a6510af61aff789cc441feb704605dec60f35edf2e19c"
+    },
+    {
+      "path": "Modules/Catalog/app/Providers/RouteServiceProvider.php",
+      "sha256": "dfedd16c138d936ca97b2477bc4d4d02e0abcca38cdb58bae899c7cbd8a21e43"
+    },
+    {
+      "path": "Modules/Catalog/config/config.php",
+      "sha256": "976b7da08f715ef1e6a4fd5a9a5f12af7e05d7e040cd7aa41a6fdc5054154878"
+    },
+    {
+      "path": "Modules/Catalog/database/migrations/2026_11_12_000005_create_catalog_tables.php",
+      "sha256": "388cb3d0cde4cec1ea6809335b0a6e509714c1a3c5f71290f04c7d4abfcf8d0f"
+    },
+    {
+      "path": "Modules/Catalog/resources/views/categories.blade.php",
+      "sha256": "35cfa70a8240ddcacd5e659083e8c401b628c0c08c2f060dd3642c469903a9c1"
+    },
+    {
+      "path": "Modules/Catalog/resources/views/field-error.blade.php",
+      "sha256": "b322e184190e264995aa6ebf47533283c78ba46d08f8ec0b0cffa026bdd38eee"
+    },
+    {
+      "path": "Modules/Catalog/resources/views/livewire-categories.blade.php",
+      "sha256": "30c21ee2522079552b0f454abfa256f4ac60e445c4296a0df0b885991dc2eba6"
+    },
+    {
+      "path": "Modules/Catalog/resources/views/livewire-products.blade.php",
+      "sha256": "45963f793cf8b7c29c97ebb94cdd9b93c8dc984ba603978be2bfd201c26b895c"
+    },
+    {
+      "path": "Modules/Catalog/resources/views/navigation.blade.php",
+      "sha256": "60eb0960ac2de33e609092535fd43eca9e3b05e7d989577a8074c283c1374f42"
+    },
+    {
+      "path": "Modules/Catalog/resources/views/pagination.blade.php",
+      "sha256": "cab58d28ca0f144c9c1ca822ea092ce752963bdb4a81b629154d925703c736f3"
+    },
+    {
+      "path": "Modules/Catalog/resources/views/products.blade.php",
+      "sha256": "1b8f3e7312cd5516a356df5ca41f860b2093284558b87926d72f5268f900dd3f"
+    },
+    {
+      "path": "Modules/Catalog/routes/api/v1.php",
+      "sha256": "24f48b2f7b98e339c9735451a94ff089fa16f950ec8a19f6dcf25c08cb32fbac"
+    },
+    {
+      "path": "Modules/Catalog/routes/web.php",
+      "sha256": "2fc0f879e26cb17de52738a95024e4fa6755242f5c9c35552aa954563a9a9544"
+    },
+    {
+      "path": "Modules/Core/app/Application/Services/DurableOperations.php",
+      "sha256": "e811fd62c4a5d245000af84de69a2335fa05874bcaa5cb34a161de61dc9a5fd4"
+    },
+    {
+      "path": "Modules/Core/app/Console/CompactOperations.php",
+      "sha256": "9e8a9aa94f7550914c8b0040fe7c763debb334d2551399d45043ae0aa300875e"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/ApiCode.php",
+      "sha256": "d2c879157dfdaef8485ad1c128297e3e3284e06c985b7b7471c206d5b618a9e4"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/ApiDownloadResponse.php",
+      "sha256": "82b4611bbfda9e4836550ecd50224112245ae2a7160bf0aa67e695cc869e095b"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/ApiExceptionMappings.php",
+      "sha256": "2c2771e0abb2abaa8b8866ddd802d3a7b64a0886e5dacebe5866d23e13923e4b"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/ApiResponder.php",
+      "sha256": "805b9e0fb459b7d2adf33f411251059f3a7251a46c54ca40d08ac462adfcff0c"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/CashClosingAudit.php",
+      "sha256": "cb906edeca3899de09bba83392146094a75b3fe96ec2625cd2c0806bb35634b5"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/CashMovementAudit.php",
+      "sha256": "dcfdaa5e882b338a00805eda0a5dbc90887c4f2e2df03d4a2a7a17c5c5c45df8"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/DecimalAmount.php",
+      "sha256": "b36a148dddd77a528b6eef43c9d209c72cd90efa4bd78aa4deb3fbd56619b7d8"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/ExceptionDiagnostic.php",
+      "sha256": "8aa7ed5f64d7c3c131993d2e8af5ccbf5633df8a1c313975f4592785ccc921f2"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/IdempotentOperations.php",
+      "sha256": "545a18683023b0412ae25d064ff0bc9c48cf58fa456a59769235eb4a8a5cf379"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/OperationIntent.php",
+      "sha256": "4ab5f768d3d4355794e565cc4c675b4a9971effa980f03c58a07142f02aad1c5"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/OperationRejected.php",
+      "sha256": "e27227366d5e9e83b4318e7223fd269f0ab6dba9b017f5089907915e925cd753"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/OperationResult.php",
+      "sha256": "300dd5146618847d439489f255e19dac7ad648c90e23a4c45369450cbfcfa066"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/OperationStatus.php",
+      "sha256": "37822156034aad0f15858929aac2d761268e260af817c8462b795f52d181e20a"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/ReasonChangeAudit.php",
+      "sha256": "90fac07a42ef085a17717d1aad57c665ff5cae12c0c0eb019b515979b826c4db"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/ReceiptAudit.php",
+      "sha256": "f05111a9b4ba8dd5c374daa47efbca6ced7b8c4bb5a6d9da7537f60552d8bfab"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/ReportExportAudit.php",
+      "sha256": "6435b6e5ca8740b54ba0f89b68e476b6b7d48615848114add021161fe23437cc"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/ReportQuery.php",
+      "sha256": "b0cd7f3efae2af24cb32fff346a8e81f4f435a03706887c9ee74fd59dd3f7d9f"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/ReportSlice.php",
+      "sha256": "08b34994914687cd07895ab7df49f6e876e4556e324e121b97168132a74aec6e"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/SaleCheckoutAudit.php",
+      "sha256": "63fdc75fa232b044fc33f1840ca92890751ae287fe89185e3e810e9fb355cc6e"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/SaleCorrectionAudit.php",
+      "sha256": "4566eb56270205dc96dfcf261675589029e77efc049190e67283fb8ad78575d8"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/SaleDiscountAudit.php",
+      "sha256": "dbe076b0ab703f0795acb90684c5ee59048f7e66d0456411014a7004c92effee"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/SaleOperationAudit.php",
+      "sha256": "e796304e137e8e509eb5bf4a4c441bf3783c16619210cee7c1b47550a3ccfad3"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/SecurityEvent.php",
+      "sha256": "21662812bb3d2f415e4e025712f324d8e2ade5f4806f8b8b23a4587e2a07707d"
+    },
+    {
+      "path": "Modules/Core/app/Contracts/TransactionManager.php",
+      "sha256": "ff513e111044a551e772ca6f37659211d9f1e91f2ea814a05dcbfe4d4fd1b9e9"
+    },
+    {
+      "path": "Modules/Core/app/Http/ApiExceptionHandler.php",
+      "sha256": "859bac952e7fded6c56552a0f40da321f9b04f0ccd29a451b90943a568e2807f"
+    },
+    {
+      "path": "Modules/Core/app/Http/ApiJsonResponse.php",
+      "sha256": "eaa9195c37883c0f21c145639d41001321185792d2f0c22018ef4585316d6608"
+    },
+    {
+      "path": "Modules/Core/app/Http/ApiRequestContext.php",
+      "sha256": "3dceaeec0b34adc216138a3cbcd4ceea9a5c4de68655e45a2287b0fb44bebcce"
+    },
+    {
+      "path": "Modules/Core/app/Http/ApiResponseFactory.php",
+      "sha256": "65e1d4ea7f0a3b1da05017c9a45b345fb639e0aab2fdbba92f2813100d8a7cb7"
+    },
+    {
+      "path": "Modules/Core/app/Http/ExceptionMappings.php",
+      "sha256": "7dbe50065088534bbd96f5f0763c07e220c424d3f8c0d2ec205d7ea63f53d58b"
+    },
+    {
+      "path": "Modules/Core/app/Http/Middleware/AssignApiRequestId.php",
+      "sha256": "4b65f753ab5b63ca05b61491774a7e6a8f5f80059bb6ad3b061cc18af9212e21"
+    },
+    {
+      "path": "Modules/Core/app/Http/OperationStatusController.php",
+      "sha256": "595f7ea0c2c9e8b9dc5817bc52d681624852b9cf1a3eb693b219fc0fa9da06bf"
+    },
+    {
+      "path": "Modules/Core/app/Http/Requests/ApiFormRequest.php",
+      "sha256": "4fcf30a9b9d66e31de1a6c603192444f84db8bc4e1ce1886c046c29a9232d25e"
+    },
+    {
+      "path": "Modules/Core/app/Infrastructure/Persistence/LaravelTransactionManager.php",
+      "sha256": "402120391484dbaca3e82885ffecdba71dfe7b8efc0471333895f9740f74a04b"
+    },
+    {
+      "path": "Modules/Core/app/Infrastructure/Persistence/SqlOperationLock.php",
+      "sha256": "34e672219d0ca84c43d4eb3f08fb96cdbf4cebf03aa630bb58c883366dcb468c"
+    },
+    {
+      "path": "Modules/Core/app/Infrastructure/Persistence/SqlOperationStore.php",
+      "sha256": "8c700f9d7e61850b881067b3ac4e8f058bff92dba0749fcc83d17d1691a9e3ea"
+    },
+    {
+      "path": "Modules/Core/app/Infrastructure/Persistence/SqlTransientErrors.php",
+      "sha256": "96a87ce20c805d4eba5ce625988904aee447dc944565f8eae0525b90c714e478"
+    },
+    {
+      "path": "Modules/Core/app/Providers/CoreServiceProvider.php",
+      "sha256": "7e18069cce7093b2721c02354110aeb08c96a8482c728c5a9b9a6f3f2c6e2d88"
+    },
+    {
+      "path": "Modules/Core/app/Providers/RouteServiceProvider.php",
+      "sha256": "3b0db25be43093575c2ca396f60ededdabb1877e08573123f7a4b16638bfeb6e"
+    },
+    {
+      "path": "Modules/Core/config/config.php",
+      "sha256": "94f612a51b99f6f4eaaec396e42e6c1bacf72d368fe72c765a28a75f0473db5a"
+    },
+    {
+      "path": "Modules/Core/database/migrations/2026_11_17_000009_create_idempotency_records.php",
+      "sha256": "83d539eead1c41ff395119eba5eb4e4de64bddd4d7c339d3909f7d6f66d83fc6"
+    },
+    {
+      "path": "Modules/Core/lang/en/api.php",
+      "sha256": "9f0516932a7b3e3fea904f77817dfa6f059ead8446dabd7a157786e8a3fb3a42"
+    },
+    {
+      "path": "Modules/Core/lang/en/validation.php",
+      "sha256": "370f70190a179cd04af782169231a4fe26b764eb0064ec8c2f23af80fb974a30"
+    },
+    {
+      "path": "Modules/Core/lang/es/api.php",
+      "sha256": "fdca00d5cee100ba0bfa57b5c3d575dd9498d183164fd1358368baeea284ec19"
+    },
+    {
+      "path": "Modules/Core/lang/es/validation.php",
+      "sha256": "0a94918294bc0cd3c7869d62d7305f746fe00cc5d2fc7192a1b8aa5a9594c472"
+    },
+    {
+      "path": "Modules/Core/routes/api/v1.php",
+      "sha256": "f8c661346158a4818425dca85a9e9ad29e4e54277004a362096ede97e4b87199"
+    },
+    {
+      "path": "Modules/Core/routes/web.php",
+      "sha256": "347de92a470576c5930dac8b0bf95cfce7d6d4c4cfe9f3e2e1e44e70235b6088"
+    },
+    {
+      "path": "Modules/Core/tests/Feature/ModuleInjectionTest.php",
+      "sha256": "4d81b8ff4b13219aeaaa2f641ffc51f4bd2820c0800d0ff193d6f599bd71eb45"
+    },
+    {
+      "path": "Modules/Core/tests/Fixtures/Probe.php",
+      "sha256": "918f819b76591360651e77d7206bc7027ad6e1964a9089da003716c8a391ff21"
+    },
+    {
+      "path": "Modules/Core/tests/Fixtures/ProbeConsumer.php",
+      "sha256": "b75a35064c72c2729cd1442584a631c6e76e1fcd35f3cfbaa4519dbd7f515bd4"
+    },
+    {
+      "path": "Modules/Core/tests/Fixtures/ProbeContract.php",
+      "sha256": "5937b4f9dbf15e887c265488abafc0b898b323701a92f34758816ca7c26cac1e"
+    },
+    {
+      "path": "Modules/Core/tests/Fixtures/ProbeServiceProvider.php",
+      "sha256": "2f2c291394013a25ab9e2061976d52c7c655e3da8e4376772cb99634462f0cf4"
+    },
+    {
+      "path": "Modules/Devices/app/Providers/DevicesServiceProvider.php",
+      "sha256": "0c8801b09e47a1d3cf728feebf1ef6cbdae4403c76a4ac46c9787e43c29d9ca2"
+    },
+    {
+      "path": "Modules/Devices/app/Providers/RouteServiceProvider.php",
+      "sha256": "cdbfad5e655658a135d4089d425872263c375b538ee9bf1c6b12bc3bb82465ac"
+    },
+    {
+      "path": "Modules/Devices/config/config.php",
+      "sha256": "c784c0e4c1ae0dad8d82c0ad7d3e0bae54ef9aafd63a95447383fa67f182bbc7"
+    },
+    {
+      "path": "Modules/Devices/routes/web.php",
+      "sha256": "347de92a470576c5930dac8b0bf95cfce7d6d4c4cfe9f3e2e1e44e70235b6088"
+    },
+    {
+      "path": "Modules/Notifications/app/Providers/NotificationsServiceProvider.php",
+      "sha256": "2cdbe988e413578662152b5d72b5feac0b702d524bd80412a79f3ddad447e84e"
+    },
+    {
+      "path": "Modules/Notifications/app/Providers/RouteServiceProvider.php",
+      "sha256": "c6e3575b4890e6a09cbd0f4a1f3804dc5335f4154e7df7ea9967bd7b93edfae2"
+    },
+    {
+      "path": "Modules/Notifications/config/config.php",
+      "sha256": "3a780b539e48d4347476121240f70c44c4aeab085581959879c83b92aa1f9939"
+    },
+    {
+      "path": "Modules/Notifications/routes/web.php",
+      "sha256": "347de92a470576c5930dac8b0bf95cfce7d6d4c4cfe9f3e2e1e44e70235b6088"
+    },
+    {
+      "path": "Modules/Reports/app/Application/ExportOperationalReport.php",
+      "sha256": "2ad17b061bd819c4d0eaaf7b7c97013d1a801cd01a26c01ca141f01f8ea7baa1"
+    },
+    {
+      "path": "Modules/Reports/app/Application/QueryOperationalReports.php",
+      "sha256": "56acb6d423f9ac979185b032da0f10391c8b52790a3674b62fd996eee8aec3ca"
+    },
+    {
+      "path": "Modules/Reports/app/Application/ReportPresentation.php",
+      "sha256": "1e3ba0fe32cacf7db5482770e67fdc4d76dfb359b0c1d32b302ede65ef17faf9"
+    },
+    {
+      "path": "Modules/Reports/app/Contracts/GeneratedReport.php",
+      "sha256": "3c1a92f72cb91f0d424f0a8661ecfbbd1c96c4b8868ceecfdae93d44131b3d0d"
+    },
+    {
+      "path": "Modules/Reports/app/Contracts/OperationalReports.php",
+      "sha256": "97d3180cd54c79678c0ab26870077111c292b544426e22110288f29362069efc"
+    },
+    {
+      "path": "Modules/Reports/app/Contracts/ReportData.php",
+      "sha256": "42727a840df2b4addd8c58436a12a9ccd09a9b015bdd588e51980ccc94484b8d"
+    },
+    {
+      "path": "Modules/Reports/app/Domain/ReportCriteria.php",
+      "sha256": "a081820a81295dccf914b343fab19e2e64067049cf84a8113e6e3f6c67a41d00"
+    },
+    {
+      "path": "Modules/Reports/app/Domain/ReportDefinition.php",
+      "sha256": "9d3382af5bb53b42f00b56352ef9ca919ba63eebf1e7f7489a88e935a1541eb5"
+    },
+    {
+      "path": "Modules/Reports/app/Http/Controllers/ReportController.php",
+      "sha256": "03f91ebf40a23c10a889b7da3af2134d61e7e774905fe8a076de532ffffa63d1"
+    },
+    {
+      "path": "Modules/Reports/app/Http/Requests/ReportRequest.php",
+      "sha256": "70d5ab22e958898d28c9686e9dac387074e3cde389c7c29f8bc301102fcc1df6"
+    },
+    {
+      "path": "Modules/Reports/app/Http/Resources/ReportResource.php",
+      "sha256": "8a57af379f92ba79659a96f08b05999ad05594fc04d669ca9cf772b42d191ca1"
+    },
+    {
+      "path": "Modules/Reports/app/Infrastructure/ReadReportSnapshot.php",
+      "sha256": "22d4935908a5a8d46851bfce5bb6d483df34677f37cb0e8d1217e72aed62fa7f"
+    },
+    {
+      "path": "Modules/Reports/app/Infrastructure/ReportRenderer.php",
+      "sha256": "c412841df8ee5c5737c9fc5966fe3f877cff104cd908b1a2cdce0fb5f55acb73"
+    },
+    {
+      "path": "Modules/Reports/app/Providers/ReportsServiceProvider.php",
+      "sha256": "a0e9c01d64442063b43b79fd61dc34b07a20167fbd36106067f414065585d979"
+    },
+    {
+      "path": "Modules/Reports/app/Providers/RouteServiceProvider.php",
+      "sha256": "c3a08ece1d166b441643361feb5b836135e8dbe9eecf33ca38f536dee9624be0"
+    },
+    {
+      "path": "Modules/Reports/config/config.php",
+      "sha256": "d67800eec791d1210eef3466ab923b4d91862222937ebc26208f30aea95ad21d"
+    },
+    {
+      "path": "Modules/Reports/resources/views/error.blade.php",
+      "sha256": "21ca61d9e20701da3d20cf1d933b6c623c34ad71cee86441dc468782a9135f7e"
+    },
+    {
+      "path": "Modules/Reports/resources/views/index.blade.php",
+      "sha256": "251ab426cdfe3ce8c1f16da20832c48172421e036191d32a4e11e6a9a2e80820"
+    },
+    {
+      "path": "Modules/Reports/resources/views/navigation.blade.php",
+      "sha256": "d70609bee8200cfff855c49d56ace398ebb11857ec6fdf96adf7ff08e9a93c8f"
+    },
+    {
+      "path": "Modules/Reports/resources/views/pdf.blade.php",
+      "sha256": "35d69f2df97d0a8b19277b6bee1a44630bdd00ab8c13ae58939f1c6864b8f2b4"
+    },
+    {
+      "path": "Modules/Reports/routes/api/v1.php",
+      "sha256": "5c4e1d2b6e03d5989d4febca314e8217cc11a2db8064be37d21996a2ba61eff1"
+    },
+    {
+      "path": "Modules/Reports/routes/web.php",
+      "sha256": "d381175c47f228fc4c21c40c2c5b702f543cbfde14cf27be4445fb2d26ca18ec"
+    },
+    {
+      "path": "Modules/Sales/app/Application/Ports/SalesStore.php",
+      "sha256": "302580211760cb53a1782d1fb03bbf5748a60905d73802ab71361f67589e0e90"
+    },
+    {
+      "path": "Modules/Sales/app/Application/Ports/StagedSalesStore.php",
+      "sha256": "5694df0b9b2f9cc433bc97806a4a5e1010d45dfe9baea4b2799ec3ecce820936"
+    },
+    {
+      "path": "Modules/Sales/app/Application/SaleSnapshotCodec.php",
+      "sha256": "9e82b68eb1f7a600e6ee6ecbc03900ca089e573a6b7cf4cee21ab14928819896"
+    },
+    {
+      "path": "Modules/Sales/app/Application/SalesRevision.php",
+      "sha256": "cbbcd4203f07bcade92a136b8f00cfceafcabad17bca7c9b8a2f728e30564777"
+    },
+    {
+      "path": "Modules/Sales/app/Application/Services/CheckoutSale.php",
+      "sha256": "d4cc4a9197aa507fb4b51059956d9a483417c02db6bf0fd80ad41623a2e284df"
+    },
+    {
+      "path": "Modules/Sales/app/Application/Services/CoordinateSalesWrite.php",
+      "sha256": "aa7bb9911231f39c3ae4dd41a0b802f4dcce4f5f3909690e70c83f1a5d3e0413"
+    },
+    {
+      "path": "Modules/Sales/app/Application/Services/CorrectPaidSale.php",
+      "sha256": "40e469faa4c68c5d7d2340449acf60b55dcb052785aef7342427c209de3ad974"
+    },
+    {
+      "path": "Modules/Sales/app/Application/Services/DurableSalesWrites.php",
+      "sha256": "ea3a19b98f5c925f83d5fe210c4f20623fcabac25ede7d877af74237ce196c59"
+    },
+    {
+      "path": "Modules/Sales/app/Application/Services/ManageSaleReasons.php",
+      "sha256": "58973bc58fac9883beca9be53d97e5dbe98ef19ad4c1606318e8d8148257d75f"
+    },
+    {
+      "path": "Modules/Sales/app/Application/Services/ManageSales.php",
+      "sha256": "11dfee9987072b8826e3d33d5f1cd576c8a9c7d1378211ff49a1d9ebe2d7f702"
+    },
+    {
+      "path": "Modules/Sales/app/Application/Services/PreparePayments.php",
+      "sha256": "06980a48117bac10760aa2038b3d0e294a0f05d7476a8cccd6080edb697035dc"
+    },
+    {
+      "path": "Modules/Sales/app/Application/Services/ReadConfirmedSaleDocument.php",
+      "sha256": "148b25e4c6b3572a476f59d7369b37185ee0b7fda1abfec583ca83b77e89b41c"
+    },
+    {
+      "path": "Modules/Sales/app/Application/Services/SalesAvailability.php",
+      "sha256": "72ea248c3f6930a986ad0ce3c4f74423c99c42a4d36862b631adae1df635f7c0"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/AddProduct.php",
+      "sha256": "80d061130dde53b63b39132d8fb28bd68226054c53ee407a888f4db9411fface"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/CancellationApproval.php",
+      "sha256": "225e3fa40710f20fd5de2a3b1a5d6b48a02c22bb824d23fa29c73e44c66ea215"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/ConfirmedSaleDocument.php",
+      "sha256": "6a520f5344b291aa69fad1137105a18ed5b3d0ddd6a6a9e720c4902668ce4fc2"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/ConfirmedSalesDocuments.php",
+      "sha256": "b2dd3e5d569a78ff34136b97da6bef53159f531a534587b56cf79c488ff9d74e"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/CriticalSalesWrites.php",
+      "sha256": "0d9fd9e0b6cea155d1eb60f7098a3389adda534e820021b4b724a2fc8b4acb73"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/DiningTableSnapshot.php",
+      "sha256": "737b7761d8e98ae8186f12b6a7ddf64c149e80f127eb017e9a91b879b4bc24d0"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/DiscountApproval.php",
+      "sha256": "f5793a3fc439b3755a2e049b3f3d149656c5b5146838cbbffa0915149d33d141"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/DiscountProposal.php",
+      "sha256": "01fd1291dc654a416781530a5eec7ca1b4c7ad83f066e89df8f9fe6c3f054666"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/Events/SaleChanged.php",
+      "sha256": "cf3107244007d0d680ef26dd7b5202276744f39e663ba6602bac635925e8665a"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/LineRemovalApproval.php",
+      "sha256": "8bdeb7f64d1afb79eebdfd1a567559e5acfc309642e82b17d144a4351c61ebfe"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/OpenSale.php",
+      "sha256": "75eff5a440a7a182a62108c0763b8caf0d10dfb1c715435928d00a1acb332fd0"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/PaymentPlan.php",
+      "sha256": "9b317677cc086fff69a10153ea824e5bb03bc6db65a703a9b5cb23349a45f224"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/PreparedPayment.php",
+      "sha256": "fb0c504214312e9635877ce1e1945dba69412a9b176920e02eb0c3a1769eaaf5"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/QuantityLimits.php",
+      "sha256": "46e9759e86ace0102d73ebc5aaf21388e53ee3fdf8b2509238def097143f7288"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/SaleCheckout.php",
+      "sha256": "d9d054681c52914d4dcfe80330f6d89f43ae609214d913832fde6d2be8f02979"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/SaleCorrections.php",
+      "sha256": "a76088fc3abada5076b288cf7253f65519713866a5da3d27062282730de37794"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/SaleItemSnapshot.php",
+      "sha256": "0a0a9627c5d639ad10d31ecf560bcdacf57a7e261f707ba1ddc4240dbaf2221b"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/SaleOperationReasons.php",
+      "sha256": "05dc398a54496e0ae219e20e31b5c26ed6cc633be7d73f2a30e8d01b727ead1e"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/SaleQuery.php",
+      "sha256": "1acf0a12bcad14f2d3dfd30a94d11bc71f7d41bf1c9d8bdf43abaf6c8348dd20"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/SaleSnapshot.php",
+      "sha256": "bea257eae7cccf55da19f40cb163babaa9fd7100f7a79dee4b5cca1925275f47"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/SaleSummary.php",
+      "sha256": "1d87dc9f927d5664b99ab7f03036f1605ffe421b2287aabbd163faf44f9cf802"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/SalesOperations.php",
+      "sha256": "b3f9acfc71915cf2cd1c3e91b36253764ef77c38289d54bfd89e0bf996bee760"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/SalesPage.php",
+      "sha256": "973995fcd56bc9c353590cf5927ee3901c47de80d4bb0afb19865eaa2d2fabf6"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/SalesReports.php",
+      "sha256": "d5f397da46912b39040f89147adaeaf9de7f9e0a7355c49a7a682575fa94737e"
+    },
+    {
+      "path": "Modules/Sales/app/Contracts/TableQuery.php",
+      "sha256": "56e77753b2e8e964dd28087c6a37d4ebd64f00a51e841a7daebb2aabc8dcc8e4"
+    },
+    {
+      "path": "Modules/Sales/app/Domain/Amount.php",
+      "sha256": "bfdfdb12e9a6b4c1d771f0f2fbb0fef459a2d91217e9cd774b56af9f2b7c6c36"
+    },
+    {
+      "path": "Modules/Sales/app/Domain/CashUnavailable.php",
+      "sha256": "48c356fc91bcb10fdea425b7a91b3a6b373c24a7f4a707117fbcf2730c8b949d"
+    },
+    {
+      "path": "Modules/Sales/app/Domain/DiscountInput.php",
+      "sha256": "09afab300f0bba24f2bc58eab9a476eca70452f6a2002e79bd9f39d8239a8c4f"
+    },
+    {
+      "path": "Modules/Sales/app/Domain/PaymentAllocation.php",
+      "sha256": "3c90263081fd8bb8f313d04ecc07abc61ebe73925b51d8123b8a2857bd356d87"
+    },
+    {
+      "path": "Modules/Sales/app/Domain/ReasonInput.php",
+      "sha256": "318e6ee70a13227c3800e15f976e26d2a0eb72b7bd591a7ab98c3402127b5dc1"
+    },
+    {
+      "path": "Modules/Sales/app/Domain/SaleLifecycle.php",
+      "sha256": "5ba752c1a637d0ae717c21efd4169d92df317d7d5084c3154ceedd72485ffb03"
+    },
+    {
+      "path": "Modules/Sales/app/Domain/SaleState.php",
+      "sha256": "b395b71bb56eefeb71db9d6b7dd4589d8360c10aecdb3bb64e39ec0f5d275579"
+    },
+    {
+      "path": "Modules/Sales/app/Domain/SaleTotals.php",
+      "sha256": "6a90e7a51f05be8fab50d172cdf3d717021f67d166226f8faca2b0a9acb47732"
+    },
+    {
+      "path": "Modules/Sales/app/Domain/SaleType.php",
+      "sha256": "b9b6c8ece86f26262ce7d85ae3c5cd46f3cc3c2bc124648148ddf2ee90ec84a3"
+    },
+    {
+      "path": "Modules/Sales/app/Domain/SalesConflict.php",
+      "sha256": "c2c1f034473a7fedfcd5f553dfa681702a0919db822b73dbb28dd0dfa1599b31"
+    },
+    {
+      "path": "Modules/Sales/app/Domain/SalesDependencyUnavailable.php",
+      "sha256": "347acc6498a73aee3d23915ca727c264e111538333836bf548f5ba63ec7f5dc6"
+    },
+    {
+      "path": "Modules/Sales/app/Domain/SalesText.php",
+      "sha256": "d05c1c9e431530e554f736105d27d62795b9ef14d74a96a285ce2a31678c181d"
+    },
+    {
+      "path": "Modules/Sales/app/Http/Controllers/CorrectionController.php",
+      "sha256": "52e9ad270a7256efb894e4ef9f1c6741811b95dac8f29486dca055cc3a8e6d7d"
+    },
+    {
+      "path": "Modules/Sales/app/Http/Controllers/ReasonController.php",
+      "sha256": "d6ff60ddb0f3a1dd16588e5d9f840c49f43eb7ca4ce408d19e45cb975f92b3a7"
+    },
+    {
+      "path": "Modules/Sales/app/Http/Controllers/SaleController.php",
+      "sha256": "6f5a6ba487d993135e256dbb2b5ef39a78c6545eac877502b02540693e0e5f54"
+    },
+    {
+      "path": "Modules/Sales/app/Http/Controllers/TableController.php",
+      "sha256": "f4b5dfab189461c8ef410af963ec8fcdfbff18bf779304acb73e39bf3eb8ee02"
+    },
+    {
+      "path": "Modules/Sales/app/Http/Livewire/CheckoutPanel.php",
+      "sha256": "b73083f9ede9750732d8ea4f29e7a70234324f775699c297ace5f05377602b49"
+    },
+    {
+      "path": "Modules/Sales/app/Http/Livewire/CorrectionPanel.php",
+      "sha256": "a65d75654cf078385fe126d5ba73958101437b20e240a90ff48c5143ba1b2f1b"
+    },
+    {
+      "path": "Modules/Sales/app/Http/Livewire/DiscountPanel.php",
+      "sha256": "1359324d89b9bee42a05a8b5f259a25b6497d239a5a1fd95fcf0ae363937b89c"
+    },
+    {
+      "path": "Modules/Sales/app/Http/Livewire/PointOfSale.php",
+      "sha256": "f76fd55f7481d2f1297103ea5df8e2feb19e2d93353b1e542482299ad97c3fba"
+    },
+    {
+      "path": "Modules/Sales/app/Http/Livewire/ReasonAdministration.php",
+      "sha256": "798649a5115e0719784889755024b7600c7201efaa971175367253b5fff7e1dd"
+    },
+    {
+      "path": "Modules/Sales/app/Http/Livewire/SaleActionsPanel.php",
+      "sha256": "75863c60bc6754489966c7d157ca400762f788320779d4dedb9a93e6f4f19fcf"
+    },
+    {
+      "path": "Modules/Sales/app/Http/Middleware/PosAccess.php",
+      "sha256": "b25f15319ab92abc2a8fac418bcb2a9507331d9a273ca85d7895ef00dd3d4bba"
+    },
+    {
+      "path": "Modules/Sales/app/Http/PosAccess.php",
+      "sha256": "f99d5e0723b1d973b6559605ac0faa65bd39acbdcf20967c062088f9eee793f1"
+    },
+    {
+      "path": "Modules/Sales/app/Http/PosIntentRegistry.php",
+      "sha256": "55a848269943566ded5c197c21465813e1ebcd950ea95afa3c74a1485eb8963e"
+    },
+    {
+      "path": "Modules/Sales/app/Http/Requests/CorrectionRequest.php",
+      "sha256": "e89b8ea85285b45edfa46e299862c2a5b5c055db95d3b18dcf43d8543cd16ace"
+    },
+    {
+      "path": "Modules/Sales/app/Http/Requests/ReasonRequest.php",
+      "sha256": "689c7093abe66b96accd0a4715f8630fae2f8e4e5d46d9a42d926302380afe5a"
+    },
+    {
+      "path": "Modules/Sales/app/Http/Requests/SalesRequest.php",
+      "sha256": "895261a55b5a190c170633822385dd4b9d6783334e07d6c442eae7134351c90b"
+    },
+    {
+      "path": "Modules/Sales/app/Http/Resources/CorrectionResource.php",
+      "sha256": "8646e01d0974341db5180d668e0ef7ffc6bc8a6a8073f74d63bd1d9baba028d5"
+    },
+    {
+      "path": "Modules/Sales/app/Http/Resources/ReasonResource.php",
+      "sha256": "57db294bbba4b5eced65ba425b759b2accad265fa117f429af82f6777c5f920a"
+    },
+    {
+      "path": "Modules/Sales/app/Http/Resources/SaleItemResource.php",
+      "sha256": "7d1f0f9d62b411eab7d8441548f659e5341f849d7daa87af83502d80c9b38903"
+    },
+    {
+      "path": "Modules/Sales/app/Http/Resources/SaleResource.php",
+      "sha256": "383f20042923255bf80873c1e86f1c051a8e6a3afd60586d8cb935a6a3cfbe6b"
+    },
+    {
+      "path": "Modules/Sales/app/Http/Resources/TableResource.php",
+      "sha256": "cc77cfa532491124507eb458cc433ea547f882cd6d1ca43e2d2120fbc2dd4ffe"
+    },
+    {
+      "path": "Modules/Sales/app/Infrastructure/AuthorizedDiscounts.php",
+      "sha256": "f3ea25e4659eb3745c8a123f94534fb9a5582e7df36d4d31a401caede6460828"
+    },
+    {
+      "path": "Modules/Sales/app/Infrastructure/AuthorizedSaleReasons.php",
+      "sha256": "e56eb4a402845b9b7f0e1a8fcc444b39573a8c76aeb84de917ea0472ad8b03d3"
+    },
+    {
+      "path": "Modules/Sales/app/Infrastructure/GlobalQuantityLimits.php",
+      "sha256": "f97aaf025cec73f5f83d636df4b388f9a6a0c6cc97e20937da8c1a32e8faa1bf"
+    },
+    {
+      "path": "Modules/Sales/app/Infrastructure/Models/DiningTable.php",
+      "sha256": "b4e47c1bc21863b0d947097c625629f4d35034965ed368a7f22de7a22d0b7769"
+    },
+    {
+      "path": "Modules/Sales/app/Infrastructure/Models/Sale.php",
+      "sha256": "c1449400227c2f957c7ac391e69cbaf32119571fd4c5ac89a77ee9b537a55382"
+    },
+    {
+      "path": "Modules/Sales/app/Infrastructure/Models/SaleItem.php",
+      "sha256": "dce1e7e8efffcda3411d1054782d7cd5fb0dc62a2c5855ebe4476f5a982f3e54"
+    },
+    {
+      "path": "Modules/Sales/app/Infrastructure/Persistence/CheckoutStore.php",
+      "sha256": "e427bf5a232b432ad540fc076acaa80e3f193baba8c5f0e1639b7685f40453df"
+    },
+    {
+      "path": "Modules/Sales/app/Infrastructure/Persistence/ConfirmedCashIncome.php",
+      "sha256": "8994bcb1a70ef5cb8a19220aefb705671169af1bdb6376b74f22c96b22ed0236"
+    },
+    {
+      "path": "Modules/Sales/app/Infrastructure/Persistence/CorrectionDraftStore.php",
+      "sha256": "3fe052e523ee1df2638e99484f05f2cf68ce4b6c8ca58c6d61f5a8e365676f8d"
+    },
+    {
+      "path": "Modules/Sales/app/Infrastructure/Persistence/CorrectionStore.php",
+      "sha256": "faed42ed17dd4cacc9491f376dc89f74bdda5520ee20daa57a9f4c3bd41ac663"
+    },
+    {
+      "path": "Modules/Sales/app/Infrastructure/Persistence/DailyFolios.php",
+      "sha256": "0c17de4c759b41aca34e7e4827afaf1a67f0e0853d277166ae5cc52ea5c8dc88"
+    },
+    {
+      "path": "Modules/Sales/app/Infrastructure/Persistence/EloquentSalesStore.php",
+      "sha256": "ba6d2d102efceb60b9540a6428c60ad3dbfe41e0bd14773b3c3d2f6c4eb5c466"
+    },
+    {
+      "path": "Modules/Sales/app/Infrastructure/Persistence/Models/SalePayment.php",
+      "sha256": "2ef05cd558d26053636ae37bc4b48004bd17c08d85e951940fd3c1485d5c06c3"
+    },
+    {
+      "path": "Modules/Sales/app/Infrastructure/Persistence/ReadSalesReports.php",
+      "sha256": "76a092c11528ead3831bcdccb85d64f1c8b684821f42b0be9118b7fd021b18df"
+    },
+    {
+      "path": "Modules/Sales/app/Infrastructure/Persistence/ReasonStore.php",
+      "sha256": "600bfe8559a52a818beeb955f544c570f1f7298f3991ba1729d8183e55aa21b2"
+    },
+    {
+      "path": "Modules/Sales/app/Infrastructure/Persistence/SessionSalesSummary.php",
+      "sha256": "e9e39a94662ba2092d9aa3b6bfaecf54d2432d855523981c7f357c65522d9918"
+    },
+    {
+      "path": "Modules/Sales/app/Infrastructure/UnavailableCancellationApproval.php",
+      "sha256": "6e69b9c92f4ca4de1493a5b0fe5a537041e4928107a2f2a7fc084a3b041f735f"
+    },
+    {
+      "path": "Modules/Sales/app/Infrastructure/UnavailableCashSession.php",
+      "sha256": "88f4919f95eb658b206e7ee4fa8b1a1d7cd5639bc75209d58c5363f706725e45"
+    },
+    {
+      "path": "Modules/Sales/app/Infrastructure/UnavailableCriticalSalesWrites.php",
+      "sha256": "d8622b6a4120ca2df4a9e15de7bb709baab632e5ea03dde806ae7183ebb9b004"
+    },
+    {
+      "path": "Modules/Sales/app/Infrastructure/UnavailableDiscountApproval.php",
+      "sha256": "16a1bdb49cbf477514b6eec01294c4d17be2677ce7c29856d50a8ba386c48aeb"
+    },
+    {
+      "path": "Modules/Sales/app/Infrastructure/UnavailableLineRemoval.php",
+      "sha256": "c04c4054ce892bf3c8212613c3a5240148476000511b0d4b4cd69706c38429cd"
+    },
+    {
+      "path": "Modules/Sales/app/Policies/SalesPolicy.php",
+      "sha256": "9e9e7f11cf98129eb6d9ce9fc8aa7852c266ad38381d71e6312d38abf989acde"
+    },
+    {
+      "path": "Modules/Sales/app/Providers/RouteServiceProvider.php",
+      "sha256": "3ca09b292d63f8dfe1d6c753d1be2ae3e8fa1ef942b8dc4a40d281ed618b5cca"
+    },
+    {
+      "path": "Modules/Sales/app/Providers/SalesServiceProvider.php",
+      "sha256": "9a5877e09d440b776c7492c83c062f8e72e42e6c90008f74dddf943759960fbd"
+    },
+    {
+      "path": "Modules/Sales/config/config.php",
+      "sha256": "8e44dd2bb12ef2d07ac551ef4cdb1c1efbd85c741f2b332fe5f3bfdbc9b85977"
+    },
+    {
+      "path": "Modules/Sales/database/migrations/2026_11_13_000006_create_sales_tables.php",
+      "sha256": "fc9b6ec9fe1b825a6cc0e87d76a5afce89668acddd240248fc5718f8a09bbe52"
+    },
+    {
+      "path": "Modules/Sales/database/migrations/2026_11_17_000008_link_sales_to_cash_sessions.php",
+      "sha256": "8590b437c49a85a553501fbd06d81d46c1174b3556c09dd7347d1f5ba4164566"
+    },
+    {
+      "path": "Modules/Sales/database/migrations/2026_11_17_000011_create_prepared_sale_payments.php",
+      "sha256": "29275e9582eeb2cb26a5677f36493ca8b2c61f10678c79674c39599a44dd80f1"
+    },
+    {
+      "path": "Modules/Sales/database/migrations/2026_11_17_000012_enable_sale_checkout.php",
+      "sha256": "0af9465e570c7e45f4e6c1ca0d4def72078651aa855dac5c541dc96aba40c679"
+    },
+    {
+      "path": "Modules/Sales/database/migrations/2026_11_18_000014_guard_closed_cash_sessions.php",
+      "sha256": "2c013354f5074faa64c7e9f6762ec9dd6287909f92cdb5f531855fa0e8a77a15"
+    },
+    {
+      "path": "Modules/Sales/database/migrations/2026_11_18_000015_create_sale_operation_reasons.php",
+      "sha256": "0a7e4d2feb0807e40942466693c246b11730fa7dc780c163cc4dc199d82b0702"
+    },
+    {
+      "path": "Modules/Sales/database/migrations/2026_11_19_000016_enable_authorized_sale_discounts.php",
+      "sha256": "ea76d86eb0a118b1df85a08fdc416d26cc19b13d9a5a662c2a6584f832d653cb"
+    },
+    {
+      "path": "Modules/Sales/database/migrations/2026_11_19_000017_enable_paid_sale_corrections.php",
+      "sha256": "60931367a7f33e814d1abd37363a5a1293a9faba9889864ceb94572038838cd8"
+    },
+    {
+      "path": "Modules/Sales/resources/views/livewire/checkout-panel.blade.php",
+      "sha256": "59750ae49bfcc1795cf587f55afca4b5d36bba1be0712e56fec29742a677f80d"
+    },
+    {
+      "path": "Modules/Sales/resources/views/livewire/correction-panel.blade.php",
+      "sha256": "a305b573baac5c84687a3d7196818e70806999a9c7fea89b81b339d052714195"
+    },
+    {
+      "path": "Modules/Sales/resources/views/livewire/discount-panel.blade.php",
+      "sha256": "3b524a2e1022b42c4b3baf5fee733a69c4b0aa87b706bf2cb386f150bca9ef62"
+    },
+    {
+      "path": "Modules/Sales/resources/views/livewire/point-of-sale.blade.php",
+      "sha256": "5966392a57eb661f689524099b5d2d41b7ed674bb71296847313186b6e327911"
+    },
+    {
+      "path": "Modules/Sales/resources/views/livewire/reason-administration.blade.php",
+      "sha256": "99c20b8d6c3398d85b33a31425ffa1abeec90f2483a67488e41f16f4d03d1caf"
+    },
+    {
+      "path": "Modules/Sales/resources/views/livewire/sale-actions-panel.blade.php",
+      "sha256": "924f5fa37bd2067fa8047fce2e787f6eb66031d0149a72ed1c05bbd8a1ef5353"
+    },
+    {
+      "path": "Modules/Sales/resources/views/navigation.blade.php",
+      "sha256": "5646150173bb8245066c18816f28314b8c5f19ff1211046cefa19fffcf211425"
+    },
+    {
+      "path": "Modules/Sales/resources/views/partials/pagination.blade.php",
+      "sha256": "f1a7d836c1d895332739dcef2704564f2c312dfa6cd46b0eb8daa165e260e9ec"
+    },
+    {
+      "path": "Modules/Sales/resources/views/partials/styles.blade.php",
+      "sha256": "df28275a43dddc0fb44d06cc111c11cabd265784b78b228c42d789696ff6c698"
+    },
+    {
+      "path": "Modules/Sales/resources/views/pos.blade.php",
+      "sha256": "203501ef0bdae119cb1b814b350392842f941fd78cd64b1cf217329584ad58ef"
+    },
+    {
+      "path": "Modules/Sales/resources/views/reasons-navigation.blade.php",
+      "sha256": "f88ff9ebb4e84bd0997811f2e9445094777422e9844d8fdd7afea75d5ff6ac6d"
+    },
+    {
+      "path": "Modules/Sales/resources/views/reasons.blade.php",
+      "sha256": "410d140c9d90ddd7d6736ded1a19663924944c9d6f68322c43ce1c628378c07c"
+    },
+    {
+      "path": "Modules/Sales/routes/api/v1.php",
+      "sha256": "aa7e65c30a57e7ee18e36e05e644a21537ccd51ea0a20bf669c6b0e542737821"
+    },
+    {
+      "path": "Modules/Sales/routes/web.php",
+      "sha256": "e7a0ea166ebe01fa0fef20258d62c72cfb0bad2fdf4a36adb42134d3a297d7a5"
+    },
+    {
+      "path": "Modules/Settings/app/Providers/RouteServiceProvider.php",
+      "sha256": "54f4b93891e5f2d42ec712784350531f8a37e2a6b3258a23ae6604f51ef25f4b"
+    },
+    {
+      "path": "Modules/Settings/app/Providers/SettingsServiceProvider.php",
+      "sha256": "b89bb5b1aac44f3da1511a7cfefc1237443515eddc276d831e09d11ba165597b"
+    },
+    {
+      "path": "Modules/Settings/config/config.php",
+      "sha256": "0af933cb51abb252717f7adedc35e1772aee50e0eb14f5428401ee488095830a"
+    },
+    {
+      "path": "Modules/Settings/routes/web.php",
+      "sha256": "347de92a470576c5930dac8b0bf95cfce7d6d4c4cfe9f3e2e1e44e70235b6088"
+    },
+    {
+      "path": "Modules/System/app/Providers/RouteServiceProvider.php",
+      "sha256": "98fd336c431124c91131a03e2e573d08c7b058c40805ddb97dafb6ee53592208"
+    },
+    {
+      "path": "Modules/System/app/Providers/SystemServiceProvider.php",
+      "sha256": "7ea3163bcd73b5ea122864b6558592379c25ce0fc4ae1ce7c70544645fe9b1ec"
+    },
+    {
+      "path": "Modules/System/config/config.php",
+      "sha256": "83f8375be0a474b6bf83443396ac8352f18aa4aef9baf982843ce56d55047d01"
+    },
+    {
+      "path": "Modules/System/routes/web.php",
+      "sha256": "347de92a470576c5930dac8b0bf95cfce7d6d4c4cfe9f3e2e1e44e70235b6088"
+    },
+    {
+      "path": "Modules/Tickets/app/Application/Services/GenerateSaleReceipt.php",
+      "sha256": "f174dd73d86899200824af363ddd843984706e3f6e74b9ba74799a91fb5719f7"
+    },
+    {
+      "path": "Modules/Tickets/app/Contracts/ReceiptData.php",
+      "sha256": "116c4b655494afb2fe074c26eacae7cd21702cb37941f05a6892ddcdaa112896"
+    },
+    {
+      "path": "Modules/Tickets/app/Contracts/SaleReceipts.php",
+      "sha256": "6136395b3ef8c3498d7babd1d153ec1c39e89831fe71409746249585b20b35c8"
+    },
+    {
+      "path": "Modules/Tickets/app/Http/Controllers/ReceiptController.php",
+      "sha256": "56acf13becd0e4b8b73d4581193c8a95af0f188bac0da8dd540d70613be618ed"
+    },
+    {
+      "path": "Modules/Tickets/app/Providers/RouteServiceProvider.php",
+      "sha256": "c968b8e408c456affb4a9ec2f7f8a6092888d7989315ee87cc22a20a25c648a7"
+    },
+    {
+      "path": "Modules/Tickets/app/Providers/TicketsServiceProvider.php",
+      "sha256": "557a4665f982d2bdfe78a5f031e77f8b24e16e6e401df4d986d78a19548499d4"
+    },
+    {
+      "path": "Modules/Tickets/config/config.php",
+      "sha256": "4eb72bde0fd2258e0aa7f4bb69c10cfb43cee9f19b544a6e3dd422f63c63b4b3"
+    },
+    {
+      "path": "Modules/Tickets/resources/views/error.blade.php",
+      "sha256": "0c72756bd7dff5648a2697df056d51040e1dfa4237b9497ca0d537bdbd4ae008"
+    },
+    {
+      "path": "Modules/Tickets/resources/views/receipt.blade.php",
+      "sha256": "14ff365a06e9ac4f905e19d63e8c67e3c8e4abb389a40318343e4148e8df773a"
+    },
+    {
+      "path": "Modules/Tickets/routes/api/v1.php",
+      "sha256": "adf60f4050d095402eec7f639b9eaff3103770925728eafc81fb3f4a7257241f"
+    },
+    {
+      "path": "Modules/Tickets/routes/web.php",
+      "sha256": "c08091824ffa6884481cf35e56ed05badc85af464492cddaa7f91e2520113e06"
+    },
+    {
+      "path": "Modules/Users/app/Application/BootstrapAdministrator.php",
+      "sha256": "aa0da21fd3788c56db3c00879b76e771acb42ff44ac4417f9baf8cd66a50b7ad"
+    },
+    {
+      "path": "Modules/Users/app/Application/PasswordHistoryService.php",
+      "sha256": "f51615d7dfd894b4a624ccbb52d21983fe8f9f3ee1748b16326b67e4dbf8e1f5"
+    },
+    {
+      "path": "Modules/Users/app/Application/Ports/SecurityStore.php",
+      "sha256": "19af8407895948b3afbdf9df523d6ee321ec99ad2ad9c3de2c99594e176602ec"
+    },
+    {
+      "path": "Modules/Users/app/Application/Services/ManageUsers.php",
+      "sha256": "d3d3e9bdc543e4d6254d9415360f6cc749006782b71b91d3f420c59dbf7cd374"
+    },
+    {
+      "path": "Modules/Users/app/Application/Services/UserIdentityAccess.php",
+      "sha256": "e97886f2474b46099f6c4c79b89f73a5de4299502b3a71d0c05b68b4ec641c36"
+    },
+    {
+      "path": "Modules/Users/app/Console/ProvisionAdministrator.php",
+      "sha256": "2853e048044fead864b7f38914223e723c1a437aa68ef8249331fb78789424bd"
+    },
+    {
+      "path": "Modules/Users/app/Contracts/IdentityAccess.php",
+      "sha256": "a35f9c323c45d7d030de25c1a2aa2c670f5e7ac25170ce5d6b9417820d5aa88c"
+    },
+    {
+      "path": "Modules/Users/app/Contracts/IdentityLabels.php",
+      "sha256": "3434f25904d533a8f304bfe72f4aa10223e69a12cab17469a87cbe4e52ed23fc"
+    },
+    {
+      "path": "Modules/Users/app/Contracts/UserAccessChanged.php",
+      "sha256": "a6e55f3bc8d18d1f76cece9f9cb7a3523ed3a4f1bb8fded67ecd4429aae9db84"
+    },
+    {
+      "path": "Modules/Users/app/Contracts/UserAdministration.php",
+      "sha256": "ad5b1fc23b91f72839f6e204ee85c7a57d6b89496c7ec1e565dab735520d493b"
+    },
+    {
+      "path": "Modules/Users/app/Contracts/UserSnapshot.php",
+      "sha256": "357d514937a468285251c4baf75f6fffff0a6aa519cb0bb9308aaab78407fb60"
+    },
+    {
+      "path": "Modules/Users/app/Domain/PasswordStrength.php",
+      "sha256": "bd71126e32d65da1f30e11d7dda52a0c5867d9d5b6a6526242883ca692ab4863"
+    },
+    {
+      "path": "Modules/Users/app/Domain/SecurityConflict.php",
+      "sha256": "153238a93fc5fc189be4bf16c673faeaf6a1aa9bb715c88944cf4f9ed19b3c4a"
+    },
+    {
+      "path": "Modules/Users/app/Domain/Username.php",
+      "sha256": "6b0dafba892ae3d9b914a20569c0b84f5ae17c17480b24b1b3141a31f1fbdd75"
+    },
+    {
+      "path": "Modules/Users/app/Infrastructure/Persistence/ActiveUserProvider.php",
+      "sha256": "34c1b1858b34e7f8cc46d14b6aacf4506c9c4dbed936cb99046bcb36386b81a8"
+    },
+    {
+      "path": "Modules/Users/app/Infrastructure/Persistence/EloquentSecurityStore.php",
+      "sha256": "0ae633345c423f34d883f39777f679c38a14056276e5c8adc86534c2a94d9c9c"
+    },
+    {
+      "path": "Modules/Users/app/Infrastructure/Persistence/Models/PasswordHistory.php",
+      "sha256": "74808a2fa6a8307179b82022d1a7dec9a1dacbaffcc3e7a386472a94aa583d6d"
+    },
+    {
+      "path": "Modules/Users/app/Infrastructure/Persistence/Models/Permission.php",
+      "sha256": "371e027a5ec4cf122e39bb50262e3e3410c2ee815d11c9354dca428898611503"
+    },
+    {
+      "path": "Modules/Users/app/Infrastructure/Persistence/Models/Role.php",
+      "sha256": "aa1e080c5d0e099fb9126120ac6f50da1dd11771738de6fbb03384adfefe64f7"
+    },
+    {
+      "path": "Modules/Users/app/Infrastructure/Persistence/Models/User.php",
+      "sha256": "227447f52b015881e8248085418c9869672a9bb9ef0110d1b0e8e928663be6d3"
+    },
+    {
+      "path": "Modules/Users/app/Infrastructure/Persistence/ReadIdentityLabels.php",
+      "sha256": "1a9452bb9c02d6c35287e887744f9c7eb404c1330dc50f041cf0201aa1cdb47a"
+    },
+    {
+      "path": "Modules/Users/app/Policies/UserPolicy.php",
+      "sha256": "3a5fc756d9de09ab19badb512d32ed6f11a47086c00965d6a3c43d892f12000a"
+    },
+    {
+      "path": "Modules/Users/app/Providers/RouteServiceProvider.php",
+      "sha256": "35846da9dd2e6e638ea97e16bc295275e4af8e541a3d198a9380232e105e3a73"
+    },
+    {
+      "path": "Modules/Users/app/Providers/UsersServiceProvider.php",
+      "sha256": "0ef5b96ee2e5ee89be4f4f3892e4a780ced2efd002d2e9fe502cea12824900e3"
+    },
+    {
+      "path": "Modules/Users/config/config.php",
+      "sha256": "a15ad31b5c3426e098b00d8c6c4fc9c79f24a0c26b9d4933601f55402ce69543"
+    },
+    {
+      "path": "Modules/Users/config/security.php",
+      "sha256": "06605bab212809dfee9d37566a536763ecd28e9438530174c1a9a6b091d684e9"
+    },
+    {
+      "path": "Modules/Users/database/migrations/2026_11_11_000001_create_user_security_tables.php",
+      "sha256": "68cfc6d8c6a369d8a9c615dcae54c0cf7dee952d849d90bad30aa4410dc6bf8f"
+    },
+    {
+      "path": "Modules/Users/database/seeders/SecuritySeeder.php",
+      "sha256": "b84a6da2be3b5dd3760845db8f331fe9c35537c8c29cb10992ffaa360f4225b4"
+    },
+    {
+      "path": "Modules/Users/routes/web.php",
+      "sha256": "347de92a470576c5930dac8b0bf95cfce7d6d4c4cfe9f3e2e1e44e70235b6088"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/home.html",
+      "sha256": "ded9099a0cae578b82de6f05884f3c7bdd4dd93e42713ce4fa096b86b5aef40c"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-04-account-empty.html",
+      "sha256": "fcc8a509035af337fefaa4fbacf126027f1c12c348173de83280acd3ef5f60ea"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-04-account.html",
+      "sha256": "8356707dabab240a164efb15583a0a68a28872a5bf3f18ea901aaee70a779ea1"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-04-admin.html",
+      "sha256": "0c7098aa087a58b6dd426502b69988ce8dc577962ac34ee10ca6c87c9d5465bc"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-04-login-error.html",
+      "sha256": "914dcb17c904e82b7b59b728c2a1aac039f3b5f41b1aded392bb0d40784d55df"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-04-login.html",
+      "sha256": "69bddc7579856a5286e5187d1334bc96bf2c7f84b31c6737f6ee62438ae4eac5"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-04-password.html",
+      "sha256": "b6ca2a1ea5ed58618f2f89f4720f6de1fc31e77562bcd4e311a9358e3c0c2eb4"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07a-categories-edit.html",
+      "sha256": "ebb9cce60b3f9e64b5bb163b991d09d9116a3e9b67422027b148c503fa14931b"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07a-categories-empty.html",
+      "sha256": "6fa719ab89885692d63d3b07751cfdf03cdfb11df3ad1b130d541b937dc93f98"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07a-categories-list.html",
+      "sha256": "60a2de668ea10d39af03e07a1053d5271a2fd02af0c22f007699bb1472eef946"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07a-products-create.html",
+      "sha256": "2e8b1f3dbd455099ec1ad6913720da2ceb2c6a089b3a28af925a30051a931904"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07a-products-deleted.html",
+      "sha256": "e72202cac01f7891a4f5eb3357c1ac56ab4ac2d707a46a60efad4deb9670ae13"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07a-products-edit.html",
+      "sha256": "052c14ff564ab7aaa73745037f9409556a5584957907390f22c9ca9ab576279b"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07a-products-empty.html",
+      "sha256": "b86f295fad31b99949df377eeb16e9c7a854fdfddd67144ab57c16c8d012d63b"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07a-products-list.html",
+      "sha256": "87a1213e725e998de9e45d615c7db4a91559fe6afb66e39f720e0ffdcddd60e7"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07b-activate.html",
+      "sha256": "f3c4793d1754fb4b8d14ce854bac02ad471c98b1f01832544a80ba393aff3eb6"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07b-create.html",
+      "sha256": "ad1d617181fe6e036f31bc1c42a2e8ea2dd700c9131f42ebd65faa058141deed"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07b-deactivate.html",
+      "sha256": "e2efdf60dd740f4b4e359f2ccf0d8499d1507711e518915becb3ba737b83c15f"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07b-edit.html",
+      "sha256": "459d22fca7c03a7c487ac5367ae3567ea6565c833b6bd0c54c909a2649c42c26"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07b-empty.html",
+      "sha256": "f476d7b1844be3e9f43e26eadfc6774c49e5d11a39222a3facdcb7f89286194c"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07b-error.html",
+      "sha256": "7deb35e6772e8d48b5ed35f4a11c7c39d909990153258bd8953aeec0dfca6cd8"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07b-last-page.html",
+      "sha256": "a2f0e22067fe1e4081a741c7d8e771cc153d752e003ca7a7b6db55ccae6872d6"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07b-list.html",
+      "sha256": "b9cff5c28d6db541352e3ce89e8904c64737f818ffc9c059f0bda60ee951820b"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07b-submitted.html",
+      "sha256": "acda96d1259e8b9047df05e3c7c5b310ffca60e8d9a9d8ec22ae74e563a9fd00"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07c-blind.html",
+      "sha256": "b1407cdd8926766b223b3aa88550ed09db1ea6f496fb7b40c9d27a1444a826c6"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07c-blocked.html",
+      "sha256": "db4a33e1516d236aec59885b224a8eb28ab268f1ea9e3008cbd72ffef9cdcba8"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07c-closed.html",
+      "sha256": "06e359059d3794327822d8c15c7cc57b9e74a41420942afe42c850cf530113c3"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07c-empty.html",
+      "sha256": "e455b06baf5a3edfa7de37df4345fb2c7dce973a7069aa6e57c8c4445daabd56"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07c-error.html",
+      "sha256": "29120bb0b8f3e7e910f1e81acba48b04accaeab5bd0294cc6be4722c6ba35e71"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07c-movement-pending.html",
+      "sha256": "d2e01de6c1ba9d16020df5a7ffe2232aba1b4859859eea206a01b88a676615c6"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07c-open.html",
+      "sha256": "0e66ae04a6b3f0a6eebb5389d39111ba62ab6b428e5ce29e299f34b1b9c92ddb"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07c-pending.html",
+      "sha256": "dfa329424e7d39d5b72e75fb8f29f55e56ec097a998d6685957f7180b8d30d5d"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07c-read-only.html",
+      "sha256": "53619c9c51f2d702d580aae3f34f886619ef89c5d23cc46b0cc2e96cf2762217"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07c-ready.html",
+      "sha256": "9052f5aece94cb5e88081bf4f33496e207f014750d7d7134ba926d26e32e146c"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07c-resolved.html",
+      "sha256": "b4e2b2ae5c3724fd6dfd9aa453a31a715d09c3ecbf60c91bd00174d024b3a9dc"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07c-unprovisioned.html",
+      "sha256": "94d972230f72ba47e6e835256b15812bab55ba10dc4886a753950a6b73349e91"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07d-cash-movements.html",
+      "sha256": "16241e75a092ca74be8cb1d4702ce51af1811b289ae4300c66109b4b71a72d1c"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07d-cash-reconciliations.html",
+      "sha256": "ccb1176aa4c8af7ef6900bfc01fd4390acde6b0ca03a6817dc9408b7315d34f7"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07d-cash-sessions.html",
+      "sha256": "c659f68ff9752a5f6d72e1d42b6ca29e16df0f6c3cc239478fc88b727366c716"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07d-corrections.html",
+      "sha256": "4ef17d5f97146f04004537f9722841573874f321463348a2ddbc2e3165d74867"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07d-discounts.html",
+      "sha256": "2e28a1331bf635b29ac2dd5473387abcedaa94fa57b7ba2452f281e3efe3ba05"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07d-empty.html",
+      "sha256": "e118cab810117428b2c5b4fd86fed3e6cb107b7274afb884725bc20bcec2dc4b"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07d-error-validation.html",
+      "sha256": "755def1d05cea9ac79d938428d016b2537906903422010886f661fc0deeb3fd4"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07d-error.html",
+      "sha256": "dbd27e2fd01625e98e75e816bc9e60d806c471cb6261796fc62aabf6fe8ef4d8"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07d-last-page.html",
+      "sha256": "c7239cb7bebb40e2025fd41a10850151db2576a76ac0d93680d8068ce9b29388"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07d-limits.html",
+      "sha256": "df50f00ea207fe3afd435f96d83cd85bddd61ab8295e73ee197f7c9c2cc209dd"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07d-no-export.html",
+      "sha256": "c5f6105a44f087d265088e1d5c292c25ca8641c7d3aad60b3340712c39b59df0"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07d-payments.html",
+      "sha256": "5b37afb38da4f4fb7487359fbfda9684d17ca125e63135cd24d5d6651cc26e8d"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07d-pdf-limit.html",
+      "sha256": "37a911fc5aa1541cb09b14af6063b735838066861ca214c9a00c3760a0b461aa"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07d-pdf-overflow.html",
+      "sha256": "d2f74ec474833b0369b472a5622980f1ce5c96ef6f959e655cd11ef4866d7bcc"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07d-preset.html",
+      "sha256": "9ebb8581e6889f464e7213ce5d8ec0a9b2011869d73900f4d9558214c60dd5a5"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07d-products.html",
+      "sha256": "ff3e4fbacec5cd003f5431803bf9ff4fe90d8c20deff81378ccfa6a35eba37cf"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07d-sales.html",
+      "sha256": "d5a083dda916200f4f103efd18531f37192777a1a2d64f81874b3dd784b7be88"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07d-summary.html",
+      "sha256": "d74837e53516449dc1877bda2ebe4a80ed016bff04b14e7ab41a5b28b888820d"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-07d-xlsx-limit.html",
+      "sha256": "d6a5c4feac2437365138ce3b06601424d570a7279cfd1461a5179a78b7717c65"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08a-add-editor.html",
+      "sha256": "f6d87b61a130180b1156ca9188629a9ba46c06200668f6e7b6f2b7540d025bc3"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08a-cancelled.html",
+      "sha256": "63072b8ff83047563afe46401ba0507242895a24be24d4333445725ad7f1aae8"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08a-closed.html",
+      "sha256": "ef3a1ded4be6e8e2ca6f9f44cce6cd531d95a5abb4f7a33be55c6b69dc14e557"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08a-empty.html",
+      "sha256": "a0264d99cc759378e6f48a6270aee008ae17ef733889506cc0b28f6a1257b287"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08a-error.html",
+      "sha256": "776c52338572e30a91e3a9cda418401792fe91bb1580cc9ae48d5f574b3e17e5"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08a-item-editor.html",
+      "sha256": "117a82a00ae909a9549f5c65226c8cbbfc96c691fc4c7a67345c5e2439468867"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08a-long.html",
+      "sha256": "67b15480da14ae8b96130531c547c9221f5bab841e979a8f29461b3c00ee7145"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08a-no-cash.html",
+      "sha256": "cbd5aeb3dec4f2e9dbfaa7968278e08ae8267dc6c7b27e633dc2c3362cb15f88"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08a-no-critical.html",
+      "sha256": "d52d68b001360ed00d4d7cd2f1b86a36d965010655069fe2938a82230acc2356"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08a-open.html",
+      "sha256": "ff2aeceec15647c5c93baa6c0f7f532d09fd4d449e5dd937bab372d8a3d0aeb5"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08a-paused.html",
+      "sha256": "64a9ec924fe88f4b062c62a059021b92a3e9280601d3b453caae74830d1aa317"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08a-pending.html",
+      "sha256": "1633f07e7745d657b2ba3c863800335868e8b54ebdee625e848e6cc1ae81c3ac"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08a-read-only.html",
+      "sha256": "593ab1fa4c92b77512073f7274e8a3688f4c5f239bde34ab26924238c9d27e23"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08a-stale.html",
+      "sha256": "1e9d2c222de86053b6527f13bbd329553a283f9bd51c767d4cd76554e50b53d1"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08a-table-selected.html",
+      "sha256": "c83bad5b35c7d849da52c44e7af8db7b62d25a5ca4e725c1f46b8f2f0c9122bd"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08a-tables.html",
+      "sha256": "814a3d674143bcec9d87a6d139e5c5a4c7061b4c553f39968e2c53597b1bb74f"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-checkout-panel-cash.html",
+      "sha256": "69215d03a863b8c89a61af04bd510992d8d2e9b7755162cda37d15eb463d0f77"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-checkout-panel-error.html",
+      "sha256": "47ac40513e8c5edd411e0532ed2b9ee8df2ae39e3f9a4b11633d7c690d0d7acb"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-checkout-panel-idle.html",
+      "sha256": "2550b55d5877ec6e299ac68ac8a314b065fb40825f3fef11ca6095338a10ec60"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-checkout-panel-mixed.html",
+      "sha256": "ddfb29918b343220f1c57d5a45c5dbe42d484d95274499b4b61387e878064999"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-checkout-panel-pending.html",
+      "sha256": "efbbe6bb83f876bcfc299c6fb3fe5de465d83066b5d2506f0a393ce15a9783c3"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-checkout-panel-receipt-zero.html",
+      "sha256": "7de5e5d58d6a3c8dce81c1800fd7367a61ff1bfc0e9b3b3692fd4e3c11bf6da4"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-checkout-panel-receipt.html",
+      "sha256": "a34eb30d315a3486461af37630f4c84968807b93436cff8bded4d648c24ff96b"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-checkout-panel-submitted.html",
+      "sha256": "80b914a5d4c1b0ff2c7ef6490d65694acd1065c4c2bc42bc357d8d49edcf205c"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-checkout-panel-zero.html",
+      "sha256": "b12e493ccdf739bf67cacab89be5e4a49529a222947b7d9d731557b116c4e7bc"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-correction-panel-add.html",
+      "sha256": "92c93bf825c23fc0b2bd57e2c16060f5aad8eec0c3dda67dd7c566aa745d043d"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-correction-panel-confirm.html",
+      "sha256": "5bb64ab9d8bd394b6e76fcb337f3189bee2661c7b3684ad544888e2fb987212d"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-correction-panel-discard.html",
+      "sha256": "4abb8b893c60f963c4ec2d33c706f16e244a3dbabdbdb0912200442f09cc0c90"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-correction-panel-discount-remove.html",
+      "sha256": "c80782450a22d4eba949faf7fe75d0e9f3899bf2fc826558e6c804c7fc6fe7fc"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-correction-panel-discount.html",
+      "sha256": "7093ddbf43d5dd718d17cc4f9d308140918cf03bf8bd105049b5dc5838985347"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-correction-panel-error.html",
+      "sha256": "b2a940333fbfac0314ec068a5aeb0dc6ccf905c2a893dd6c1e0b9222690f57cf"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-correction-panel-history.html",
+      "sha256": "52702680ed3319b953babefc9528c5c486d3f3de28a8f050a9779a0b6389246a"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-correction-panel-idle.html",
+      "sha256": "0f49ba59986008792fcefce49e7da9ec454e0a4d49c3e42014b604cc5eced016"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-correction-panel-item-note.html",
+      "sha256": "f03762a1ee396a4a3e9bdba3c5cea8295ddeb310c0f87dcb6c0cc290ac583632"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-correction-panel-long.html",
+      "sha256": "1b327cddd69cce2e2defcd9bd045dd5fc748e492ef2c9f514e26e6bd7eb1cd08"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-correction-panel-no-confirm.html",
+      "sha256": "30616c132e9fc18ceda7bd394383b467c0515cc0a54001f05bbacf6a8b92fd39"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-correction-panel-no-difference.html",
+      "sha256": "d5261c9518f896ad92677b40fb657dad9b96bca041d0502c6a188eda1e196f78"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-correction-panel-no-discount.html",
+      "sha256": "9b427e180faf5aec94376303f572aa8de709d051bf131ca16e840a8bdd524c08"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-correction-panel-no-reasons.html",
+      "sha256": "d68590cce99e5d8dd02e9c055c33092f0a37f3ff8e41e71f8b0d642d6d047f71"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-correction-panel-note.html",
+      "sha256": "f6efbf4cd0149d5e30dd67f14d5de8e23a98a8649359b956a231d5823e7699bb"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-correction-panel-quantity.html",
+      "sha256": "6ddc1b95d8ce0b8fc3d0e50e7c6d1d371f5d79046fd539f73ad2fa5f29663287"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-correction-panel-read-only.html",
+      "sha256": "cfa869b79ae76c621ba01c47238c5af5fd9c0c0b5cf22f0fd0a7e4689ee53b1d"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-correction-panel-refund.html",
+      "sha256": "dbcb30ca5275f3d5cfb4e3c244da374c3ff5c13f04712cc7fe86f87c4594c88f"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-correction-panel-remove.html",
+      "sha256": "26718dcb06aeea7491bc3ea44cc54ce1908b6f81c46429b247d9b22208c5598e"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-correction-panel-reopen.html",
+      "sha256": "e7ffd355ddc571f446f8cd1c9f64263569e0bcb01e0b3ca89779a8435ec3f43c"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-correction-panel-submitted.html",
+      "sha256": "547feaa93bc41b1ae35b9751ef08a5d683311581b94dbf8af6345060b2f200db"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-discount-panel-closed.html",
+      "sha256": "592809b2d8d2710454c33c78d9d91823f1a899947651a8ffd49ee202092d2079"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-discount-panel-error.html",
+      "sha256": "b891ae174c84fca4f347750f95bfd68e3e621a2532eb393a2d69af1f82b6b2a0"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-discount-panel-fixed.html",
+      "sha256": "57e265ae278b305c8b9d58ae550ae8a2064ed9a22888a3091782034945d78df7"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-discount-panel-idle.html",
+      "sha256": "374b491e1f9a1ede3d9e3da084a8800c4c34f804711aa6d9bfb4125a2ddd910b"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-discount-panel-percent.html",
+      "sha256": "b44d480d29e7ccf3f8e90c1c03d7beaaffcb2c9ac7fef39ef9948807b2782012"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-discount-panel-removing.html",
+      "sha256": "8fb4f6e86dd868dfb2cc8c7b1d0ad2332e014b7d69d9d226b9c6b95c1156ce42"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-discount-panel-submitted.html",
+      "sha256": "e7caa4ad33c408ca0e3fe1df8c75aeb45d20031f29e8b05bc1e913f635e15530"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-discount-panel-zero.html",
+      "sha256": "8776f21400e88b27e8ae0600254272bb6707e9e683e18712459d559bbc4113a1"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-sale-actions-panel-cancel.html",
+      "sha256": "2025ca71cf986bf46928400644effc21aa6759d2652adc7f9721ddcc6290ba92"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-sale-actions-panel-closed.html",
+      "sha256": "4551fe53a5d89f68bac1799c39e061de21f796dbf87f9555e3c49902c64ba9ae"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-sale-actions-panel-error.html",
+      "sha256": "b3f0cba325a669902da1398e24364ebb640253fc485efb73dacc6d5df8b5c089"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-sale-actions-panel-idle.html",
+      "sha256": "8e6dff95df1ab2a2aea4845ba48f56a021af7fe81b586e58143de64639d9dfc8"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-sale-actions-panel-no-reasons.html",
+      "sha256": "0b18c365ecb4cdb21d0307114ff993253e91752ca05a9d133ffcaf0afd0d2455"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-sale-actions-panel-pending.html",
+      "sha256": "5d45621f2598bfc7f6b174b9044ab46d54bf147bef04a3a1951eac905eb8e484"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-sale-actions-panel-read-only.html",
+      "sha256": "4551fe53a5d89f68bac1799c39e061de21f796dbf87f9555e3c49902c64ba9ae"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-sale-actions-panel-remove.html",
+      "sha256": "e6949a25b8bb26a42e998de224e503fade697bd5ab4dbc71f65f619d0be7ff4a"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-sale-actions-panel-result.html",
+      "sha256": "0640e080f05422210a9c7a0893681d475a754445535226681eaeab81709c895c"
+    },
+    {
+      "path": "docs/ui-ux/qa/ui-09/fixtures/ui-08b-sale-actions-panel-submitted.html",
+      "sha256": "910b2fa3890cf559b33098dfda0bd10b07ea50b2ef7d7ba0dce293e0e6485aa6"
+    },
+    {
+      "path": "public/js/ui/admin.js",
+      "sha256": "9318cb00bc119ae6261dd54982a812eccf13c68ac6e5d4957ad5f58858d936b3"
+    },
+    {
+      "path": "public/js/ui/layout.js",
+      "sha256": "4c6cbafb72da56cf19904fc84c5a5007bee9243af20369e2115afa7bdfd86f78"
+    },
+    {
+      "path": "public/js/ui/theme.js",
+      "sha256": "4b7b362b1a94e89bb5534126a93bb8c1f22b853fd14539c215391fff72624ae1"
+    },
+    {
+      "path": "resources/views/components/ui/admin-assets.blade.php",
+      "sha256": "fa87a95e98e5d749a837c6f0f8c324932c23212bfa69749b5d684cb5ae3f0cee"
+    },
+    {
+      "path": "resources/views/components/ui/alert.blade.php",
+      "sha256": "a673da3ee223626dba97a9e025c87a8af7d683e8ee491c60e3346fae90293e7a"
+    },
+    {
+      "path": "resources/views/components/ui/badge.blade.php",
+      "sha256": "e91b8b314e77eef9e461b85bed067cc5558b10b514d162c168aa6b4bcfb1f5d0"
+    },
+    {
+      "path": "resources/views/components/ui/button.blade.php",
+      "sha256": "7da9efb20264e9ed8b002a564bdd29b6a4239154fcbf5f9fe12732e8d61b5d43"
+    },
+    {
+      "path": "resources/views/components/ui/card.blade.php",
+      "sha256": "32d015c5ebaa240e6ad3279dd2334e1c01b0549adafd8655874599aaffaca872"
+    },
+    {
+      "path": "resources/views/components/ui/dialog.blade.php",
+      "sha256": "31f532777e4e1063dc3cfb7bfd4785e6b809fdc63ea951c916ebbdf57a6c56fa"
+    },
+    {
+      "path": "resources/views/components/ui/field.blade.php",
+      "sha256": "3cd7cba018cd59d49a7ccdb293c84217953cf61430957922b8d4c84d47cbe5c6"
+    },
+    {
+      "path": "resources/views/components/ui/filters.blade.php",
+      "sha256": "a102ba65fc7399ec18231366e30d4868371f02203f87ce00bb4941371b0731d6"
+    },
+    {
+      "path": "resources/views/components/ui/icon.blade.php",
+      "sha256": "dde5fa5365cc074d8ff53bacbf66ae6f00f7e24cc78c1a849ddfa9d3d9848db6"
+    },
+    {
+      "path": "resources/views/components/ui/input.blade.php",
+      "sha256": "09fdd7fed8709fa245dc45b1f29ac461779b67e09809a1985e8859015988e07f"
+    },
+    {
+      "path": "resources/views/components/ui/notification.blade.php",
+      "sha256": "3fe577b27dfc010f9457d4ac941a9ff1e69be9382169352a4ca874b9282ec48a"
+    },
+    {
+      "path": "resources/views/components/ui/pagination.blade.php",
+      "sha256": "719d92bdb32b22dd75b4b0fe83caafb6d455f7816198c58ea2b15ddb52290a45"
+    },
+    {
+      "path": "resources/views/components/ui/select.blade.php",
+      "sha256": "e82eb26af67a055b113f78528efefd14f49b0eaf4346ab5ed647dd66dd6eecc2"
+    },
+    {
+      "path": "resources/views/components/ui/state.blade.php",
+      "sha256": "86d636fc202373410856b5faf7346b2c243df8d560bf8367f227a9e86db1b4f5"
+    },
+    {
+      "path": "resources/views/components/ui/table.blade.php",
+      "sha256": "d6f689a66c57d7f067211a74319af3808a41ef878b26392889c9a49faefa112b"
+    },
+    {
+      "path": "resources/views/components/ui/textarea.blade.php",
+      "sha256": "2d0db0e695fcabee8d4a2fb1b45a4a0853789ca23bef642c87c06055cdf2a888"
+    },
+    {
+      "path": "resources/views/layouts/app.blade.php",
+      "sha256": "0b0960fb580330abc594a7d4b6a05f2f5d366d96d79394ae6425c313f4dfbe40"
+    },
+    {
+      "path": "resources/views/layouts/partials/header.blade.php",
+      "sha256": "07155ca274dd176f5a2c7692aa8ff8dc40804da72a1ac7602689a29a6cf7afd6"
+    },
+    {
+      "path": "resources/views/layouts/partials/navigation.blade.php",
+      "sha256": "f37f4ee3119162a18d901bc0138611770394c2a48f8556d0cf3bc2fc3277a7b7"
+    },
+    {
+      "path": "resources/views/layouts/partials/preferences.blade.php",
+      "sha256": "e33471648c7dabff31cda2b1fc7683bc77ddb4ed3f6bd099c6bd6d5383117693"
+    },
+    {
+      "path": "resources/views/welcome.blade.php",
+      "sha256": "02247eec6fffa61805bb1ab066b5ba8cf62d91cf907a18c547d4d5ced78b488d"
+    }
+  ]
+}

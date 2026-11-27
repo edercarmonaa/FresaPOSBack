@@ -1,0 +1,185 @@
+{
+  "scope": "Cold local loading with every external URL blocked; this is not a complete offline POS workflow.",
+  "cases": [
+    {
+      "id": "home",
+      "requests": [
+        "http://127.0.0.1:8104/after-home.html",
+        "http://127.0.0.1:8104/js/ui/theme.js",
+        "http://127.0.0.1:8104/fonts/ui/InterVariable.woff2",
+        "http://127.0.0.1:8104/css/ui/tailwind.css",
+        "http://127.0.0.1:8104/css/ui/tokens.css",
+        "http://127.0.0.1:8104/css/ui/components.css",
+        "http://127.0.0.1:8104/css/ui/layouts.css",
+        "http://127.0.0.1:8104/css/ui/accessibility.css",
+        "http://127.0.0.1:8104/livewire-ba99715c/livewire.js?id=a964a3c8",
+        "http://127.0.0.1:8104/js/ui/layout.js"
+      ],
+      "blocked": [],
+      "title": true,
+      "font": true,
+      "compiler": false,
+      "localCSS": true,
+      "fontSize": "14px"
+    },
+    {
+      "id": "ui-04-login",
+      "requests": [
+        "http://127.0.0.1:8104/after-ui-04-login.html",
+        "http://127.0.0.1:8104/js/ui/theme.js",
+        "http://127.0.0.1:8104/fonts/ui/InterVariable.woff2",
+        "http://127.0.0.1:8104/css/ui/tailwind.css",
+        "http://127.0.0.1:8104/css/ui/tokens.css",
+        "http://127.0.0.1:8104/css/ui/components.css",
+        "http://127.0.0.1:8104/css/ui/layouts.css",
+        "http://127.0.0.1:8104/css/ui/auth.css",
+        "http://127.0.0.1:8104/css/ui/accessibility.css",
+        "http://127.0.0.1:8104/js/ui/layout.js"
+      ],
+      "blocked": [],
+      "title": true,
+      "font": true,
+      "compiler": false,
+      "localCSS": true,
+      "fontSize": "14px"
+    },
+    {
+      "id": "ui-04-account",
+      "requests": [
+        "http://127.0.0.1:8104/after-ui-04-account.html",
+        "http://127.0.0.1:8104/js/ui/theme.js",
+        "http://127.0.0.1:8104/fonts/ui/InterVariable.woff2",
+        "http://127.0.0.1:8104/css/ui/tailwind.css",
+        "http://127.0.0.1:8104/css/ui/tokens.css",
+        "http://127.0.0.1:8104/css/ui/components.css",
+        "http://127.0.0.1:8104/css/ui/layouts.css",
+        "http://127.0.0.1:8104/css/ui/auth.css",
+        "http://127.0.0.1:8104/css/ui/accessibility.css",
+        "http://127.0.0.1:8104/js/ui/layout.js"
+      ],
+      "blocked": [],
+      "title": true,
+      "font": true,
+      "compiler": false,
+      "localCSS": true,
+      "fontSize": "14px"
+    },
+    {
+      "id": "ui-07a-products-list",
+      "requests": [
+        "http://127.0.0.1:8104/after-ui-07a-products-list.html",
+        "http://127.0.0.1:8104/js/ui/theme.js",
+        "http://127.0.0.1:8104/fonts/ui/InterVariable.woff2",
+        "http://127.0.0.1:8104/css/ui/tailwind.css",
+        "http://127.0.0.1:8104/css/ui/tokens.css",
+        "http://127.0.0.1:8104/css/ui/components.css",
+        "http://127.0.0.1:8104/css/ui/layouts.css",
+        "http://127.0.0.1:8104/css/ui/catalog.css",
+        "http://127.0.0.1:8104/css/ui/admin.css",
+        "http://127.0.0.1:8104/css/ui/accessibility.css",
+        "http://127.0.0.1:8104/js/ui/layout.js",
+        "http://127.0.0.1:8104/js/ui/admin.js",
+        "http://127.0.0.1:8104/qa-image.svg"
+      ],
+      "blocked": [],
+      "title": true,
+      "font": true,
+      "compiler": false,
+      "localCSS": true,
+      "fontSize": "14px"
+    },
+    {
+      "id": "ui-07b-list",
+      "requests": [
+        "http://127.0.0.1:8104/after-ui-07b-list.html",
+        "http://127.0.0.1:8104/js/ui/theme.js",
+        "http://127.0.0.1:8104/fonts/ui/InterVariable.woff2",
+        "http://127.0.0.1:8104/css/ui/tailwind.css",
+        "http://127.0.0.1:8104/css/ui/tokens.css",
+        "http://127.0.0.1:8104/css/ui/components.css",
+        "http://127.0.0.1:8104/css/ui/layouts.css",
+        "http://127.0.0.1:8104/css/ui/reasons.css",
+        "http://127.0.0.1:8104/css/ui/admin.css",
+        "http://127.0.0.1:8104/css/ui/accessibility.css",
+        "http://127.0.0.1:8104/js/ui/layout.js",
+        "http://127.0.0.1:8104/js/ui/admin.js"
+      ],
+      "blocked": [],
+      "title": true,
+      "font": true,
+      "compiler": false,
+      "localCSS": true,
+      "fontSize": "14px"
+    },
+    {
+      "id": "ui-07c-open",
+      "requests": [
+        "http://127.0.0.1:8104/after-ui-07c-open.html",
+        "http://127.0.0.1:8104/js/ui/theme.js",
+        "http://127.0.0.1:8104/fonts/ui/InterVariable.woff2",
+        "http://127.0.0.1:8104/css/ui/tailwind.css",
+        "http://127.0.0.1:8104/css/ui/tokens.css",
+        "http://127.0.0.1:8104/css/ui/components.css",
+        "http://127.0.0.1:8104/css/ui/layouts.css",
+        "http://127.0.0.1:8104/css/ui/cash.css",
+        "http://127.0.0.1:8104/css/ui/admin.css",
+        "http://127.0.0.1:8104/css/ui/accessibility.css",
+        "http://127.0.0.1:8104/js/ui/layout.js",
+        "http://127.0.0.1:8104/js/ui/admin.js"
+      ],
+      "blocked": [],
+      "title": true,
+      "font": true,
+      "compiler": false,
+      "localCSS": true,
+      "fontSize": "14px"
+    },
+    {
+      "id": "ui-07d-summary",
+      "requests": [
+        "http://127.0.0.1:8104/after-ui-07d-summary.html",
+        "http://127.0.0.1:8104/js/ui/theme.js",
+        "http://127.0.0.1:8104/fonts/ui/InterVariable.woff2",
+        "http://127.0.0.1:8104/css/ui/tailwind.css",
+        "http://127.0.0.1:8104/css/ui/tokens.css",
+        "http://127.0.0.1:8104/css/ui/components.css",
+        "http://127.0.0.1:8104/css/ui/layouts.css",
+        "http://127.0.0.1:8104/css/ui/reports.css",
+        "http://127.0.0.1:8104/css/ui/report-admin.css",
+        "http://127.0.0.1:8104/css/ui/accessibility.css",
+        "http://127.0.0.1:8104/js/ui/layout.js"
+      ],
+      "blocked": [],
+      "title": true,
+      "font": true,
+      "compiler": false,
+      "localCSS": true,
+      "fontSize": "14px"
+    },
+    {
+      "id": "ui-08a-open",
+      "requests": [
+        "http://127.0.0.1:8104/after-ui-08a-open.html",
+        "http://127.0.0.1:8104/js/ui/theme.js",
+        "http://127.0.0.1:8104/fonts/ui/InterVariable.woff2",
+        "http://127.0.0.1:8104/css/ui/tailwind.css",
+        "http://127.0.0.1:8104/css/ui/tokens.css",
+        "http://127.0.0.1:8104/css/ui/components.css",
+        "http://127.0.0.1:8104/css/ui/layouts.css",
+        "http://127.0.0.1:8104/css/ui/accessibility.css",
+        "http://127.0.0.1:8104/css/ui/pos.css",
+        "http://127.0.0.1:8104/css/ui/pos-finance.css",
+        "http://127.0.0.1:8104/livewire-00000000/livewire.js",
+        "http://127.0.0.1:8104/js/ui/layout.js",
+        "http://127.0.0.1:8104/qa-image.svg"
+      ],
+      "blocked": [],
+      "title": true,
+      "font": true,
+      "compiler": false,
+      "localCSS": true,
+      "fontSize": "14px"
+    }
+  ],
+  "errors": []
+}

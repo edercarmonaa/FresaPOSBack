@@ -1,0 +1,67 @@
+{
+  "baseline": {
+    "commands": {
+      "composer": 0,
+      "phpunit": 0,
+      "platform": 0,
+      "pint": 0,
+      "larastan": 0
+    },
+    "junit": {
+      "name": "C:\\Repos\\FresaPOSBack\\phpunit.xml",
+      "tests": "445",
+      "assertions": "2001",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "time": "79.682131"
+    }
+  },
+  "final": {
+    "commands": {
+      "composer": 0,
+      "phpunit": 0,
+      "platform": 0,
+      "pint": 0,
+      "larastan": 0
+    },
+    "junit": {
+      "name": "C:\\Repos\\FresaPOSBack\\phpunit.xml",
+      "tests": "445",
+      "assertions": "2493",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "time": "108.467429"
+    }
+  },
+  "http_sql": {
+    "name": "CLI Arguments",
+    "tests": "6",
+    "assertions": "89",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "time": "31.286071"
+  },
+  "pos_sql": {
+    "name": "Tests\\Integration\\PointOfSaleTest",
+    "file": "C:\\Repos\\FresaPOSBack\\tests\\Integration\\PointOfSaleTest.php",
+    "tests": "18",
+    "assertions": "214",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "time": "138.699265"
+  },
+  "authorized_pos_test": {
+    "name": "Tests\\Feature\\PosPresentationTest",
+    "file": "C:\\Repos\\FresaPOSBack\\tests\\Feature\\PosPresentationTest.php",
+    "tests": "18",
+    "assertions": "627",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "time": "5.730887"
+  }
+}

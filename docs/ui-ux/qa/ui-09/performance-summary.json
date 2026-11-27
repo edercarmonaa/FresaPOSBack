@@ -1,0 +1,14 @@
+{
+  "before": {
+    "min": 196,
+    "median": 228.0,
+    "max": 624,
+    "cls_max": 0
+  },
+  "after": {
+    "min": 176,
+    "median": 266.0,
+    "max": 444,
+    "cls_max": 0
+  }
+}

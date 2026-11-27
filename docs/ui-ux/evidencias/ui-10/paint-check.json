@@ -1,0 +1,33 @@
+{
+  "scope": "Diagnostic of four screenshot pairs with 19 changed pixels: all standard computed CSS properties and exact rectangles, including pseudo-elements.",
+  "checks": [
+    {
+      "id": "ui-07d-payments",
+      "theme": "dark",
+      "width": 1366,
+      "elements": 235,
+      "differences": []
+    },
+    {
+      "id": "ui-07d-products",
+      "theme": "light",
+      "width": 1366,
+      "elements": 239,
+      "differences": []
+    },
+    {
+      "id": "ui-07d-sales",
+      "theme": "light",
+      "width": 320,
+      "elements": 279,
+      "differences": []
+    },
+    {
+      "id": "ui-07d-summary",
+      "theme": "dark",
+      "width": 1366,
+      "elements": 250,
+      "differences": []
+    }
+  ]
+}

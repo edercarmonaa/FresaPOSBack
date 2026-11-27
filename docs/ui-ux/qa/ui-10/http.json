@@ -1,0 +1,9 @@
+{
+    "root_status":  200,
+    "root_has_local_css":  true,
+    "root_has_browser_compiler":  false,
+    "root_has_livewire":  true,
+    "stylesheet_status":  200,
+    "stylesheet_content_type":  "text/css; charset=UTF-8",
+    "health_status":  200
+}

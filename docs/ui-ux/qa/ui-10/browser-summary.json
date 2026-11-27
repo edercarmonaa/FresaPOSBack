@@ -1,0 +1,25 @@
+{
+  "cases": 119,
+  "comparisons": 632,
+  "element_observations": 112478,
+  "computed_differences": 0,
+  "javascript_errors": 0,
+  "screenshots": 136,
+  "pixel_pairs": 68,
+  "nonidentical_pairs": 4,
+  "changed_pixels": 19,
+  "paint_diagnostic_checks": 4,
+  "keyboard_checks": 84,
+  "reflow_checks": 26,
+  "external_network_blocked_cases": 8,
+  "engines": [
+    {
+      "engine": "chrome",
+      "version": "158.0.8127.37"
+    },
+    {
+      "engine": "edge",
+      "version": "158.0.4370.45"
+    }
+  ]
+}

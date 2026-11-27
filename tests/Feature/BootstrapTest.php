@@ -15,7 +15,8 @@ class BootstrapTest extends TestCase
 
         $response->assertOk()
             ->assertSee('FresaPOS')
-            ->assertSee('https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.18', false)
+            ->assertSee('css/ui/tailwind.css', false)
+            ->assertDontSee('cdn.jsdelivr.net/npm/@tailwindcss/browser', false)
             ->assertSee('data-csrf', false);
 
         $this->assertTrue($this->app->providerIsLoaded(LivewireServiceProvider::class));
@@ -24,6 +25,10 @@ class BootstrapTest extends TestCase
         $asset = html_entity_decode($matches[1]);
         $this->assertFalse(str_contains($asset, 'cdn.'));
         $this->get($asset)->assertOk()->assertHeader('Content-Type', 'application/javascript; charset=utf-8');
+
+        $stylesheet = public_path('css/ui/tailwind.css');
+        $this->assertFileExists($stylesheet);
+        $this->assertStringContainsString('tailwindcss v4.1.18', file_get_contents($stylesheet));
     }
 
     public function test_modules_provider_and_command_are_available(): void

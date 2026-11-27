@@ -1,4 +1,4 @@
-<section class="pos-editor pos-spaced sale-corrections" aria-label="Corrección autorizada de venta pagada">
+<section class="ui-finance-panel pos-editor pos-spaced sale-corrections" aria-label="Corrección autorizada de venta pagada">
     <style>.pos .sale-corrections .pos-primary:hover:not(:disabled){background:#1e3a8a;color:#fff;border-color:#1e3a8a}.sale-corrections summary{min-height:44px;padding:10px 0;cursor:pointer}.sale-corrections .pos-totals dt{min-width:0;flex:1}.sale-corrections .pos-totals dd{white-space:nowrap;flex-shrink:0;overflow-wrap:normal}</style>
     <h3>Correcciones de venta pagada</h3>
     @if($status)<p role="status" class="pos-success">{{ $status }}</p>@endif

@@ -7,11 +7,12 @@
     <title>{{ config('app.name') }}</title>
     <script src="{{ asset('js/ui/theme.js') }}"></script>
     <link rel="preload" href="{{ asset('fonts/ui/InterVariable.woff2') }}" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{ asset('css/ui/tailwind.css') }}">
     <link rel="stylesheet" href="{{ asset('css/ui/tokens.css') }}">
     <link rel="stylesheet" href="{{ asset('css/ui/components.css') }}">
     <link rel="stylesheet" href="{{ asset('css/ui/layouts.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/ui/accessibility.css') }}">
     <script src="{{ asset('js/ui/layout.js') }}" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.18"></script>
     @stack('styles')
     @livewireStyles
 </head>

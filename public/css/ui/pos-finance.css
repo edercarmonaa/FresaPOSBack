@@ -1,0 +1,29 @@
+/* UI-08B: temas de los paneles financieros, sin duplicar la paleta compartida. */
+.ui-root .ui-pos-module .ui-pos-financial{background:transparent}
+.ui-root .ui-pos-page{--ui-finance-bg:var(--ui-bg);--ui-finance-surface:var(--ui-surface);--ui-finance-surface-soft:var(--ui-surface-soft);--ui-finance-text:var(--ui-text);--ui-finance-muted:var(--ui-muted);--ui-finance-line:var(--ui-line);--ui-finance-control-border:var(--ui-control-border);--ui-finance-primary:var(--ui-primary);--ui-finance-primary-hover:var(--ui-primary-hover);--ui-finance-on-primary:var(--ui-on-primary);--ui-finance-selected:var(--ui-selected);--ui-finance-selected-text:var(--ui-selected-text);--ui-finance-focus:var(--ui-focus);--ui-finance-success:var(--ui-success);--ui-finance-success-bg:var(--ui-success-bg);--ui-finance-warning:var(--ui-warning);--ui-finance-warning-bg:var(--ui-warning-bg);--ui-finance-error:var(--ui-error);--ui-finance-error-bg:var(--ui-error-bg);--ui-finance-info:var(--ui-info);--ui-finance-info-bg:var(--ui-info-bg);--ui-finance-disabled-bg:var(--ui-disabled-bg);--ui-finance-disabled-text:var(--ui-disabled-text);}
+.ui-root .ui-pos-module .ui-finance-panel{--ui-bg:var(--ui-finance-bg);--ui-surface:var(--ui-finance-surface);--ui-surface-soft:var(--ui-finance-surface-soft);--ui-text:var(--ui-finance-text);--ui-muted:var(--ui-finance-muted);--ui-line:var(--ui-finance-line);--ui-control-border:var(--ui-finance-control-border);--ui-primary:var(--ui-finance-primary);--ui-primary-hover:var(--ui-finance-primary-hover);--ui-on-primary:var(--ui-finance-on-primary);--ui-selected:var(--ui-finance-selected);--ui-selected-text:var(--ui-finance-selected-text);--ui-focus:var(--ui-finance-focus);--ui-success:var(--ui-finance-success);--ui-success-bg:var(--ui-finance-success-bg);--ui-warning:var(--ui-finance-warning);--ui-warning-bg:var(--ui-finance-warning-bg);--ui-error:var(--ui-finance-error);--ui-error-bg:var(--ui-finance-error-bg);--ui-info:var(--ui-finance-info);--ui-info-bg:var(--ui-finance-info-bg);--ui-disabled-bg:var(--ui-finance-disabled-bg);--ui-disabled-text:var(--ui-finance-disabled-text);color-scheme:inherit;font-family:var(--ui-font-body);color:var(--ui-text);background:var(--ui-surface-soft);border:1px solid var(--ui-line);border-radius:var(--ui-radius-md);padding:16px;min-width:0;overflow-wrap:anywhere}
+
+.ui-root[data-ui-theme=dark] .ui-pos-module .ui-finance-panel{color-scheme:dark}
+.ui-root .ui-pos-module .ui-finance-panel :is(button,input,select,textarea,summary){font:inherit;min-height:44px;max-width:100%;border-radius:var(--ui-radius-sm)}
+.ui-root .ui-pos-module .ui-finance-panel button{min-width:44px;white-space:normal;color:var(--ui-text);background:var(--ui-surface);border-color:var(--ui-control-border)}
+.ui-root .ui-pos-module .ui-finance-panel button:hover:not(:disabled){background:var(--ui-surface-soft);border-color:var(--ui-primary)}
+.ui-root .ui-pos-module .ui-finance-panel :is(.pos-primary,button[type=submit]){background:var(--ui-primary);color:var(--ui-on-primary);border-color:var(--ui-primary);font-weight:var(--ui-weight-strong)}
+.ui-root .ui-pos-module .ui-finance-panel :is(.pos-primary,button[type=submit]):hover:not(:disabled){background:var(--ui-primary-hover);color:var(--ui-on-primary);border-color:var(--ui-primary-hover)}
+.ui-root .ui-pos-module .ui-finance-panel :is(input,select,textarea){width:100%;color:var(--ui-text);background:var(--ui-surface);border:1px solid var(--ui-control-border);padding:12px}
+.ui-root .ui-pos-module .ui-finance-panel :is(button,input,select,textarea):disabled,.ui-root .ui-pos-module .ui-finance-panel fieldset:disabled :is(button,input,select,textarea){background:var(--ui-disabled-bg);color:var(--ui-disabled-text);border-color:var(--ui-line);cursor:not-allowed}
+.ui-root .ui-pos-module .ui-finance-panel :is(button,input,select,textarea,summary,a):focus-visible{outline:3px solid var(--ui-focus);outline-offset:3px}
+.ui-root .ui-pos-module .ui-finance-panel :is(h3,h4){font-weight:var(--ui-weight-strong);line-height:1.4;margin-bottom:12px}
+.ui-root .ui-pos-module .ui-finance-panel .pos-label{margin-top:12px}
+.ui-root .ui-pos-module .ui-finance-panel :is(.pos-muted,.pos-id){color:var(--ui-muted)}
+.ui-root .ui-pos-module .ui-finance-panel :is(.pos-line,.pos-totals){border-color:var(--ui-line);min-width:0}
+.ui-root .ui-pos-module .ui-finance-panel .pos-totals div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:start}
+.ui-root .ui-pos-module .ui-finance-panel .pos-totals :is(dt,dd){min-width:0;white-space:normal;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.ui-root .ui-pos-module .ui-finance-panel .pos-totals dd{text-align:right}
+.ui-root .ui-pos-module .ui-finance-panel .pos-success{color:var(--ui-info);background:var(--ui-info-bg)}
+.ui-root .ui-pos-module .ui-finance-panel .pos-notice{color:var(--ui-warning);background:var(--ui-warning-bg);border-color:var(--ui-warning)}
+.ui-root .ui-pos-module .ui-finance-panel .pos-error{color:var(--ui-error);background:var(--ui-error-bg);border-color:var(--ui-error)}
+.ui-root .ui-pos-module .ui-finance-panel :is(.pos-id,.pos-small,p,li,legend){overflow-wrap:anywhere}
+.ui-root .ui-pos-module .ui-finance-panel summary{display:flex;align-items:center;gap:8px;padding:10px 0;cursor:pointer;list-style:none}
+.ui-root .ui-pos-module .ui-finance-panel summary::before{content:'+';display:inline-grid;place-items:center;width:24px;height:24px;flex-shrink:0;color:var(--ui-info)}
+.ui-root .ui-pos-module .ui-finance-panel details[open]>summary::before{content:'?'}
+@media(max-width:480px){.ui-root .ui-pos-module .ui-finance-panel{padding:12px}.ui-root .ui-pos-module .ui-finance-panel .pos-row{gap:8px}}

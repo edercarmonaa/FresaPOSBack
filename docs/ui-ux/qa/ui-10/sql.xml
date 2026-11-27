@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="CLI Arguments" tests="6" assertions="89" errors="0" failures="0" skipped="0" time="21.602400">
+    <testsuite name="Tests\Integration\CatalogPresentationHttpTest" file="C:\Repos\FresaPOSBack\tests\Integration\CatalogPresentationHttpTest.php" tests="1" assertions="13" errors="0" failures="0" skipped="0" time="4.183472">
+      <testcase name="test_authenticated_catalog_pages_load_each_local_resource_once" file="C:\Repos\FresaPOSBack\tests\Integration\CatalogPresentationHttpTest.php" line="12" class="Tests\Integration\CatalogPresentationHttpTest" classname="Tests.Integration.CatalogPresentationHttpTest" assertions="13" time="4.183472"/>
+    </testsuite>
+    <testsuite name="Tests\Integration\ReasonsPresentationHttpTest" file="C:\Repos\FresaPOSBack\tests\Integration\ReasonsPresentationHttpTest.php" tests="1" assertions="9" errors="0" failures="0" skipped="0" time="8.597039">
+      <testcase name="test_authorized_page_loads_each_presentation_asset_once" file="C:\Repos\FresaPOSBack\tests\Integration\ReasonsPresentationHttpTest.php" line="10" class="Tests\Integration\ReasonsPresentationHttpTest" classname="Tests.Integration.ReasonsPresentationHttpTest" assertions="9" time="8.597039"/>
+    </testsuite>
+    <testsuite name="Tests\Integration\CashPresentationHttpTest" file="C:\Repos\FresaPOSBack\tests\Integration\CashPresentationHttpTest.php" tests="1" assertions="10" errors="0" failures="0" skipped="0" time="2.713689">
+      <testcase name="test_authorized_cash_page_loads_each_local_presentation_resource_once" file="C:\Repos\FresaPOSBack\tests\Integration\CashPresentationHttpTest.php" line="10" class="Tests\Integration\CashPresentationHttpTest" classname="Tests.Integration.CashPresentationHttpTest" assertions="10" time="2.713689"/>
+    </testsuite>
+    <testsuite name="Tests\Integration\ReportAdministrationPresentationHttpTest" file="C:\Repos\FresaPOSBack\tests\Integration\ReportAdministrationPresentationHttpTest.php" tests="1" assertions="43" errors="0" failures="0" skipped="0" time="2.576174">
+      <testcase name="test_nine_authorized_report_pages_and_error_load_each_stylesheet_once" file="C:\Repos\FresaPOSBack\tests\Integration\ReportAdministrationPresentationHttpTest.php" line="11" class="Tests\Integration\ReportAdministrationPresentationHttpTest" classname="Tests.Integration.ReportAdministrationPresentationHttpTest" assertions="43" time="2.576174"/>
+    </testsuite>
+    <testsuite name="Tests\Integration\PosPresentationHttpTest" file="C:\Repos\FresaPOSBack\tests\Integration\PosPresentationHttpTest.php" tests="1" assertions="7" errors="0" failures="0" skipped="0" time="1.789587">
+      <testcase name="test_authorized_pos_loads_presentation_once_without_changing_access_control" file="C:\Repos\FresaPOSBack\tests\Integration\PosPresentationHttpTest.php" line="10" class="Tests\Integration\PosPresentationHttpTest" classname="Tests.Integration.PosPresentationHttpTest" assertions="7" time="1.789587"/>
+    </testsuite>
+    <testsuite name="Tests\Integration\PosFinancePresentationHttpTest" file="C:\Repos\FresaPOSBack\tests\Integration\PosFinancePresentationHttpTest.php" tests="1" assertions="7" errors="0" failures="0" skipped="0" time="1.742439">
+      <testcase name="test_real_pos_keeps_access_control_and_loads_financial_styles_once" file="C:\Repos\FresaPOSBack\tests\Integration\PosFinancePresentationHttpTest.php" line="10" class="Tests\Integration\PosFinancePresentationHttpTest" classname="Tests.Integration.PosFinancePresentationHttpTest" assertions="7" time="1.742439"/>
+    </testsuite>
+  </testsuite>
+</testsuites>

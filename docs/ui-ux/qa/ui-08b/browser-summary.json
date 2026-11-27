@@ -1,0 +1,19 @@
+{
+  "matrix_combinations": 72,
+  "checks": 113,
+  "contrast_pairs": 20,
+  "screenshots": 165,
+  "engines": [
+    {
+      "engine": "chrome",
+      "version": "158.0.8127.37"
+    },
+    {
+      "engine": "edge",
+      "version": "158.0.4370.45"
+    }
+  ],
+  "violations": [],
+  "text_contrast_min": 5.863240091705818,
+  "border_contrast_min": 3.2942664921806943
+}

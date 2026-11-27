@@ -1,0 +1,117 @@
+{
+  "head": "24da68a0e434a12f872d6d161e1983b71f25e649",
+  "initial_files": 4607,
+  "initial_status": [],
+  "changed_existing_files": [
+    "Modules/Sales/resources/views/livewire/checkout-panel.blade.php",
+    "Modules/Sales/resources/views/livewire/correction-panel.blade.php",
+    "Modules/Sales/resources/views/livewire/discount-panel.blade.php",
+    "Modules/Sales/resources/views/livewire/sale-actions-panel.blade.php",
+    "Modules/Sales/resources/views/pos.blade.php",
+    "docs/ui-ux/ESTADO.md"
+  ],
+  "existing_tests_preserved": 212,
+  "protected_files_preserved": [
+    "config/session.php",
+    ".env",
+    ".env.testing",
+    "phpstan.neon",
+    "phpunit.xml",
+    "Modules/Users/config/security.php",
+    "config/filesystems.php",
+    "composer.lock",
+    "config/database.php",
+    "composer.json"
+  ],
+  "previous_deliveries": {
+    "ui-00": {
+      "root": "docs/ui-ux",
+      "entries": 48,
+      "mismatches": [],
+      "new_authorized_live_view_changes": []
+    },
+    "ui-01": {
+      "root": "docs/ui-ux",
+      "entries": 117,
+      "mismatches": [],
+      "new_authorized_live_view_changes": []
+    },
+    "ui-02": {
+      "root": ".",
+      "entries": 70,
+      "mismatches": [
+        "public/css/ui/tokens.css",
+        "public/js/ui/theme.js",
+        "tests/Feature/DesignSystemRenderingTest.php"
+      ],
+      "new_authorized_live_view_changes": []
+    },
+    "ui-03": {
+      "root": ".",
+      "entries": 187,
+      "mismatches": [
+        "resources/views/layouts/app.blade.php"
+      ],
+      "new_authorized_live_view_changes": []
+    },
+    "ui-04": {
+      "root": ".",
+      "entries": 178,
+      "mismatches": [
+        "resources/views/layouts/app.blade.php"
+      ],
+      "new_authorized_live_view_changes": []
+    },
+    "ui-05": {
+      "root": ".",
+      "entries": 180,
+      "mismatches": [
+        "Modules/Reports/resources/views/error.blade.php",
+        "Modules/Reports/resources/views/index.blade.php",
+        "resources/views/layouts/app.blade.php"
+      ],
+      "new_authorized_live_view_changes": []
+    },
+    "ui-06": {
+      "root": ".",
+      "entries": 126,
+      "mismatches": [],
+      "new_authorized_live_view_changes": []
+    },
+    "ui-07a": {
+      "root": ".",
+      "entries": 246,
+      "mismatches": [],
+      "new_authorized_live_view_changes": []
+    },
+    "ui-07b": {
+      "root": ".",
+      "entries": 229,
+      "mismatches": [],
+      "new_authorized_live_view_changes": []
+    },
+    "ui-07c": {
+      "root": ".",
+      "entries": 264,
+      "mismatches": [],
+      "new_authorized_live_view_changes": []
+    },
+    "ui-07d": {
+      "root": ".",
+      "entries": 271,
+      "mismatches": [],
+      "new_authorized_live_view_changes": []
+    },
+    "ui-08a": {
+      "root": ".",
+      "entries": 167,
+      "mismatches": [],
+      "new_authorized_live_view_changes": [
+        "Modules/Sales/resources/views/pos.blade.php"
+      ]
+    }
+  },
+  "index_unchanged": true,
+  "staged_files": [],
+  "operational_row_hashes_verified": false
+}

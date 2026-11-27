@@ -1,0 +1,130 @@
+{
+  "scope": "Fixture local, diez muestras calientes alternadas por fase, sin suite SQL concurrente; no representa tráfico autenticado.",
+  "engine": "158.0.8127.37",
+  "viewport": [
+    1366,
+    768
+  ],
+  "samples": [
+    {
+      "phase": "after",
+      "iteration": 1,
+      "lcp": 444,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "iteration": 1,
+      "lcp": 276,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "iteration": 2,
+      "lcp": 340,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "iteration": 2,
+      "lcp": 292,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "iteration": 3,
+      "lcp": 260,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "iteration": 3,
+      "lcp": 212,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "iteration": 4,
+      "lcp": 624,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "iteration": 4,
+      "lcp": 352,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "iteration": 5,
+      "lcp": 288,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "iteration": 5,
+      "lcp": 228,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "iteration": 6,
+      "lcp": 224,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "iteration": 6,
+      "lcp": 272,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "iteration": 7,
+      "lcp": 228,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "iteration": 7,
+      "lcp": 224,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "iteration": 8,
+      "lcp": 196,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "iteration": 8,
+      "lcp": 204,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "iteration": 9,
+      "lcp": 176,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "iteration": 9,
+      "lcp": 228,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "iteration": 10,
+      "lcp": 240,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "iteration": 10,
+      "lcp": 228,
+      "cls": 0
+    }
+  ]
+}

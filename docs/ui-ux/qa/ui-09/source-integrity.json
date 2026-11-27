@@ -1,0 +1,145 @@
+{
+  "head": "24da68a0e434a12f872d6d161e1983b71f25e649",
+  "initial_files": 4916,
+  "initial_status": [
+    " M Modules/Sales/resources/views/livewire/checkout-panel.blade.php",
+    " M Modules/Sales/resources/views/livewire/correction-panel.blade.php",
+    " M Modules/Sales/resources/views/livewire/discount-panel.blade.php",
+    " M Modules/Sales/resources/views/livewire/sale-actions-panel.blade.php",
+    " M Modules/Sales/resources/views/pos.blade.php",
+    " M docs/ui-ux/ESTADO.md",
+    "?? docs/ui-ux/entregas/UI-08B.md",
+    "?? docs/ui-ux/evidencias/ui-08b/",
+    "?? docs/ui-ux/finanzas-pos-ui08b.md",
+    "?? docs/ui-ux/qa/ui-08b/",
+    "?? public/css/ui/pos-finance.css",
+    "?? tests/Feature/PosFinancePresentationTest.php",
+    "?? tests/Fixtures/UI08B/",
+    "?? tests/Integration/PosFinancePresentationHttpTest.php"
+  ],
+  "changed_existing_files": [
+    "Modules/Sales/resources/views/livewire/point-of-sale.blade.php",
+    "docs/ui-ux/ESTADO.md",
+    "resources/views/layouts/app.blade.php",
+    "tests/Feature/PosPresentationTest.php"
+  ],
+  "existing_test_files": 221,
+  "authorized_test_exception": "tests/Feature/PosPresentationTest.php",
+  "other_tests_unchanged": true,
+  "protected_files_preserved": [
+    "config/session.php",
+    ".env",
+    ".env.testing",
+    "phpstan.neon",
+    "phpunit.xml",
+    "Modules/Users/config/security.php",
+    "config/filesystems.php",
+    "composer.lock",
+    "config/database.php",
+    "composer.json"
+  ],
+  "index_unchanged": true,
+  "preexisting_ui08b_work_preserved": true,
+  "previous_deliveries": {
+    "ui-00": {
+      "entries": 48,
+      "root": "docs/ui-ux",
+      "preexisting_mismatches": [],
+      "authorized_live_changes": []
+    },
+    "ui-01": {
+      "entries": 117,
+      "root": "docs/ui-ux",
+      "preexisting_mismatches": [],
+      "authorized_live_changes": []
+    },
+    "ui-02": {
+      "entries": 70,
+      "root": ".",
+      "preexisting_mismatches": [
+        "public/css/ui/tokens.css",
+        "public/js/ui/theme.js",
+        "tests/Feature/DesignSystemRenderingTest.php"
+      ],
+      "authorized_live_changes": []
+    },
+    "ui-03": {
+      "entries": 187,
+      "root": ".",
+      "preexisting_mismatches": [
+        "resources/views/layouts/app.blade.php"
+      ],
+      "authorized_live_changes": []
+    },
+    "ui-04": {
+      "entries": 178,
+      "root": ".",
+      "preexisting_mismatches": [
+        "resources/views/layouts/app.blade.php"
+      ],
+      "authorized_live_changes": []
+    },
+    "ui-05": {
+      "entries": 180,
+      "root": ".",
+      "preexisting_mismatches": [
+        "Modules/Reports/resources/views/error.blade.php",
+        "Modules/Reports/resources/views/index.blade.php",
+        "resources/views/layouts/app.blade.php"
+      ],
+      "authorized_live_changes": []
+    },
+    "ui-06": {
+      "entries": 126,
+      "root": ".",
+      "preexisting_mismatches": [],
+      "authorized_live_changes": [
+        "resources/views/layouts/app.blade.php"
+      ]
+    },
+    "ui-07a": {
+      "entries": 246,
+      "root": ".",
+      "preexisting_mismatches": [],
+      "authorized_live_changes": []
+    },
+    "ui-07b": {
+      "entries": 229,
+      "root": ".",
+      "preexisting_mismatches": [],
+      "authorized_live_changes": []
+    },
+    "ui-07c": {
+      "entries": 264,
+      "root": ".",
+      "preexisting_mismatches": [],
+      "authorized_live_changes": []
+    },
+    "ui-07d": {
+      "entries": 271,
+      "root": ".",
+      "preexisting_mismatches": [],
+      "authorized_live_changes": []
+    },
+    "ui-08a": {
+      "entries": 167,
+      "root": ".",
+      "preexisting_mismatches": [
+        "Modules/Sales/resources/views/pos.blade.php"
+      ],
+      "authorized_live_changes": [
+        "Modules/Sales/resources/views/livewire/point-of-sale.blade.php",
+        "tests/Feature/PosPresentationTest.php"
+      ]
+    },
+    "ui-08b": {
+      "entries": 312,
+      "root": ".",
+      "preexisting_mismatches": [],
+      "authorized_live_changes": []
+    }
+  },
+  "pos_source_only_three_empty_hidden_targets": true,
+  "layout_source_only_one_stylesheet_loader": true,
+  "operational_row_hashes_verified": false
+}
