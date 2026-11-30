@@ -1,6 +1,13 @@
 /* UI-07C: presentación de Caja; sin condiciones ni cálculos financieros. */
 .ui-root .ui-content.ui-cash-page{max-width:1440px;min-width:0;overflow-wrap:anywhere}
 .ui-root .ui-cash-module,.ui-root .ui-cash-panel{display:grid;gap:24px;min-width:0}
+.ui-root .ui-cash-panel[hidden]{display:none!important}
+.ui-root .ui-cash-tabs{display:flex;flex-wrap:wrap;gap:8px;padding:6px;background:var(--ui-surface-soft);border:1px solid var(--ui-line);border-radius:var(--ui-radius-md)}
+.ui-root .ui-cash-tabs [role=tab]{flex:1;min-height:48px;padding:12px 20px;border:1px solid transparent;border-radius:var(--ui-radius-sm);background:transparent;color:var(--ui-muted);font:inherit;font-weight:600;cursor:pointer;overflow-wrap:anywhere}
+.ui-root .ui-cash-tabs [role=tab][aria-selected=true]{background:var(--ui-surface);color:var(--ui-info);border-color:var(--ui-control-border);box-shadow:var(--ui-shadow)}
+.ui-root .ui-cash-tabs [role=tab]:hover{color:var(--ui-info)}
+.ui-root .ui-cash-tabs [role=tab]:focus-visible,.ui-root .ui-cash-panel[role=tabpanel]:focus-visible{outline:3px solid var(--ui-focus);outline-offset:3px}
+@media(max-width:480px){.ui-root .ui-cash-tabs [role=tab]{flex-basis:100%;padding:12px}}
 .ui-root .ui-cash-module *{min-width:0}
 .ui-root .ui-cash-module :is(p,h1,h2,h3,h4,dl,dd){margin:0}
 .ui-root .ui-cash-module header{display:grid;gap:12px}

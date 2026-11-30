@@ -1,0 +1,440 @@
+{
+  "scope": "Real Blade with fictitious fixture data, no operational Livewire or SQL. DOM replacement checks simulate morph updates.",
+  "states": [
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "state": "open",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "state": "blind",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "state": "pending",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "state": "read-only",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "state": "closed",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "state": "unprovisioned",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "state": "open",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "state": "blind",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "state": "pending",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "state": "read-only",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "state": "closed",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "state": "unprovisioned",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "state": "open",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "state": "blind",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "state": "pending",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "state": "read-only",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "state": "closed",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "state": "unprovisioned",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "state": "open",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "state": "blind",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "state": "pending",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "state": "read-only",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "state": "closed",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "state": "unprovisioned",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "light",
+      "state": "open",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "light",
+      "state": "blind",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "light",
+      "state": "pending",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "light",
+      "state": "read-only",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "light",
+      "state": "closed",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "light",
+      "state": "unprovisioned",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "dark",
+      "state": "open",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "dark",
+      "state": "blind",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "dark",
+      "state": "pending",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "dark",
+      "state": "read-only",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "dark",
+      "state": "closed",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "dark",
+      "state": "unprovisioned",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "state": "open",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "state": "blind",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "state": "pending",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "state": "read-only",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "state": "closed",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "state": "unprovisioned",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "state": "open",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "state": "blind",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "state": "pending",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "state": "read-only",
+      "tabs": 1,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "state": "closed",
+      "tabs": 2,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "state": "unprovisioned",
+      "tabs": 2,
+      "pass": true
+    }
+  ],
+  "transitions": [
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "dark",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

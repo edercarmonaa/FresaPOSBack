@@ -6,6 +6,8 @@ Ajuste posterior de la cabecera: [nombre del usuario y botón de cierre de sesi�
 
 Reubicación solicitada: [Mi cuenta dentro de Administración](qa/account-03/README.md), implementada y validada; expectativa histórica ajustada con autorización expresa. Suite web y arquitectura: 448 pruebas, 2606 aserciones, aprobadas.
 
+Ajuste de Caja: [Movimientos de efectivo y Arqueo y cierre en pestañas](qa/cash-tabs-04/README.md), implementado y validado. Formularios y condiciones del arqueo ciego conservados; sin modificaciones de pruebas existentes.
+
 Actualizado: 30/11/2026. Índice vivo; las entregas y evidencias históricas conservan su contenido. Los marcadores de merge recibidos se corrigieron conservando las copias de entrada en [QA inicial](qa/ui-11/initial-status-document.md.txt) y en el [registro de aceptación](aceptaciones/ui-11/estado-recibido.md.txt).
 
 | Etapa | Estado | Evidencia |

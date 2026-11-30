@@ -3,6 +3,9 @@
 @push('styles')
     <link rel="stylesheet" href="{{ asset('css/ui/cash.css') }}">
 @endpush
+@push('scripts')
+    <script src="{{ asset('js/ui/cash-tabs.js') }}" defer></script>
+@endpush
 @section('content')
     <x-ui.admin-assets />
     <livewire:cash.desk />
