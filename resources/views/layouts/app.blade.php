@@ -24,14 +24,12 @@
 <body class="ui-page" data-ui-context="{{ $uiContext }}">
     <a class="ui-skip-link" href="#ui-main">Saltar al contenido</a>
     @include('layouts.partials.header')
-    <div class="ui-shell {{ $uiHasNavigation ? 'ui-shell--with-navigation' : '' }}">
-        @if ($uiHasNavigation)
-            <aside class="ui-navigation" id="ui-navigation" aria-label="Navegación principal">
-                <div class="ui-navigation-heading"><span>Espacio de trabajo</span><button type="button" class="ui-shell-button" data-ui-nav-close aria-label="Cerrar menú"><x-ui.icon name="close" /></button></div>
-                {!! $uiNavigation !!}
-            </aside>
-            <button type="button" class="ui-nav-backdrop" data-ui-nav-close aria-label="Cerrar menú" tabindex="-1" hidden></button>
-        @endif
+    @if ($uiHasNavigation)
+        <div class="ui-navigation" id="ui-navigation" role="navigation" aria-label="Menú principal">
+            {!! $uiNavigation !!}
+        </div>
+    @endif
+    <div class="ui-shell">
         <main id="ui-main" tabindex="-1" class="ui-content {{ $uiContext === 'pos' ? 'ui-legacy-light' : '' }} @yield('mainClass', 'mx-auto max-w-4xl p-8')">
             @yield('content')
         </main>

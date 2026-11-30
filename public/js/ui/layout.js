@@ -1,76 +1,51 @@
-/* UI-03: foco y navegación visual; no intercepta formularios, enlaces o Livewire. */
+/* Navegacion superior por disclosures nativos; sin interceptar enlaces o Livewire. */
 (() => {
     'use strict';
     const root = document.documentElement;
     const mobile = matchMedia('(max-width: 1023px)');
-    let navigationReturn;
     let preferencesReturn;
-    const inertBeforeNavigation = new Map();
     const visible = node => !!node.getClientRects().length && getComputedStyle(node).visibility !== 'hidden';
-    const items = container => [...container.querySelectorAll('a[href],button,input,select,textarea,[tabindex]')].filter(node => !node.disabled && node.tabIndex >= 0 && visible(node));
-    const containTab = (event, container) => {
-        if (event.key !== 'Tab') return;
-        const nodes = items(container), first = nodes[0], last = nodes[nodes.length - 1];
-        if (!first) {event.preventDefault();return;}
-        if (event.shiftKey && document.activeElement === first) {event.preventDefault();last.focus();}
-        else if (!event.shiftKey && document.activeElement === last) {event.preventDefault();first.focus();}
-    };
+    const closeGroups = except => document.querySelectorAll('.ui-nav-group[open]').forEach(group => { if (group !== except) group.open = false; });
     const sync = () => {
         const toggle = document.querySelector('[data-ui-menu-toggle]');
-        if (!toggle) return;
-        const expanded = mobile.matches ? root.dataset.uiNavOpen === 'true' : root.dataset.uiSidebar !== 'collapsed';
-        toggle.setAttribute('aria-expanded', String(expanded));
-        toggle.setAttribute('aria-label', mobile.matches ? (expanded ? 'Cerrar menú' : 'Abrir menú') : (expanded ? 'Contraer menú' : 'Expandir menú'));
+        const expanded = !mobile.matches || root.dataset.uiNavOpen === 'true';
+        toggle?.setAttribute('aria-expanded', String(expanded));
+        toggle?.setAttribute('aria-label', expanded ? 'Cerrar menu principal' : 'Abrir menu principal');
     };
-    const closeNavigation = (returnFocus = true) => {
-        root.dataset.uiNavOpen = 'false';
-        const nav = document.getElementById('ui-navigation');
-        nav?.removeAttribute('role');nav?.removeAttribute('aria-modal');
-        document.querySelector('.ui-nav-backdrop')?.setAttribute('hidden','');
-        inertBeforeNavigation.forEach((wasInert, node) => { node.inert = wasInert; });
-        inertBeforeNavigation.clear();
-        sync();
-        if (returnFocus && navigationReturn?.isConnected && visible(navigationReturn)) navigationReturn.focus();
-    };
-    const openNavigation = () => {
-        const nav = document.getElementById('ui-navigation');
-        if (!nav) return;
-        navigationReturn = document.activeElement;
-        root.dataset.uiNavOpen = 'true';nav.setAttribute('role','dialog');nav.setAttribute('aria-modal','true');
-        document.querySelector('.ui-nav-backdrop')?.removeAttribute('hidden');
-        for (const id of ['ui-main','ui-app-header']) {
-            const node = document.getElementById(id);
-            if (node) {inertBeforeNavigation.set(node, node.inert);node.inert = true;}
-        }
-        sync();items(nav)[0]?.focus();
-    };
+    const closeNavigation = () => { closeGroups();root.dataset.uiNavOpen = 'false';sync(); };
+    document.addEventListener('toggle', event => {
+        const group = event.target;
+        if (group instanceof HTMLDetailsElement && group.classList.contains('ui-nav-group') && group.open) closeGroups(group);
+    }, true);
     document.addEventListener('click', event => {
         if (!(event.target instanceof Element)) return;
         if (event.target.closest('[data-ui-menu-toggle]')) {
-            if (mobile.matches) root.dataset.uiNavOpen === 'true' ? closeNavigation() : openNavigation();
-            else window.FresaUIPreferences.set('sidebar', root.dataset.uiSidebar === 'collapsed' ? 'expanded' : 'collapsed');
-        }
-        if (event.target.closest('[data-ui-nav-close]')) closeNavigation();
+            root.dataset.uiNavOpen = root.dataset.uiNavOpen === 'true' ? 'false' : 'true';
+            if (root.dataset.uiNavOpen !== 'true') closeGroups();
+            sync();
+        } else if (!event.target.closest('#ui-navigation')) closeGroups();
         if (event.target.closest('[data-ui-open-preferences]')) {
             const dialog = document.getElementById('ui-preferences');
-            if (dialog && !dialog.open) {preferencesReturn = document.activeElement;dialog.showModal();}
+            if (dialog && !dialog.open) { preferencesReturn = document.activeElement;dialog.showModal(); }
         }
         if (event.target.closest('[data-ui-close-preferences]')) document.getElementById('ui-preferences')?.close();
         if (event.target.closest('[data-ui-reset-preferences]')) window.FresaUIPreferences.reset();
     });
+    document.addEventListener('focusin', event => {
+        if (event.target instanceof Element && !event.target.closest('#ui-navigation')) closeGroups();
+    });
     document.addEventListener('keydown', event => {
-        const nav = document.getElementById('ui-navigation'), dialog = document.getElementById('ui-preferences');
-        if (dialog?.open) containTab(event, dialog);
-        else if (mobile.matches && root.dataset.uiNavOpen === 'true' && nav) {
-            if (event.key === 'Escape') {event.preventDefault();closeNavigation();}
-            else containTab(event, nav);
+        if (event.key !== 'Escape') return;
+        const group = document.querySelector('.ui-nav-group[open]');
+        if (group) { event.preventDefault();group.open = false;group.querySelector('summary')?.focus(); }
+        else if (mobile.matches && root.dataset.uiNavOpen === 'true') {
+            event.preventDefault();closeNavigation();document.querySelector('[data-ui-menu-toggle]')?.focus();
         }
     });
     document.getElementById('ui-preferences')?.addEventListener('close', () => {
         if (preferencesReturn?.isConnected && visible(preferencesReturn)) preferencesReturn.focus();
     });
-    mobile.addEventListener('change', () => closeNavigation(false));
-    document.addEventListener('ui:preferences', sync);
-    document.addEventListener('livewire:navigated', () => closeNavigation(false));
+    mobile.addEventListener('change', closeNavigation);
+    document.addEventListener('livewire:navigated', closeNavigation);
     sync();
 })();

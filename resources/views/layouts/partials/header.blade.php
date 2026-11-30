@@ -1,7 +1,7 @@
 <header class="ui-app-header" id="ui-app-header">
     <div class="ui-header-start">
         @if ($uiHasNavigation)
-            <button type="button" class="ui-shell-button" data-ui-menu-toggle aria-controls="ui-navigation" aria-expanded="true" aria-label="Contraer menú"><x-ui.icon name="menu" /></button>
+            <button type="button" class="ui-shell-button" data-ui-menu-toggle aria-controls="ui-navigation" aria-expanded="false" aria-label="Abrir menú principal"><x-ui.icon name="menu" /></button>
         @endif
         <a class="ui-brand" href="{{ url('/') }}">FresaPOS</a>
         <span class="ui-workspace-label">{{ ['pos' => 'Punto de venta', 'auth' => 'Acceso', 'admin' => 'Espacio de trabajo'][$uiContext] }}</span>
