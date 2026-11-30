@@ -1,0 +1,975 @@
+[
+    {
+        "method": "post",
+        "path": "\/auth\/login",
+        "status": 422,
+        "body": {
+            "success": false,
+            "code": "VALIDATION_ERROR",
+            "message": "Revisa los campos indicados.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            },
+            "errors": {
+                "username": [
+                    "El nombre de usuario es obligatorio."
+                ],
+                "password": [
+                    "La contrase\u00f1a es obligatoria."
+                ]
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/auth\/sessions",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "delete",
+        "path": "\/auth\/sessions\/{id}",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "delete",
+        "path": "\/auth\/sessions",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/auth\/users\/{userId}\/sessions",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "delete",
+        "path": "\/auth\/users\/{userId}\/sessions",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/auth\/me",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "post",
+        "path": "\/auth\/logout",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "post",
+        "path": "\/auth\/password",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/cash\/payment-methods",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/cash\/payment-methods\/{id}",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/cash\/movements",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/cash\/movements\/{id}",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "post",
+        "path": "\/cash\/movements",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/cash\/registers",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/cash\/sessions\/current",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "post",
+        "path": "\/cash\/sessions",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/cash\/sessions\/history",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/cash\/sessions\/{id}\/pending-sales",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/cash\/sessions\/{id}\/summary",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/cash\/sessions\/{id}\/reconciliation",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "post",
+        "path": "\/cash\/sessions\/{id}\/close",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/catalog\/categories",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "post",
+        "path": "\/catalog\/categories",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/catalog\/categories\/{id}",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "put",
+        "path": "\/catalog\/categories\/{id}",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "patch",
+        "path": "\/catalog\/categories\/{id}\/status",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "delete",
+        "path": "\/catalog\/categories\/{id}",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/catalog\/products",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "post",
+        "path": "\/catalog\/products",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/catalog\/products\/{id}",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "put",
+        "path": "\/catalog\/products\/{id}",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "patch",
+        "path": "\/catalog\/products\/{id}\/status",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "delete",
+        "path": "\/catalog\/products\/{id}",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "post",
+        "path": "\/catalog\/products\/{id}\/restore",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "post",
+        "path": "\/catalog\/products\/{id}\/image",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "delete",
+        "path": "\/catalog\/products\/{id}\/image",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/ping",
+        "status": 200,
+        "body": {
+            "success": true,
+            "code": "OPERATION_SUCCESS",
+            "message": "Operaci\u00f3n completada correctamente.",
+            "data": {
+                "status": "ok"
+            },
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/operations\/{idempotencyKey}\/status",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/reports\/{report}",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "post",
+        "path": "\/reports\/{report}\/exports\/{format}",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/sales\/reasons",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "post",
+        "path": "\/sales\/reasons",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/sales\/reasons\/{id}",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "put",
+        "path": "\/sales\/reasons\/{id}",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "patch",
+        "path": "\/sales\/reasons\/{id}\/status",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/sales\/tables",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "post",
+        "path": "\/sales\/tables",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/sales\/tables\/{id}",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "put",
+        "path": "\/sales\/tables\/{id}",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "patch",
+        "path": "\/sales\/tables\/{id}\/status",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/sales",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "post",
+        "path": "\/sales",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/sales\/{id}",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/sales\/{id}\/items",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "post",
+        "path": "\/sales\/{id}\/items",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "post",
+        "path": "\/sales\/{id}\/checkout",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "post",
+        "path": "\/sales\/{id}\/reopen",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/sales\/{id}\/correction",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "patch",
+        "path": "\/sales\/{id}\/correction",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "post",
+        "path": "\/sales\/{id}\/correction\/confirm",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "post",
+        "path": "\/sales\/{id}\/correction\/discard",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/sales\/{id}\/corrections",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "put",
+        "path": "\/sales\/{id}\/discount",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "delete",
+        "path": "\/sales\/{id}\/discount",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "patch",
+        "path": "\/sales\/{id}\/items\/{itemId}\/quantity",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "patch",
+        "path": "\/sales\/{id}\/items\/{itemId}\/note",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "delete",
+        "path": "\/sales\/{id}\/items\/{itemId}",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "patch",
+        "path": "\/sales\/{id}\/note",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "post",
+        "path": "\/sales\/{id}\/pause",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "post",
+        "path": "\/sales\/{id}\/resume",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "post",
+        "path": "\/sales\/{id}\/cancel",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/sales\/folio\/{folio}\/receipt",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    },
+    {
+        "method": "get",
+        "path": "\/sales\/{id}\/receipt",
+        "status": 401,
+        "body": {
+            "success": false,
+            "code": "UNAUTHENTICATED",
+            "message": "Debes autenticarte para continuar.",
+            "meta": {
+                "request_id": "block05-current-contract"
+            }
+        }
+    }
+]

@@ -1,0 +1,62 @@
+{
+  "exit_code": 1,
+  "advisories": [
+    {
+      "package": "symfony/http-kernel",
+      "installed": "v7.4.23",
+      "id": "PKSA-k1tg-4k6j-w4xf",
+      "cve": "CVE-2026-133743",
+      "title": "CVE-2026-133743: Inline Fragments Let Untrusted Forwarded Headers Change the URLs of asset() and absolute_url(): Incomplete Fix for CVE-2026-123339",
+      "source": "https://symfony.com/cve-2026-133743",
+      "severity": null,
+      "reported_at": "2026-11-25T09:12:09+00:00",
+      "applicability": "Reported by composer audit; applicability not proven; no dependency changes in UI-11"
+    },
+    {
+      "package": "symfony/mailer",
+      "installed": "v7.4.22",
+      "id": "PKSA-vqxj-j8fm-1q3k",
+      "cve": "CVE-2026-133751",
+      "title": "CVE-2026-133751: Mailer's require_tls Can Be Bypassed by a Man in the Middle",
+      "source": "https://symfony.com/cve-2026-133751",
+      "severity": null,
+      "reported_at": "2026-11-25T09:22:46+00:00",
+      "applicability": "Reported by composer audit; applicability not proven; no dependency changes in UI-11"
+    },
+    {
+      "package": "symfony/mailer",
+      "installed": "v7.4.22",
+      "id": "PKSA-9r8k-3vgs-8f3v",
+      "cve": "CVE-2026-133755",
+      "title": "CVE-2026-133755: Mailer Trusts Replies That a Man in the Middle Injects Right After STARTTLS",
+      "source": "https://symfony.com/cve-2026-133755",
+      "severity": null,
+      "reported_at": "2026-11-25T09:22:46+00:00",
+      "applicability": "Reported by composer audit; applicability not proven; no dependency changes in UI-11"
+    },
+    {
+      "package": "symfony/routing",
+      "installed": "v7.4.23",
+      "id": "PKSA-pbtx-4qgh-mmkh",
+      "cve": "CVE-2026-133746",
+      "title": "CVE-2026-133746: UrlGenerator Can Still Generate URLs to Another Host: Incomplete Fix for CVE-2026-45065",
+      "source": "https://symfony.com/cve-2026-133746",
+      "severity": null,
+      "reported_at": "2026-11-25T09:12:09+00:00",
+      "applicability": "Reported by composer audit; applicability not proven; no dependency changes in UI-11"
+    },
+    {
+      "package": "symfony/routing",
+      "installed": "v7.4.23",
+      "id": "PKSA-2vy6-qchn-f13r",
+      "cve": "CVE-2026-133754",
+      "title": "CVE-2026-133754: UrlGenerator Lets Host Placeholder Values Send Generated URLs to Another Host",
+      "source": "https://symfony.com/cve-2026-133754",
+      "severity": null,
+      "reported_at": "2026-11-25T09:12:09+00:00",
+      "applicability": "Reported by composer audit; applicability not proven; no dependency changes in UI-11"
+    }
+  ],
+  "abandoned": [],
+  "composer_files_unchanged": true
+}

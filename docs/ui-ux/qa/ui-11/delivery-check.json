@@ -1,0 +1,29 @@
+{
+  "manifest_entries": 276,
+  "changed_existing_files": [
+    "docs/ui-ux/ESTADO.md"
+  ],
+  "head_unchanged": true,
+  "index_unchanged": true,
+  "all_existing_tests_unchanged": true,
+  "protected_files_unchanged": true,
+  "historical_artifacts_unchanged": true,
+  "report_sections": 22,
+  "missing_markdown_links": [],
+  "local_app_key_leaks": [],
+  "full_suite_tests": 1097,
+  "full_suite_assertions": 13184,
+  "full_suite_executed": true,
+  "composer_audit_passed": false,
+  "composer_advisories": 5,
+  "visual_observations": 1026,
+  "public_browser_checks": 36,
+  "authenticated_auth_checks": 22,
+  "database_cleanup": {
+    "database": "fresapos_test",
+    "tables": []
+  },
+  "real_user_inp_measured": false,
+  "lighthouse_executed": false,
+  "final_acceptance": "pending project owner"
+}

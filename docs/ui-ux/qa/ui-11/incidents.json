@@ -1,0 +1,17 @@
+[
+  {
+    "issue": "Marcadores de merge en el indice vivo recibido",
+    "origin": "preexisting",
+    "resolution": "Copia conservada y solo ESTADO.md corregido"
+  },
+  {
+    "issue": "BOM al copiar router nuevo con PowerShell",
+    "origin": "introduced in QA",
+    "resolution": "Sonda inicial interrumpida, router UTF8 sin BOM, bytes de fuente verificados y auditoria repetida completa"
+  },
+  {
+    "issue": "Pint rechazo formato de nuevos PHP de QA",
+    "origin": "introduced in QA",
+    "resolution": "Solo nuevos archivos formateados, chequeo repetido con codigo 0"
+  }
+]

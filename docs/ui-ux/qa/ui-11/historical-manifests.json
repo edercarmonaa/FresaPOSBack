@@ -1,0 +1,162 @@
+{
+  "ui-00": {
+    "entries": 48,
+    "root": "docs/ui-ux",
+    "mismatches": []
+  },
+  "ui-01": {
+    "entries": 117,
+    "root": "docs/ui-ux",
+    "mismatches": []
+  },
+  "ui-02": {
+    "entries": 70,
+    "root": ".",
+    "mismatches": [
+      {
+        "path": "public/css/ui/tokens.css",
+        "expected": "a6ae3be9cb9f919a2a8370f0a3f672b9ee74bd634f60a68649deeea67af8a32d",
+        "actual": "a81c7478bd48eadcbcca4d4a3ec49ae729c5d41c71342f2c8666351bac9ddfdb",
+        "historical_artifact": false
+      },
+      {
+        "path": "public/js/ui/theme.js",
+        "expected": "473f7a168b2af6312b9125346991b3229eeb287fa58176f2e1bd480ade54530d",
+        "actual": "4b7b362b1a94e89bb5534126a93bb8c1f22b853fd14539c215391fff72624ae1",
+        "historical_artifact": false
+      },
+      {
+        "path": "tests/Feature/DesignSystemRenderingTest.php",
+        "expected": "7de820747bcdf024ec847247d6e95ad71d1224b7052429e5c93cf84a284181c8",
+        "actual": "a519091ac9947cdec04376d0ce1cd3d106e882313b43085a4a7c642c8adbcd9f",
+        "historical_artifact": false
+      }
+    ]
+  },
+  "ui-03": {
+    "entries": 187,
+    "root": ".",
+    "mismatches": [
+      {
+        "path": "resources/views/layouts/app.blade.php",
+        "expected": "800a129731a2daf8d55b00c4f68a867566b23158e428294ca198a528aa8791bb",
+        "actual": "0b0960fb580330abc594a7d4b6a05f2f5d366d96d79394ae6425c313f4dfbe40",
+        "historical_artifact": false
+      }
+    ]
+  },
+  "ui-04": {
+    "entries": 178,
+    "root": ".",
+    "mismatches": [
+      {
+        "path": "resources/views/layouts/app.blade.php",
+        "expected": "fc28e7edb046fe9c0f131c96c01bac57d0403af7e03f2e60673fe7ccb80b7498",
+        "actual": "0b0960fb580330abc594a7d4b6a05f2f5d366d96d79394ae6425c313f4dfbe40",
+        "historical_artifact": false
+      }
+    ]
+  },
+  "ui-05": {
+    "entries": 180,
+    "root": ".",
+    "mismatches": [
+      {
+        "path": "Modules/Reports/resources/views/error.blade.php",
+        "expected": "18d5caa8cffb8bedcaf818b914bf9c5253cf313dd2d18f6b537d343923969cd6",
+        "actual": "21ca61d9e20701da3d20cf1d933b6c623c34ad71cee86441dc468782a9135f7e",
+        "historical_artifact": false
+      },
+      {
+        "path": "Modules/Reports/resources/views/index.blade.php",
+        "expected": "f9566b7b6fb861565657213f47d96ea5e4d98ff57b44ed956aecd7f5dd883cc1",
+        "actual": "251ab426cdfe3ce8c1f16da20832c48172421e036191d32a4e11e6a9a2e80820",
+        "historical_artifact": false
+      },
+      {
+        "path": "resources/views/layouts/app.blade.php",
+        "expected": "81dd8b12f8fd452ace77d4cacce34ab23b1d38166fe51aea873c6ba24b3d7581",
+        "actual": "0b0960fb580330abc594a7d4b6a05f2f5d366d96d79394ae6425c313f4dfbe40",
+        "historical_artifact": false
+      }
+    ]
+  },
+  "ui-06": {
+    "entries": 126,
+    "root": ".",
+    "mismatches": [
+      {
+        "path": "resources/views/layouts/app.blade.php",
+        "expected": "26b299770ea19bdb850b14ca9173d39b38e400d9cdcfbb65fd440c5049cfd23d",
+        "actual": "0b0960fb580330abc594a7d4b6a05f2f5d366d96d79394ae6425c313f4dfbe40",
+        "historical_artifact": false
+      }
+    ]
+  },
+  "ui-07a": {
+    "entries": 246,
+    "root": ".",
+    "mismatches": []
+  },
+  "ui-07b": {
+    "entries": 229,
+    "root": ".",
+    "mismatches": []
+  },
+  "ui-07c": {
+    "entries": 264,
+    "root": ".",
+    "mismatches": []
+  },
+  "ui-07d": {
+    "entries": 271,
+    "root": ".",
+    "mismatches": []
+  },
+  "ui-08a": {
+    "entries": 167,
+    "root": ".",
+    "mismatches": [
+      {
+        "path": "Modules/Sales/resources/views/livewire/point-of-sale.blade.php",
+        "expected": "d6f7a10ec7de7fb6d8527c2fcb04768dfefd78b54a1cac40834b15403e8dd7f7",
+        "actual": "5966392a57eb661f689524099b5d2d41b7ed674bb71296847313186b6e327911",
+        "historical_artifact": false
+      },
+      {
+        "path": "Modules/Sales/resources/views/pos.blade.php",
+        "expected": "8e32be92d14136092a283930822482a900970bbe94d10e267f556787e7d962bd",
+        "actual": "203501ef0bdae119cb1b814b350392842f941fd78cd64b1cf217329584ad58ef",
+        "historical_artifact": false
+      },
+      {
+        "path": "tests/Feature/PosPresentationTest.php",
+        "expected": "20bda27f3aea57094d160dc9b42d408db63454475cbd13f72c44799fc791e112",
+        "actual": "2338fcb6fa083fe8991a9ac2c71a19934b5f5e910df989fff754d01685a02456",
+        "historical_artifact": false
+      }
+    ]
+  },
+  "ui-08b": {
+    "entries": 312,
+    "root": ".",
+    "mismatches": []
+  },
+  "ui-09": {
+    "entries": 356,
+    "root": ".",
+    "mismatches": [
+      {
+        "path": "resources/views/layouts/app.blade.php",
+        "expected": "947973ff128efb22f3a7846a21fd10d1d952e078f250773c461cb4d2c23a23bf",
+        "actual": "0b0960fb580330abc594a7d4b6a05f2f5d366d96d79394ae6425c313f4dfbe40",
+        "historical_artifact": false
+      }
+    ]
+  },
+  "ui-10": {
+    "entries": 226,
+    "root": ".",
+    "mismatches": []
+  }
+}

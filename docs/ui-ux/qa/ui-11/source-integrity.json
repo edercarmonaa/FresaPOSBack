@@ -1,0 +1,25 @@
+{
+  "head": "37a0487abec23f039b0335a127273d2dace7a4c8",
+  "initial_status": [],
+  "initial_files": 5497,
+  "changed_existing_files": [
+    "docs/ui-ux/ESTADO.md"
+  ],
+  "protected_files_preserved": [
+    "config/session.php",
+    ".env",
+    ".env.testing",
+    "phpstan.neon",
+    "phpunit.xml",
+    "Modules/Users/config/security.php",
+    "config/filesystems.php",
+    "composer.lock",
+    "config/database.php",
+    "composer.json"
+  ],
+  "existing_tests_unchanged": true,
+  "application_sources_unchanged": true,
+  "index_unchanged": true,
+  "historical_artifacts_preserved": true,
+  "operational_row_hashes_verified": false
+}

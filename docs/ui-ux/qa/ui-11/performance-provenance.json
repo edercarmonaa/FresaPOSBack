@@ -1,0 +1,11 @@
+{
+  "source_stage": "UI-10",
+  "output": "public/css/ui/tailwind.css",
+  "output_sha256": "1fa0eaea8a15d4416387ac12c37df30c217d2b7ef1a5c5fca3f65b5b3db540bf",
+  "input_count": 563,
+  "all_inputs_unchanged": true,
+  "new_benchmark_in_ui11": false,
+  "lab_samples_retained": 72,
+  "real_inp_measured": false,
+  "lighthouse_executed": false
+}

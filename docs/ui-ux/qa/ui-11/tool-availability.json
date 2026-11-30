@@ -1,0 +1,5 @@
+{
+    "lighthouse_local_package":  false,
+    "lighthouse_command":  false,
+    "playwright":  true
+}

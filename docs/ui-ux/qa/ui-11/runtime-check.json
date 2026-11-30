@@ -1,0 +1,6 @@
+{
+    "operational_health_status":  200,
+    "auth_test_server_stopped":  true,
+    "application_url":  "http://127.0.0.1:8080",
+    "qa_url":  "http://127.0.0.1:8105/after-home.html"
+}

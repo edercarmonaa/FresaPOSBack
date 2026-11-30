@@ -1,0 +1,234 @@
+{
+  "scope": "Isolated SQL Server test database. Fixture administrator; real Livewire login and web session, read-only account/admin/password views, logout. No PIN, password, role, sales or cash mutations through the browser.",
+  "checks": [
+    {
+      "engine": "chrome",
+      "action": "real Livewire login",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/account",
+      "theme": "light",
+      "status": 200,
+      "pathMatches": true,
+      "main": 1,
+      "overflow": false,
+      "localCSS": true,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/account",
+      "theme": "dark",
+      "status": 200,
+      "pathMatches": true,
+      "main": 1,
+      "overflow": false,
+      "localCSS": true,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/account",
+      "theme": "auto",
+      "status": 200,
+      "pathMatches": true,
+      "main": 1,
+      "overflow": false,
+      "localCSS": true,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/admin",
+      "theme": "light",
+      "status": 200,
+      "pathMatches": true,
+      "main": 1,
+      "overflow": false,
+      "localCSS": true,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/admin",
+      "theme": "dark",
+      "status": 200,
+      "pathMatches": true,
+      "main": 1,
+      "overflow": false,
+      "localCSS": true,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/admin",
+      "theme": "auto",
+      "status": 200,
+      "pathMatches": true,
+      "main": 1,
+      "overflow": false,
+      "localCSS": true,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/auth/password",
+      "theme": "light",
+      "status": 200,
+      "pathMatches": true,
+      "main": 1,
+      "overflow": false,
+      "localCSS": true,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/auth/password",
+      "theme": "dark",
+      "status": 200,
+      "pathMatches": true,
+      "main": 1,
+      "overflow": false,
+      "localCSS": true,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/auth/password",
+      "theme": "auto",
+      "status": 200,
+      "pathMatches": true,
+      "main": 1,
+      "overflow": false,
+      "localCSS": true,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "action": "logout then protected route",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "action": "real Livewire login",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/account",
+      "theme": "light",
+      "status": 200,
+      "pathMatches": true,
+      "main": 1,
+      "overflow": false,
+      "localCSS": true,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/account",
+      "theme": "dark",
+      "status": 200,
+      "pathMatches": true,
+      "main": 1,
+      "overflow": false,
+      "localCSS": true,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/account",
+      "theme": "auto",
+      "status": 200,
+      "pathMatches": true,
+      "main": 1,
+      "overflow": false,
+      "localCSS": true,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/admin",
+      "theme": "light",
+      "status": 200,
+      "pathMatches": true,
+      "main": 1,
+      "overflow": false,
+      "localCSS": true,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/admin",
+      "theme": "dark",
+      "status": 200,
+      "pathMatches": true,
+      "main": 1,
+      "overflow": false,
+      "localCSS": true,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/admin",
+      "theme": "auto",
+      "status": 200,
+      "pathMatches": true,
+      "main": 1,
+      "overflow": false,
+      "localCSS": true,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/auth/password",
+      "theme": "light",
+      "status": 200,
+      "pathMatches": true,
+      "main": 1,
+      "overflow": false,
+      "localCSS": true,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/auth/password",
+      "theme": "dark",
+      "status": 200,
+      "pathMatches": true,
+      "main": 1,
+      "overflow": false,
+      "localCSS": true,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/auth/password",
+      "theme": "auto",
+      "status": 200,
+      "pathMatches": true,
+      "main": 1,
+      "overflow": false,
+      "localCSS": true,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "action": "logout then protected route",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "engines": [
+    {
+      "engine": "chrome",
+      "version": "158.0.8127.37"
+    },
+    {
+      "engine": "edge",
+      "version": "158.0.4370.45"
+    }
+  ]
+}

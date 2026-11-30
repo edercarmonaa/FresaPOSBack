@@ -1,0 +1,341 @@
+{
+  "checks": [
+    {
+      "name": "home skip link targets main",
+      "pass": true
+    },
+    {
+      "name": "home preferences opens",
+      "pass": true
+    },
+    {
+      "name": "home preferences wraps Tab",
+      "pass": true
+    },
+    {
+      "name": "home preferences wraps ShiftTab",
+      "pass": true
+    },
+    {
+      "name": "home preferences closes and returns focus",
+      "pass": true
+    },
+    {
+      "name": "home automatic theme",
+      "pass": true
+    },
+    {
+      "name": "home reduced motion",
+      "pass": true
+    },
+    {
+      "name": "ui-04-login skip link targets main",
+      "pass": true
+    },
+    {
+      "name": "ui-04-login preferences opens",
+      "pass": true
+    },
+    {
+      "name": "ui-04-login preferences wraps Tab",
+      "pass": true
+    },
+    {
+      "name": "ui-04-login preferences wraps ShiftTab",
+      "pass": true
+    },
+    {
+      "name": "ui-04-login preferences closes and returns focus",
+      "pass": true
+    },
+    {
+      "name": "ui-04-login menu opens",
+      "pass": true
+    },
+    {
+      "name": "ui-04-login menu protects main",
+      "pass": true
+    },
+    {
+      "name": "ui-04-login menu wraps Tab",
+      "pass": true
+    },
+    {
+      "name": "ui-04-login menu closes and returns focus",
+      "pass": true
+    },
+    {
+      "name": "ui-04-login automatic theme",
+      "pass": true
+    },
+    {
+      "name": "ui-04-login reduced motion",
+      "pass": true
+    },
+    {
+      "name": "ui-04-account skip link targets main",
+      "pass": true
+    },
+    {
+      "name": "ui-04-account preferences opens",
+      "pass": true
+    },
+    {
+      "name": "ui-04-account preferences wraps Tab",
+      "pass": true
+    },
+    {
+      "name": "ui-04-account preferences wraps ShiftTab",
+      "pass": true
+    },
+    {
+      "name": "ui-04-account preferences closes and returns focus",
+      "pass": true
+    },
+    {
+      "name": "ui-04-account menu opens",
+      "pass": true
+    },
+    {
+      "name": "ui-04-account menu protects main",
+      "pass": true
+    },
+    {
+      "name": "ui-04-account menu wraps Tab",
+      "pass": true
+    },
+    {
+      "name": "ui-04-account menu closes and returns focus",
+      "pass": true
+    },
+    {
+      "name": "ui-04-account automatic theme",
+      "pass": true
+    },
+    {
+      "name": "ui-04-account reduced motion",
+      "pass": true
+    },
+    {
+      "name": "ui-07a-products-list skip link targets main",
+      "pass": true
+    },
+    {
+      "name": "ui-07a-products-list preferences opens",
+      "pass": true
+    },
+    {
+      "name": "ui-07a-products-list preferences wraps Tab",
+      "pass": true
+    },
+    {
+      "name": "ui-07a-products-list preferences wraps ShiftTab",
+      "pass": true
+    },
+    {
+      "name": "ui-07a-products-list preferences closes and returns focus",
+      "pass": true
+    },
+    {
+      "name": "ui-07a-products-list menu opens",
+      "pass": true
+    },
+    {
+      "name": "ui-07a-products-list menu protects main",
+      "pass": true
+    },
+    {
+      "name": "ui-07a-products-list menu wraps Tab",
+      "pass": true
+    },
+    {
+      "name": "ui-07a-products-list menu closes and returns focus",
+      "pass": true
+    },
+    {
+      "name": "ui-07a-products-list automatic theme",
+      "pass": true
+    },
+    {
+      "name": "ui-07a-products-list reduced motion",
+      "pass": true
+    },
+    {
+      "name": "ui-07b-list skip link targets main",
+      "pass": true
+    },
+    {
+      "name": "ui-07b-list preferences opens",
+      "pass": true
+    },
+    {
+      "name": "ui-07b-list preferences wraps Tab",
+      "pass": true
+    },
+    {
+      "name": "ui-07b-list preferences wraps ShiftTab",
+      "pass": true
+    },
+    {
+      "name": "ui-07b-list preferences closes and returns focus",
+      "pass": true
+    },
+    {
+      "name": "ui-07b-list menu opens",
+      "pass": true
+    },
+    {
+      "name": "ui-07b-list menu protects main",
+      "pass": true
+    },
+    {
+      "name": "ui-07b-list menu wraps Tab",
+      "pass": true
+    },
+    {
+      "name": "ui-07b-list menu closes and returns focus",
+      "pass": true
+    },
+    {
+      "name": "ui-07b-list automatic theme",
+      "pass": true
+    },
+    {
+      "name": "ui-07b-list reduced motion",
+      "pass": true
+    },
+    {
+      "name": "ui-07c-open skip link targets main",
+      "pass": true
+    },
+    {
+      "name": "ui-07c-open preferences opens",
+      "pass": true
+    },
+    {
+      "name": "ui-07c-open preferences wraps Tab",
+      "pass": true
+    },
+    {
+      "name": "ui-07c-open preferences wraps ShiftTab",
+      "pass": true
+    },
+    {
+      "name": "ui-07c-open preferences closes and returns focus",
+      "pass": true
+    },
+    {
+      "name": "ui-07c-open menu opens",
+      "pass": true
+    },
+    {
+      "name": "ui-07c-open menu protects main",
+      "pass": true
+    },
+    {
+      "name": "ui-07c-open menu wraps Tab",
+      "pass": true
+    },
+    {
+      "name": "ui-07c-open menu closes and returns focus",
+      "pass": true
+    },
+    {
+      "name": "ui-07c-open automatic theme",
+      "pass": true
+    },
+    {
+      "name": "ui-07c-open reduced motion",
+      "pass": true
+    },
+    {
+      "name": "ui-07d-summary skip link targets main",
+      "pass": true
+    },
+    {
+      "name": "ui-07d-summary preferences opens",
+      "pass": true
+    },
+    {
+      "name": "ui-07d-summary preferences wraps Tab",
+      "pass": true
+    },
+    {
+      "name": "ui-07d-summary preferences wraps ShiftTab",
+      "pass": true
+    },
+    {
+      "name": "ui-07d-summary preferences closes and returns focus",
+      "pass": true
+    },
+    {
+      "name": "ui-07d-summary menu opens",
+      "pass": true
+    },
+    {
+      "name": "ui-07d-summary menu protects main",
+      "pass": true
+    },
+    {
+      "name": "ui-07d-summary menu wraps Tab",
+      "pass": true
+    },
+    {
+      "name": "ui-07d-summary menu closes and returns focus",
+      "pass": true
+    },
+    {
+      "name": "ui-07d-summary automatic theme",
+      "pass": true
+    },
+    {
+      "name": "ui-07d-summary reduced motion",
+      "pass": true
+    },
+    {
+      "name": "ui-08a-open skip link targets main",
+      "pass": true
+    },
+    {
+      "name": "ui-08a-open preferences opens",
+      "pass": true
+    },
+    {
+      "name": "ui-08a-open preferences wraps Tab",
+      "pass": true
+    },
+    {
+      "name": "ui-08a-open preferences wraps ShiftTab",
+      "pass": true
+    },
+    {
+      "name": "ui-08a-open preferences closes and returns focus",
+      "pass": true
+    },
+    {
+      "name": "ui-08a-open menu opens",
+      "pass": true
+    },
+    {
+      "name": "ui-08a-open menu protects main",
+      "pass": true
+    },
+    {
+      "name": "ui-08a-open menu wraps Tab",
+      "pass": true
+    },
+    {
+      "name": "ui-08a-open menu closes and returns focus",
+      "pass": true
+    },
+    {
+      "name": "ui-08a-open automatic theme",
+      "pass": true
+    },
+    {
+      "name": "ui-08a-open reduced motion",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,531 @@
+{
+  "discovered": 1097,
+  "groups": {
+    "Feature": 441,
+    "Architecture": 4,
+    "Core": 1,
+    "Integration": 651
+  },
+  "classes": [
+    {
+      "class": "Tests\\Feature\\AdminComponentsTest",
+      "file": "tests/Feature/AdminComponentsTest.php",
+      "tests": 7
+    },
+    {
+      "class": "Tests\\Feature\\ApiConventionsTest",
+      "file": "tests/Feature/ApiConventionsTest.php",
+      "tests": 29
+    },
+    {
+      "class": "Tests\\Feature\\AuthPresentationTest",
+      "file": "tests/Feature/AuthPresentationTest.php",
+      "tests": 4
+    },
+    {
+      "class": "Tests\\Feature\\Block05DiagnosticTest",
+      "file": "tests/Feature/Block05DiagnosticTest.php",
+      "tests": 3
+    },
+    {
+      "class": "Tests\\Feature\\BootstrapTest",
+      "file": "tests/Feature/BootstrapTest.php",
+      "tests": 3
+    },
+    {
+      "class": "Tests\\Feature\\CashOpeningFundTest",
+      "file": "tests/Feature/CashOpeningFundTest.php",
+      "tests": 18
+    },
+    {
+      "class": "Tests\\Feature\\CashPresentationTest",
+      "file": "tests/Feature/CashPresentationTest.php",
+      "tests": 30
+    },
+    {
+      "class": "Tests\\Feature\\CatalogDomainTest",
+      "file": "tests/Feature/CatalogDomainTest.php",
+      "tests": 37
+    },
+    {
+      "class": "Tests\\Feature\\CatalogImageProcessingTest",
+      "file": "tests/Feature/CatalogImageProcessingTest.php",
+      "tests": 25
+    },
+    {
+      "class": "Tests\\Feature\\CatalogPresentationTest",
+      "file": "tests/Feature/CatalogPresentationTest.php",
+      "tests": 7
+    },
+    {
+      "class": "Tests\\Feature\\DesignSystemRenderingTest",
+      "file": "tests/Feature/DesignSystemRenderingTest.php",
+      "tests": 6
+    },
+    {
+      "class": "Tests\\Feature\\DiscountArithmeticTest",
+      "file": "tests/Feature/DiscountArithmeticTest.php",
+      "tests": 22
+    },
+    {
+      "class": "Tests\\Feature\\LayoutNavigationTest",
+      "file": "tests/Feature/LayoutNavigationTest.php",
+      "tests": 15
+    },
+    {
+      "class": "Tests\\Feature\\ModuleRegistrationTest",
+      "file": "tests/Feature/ModuleRegistrationTest.php",
+      "tests": 2
+    },
+    {
+      "class": "Tests\\Feature\\NestedSqlDeadlockTest",
+      "file": "tests/Feature/NestedSqlDeadlockTest.php",
+      "tests": 1
+    },
+    {
+      "class": "Tests\\Feature\\OperationIntentTest",
+      "file": "tests/Feature/OperationIntentTest.php",
+      "tests": 7
+    },
+    {
+      "class": "Tests\\Feature\\PasswordStrengthTest",
+      "file": "tests/Feature/PasswordStrengthTest.php",
+      "tests": 13
+    },
+    {
+      "class": "Tests\\Feature\\PaymentAllocationTest",
+      "file": "tests/Feature/PaymentAllocationTest.php",
+      "tests": 19
+    },
+    {
+      "class": "Tests\\Feature\\PosFinancePresentationTest",
+      "file": "tests/Feature/PosFinancePresentationTest.php",
+      "tests": 49
+    },
+    {
+      "class": "Tests\\Feature\\PosPresentationTest",
+      "file": "tests/Feature/PosPresentationTest.php",
+      "tests": 18
+    },
+    {
+      "class": "Tests\\Feature\\ReasonsPresentationTest",
+      "file": "tests/Feature/ReasonsPresentationTest.php",
+      "tests": 9
+    },
+    {
+      "class": "Tests\\Feature\\ReportAdministrationPresentationTest",
+      "file": "tests/Feature/ReportAdministrationPresentationTest.php",
+      "tests": 20
+    },
+    {
+      "class": "Tests\\Feature\\ReportCriteriaTest",
+      "file": "tests/Feature/ReportCriteriaTest.php",
+      "tests": 19
+    },
+    {
+      "class": "Tests\\Feature\\ReportPresentationTest",
+      "file": "tests/Feature/ReportPresentationTest.php",
+      "tests": 20
+    },
+    {
+      "class": "Tests\\Feature\\SalesApiContractTest",
+      "file": "tests/Feature/SalesApiContractTest.php",
+      "tests": 4
+    },
+    {
+      "class": "Tests\\Feature\\SalesDomainTest",
+      "file": "tests/Feature/SalesDomainTest.php",
+      "tests": 42
+    },
+    {
+      "class": "Tests\\Feature\\SecurityDiagnosticsTest",
+      "file": "tests/Feature/SecurityDiagnosticsTest.php",
+      "tests": 1
+    },
+    {
+      "class": "Tests\\Feature\\SqlServerEnvironmentTest",
+      "file": "tests/Feature/SqlServerEnvironmentTest.php",
+      "tests": 1
+    },
+    {
+      "class": "Tests\\Feature\\TestDatabaseGuardTest",
+      "file": "tests/Feature/TestDatabaseGuardTest.php",
+      "tests": 3
+    },
+    {
+      "class": "Tests\\Feature\\UserCompositionTest",
+      "file": "tests/Feature/UserCompositionTest.php",
+      "tests": 1
+    },
+    {
+      "class": "Tests\\Feature\\WorkerDiagnosticsTest",
+      "file": "tests/Feature/WorkerDiagnosticsTest.php",
+      "tests": 6
+    },
+    {
+      "class": "Tests\\Architecture\\ModuleDependencyTest",
+      "file": "tests/Architecture/ModuleDependencyTest.php",
+      "tests": 4
+    },
+    {
+      "class": "Modules\\Core\\Tests\\Feature\\ModuleInjectionTest",
+      "file": "Modules/Core/tests/Feature/ModuleInjectionTest.php",
+      "tests": 1
+    },
+    {
+      "class": "Tests\\Integration\\AdminBootstrapAuthenticationTest",
+      "file": "tests/Integration/AdminBootstrapAuthenticationTest.php",
+      "tests": 2
+    },
+    {
+      "class": "Tests\\Integration\\AdvancedSecurityTest",
+      "file": "tests/Integration/AdvancedSecurityTest.php",
+      "tests": 23
+    },
+    {
+      "class": "Tests\\Integration\\AuthenticationTest",
+      "file": "tests/Integration/AuthenticationTest.php",
+      "tests": 23
+    },
+    {
+      "class": "Tests\\Integration\\Block05AcceptanceTest",
+      "file": "tests/Integration/Block05AcceptanceTest.php",
+      "tests": 3
+    },
+    {
+      "class": "Tests\\Integration\\Block05ConcurrencyTest",
+      "file": "tests/Integration/Block05ConcurrencyTest.php",
+      "tests": 2
+    },
+    {
+      "class": "Tests\\Integration\\Block05ContractEvidenceTest",
+      "file": "tests/Integration/Block05ContractEvidenceTest.php",
+      "tests": 1
+    },
+    {
+      "class": "Tests\\Integration\\CashConcurrencyTest",
+      "file": "tests/Integration/CashConcurrencyTest.php",
+      "tests": 6
+    },
+    {
+      "class": "Tests\\Integration\\CashFinanceConcurrencyTest",
+      "file": "tests/Integration/CashFinanceConcurrencyTest.php",
+      "tests": 9
+    },
+    {
+      "class": "Tests\\Integration\\CashFinanceHttpTest",
+      "file": "tests/Integration/CashFinanceHttpTest.php",
+      "tests": 6
+    },
+    {
+      "class": "Tests\\Integration\\CashFinanceLivewireTest",
+      "file": "tests/Integration/CashFinanceLivewireTest.php",
+      "tests": 5
+    },
+    {
+      "class": "Tests\\Integration\\CashFinanceTest",
+      "file": "tests/Integration/CashFinanceTest.php",
+      "tests": 6
+    },
+    {
+      "class": "Tests\\Integration\\CashHttpTest",
+      "file": "tests/Integration/CashHttpTest.php",
+      "tests": 7
+    },
+    {
+      "class": "Tests\\Integration\\CashPresentationHttpTest",
+      "file": "tests/Integration/CashPresentationHttpTest.php",
+      "tests": 1
+    },
+    {
+      "class": "Tests\\Integration\\CashReconciliationConcurrencyTest",
+      "file": "tests/Integration/CashReconciliationConcurrencyTest.php",
+      "tests": 12
+    },
+    {
+      "class": "Tests\\Integration\\CashReconciliationHttpTest",
+      "file": "tests/Integration/CashReconciliationHttpTest.php",
+      "tests": 3
+    },
+    {
+      "class": "Tests\\Integration\\CashReconciliationLivewireTest",
+      "file": "tests/Integration/CashReconciliationLivewireTest.php",
+      "tests": 3
+    },
+    {
+      "class": "Tests\\Integration\\CashReconciliationTest",
+      "file": "tests/Integration/CashReconciliationTest.php",
+      "tests": 24
+    },
+    {
+      "class": "Tests\\Integration\\CashTest",
+      "file": "tests/Integration/CashTest.php",
+      "tests": 11
+    },
+    {
+      "class": "Tests\\Integration\\CatalogAcceptanceTest",
+      "file": "tests/Integration/CatalogAcceptanceTest.php",
+      "tests": 5
+    },
+    {
+      "class": "Tests\\Integration\\CatalogHttpTest",
+      "file": "tests/Integration/CatalogHttpTest.php",
+      "tests": 25
+    },
+    {
+      "class": "Tests\\Integration\\CatalogImagesTest",
+      "file": "tests/Integration/CatalogImagesTest.php",
+      "tests": 18
+    },
+    {
+      "class": "Tests\\Integration\\CatalogPresentationHttpTest",
+      "file": "tests/Integration/CatalogPresentationHttpTest.php",
+      "tests": 1
+    },
+    {
+      "class": "Tests\\Integration\\CatalogTest",
+      "file": "tests/Integration/CatalogTest.php",
+      "tests": 28
+    },
+    {
+      "class": "Tests\\Integration\\CheckoutConcurrencyTest",
+      "file": "tests/Integration/CheckoutConcurrencyTest.php",
+      "tests": 12
+    },
+    {
+      "class": "Tests\\Integration\\CheckoutHttpTest",
+      "file": "tests/Integration/CheckoutHttpTest.php",
+      "tests": 4
+    },
+    {
+      "class": "Tests\\Integration\\CheckoutIntegrityTest",
+      "file": "tests/Integration/CheckoutIntegrityTest.php",
+      "tests": 4
+    },
+    {
+      "class": "Tests\\Integration\\CheckoutLivewireTest",
+      "file": "tests/Integration/CheckoutLivewireTest.php",
+      "tests": 5
+    },
+    {
+      "class": "Tests\\Integration\\CheckoutTest",
+      "file": "tests/Integration/CheckoutTest.php",
+      "tests": 18
+    },
+    {
+      "class": "Tests\\Integration\\FinancialCycleTest",
+      "file": "tests/Integration/FinancialCycleTest.php",
+      "tests": 3
+    },
+    {
+      "class": "Tests\\Integration\\FinancialQueryTest",
+      "file": "tests/Integration/FinancialQueryTest.php",
+      "tests": 1
+    },
+    {
+      "class": "Tests\\Integration\\IdempotencyConcurrencyTest",
+      "file": "tests/Integration/IdempotencyConcurrencyTest.php",
+      "tests": 8
+    },
+    {
+      "class": "Tests\\Integration\\IdempotencyDeadlockTest",
+      "file": "tests/Integration/IdempotencyDeadlockTest.php",
+      "tests": 1
+    },
+    {
+      "class": "Tests\\Integration\\IdempotencyTest",
+      "file": "tests/Integration/IdempotencyTest.php",
+      "tests": 5
+    },
+    {
+      "class": "Tests\\Integration\\OperationalReportsTest",
+      "file": "tests/Integration/OperationalReportsTest.php",
+      "tests": 28
+    },
+    {
+      "class": "Tests\\Integration\\PaymentPreparationTest",
+      "file": "tests/Integration/PaymentPreparationTest.php",
+      "tests": 1
+    },
+    {
+      "class": "Tests\\Integration\\PersistenceTest",
+      "file": "tests/Integration/PersistenceTest.php",
+      "tests": 5
+    },
+    {
+      "class": "Tests\\Integration\\PointOfSaleTest",
+      "file": "tests/Integration/PointOfSaleTest.php",
+      "tests": 18
+    },
+    {
+      "class": "Tests\\Integration\\PosFinancePresentationHttpTest",
+      "file": "tests/Integration/PosFinancePresentationHttpTest.php",
+      "tests": 1
+    },
+    {
+      "class": "Tests\\Integration\\PosIdempotencyTest",
+      "file": "tests/Integration/PosIdempotencyTest.php",
+      "tests": 4
+    },
+    {
+      "class": "Tests\\Integration\\PosPresentationHttpTest",
+      "file": "tests/Integration/PosPresentationHttpTest.php",
+      "tests": 1
+    },
+    {
+      "class": "Tests\\Integration\\PreparedSalePaymentTest",
+      "file": "tests/Integration/PreparedSalePaymentTest.php",
+      "tests": 3
+    },
+    {
+      "class": "Tests\\Integration\\ReasonsPresentationHttpTest",
+      "file": "tests/Integration/ReasonsPresentationHttpTest.php",
+      "tests": 1
+    },
+    {
+      "class": "Tests\\Integration\\ReportAdministrationPresentationHttpTest",
+      "file": "tests/Integration/ReportAdministrationPresentationHttpTest.php",
+      "tests": 1
+    },
+    {
+      "class": "Tests\\Integration\\ReportExportsTest",
+      "file": "tests/Integration/ReportExportsTest.php",
+      "tests": 9
+    },
+    {
+      "class": "Tests\\Integration\\ReportsConcurrencyTest",
+      "file": "tests/Integration/ReportsConcurrencyTest.php",
+      "tests": 1
+    },
+    {
+      "class": "Tests\\Integration\\ReportsHttpTest",
+      "file": "tests/Integration/ReportsHttpTest.php",
+      "tests": 12
+    },
+    {
+      "class": "Tests\\Integration\\ReportsPerformanceTest",
+      "file": "tests/Integration/ReportsPerformanceTest.php",
+      "tests": 1
+    },
+    {
+      "class": "Tests\\Integration\\SaleCorrectionsConcurrencyTest",
+      "file": "tests/Integration/SaleCorrectionsConcurrencyTest.php",
+      "tests": 16
+    },
+    {
+      "class": "Tests\\Integration\\SaleCorrectionsHttpTest",
+      "file": "tests/Integration/SaleCorrectionsHttpTest.php",
+      "tests": 12
+    },
+    {
+      "class": "Tests\\Integration\\SaleCorrectionsTest",
+      "file": "tests/Integration/SaleCorrectionsTest.php",
+      "tests": 30
+    },
+    {
+      "class": "Tests\\Integration\\SaleCorrectionsWebTest",
+      "file": "tests/Integration/SaleCorrectionsWebTest.php",
+      "tests": 6
+    },
+    {
+      "class": "Tests\\Integration\\SaleDiscountsConcurrencyTest",
+      "file": "tests/Integration/SaleDiscountsConcurrencyTest.php",
+      "tests": 13
+    },
+    {
+      "class": "Tests\\Integration\\SaleDiscountsHttpTest",
+      "file": "tests/Integration/SaleDiscountsHttpTest.php",
+      "tests": 10
+    },
+    {
+      "class": "Tests\\Integration\\SaleDiscountsPinConcurrencyTest",
+      "file": "tests/Integration/SaleDiscountsPinConcurrencyTest.php",
+      "tests": 1
+    },
+    {
+      "class": "Tests\\Integration\\SaleDiscountsTest",
+      "file": "tests/Integration/SaleDiscountsTest.php",
+      "tests": 13
+    },
+    {
+      "class": "Tests\\Integration\\SaleDiscountsWebTest",
+      "file": "tests/Integration/SaleDiscountsWebTest.php",
+      "tests": 5
+    },
+    {
+      "class": "Tests\\Integration\\SaleReasonsConcurrencyTest",
+      "file": "tests/Integration/SaleReasonsConcurrencyTest.php",
+      "tests": 12
+    },
+    {
+      "class": "Tests\\Integration\\SaleReasonsHttpTest",
+      "file": "tests/Integration/SaleReasonsHttpTest.php",
+      "tests": 8
+    },
+    {
+      "class": "Tests\\Integration\\SaleReasonsTest",
+      "file": "tests/Integration/SaleReasonsTest.php",
+      "tests": 25
+    },
+    {
+      "class": "Tests\\Integration\\SaleReasonsWebTest",
+      "file": "tests/Integration/SaleReasonsWebTest.php",
+      "tests": 2
+    },
+    {
+      "class": "Tests\\Integration\\SaleReceiptsConcurrencyTest",
+      "file": "tests/Integration/SaleReceiptsConcurrencyTest.php",
+      "tests": 3
+    },
+    {
+      "class": "Tests\\Integration\\SaleReceiptsHttpTest",
+      "file": "tests/Integration/SaleReceiptsHttpTest.php",
+      "tests": 15
+    },
+    {
+      "class": "Tests\\Integration\\SaleReceiptsTest",
+      "file": "tests/Integration/SaleReceiptsTest.php",
+      "tests": 26
+    },
+    {
+      "class": "Tests\\Integration\\SaleReceiptsWebTest",
+      "file": "tests/Integration/SaleReceiptsWebTest.php",
+      "tests": 8
+    },
+    {
+      "class": "Tests\\Integration\\SalesConcurrencyTest",
+      "file": "tests/Integration/SalesConcurrencyTest.php",
+      "tests": 2
+    },
+    {
+      "class": "Tests\\Integration\\SalesHttpConcurrencyTest",
+      "file": "tests/Integration/SalesHttpConcurrencyTest.php",
+      "tests": 5
+    },
+    {
+      "class": "Tests\\Integration\\SalesHttpTest",
+      "file": "tests/Integration/SalesHttpTest.php",
+      "tests": 11
+    },
+    {
+      "class": "Tests\\Integration\\SalesIdempotencyTest",
+      "file": "tests/Integration/SalesIdempotencyTest.php",
+      "tests": 7
+    },
+    {
+      "class": "Tests\\Integration\\SalesTest",
+      "file": "tests/Integration/SalesTest.php",
+      "tests": 26
+    },
+    {
+      "class": "Tests\\Integration\\TransactionTest",
+      "file": "tests/Integration/TransactionTest.php",
+      "tests": 7
+    },
+    {
+      "class": "Tests\\Integration\\UserSecurityTest",
+      "file": "tests/Integration/UserSecurityTest.php",
+      "tests": 17
+    }
+  ]
+}

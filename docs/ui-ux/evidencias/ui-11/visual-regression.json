@@ -1,0 +1,2033 @@
+{
+  "scope": "Exact RGBA comparison to UI-09. Tailwind replacement was separately compared in UI-10; UI-11 changes no application source. No masks or automatic acceptance of differences.",
+  "comparisons": [
+    {
+      "file": "chrome-home-dark-1366.png",
+      "before": [
+        1366,
+        768
+      ],
+      "after": [
+        1366,
+        768
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1049088
+    },
+    {
+      "file": "chrome-home-dark-320.png",
+      "before": [
+        320,
+        844
+      ],
+      "after": [
+        320,
+        844
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 270080
+    },
+    {
+      "file": "chrome-home-light-1366.png",
+      "before": [
+        1366,
+        768
+      ],
+      "after": [
+        1366,
+        768
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1049088
+    },
+    {
+      "file": "chrome-home-light-320.png",
+      "before": [
+        320,
+        844
+      ],
+      "after": [
+        320,
+        844
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 270080
+    },
+    {
+      "file": "chrome-ui-04-account-dark-1366.png",
+      "before": [
+        1366,
+        2251
+      ],
+      "after": [
+        1366,
+        2251
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 3074866
+    },
+    {
+      "file": "chrome-ui-04-account-dark-320.png",
+      "before": [
+        320,
+        2734
+      ],
+      "after": [
+        320,
+        2734
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 874880
+    },
+    {
+      "file": "chrome-ui-04-account-light-1366.png",
+      "before": [
+        1366,
+        2251
+      ],
+      "after": [
+        1366,
+        2251
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 3074866
+    },
+    {
+      "file": "chrome-ui-04-account-light-320.png",
+      "before": [
+        320,
+        2734
+      ],
+      "after": [
+        320,
+        2734
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 874880
+    },
+    {
+      "file": "chrome-ui-04-admin-dark-1366.png",
+      "before": [
+        1366,
+        1107
+      ],
+      "after": [
+        1366,
+        1107
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1512162
+    },
+    {
+      "file": "chrome-ui-04-admin-dark-320.png",
+      "before": [
+        320,
+        1264
+      ],
+      "after": [
+        320,
+        1264
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 404480
+    },
+    {
+      "file": "chrome-ui-04-admin-light-1366.png",
+      "before": [
+        1366,
+        1107
+      ],
+      "after": [
+        1366,
+        1107
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1512162
+    },
+    {
+      "file": "chrome-ui-04-admin-light-320.png",
+      "before": [
+        320,
+        1264
+      ],
+      "after": [
+        320,
+        1264
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 404480
+    },
+    {
+      "file": "chrome-ui-04-login-dark-1366.png",
+      "before": [
+        1366,
+        775
+      ],
+      "after": [
+        1366,
+        775
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1058650
+    },
+    {
+      "file": "chrome-ui-04-login-dark-320.png",
+      "before": [
+        320,
+        844
+      ],
+      "after": [
+        320,
+        844
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 270080
+    },
+    {
+      "file": "chrome-ui-04-login-light-1366.png",
+      "before": [
+        1366,
+        775
+      ],
+      "after": [
+        1366,
+        775
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1058650
+    },
+    {
+      "file": "chrome-ui-04-login-light-320.png",
+      "before": [
+        320,
+        844
+      ],
+      "after": [
+        320,
+        844
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 270080
+    },
+    {
+      "file": "chrome-ui-04-password-dark-1366.png",
+      "before": [
+        1366,
+        911
+      ],
+      "after": [
+        1366,
+        911
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1244426
+    },
+    {
+      "file": "chrome-ui-04-password-dark-320.png",
+      "before": [
+        320,
+        844
+      ],
+      "after": [
+        320,
+        844
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 270080
+    },
+    {
+      "file": "chrome-ui-04-password-light-1366.png",
+      "before": [
+        1366,
+        911
+      ],
+      "after": [
+        1366,
+        911
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1244426
+    },
+    {
+      "file": "chrome-ui-04-password-light-320.png",
+      "before": [
+        320,
+        844
+      ],
+      "after": [
+        320,
+        844
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 270080
+    },
+    {
+      "file": "chrome-ui-07a-categories-list-dark-1366.png",
+      "before": [
+        1366,
+        768
+      ],
+      "after": [
+        1366,
+        768
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1049088
+    },
+    {
+      "file": "chrome-ui-07a-categories-list-dark-320.png",
+      "before": [
+        320,
+        1161
+      ],
+      "after": [
+        320,
+        1161
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 371520
+    },
+    {
+      "file": "chrome-ui-07a-categories-list-light-1366.png",
+      "before": [
+        1366,
+        768
+      ],
+      "after": [
+        1366,
+        768
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1049088
+    },
+    {
+      "file": "chrome-ui-07a-categories-list-light-320.png",
+      "before": [
+        320,
+        1161
+      ],
+      "after": [
+        320,
+        1161
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 371520
+    },
+    {
+      "file": "chrome-ui-07a-products-list-dark-1366.png",
+      "before": [
+        1366,
+        1068
+      ],
+      "after": [
+        1366,
+        1068
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1458888
+    },
+    {
+      "file": "chrome-ui-07a-products-list-dark-320.png",
+      "before": [
+        320,
+        1629
+      ],
+      "after": [
+        320,
+        1629
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 521280
+    },
+    {
+      "file": "chrome-ui-07a-products-list-light-1366.png",
+      "before": [
+        1366,
+        1068
+      ],
+      "after": [
+        1366,
+        1068
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1458888
+    },
+    {
+      "file": "chrome-ui-07a-products-list-light-320.png",
+      "before": [
+        320,
+        1629
+      ],
+      "after": [
+        320,
+        1629
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 521280
+    },
+    {
+      "file": "chrome-ui-07b-list-dark-1366.png",
+      "before": [
+        1366,
+        1082
+      ],
+      "after": [
+        1366,
+        1082
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1478012
+    },
+    {
+      "file": "chrome-ui-07b-list-dark-320.png",
+      "before": [
+        320,
+        1470
+      ],
+      "after": [
+        320,
+        1470
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 470400
+    },
+    {
+      "file": "chrome-ui-07b-list-light-1366.png",
+      "before": [
+        1366,
+        1082
+      ],
+      "after": [
+        1366,
+        1082
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1478012
+    },
+    {
+      "file": "chrome-ui-07b-list-light-320.png",
+      "before": [
+        320,
+        1470
+      ],
+      "after": [
+        320,
+        1470
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 470400
+    },
+    {
+      "file": "chrome-ui-07c-blind-dark-1366.png",
+      "before": [
+        1366,
+        1991
+      ],
+      "after": [
+        1366,
+        1991
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2719706
+    },
+    {
+      "file": "chrome-ui-07c-blind-dark-320.png",
+      "before": [
+        320,
+        2633
+      ],
+      "after": [
+        320,
+        2633
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 842560
+    },
+    {
+      "file": "chrome-ui-07c-blind-light-1366.png",
+      "before": [
+        1366,
+        1991
+      ],
+      "after": [
+        1366,
+        1991
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2719706
+    },
+    {
+      "file": "chrome-ui-07c-blind-light-320.png",
+      "before": [
+        320,
+        2633
+      ],
+      "after": [
+        320,
+        2633
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 842560
+    },
+    {
+      "file": "chrome-ui-07c-closed-dark-1366.png",
+      "before": [
+        1366,
+        2702
+      ],
+      "after": [
+        1366,
+        2702
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 3690932
+    },
+    {
+      "file": "chrome-ui-07c-closed-dark-320.png",
+      "before": [
+        320,
+        3896
+      ],
+      "after": [
+        320,
+        3896
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1246720
+    },
+    {
+      "file": "chrome-ui-07c-closed-light-1366.png",
+      "before": [
+        1366,
+        2702
+      ],
+      "after": [
+        1366,
+        2702
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 3690932
+    },
+    {
+      "file": "chrome-ui-07c-closed-light-320.png",
+      "before": [
+        320,
+        3896
+      ],
+      "after": [
+        320,
+        3896
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1246720
+    },
+    {
+      "file": "chrome-ui-07c-open-dark-1366.png",
+      "before": [
+        1366,
+        2491
+      ],
+      "after": [
+        1366,
+        2491
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 3402706
+    },
+    {
+      "file": "chrome-ui-07c-open-dark-320.png",
+      "before": [
+        320,
+        3647
+      ],
+      "after": [
+        320,
+        3647
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1167040
+    },
+    {
+      "file": "chrome-ui-07c-open-light-1366.png",
+      "before": [
+        1366,
+        2491
+      ],
+      "after": [
+        1366,
+        2491
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 3402706
+    },
+    {
+      "file": "chrome-ui-07c-open-light-320.png",
+      "before": [
+        320,
+        3647
+      ],
+      "after": [
+        320,
+        3647
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1167040
+    },
+    {
+      "file": "chrome-ui-07d-cash-movements-dark-1366.png",
+      "before": [
+        1366,
+        1525
+      ],
+      "after": [
+        1366,
+        1525
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2083150
+    },
+    {
+      "file": "chrome-ui-07d-cash-movements-dark-320.png",
+      "before": [
+        320,
+        3080
+      ],
+      "after": [
+        320,
+        3080
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 985600
+    },
+    {
+      "file": "chrome-ui-07d-cash-movements-light-1366.png",
+      "before": [
+        1366,
+        1525
+      ],
+      "after": [
+        1366,
+        1525
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2083150
+    },
+    {
+      "file": "chrome-ui-07d-cash-movements-light-320.png",
+      "before": [
+        320,
+        3080
+      ],
+      "after": [
+        320,
+        3080
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 985600
+    },
+    {
+      "file": "chrome-ui-07d-cash-reconciliations-dark-1366.png",
+      "before": [
+        1366,
+        1555
+      ],
+      "after": [
+        1366,
+        1555
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2124130
+    },
+    {
+      "file": "chrome-ui-07d-cash-reconciliations-dark-320.png",
+      "before": [
+        320,
+        3152
+      ],
+      "after": [
+        320,
+        3152
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1008640
+    },
+    {
+      "file": "chrome-ui-07d-cash-reconciliations-light-1366.png",
+      "before": [
+        1366,
+        1555
+      ],
+      "after": [
+        1366,
+        1555
+      ],
+      "changed_pixels": 3,
+      "total_pixels": 2124130
+    },
+    {
+      "file": "chrome-ui-07d-cash-reconciliations-light-320.png",
+      "before": [
+        320,
+        3152
+      ],
+      "after": [
+        320,
+        3152
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1008640
+    },
+    {
+      "file": "chrome-ui-07d-cash-sessions-dark-1366.png",
+      "before": [
+        1366,
+        1511
+      ],
+      "after": [
+        1366,
+        1511
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2064026
+    },
+    {
+      "file": "chrome-ui-07d-cash-sessions-dark-320.png",
+      "before": [
+        320,
+        3284
+      ],
+      "after": [
+        320,
+        3284
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1050880
+    },
+    {
+      "file": "chrome-ui-07d-cash-sessions-light-1366.png",
+      "before": [
+        1366,
+        1511
+      ],
+      "after": [
+        1366,
+        1511
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2064026
+    },
+    {
+      "file": "chrome-ui-07d-cash-sessions-light-320.png",
+      "before": [
+        320,
+        3284
+      ],
+      "after": [
+        320,
+        3284
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1050880
+    },
+    {
+      "file": "chrome-ui-07d-corrections-dark-1366.png",
+      "before": [
+        1366,
+        1582
+      ],
+      "after": [
+        1366,
+        1582
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2161012
+    },
+    {
+      "file": "chrome-ui-07d-corrections-dark-320.png",
+      "before": [
+        320,
+        3228
+      ],
+      "after": [
+        320,
+        3228
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1032960
+    },
+    {
+      "file": "chrome-ui-07d-corrections-light-1366.png",
+      "before": [
+        1366,
+        1582
+      ],
+      "after": [
+        1366,
+        1582
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2161012
+    },
+    {
+      "file": "chrome-ui-07d-corrections-light-320.png",
+      "before": [
+        320,
+        3228
+      ],
+      "after": [
+        320,
+        3228
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1032960
+    },
+    {
+      "file": "chrome-ui-07d-discounts-dark-1366.png",
+      "before": [
+        1366,
+        1656
+      ],
+      "after": [
+        1366,
+        1656
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2262096
+    },
+    {
+      "file": "chrome-ui-07d-discounts-dark-320.png",
+      "before": [
+        320,
+        3444
+      ],
+      "after": [
+        320,
+        3444
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1102080
+    },
+    {
+      "file": "chrome-ui-07d-discounts-light-1366.png",
+      "before": [
+        1366,
+        1656
+      ],
+      "after": [
+        1366,
+        1656
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2262096
+    },
+    {
+      "file": "chrome-ui-07d-discounts-light-320.png",
+      "before": [
+        320,
+        3444
+      ],
+      "after": [
+        320,
+        3444
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1102080
+    },
+    {
+      "file": "chrome-ui-07d-payments-dark-1366.png",
+      "before": [
+        1366,
+        1560
+      ],
+      "after": [
+        1366,
+        1560
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2130960
+    },
+    {
+      "file": "chrome-ui-07d-payments-dark-320.png",
+      "before": [
+        320,
+        3143
+      ],
+      "after": [
+        320,
+        3143
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1005760
+    },
+    {
+      "file": "chrome-ui-07d-payments-light-1366.png",
+      "before": [
+        1366,
+        1560
+      ],
+      "after": [
+        1366,
+        1560
+      ],
+      "changed_pixels": 4,
+      "total_pixels": 2130960
+    },
+    {
+      "file": "chrome-ui-07d-payments-light-320.png",
+      "before": [
+        320,
+        3143
+      ],
+      "after": [
+        320,
+        3143
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1005760
+    },
+    {
+      "file": "chrome-ui-07d-products-dark-1366.png",
+      "before": [
+        1366,
+        1617
+      ],
+      "after": [
+        1366,
+        1617
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2208822
+    },
+    {
+      "file": "chrome-ui-07d-products-dark-320.png",
+      "before": [
+        320,
+        3323
+      ],
+      "after": [
+        320,
+        3323
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1063360
+    },
+    {
+      "file": "chrome-ui-07d-products-light-1366.png",
+      "before": [
+        1366,
+        1617
+      ],
+      "after": [
+        1366,
+        1617
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2208822
+    },
+    {
+      "file": "chrome-ui-07d-products-light-320.png",
+      "before": [
+        320,
+        3323
+      ],
+      "after": [
+        320,
+        3323
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1063360
+    },
+    {
+      "file": "chrome-ui-07d-sales-dark-1366.png",
+      "before": [
+        1366,
+        1636
+      ],
+      "after": [
+        1366,
+        1636
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2234776
+    },
+    {
+      "file": "chrome-ui-07d-sales-dark-320.png",
+      "before": [
+        320,
+        3989
+      ],
+      "after": [
+        320,
+        3989
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1276480
+    },
+    {
+      "file": "chrome-ui-07d-sales-light-1366.png",
+      "before": [
+        1366,
+        1636
+      ],
+      "after": [
+        1366,
+        1636
+      ],
+      "changed_pixels": 2,
+      "total_pixels": 2234776
+    },
+    {
+      "file": "chrome-ui-07d-sales-light-320.png",
+      "before": [
+        320,
+        3989
+      ],
+      "after": [
+        320,
+        3989
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1276480
+    },
+    {
+      "file": "chrome-ui-07d-summary-dark-1366.png",
+      "before": [
+        1366,
+        1746
+      ],
+      "after": [
+        1366,
+        1746
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2385036
+    },
+    {
+      "file": "chrome-ui-07d-summary-dark-320.png",
+      "before": [
+        320,
+        3611
+      ],
+      "after": [
+        320,
+        3611
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1155520
+    },
+    {
+      "file": "chrome-ui-07d-summary-light-1366.png",
+      "before": [
+        1366,
+        1746
+      ],
+      "after": [
+        1366,
+        1746
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2385036
+    },
+    {
+      "file": "chrome-ui-07d-summary-light-320.png",
+      "before": [
+        320,
+        3611
+      ],
+      "after": [
+        320,
+        3611
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1155520
+    },
+    {
+      "file": "chrome-ui-08a-open-dark-1366.png",
+      "before": [
+        1366,
+        1653
+      ],
+      "after": [
+        1366,
+        1653
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2257998
+    },
+    {
+      "file": "chrome-ui-08a-open-dark-320.png",
+      "before": [
+        320,
+        2136
+      ],
+      "after": [
+        320,
+        2136
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 683520
+    },
+    {
+      "file": "chrome-ui-08a-open-light-1366.png",
+      "before": [
+        1366,
+        1653
+      ],
+      "after": [
+        1366,
+        1653
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2257998
+    },
+    {
+      "file": "chrome-ui-08a-open-light-320.png",
+      "before": [
+        320,
+        2136
+      ],
+      "after": [
+        320,
+        2136
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 683520
+    },
+    {
+      "file": "chrome-ui-08a-tables-dark-1366.png",
+      "before": [
+        1366,
+        1609
+      ],
+      "after": [
+        1366,
+        1609
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2197894
+    },
+    {
+      "file": "chrome-ui-08a-tables-dark-320.png",
+      "before": [
+        320,
+        2169
+      ],
+      "after": [
+        320,
+        2169
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 694080
+    },
+    {
+      "file": "chrome-ui-08a-tables-light-1366.png",
+      "before": [
+        1366,
+        1609
+      ],
+      "after": [
+        1366,
+        1609
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2197894
+    },
+    {
+      "file": "chrome-ui-08a-tables-light-320.png",
+      "before": [
+        320,
+        2169
+      ],
+      "after": [
+        320,
+        2169
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 694080
+    },
+    {
+      "file": "chrome-ui-08b-checkout-panel-mixed-dark-1366.png",
+      "before": [
+        1366,
+        1533
+      ],
+      "after": [
+        1366,
+        1533
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2094078
+    },
+    {
+      "file": "chrome-ui-08b-checkout-panel-mixed-dark-320.png",
+      "before": [
+        320,
+        1560
+      ],
+      "after": [
+        320,
+        1560
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 499200
+    },
+    {
+      "file": "chrome-ui-08b-checkout-panel-mixed-light-1366.png",
+      "before": [
+        1366,
+        1533
+      ],
+      "after": [
+        1366,
+        1533
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2094078
+    },
+    {
+      "file": "chrome-ui-08b-checkout-panel-mixed-light-320.png",
+      "before": [
+        320,
+        1560
+      ],
+      "after": [
+        320,
+        1560
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 499200
+    },
+    {
+      "file": "chrome-ui-08b-correction-panel-confirm-dark-1366.png",
+      "before": [
+        1366,
+        2926
+      ],
+      "after": [
+        1366,
+        2926
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 3996916
+    },
+    {
+      "file": "chrome-ui-08b-correction-panel-confirm-dark-320.png",
+      "before": [
+        320,
+        3036
+      ],
+      "after": [
+        320,
+        3036
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 971520
+    },
+    {
+      "file": "chrome-ui-08b-correction-panel-confirm-light-1366.png",
+      "before": [
+        1366,
+        2926
+      ],
+      "after": [
+        1366,
+        2926
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 3996916
+    },
+    {
+      "file": "chrome-ui-08b-correction-panel-confirm-light-320.png",
+      "before": [
+        320,
+        3036
+      ],
+      "after": [
+        320,
+        3036
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 971520
+    },
+    {
+      "file": "chrome-ui-08b-discount-panel-percent-dark-1366.png",
+      "before": [
+        1366,
+        983
+      ],
+      "after": [
+        1366,
+        983
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1342778
+    },
+    {
+      "file": "chrome-ui-08b-discount-panel-percent-dark-320.png",
+      "before": [
+        320,
+        940
+      ],
+      "after": [
+        320,
+        940
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 300800
+    },
+    {
+      "file": "chrome-ui-08b-discount-panel-percent-light-1366.png",
+      "before": [
+        1366,
+        983
+      ],
+      "after": [
+        1366,
+        983
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1342778
+    },
+    {
+      "file": "chrome-ui-08b-discount-panel-percent-light-320.png",
+      "before": [
+        320,
+        940
+      ],
+      "after": [
+        320,
+        940
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 300800
+    },
+    {
+      "file": "chrome-ui-08b-sale-actions-panel-remove-dark-1366.png",
+      "before": [
+        1366,
+        912
+      ],
+      "after": [
+        1366,
+        912
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1245792
+    },
+    {
+      "file": "chrome-ui-08b-sale-actions-panel-remove-dark-320.png",
+      "before": [
+        320,
+        850
+      ],
+      "after": [
+        320,
+        850
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 272000
+    },
+    {
+      "file": "chrome-ui-08b-sale-actions-panel-remove-light-1366.png",
+      "before": [
+        1366,
+        912
+      ],
+      "after": [
+        1366,
+        912
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1245792
+    },
+    {
+      "file": "chrome-ui-08b-sale-actions-panel-remove-light-320.png",
+      "before": [
+        320,
+        850
+      ],
+      "after": [
+        320,
+        850
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 272000
+    },
+    {
+      "file": "edge-home-dark-1366.png",
+      "before": [
+        1366,
+        768
+      ],
+      "after": [
+        1366,
+        768
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1049088
+    },
+    {
+      "file": "edge-home-light-1366.png",
+      "before": [
+        1366,
+        768
+      ],
+      "after": [
+        1366,
+        768
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1049088
+    },
+    {
+      "file": "edge-ui-04-account-dark-1366.png",
+      "before": [
+        1366,
+        2251
+      ],
+      "after": [
+        1366,
+        2251
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 3074866
+    },
+    {
+      "file": "edge-ui-04-account-light-1366.png",
+      "before": [
+        1366,
+        2251
+      ],
+      "after": [
+        1366,
+        2251
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 3074866
+    },
+    {
+      "file": "edge-ui-04-admin-dark-1366.png",
+      "before": [
+        1366,
+        1107
+      ],
+      "after": [
+        1366,
+        1107
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1512162
+    },
+    {
+      "file": "edge-ui-04-admin-light-1366.png",
+      "before": [
+        1366,
+        1107
+      ],
+      "after": [
+        1366,
+        1107
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1512162
+    },
+    {
+      "file": "edge-ui-04-login-dark-1366.png",
+      "before": [
+        1366,
+        775
+      ],
+      "after": [
+        1366,
+        775
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1058650
+    },
+    {
+      "file": "edge-ui-04-login-light-1366.png",
+      "before": [
+        1366,
+        775
+      ],
+      "after": [
+        1366,
+        775
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1058650
+    },
+    {
+      "file": "edge-ui-04-password-dark-1366.png",
+      "before": [
+        1366,
+        911
+      ],
+      "after": [
+        1366,
+        911
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1244426
+    },
+    {
+      "file": "edge-ui-04-password-light-1366.png",
+      "before": [
+        1366,
+        911
+      ],
+      "after": [
+        1366,
+        911
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1244426
+    },
+    {
+      "file": "edge-ui-07a-categories-list-dark-1366.png",
+      "before": [
+        1366,
+        768
+      ],
+      "after": [
+        1366,
+        768
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1049088
+    },
+    {
+      "file": "edge-ui-07a-categories-list-light-1366.png",
+      "before": [
+        1366,
+        768
+      ],
+      "after": [
+        1366,
+        768
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1049088
+    },
+    {
+      "file": "edge-ui-07a-products-list-dark-1366.png",
+      "before": [
+        1366,
+        1068
+      ],
+      "after": [
+        1366,
+        1068
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1458888
+    },
+    {
+      "file": "edge-ui-07a-products-list-light-1366.png",
+      "before": [
+        1366,
+        1068
+      ],
+      "after": [
+        1366,
+        1068
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1458888
+    },
+    {
+      "file": "edge-ui-07b-list-dark-1366.png",
+      "before": [
+        1366,
+        1082
+      ],
+      "after": [
+        1366,
+        1082
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1478012
+    },
+    {
+      "file": "edge-ui-07b-list-light-1366.png",
+      "before": [
+        1366,
+        1082
+      ],
+      "after": [
+        1366,
+        1082
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1478012
+    },
+    {
+      "file": "edge-ui-07c-blind-dark-1366.png",
+      "before": [
+        1366,
+        1991
+      ],
+      "after": [
+        1366,
+        1991
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2719706
+    },
+    {
+      "file": "edge-ui-07c-blind-light-1366.png",
+      "before": [
+        1366,
+        1991
+      ],
+      "after": [
+        1366,
+        1991
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2719706
+    },
+    {
+      "file": "edge-ui-07c-closed-dark-1366.png",
+      "before": [
+        1366,
+        2702
+      ],
+      "after": [
+        1366,
+        2702
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 3690932
+    },
+    {
+      "file": "edge-ui-07c-closed-light-1366.png",
+      "before": [
+        1366,
+        2702
+      ],
+      "after": [
+        1366,
+        2702
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 3690932
+    },
+    {
+      "file": "edge-ui-07c-open-dark-1366.png",
+      "before": [
+        1366,
+        2491
+      ],
+      "after": [
+        1366,
+        2491
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 3402706
+    },
+    {
+      "file": "edge-ui-07c-open-light-1366.png",
+      "before": [
+        1366,
+        2491
+      ],
+      "after": [
+        1366,
+        2491
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 3402706
+    },
+    {
+      "file": "edge-ui-07d-cash-movements-dark-1366.png",
+      "before": [
+        1366,
+        1525
+      ],
+      "after": [
+        1366,
+        1525
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2083150
+    },
+    {
+      "file": "edge-ui-07d-cash-movements-light-1366.png",
+      "before": [
+        1366,
+        1525
+      ],
+      "after": [
+        1366,
+        1525
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2083150
+    },
+    {
+      "file": "edge-ui-07d-cash-reconciliations-dark-1366.png",
+      "before": [
+        1366,
+        1555
+      ],
+      "after": [
+        1366,
+        1555
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2124130
+    },
+    {
+      "file": "edge-ui-07d-cash-reconciliations-light-1366.png",
+      "before": [
+        1366,
+        1555
+      ],
+      "after": [
+        1366,
+        1555
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2124130
+    },
+    {
+      "file": "edge-ui-07d-cash-sessions-dark-1366.png",
+      "before": [
+        1366,
+        1511
+      ],
+      "after": [
+        1366,
+        1511
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2064026
+    },
+    {
+      "file": "edge-ui-07d-cash-sessions-light-1366.png",
+      "before": [
+        1366,
+        1511
+      ],
+      "after": [
+        1366,
+        1511
+      ],
+      "changed_pixels": 4,
+      "total_pixels": 2064026
+    },
+    {
+      "file": "edge-ui-07d-corrections-dark-1366.png",
+      "before": [
+        1366,
+        1582
+      ],
+      "after": [
+        1366,
+        1582
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2161012
+    },
+    {
+      "file": "edge-ui-07d-corrections-light-1366.png",
+      "before": [
+        1366,
+        1582
+      ],
+      "after": [
+        1366,
+        1582
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2161012
+    },
+    {
+      "file": "edge-ui-07d-discounts-dark-1366.png",
+      "before": [
+        1366,
+        1656
+      ],
+      "after": [
+        1366,
+        1656
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2262096
+    },
+    {
+      "file": "edge-ui-07d-discounts-light-1366.png",
+      "before": [
+        1366,
+        1656
+      ],
+      "after": [
+        1366,
+        1656
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2262096
+    },
+    {
+      "file": "edge-ui-07d-payments-dark-1366.png",
+      "before": [
+        1366,
+        1560
+      ],
+      "after": [
+        1366,
+        1560
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2130960
+    },
+    {
+      "file": "edge-ui-07d-payments-light-1366.png",
+      "before": [
+        1366,
+        1560
+      ],
+      "after": [
+        1366,
+        1560
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2130960
+    },
+    {
+      "file": "edge-ui-07d-products-dark-1366.png",
+      "before": [
+        1366,
+        1617
+      ],
+      "after": [
+        1366,
+        1617
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2208822
+    },
+    {
+      "file": "edge-ui-07d-products-light-1366.png",
+      "before": [
+        1366,
+        1617
+      ],
+      "after": [
+        1366,
+        1617
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2208822
+    },
+    {
+      "file": "edge-ui-07d-sales-dark-1366.png",
+      "before": [
+        1366,
+        1636
+      ],
+      "after": [
+        1366,
+        1636
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2234776
+    },
+    {
+      "file": "edge-ui-07d-sales-light-1366.png",
+      "before": [
+        1366,
+        1636
+      ],
+      "after": [
+        1366,
+        1636
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2234776
+    },
+    {
+      "file": "edge-ui-07d-summary-dark-1366.png",
+      "before": [
+        1366,
+        1746
+      ],
+      "after": [
+        1366,
+        1746
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2385036
+    },
+    {
+      "file": "edge-ui-07d-summary-light-1366.png",
+      "before": [
+        1366,
+        1746
+      ],
+      "after": [
+        1366,
+        1746
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2385036
+    },
+    {
+      "file": "edge-ui-08a-open-dark-1366.png",
+      "before": [
+        1366,
+        1653
+      ],
+      "after": [
+        1366,
+        1653
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2257998
+    },
+    {
+      "file": "edge-ui-08a-open-light-1366.png",
+      "before": [
+        1366,
+        1653
+      ],
+      "after": [
+        1366,
+        1653
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2257998
+    },
+    {
+      "file": "edge-ui-08a-tables-dark-1366.png",
+      "before": [
+        1366,
+        1609
+      ],
+      "after": [
+        1366,
+        1609
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2197894
+    },
+    {
+      "file": "edge-ui-08a-tables-light-1366.png",
+      "before": [
+        1366,
+        1609
+      ],
+      "after": [
+        1366,
+        1609
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2197894
+    },
+    {
+      "file": "edge-ui-08b-checkout-panel-mixed-dark-1366.png",
+      "before": [
+        1366,
+        1533
+      ],
+      "after": [
+        1366,
+        1533
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2094078
+    },
+    {
+      "file": "edge-ui-08b-checkout-panel-mixed-light-1366.png",
+      "before": [
+        1366,
+        1533
+      ],
+      "after": [
+        1366,
+        1533
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 2094078
+    },
+    {
+      "file": "edge-ui-08b-correction-panel-confirm-dark-1366.png",
+      "before": [
+        1366,
+        2926
+      ],
+      "after": [
+        1366,
+        2926
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 3996916
+    },
+    {
+      "file": "edge-ui-08b-correction-panel-confirm-light-1366.png",
+      "before": [
+        1366,
+        2926
+      ],
+      "after": [
+        1366,
+        2926
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 3996916
+    },
+    {
+      "file": "edge-ui-08b-discount-panel-percent-dark-1366.png",
+      "before": [
+        1366,
+        983
+      ],
+      "after": [
+        1366,
+        983
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1342778
+    },
+    {
+      "file": "edge-ui-08b-discount-panel-percent-light-1366.png",
+      "before": [
+        1366,
+        983
+      ],
+      "after": [
+        1366,
+        983
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1342778
+    },
+    {
+      "file": "edge-ui-08b-sale-actions-panel-remove-dark-1366.png",
+      "before": [
+        1366,
+        912
+      ],
+      "after": [
+        1366,
+        912
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1245792
+    },
+    {
+      "file": "edge-ui-08b-sale-actions-panel-remove-light-1366.png",
+      "before": [
+        1366,
+        912
+      ],
+      "after": [
+        1366,
+        912
+      ],
+      "changed_pixels": 0,
+      "total_pixels": 1245792
+    }
+  ]
+}

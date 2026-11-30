@@ -1,0 +1,161 @@
+{
+  "checks": [
+    {
+      "id": "ui-04-account",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-04-admin",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-04-login",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-04-password",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-07a-categories-list",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-07a-products-list",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-07b-list",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-07c-blind",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-07c-closed",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-07c-open",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-07d-cash-movements",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-07d-cash-reconciliations",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-07d-cash-sessions",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-07d-corrections",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-07d-discounts",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-07d-payments",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-07d-products",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-07d-sales",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-07d-summary",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-08a-open",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-08a-tables",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-08b-checkout-panel-mixed",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-08b-correction-panel-confirm",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-08b-discount-panel-percent",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "ui-08b-sale-actions-panel-remove",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    },
+    {
+      "id": "home",
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,346 @@
+{
+  "scope": "Public and unauthenticated HTTP/browser checks on the existing local app; GET only, no credentials, business forms or real financial operations.",
+  "checks": [
+    {
+      "engine": "chrome",
+      "route": "/",
+      "theme": "light",
+      "status": 200,
+      "main": 1,
+      "compiler": false,
+      "localCSS": true,
+      "font": true,
+      "overflow": false,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/",
+      "theme": "dark",
+      "status": 200,
+      "main": 1,
+      "compiler": false,
+      "localCSS": true,
+      "font": true,
+      "overflow": false,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/",
+      "theme": "dark",
+      "status": 200,
+      "main": 1,
+      "compiler": false,
+      "localCSS": true,
+      "font": true,
+      "overflow": false,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/login",
+      "theme": "light",
+      "status": 200,
+      "main": 1,
+      "compiler": false,
+      "localCSS": true,
+      "font": true,
+      "overflow": false,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/login",
+      "theme": "dark",
+      "status": 200,
+      "main": 1,
+      "compiler": false,
+      "localCSS": true,
+      "font": true,
+      "overflow": false,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/login",
+      "theme": "dark",
+      "status": 200,
+      "main": 1,
+      "compiler": false,
+      "localCSS": true,
+      "font": true,
+      "overflow": false,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/account",
+      "guest": true,
+      "status": 302,
+      "redirectsToLogin": true,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/admin",
+      "guest": true,
+      "status": 302,
+      "redirectsToLogin": true,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/auth/password",
+      "guest": true,
+      "status": 302,
+      "redirectsToLogin": true,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/admin/catalog/categories",
+      "guest": true,
+      "status": 302,
+      "redirectsToLogin": true,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/admin/catalog/products",
+      "guest": true,
+      "status": 302,
+      "redirectsToLogin": true,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/admin/sales/reasons",
+      "guest": true,
+      "status": 302,
+      "redirectsToLogin": true,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/cash",
+      "guest": true,
+      "status": 302,
+      "redirectsToLogin": true,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/pos",
+      "guest": true,
+      "status": 302,
+      "redirectsToLogin": true,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/reports",
+      "guest": true,
+      "status": 302,
+      "redirectsToLogin": true,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/api/v1/users",
+      "guest": true,
+      "status": 404,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/api/v1/catalog/products",
+      "guest": true,
+      "status": 401,
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "route": "/api/v1/sales",
+      "guest": true,
+      "status": 401,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/",
+      "theme": "light",
+      "status": 200,
+      "main": 1,
+      "compiler": false,
+      "localCSS": true,
+      "font": true,
+      "overflow": false,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/",
+      "theme": "dark",
+      "status": 200,
+      "main": 1,
+      "compiler": false,
+      "localCSS": true,
+      "font": true,
+      "overflow": false,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/",
+      "theme": "dark",
+      "status": 200,
+      "main": 1,
+      "compiler": false,
+      "localCSS": true,
+      "font": true,
+      "overflow": false,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/login",
+      "theme": "light",
+      "status": 200,
+      "main": 1,
+      "compiler": false,
+      "localCSS": true,
+      "font": true,
+      "overflow": false,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/login",
+      "theme": "dark",
+      "status": 200,
+      "main": 1,
+      "compiler": false,
+      "localCSS": true,
+      "font": true,
+      "overflow": false,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/login",
+      "theme": "dark",
+      "status": 200,
+      "main": 1,
+      "compiler": false,
+      "localCSS": true,
+      "font": true,
+      "overflow": false,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/account",
+      "guest": true,
+      "status": 302,
+      "redirectsToLogin": true,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/admin",
+      "guest": true,
+      "status": 302,
+      "redirectsToLogin": true,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/auth/password",
+      "guest": true,
+      "status": 302,
+      "redirectsToLogin": true,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/admin/catalog/categories",
+      "guest": true,
+      "status": 302,
+      "redirectsToLogin": true,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/admin/catalog/products",
+      "guest": true,
+      "status": 302,
+      "redirectsToLogin": true,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/admin/sales/reasons",
+      "guest": true,
+      "status": 302,
+      "redirectsToLogin": true,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/cash",
+      "guest": true,
+      "status": 302,
+      "redirectsToLogin": true,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/pos",
+      "guest": true,
+      "status": 302,
+      "redirectsToLogin": true,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/reports",
+      "guest": true,
+      "status": 302,
+      "redirectsToLogin": true,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/api/v1/users",
+      "guest": true,
+      "status": 404,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/api/v1/catalog/products",
+      "guest": true,
+      "status": 401,
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "route": "/api/v1/sales",
+      "guest": true,
+      "status": 401,
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "engines": [
+    {
+      "engine": "chrome",
+      "version": "158.0.8127.37"
+    },
+    {
+      "engine": "edge",
+      "version": "158.0.4370.45"
+    }
+  ]
+}
