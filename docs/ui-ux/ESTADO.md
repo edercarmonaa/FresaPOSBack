@@ -2,6 +2,8 @@
 
 Iteración posterior al cierre, solicitada el 30/11/2026: [barra superior con menú principal y submenús](navbar-01.md). Disponible para revisión del responsable; conserva la aceptación histórica de UI-11.
 
+Ajuste posterior de la cabecera: [nombre del usuario y botón de cierre de sesión junto al tema](qa/header-02/README.md), implementado y validado para revisión.
+
 Actualizado: 30/11/2026. Índice vivo; las entregas y evidencias históricas conservan su contenido. Los marcadores de merge recibidos se corrigieron conservando las copias de entrada en [QA inicial](qa/ui-11/initial-status-document.md.txt) y en el [registro de aceptación](aceptaciones/ui-11/estado-recibido.md.txt).
 
 | Etapa | Estado | Evidencia |
