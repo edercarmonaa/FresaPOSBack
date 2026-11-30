@@ -21,6 +21,8 @@
         </form>
     @endif
     @if($receipt !== [])
+        <dialog class="ui-cash-summary-dialog" data-cash-summary-dialog wire:ignore.self wire:key="cash-summary-{{ $receipt['id'] }}" aria-labelledby="cash-summary-dialog-title">
+            <div class="ui-cash-summary-heading"><h2 id="cash-summary-dialog-title" class="ui-section-title">Resumen del cierre de caja</h2><button type="button" class="ui-shell-button" data-cash-summary-close aria-label="Cerrar resumen" title="Cerrar resumen"><x-ui.icon name="close" /></button></div>
         <article data-closing-receipt class="ui-cash-receipt" aria-labelledby="closing-result-title">
             <h3 id="closing-result-title" class="ui-section-title">Caja cerrada · {{ ['balanced'=>'Caja cuadrada','shortage'=>'Faltante','surplus'=>'Sobrante'][$receipt['outcome']] }}</h3>
             <dl class="ui-cash-details">
@@ -31,6 +33,8 @@
             <h4 class="font-bold">Pagos confirmados por método</h4><ul>@forelse($receipt['payment_methods'] as $method)<li>{{ ['cash'=>'Efectivo','card'=>'Tarjeta','transfer'=>'Transferencia','other'=>'Otro'][$method['method_code']] }}: $ {{ $method['applied_amount'] }} · {{ $method['payment_count'] }} pagos</li>@empty<li>Sin pagos de venta en esta sesión.</li>@endforelse</ul>
             <p>No se generan ajustes para compensar diferencias. Para otro turno, abre expresamente una nueva sesión y registra su fondo inicial.</p>
         </article>
+            <div class="ui-cash-summary-footer"><button type="button" class="ui-button ui-button--secondary" data-cash-summary-close>Cerrar</button></div>
+        </dialog>
     @endif
     <div class="ui-cash-history">
         <h3 class="ui-section-title">Historial de cierres</h3>
@@ -42,9 +46,19 @@
             <button type="submit" wire:loading.attr="disabled" class="ui-button ui-button--secondary">Filtrar historial</button>
         </form>
         <p>{{ $history['total'] }} cierres · Página {{ $history['page'] }}</p>
-        <div class="ui-cash-history-grid">@forelse($history['items'] as $item)
-            <article class="ui-cash-history-card"><h4 class="font-semibold">{{ $item['register_name'] }} · {{ $item['closed_at'] }}</h4><p class="ui-cash-reference">Sesión {{ $item['cash_session_id'] }}</p><p>Esperado $ {{ $item['expected_cash'] }} · Contado $ {{ $item['counted_cash'] }} · Diferencia $ {{ $item['difference'] }}</p><button type="button" wire:click="showClosing('{{ $item['cash_session_id'] }}')" wire:loading.attr="disabled" class="ui-button ui-button--secondary">Ver resumen del cierre</button></article>
-        @empty<p>No hay cierres para estos filtros.</p>@endforelse</div>
+        <p wire:loading wire:target="showClosing" role="status">Cargando resumen del cierre…</p>
+        <div class="ui-cash-history-scroll" role="region" aria-label="Historial de cierres de caja" tabindex="0">
+            <table class="ui-cash-history-table">
+                <caption class="ui-sr-only">Historial de cierres de caja</caption>
+                <thead><tr><th scope="col">Caja</th><th scope="col">Cierre UTC</th><th scope="col">Sesión</th><th scope="col">Esperado</th><th scope="col">Contado</th><th scope="col">Diferencia</th><th scope="col">Resumen</th></tr></thead>
+                <tbody>@forelse($history['items'] as $item)
+                    <tr wire:key="cash-history-{{ $item['cash_session_id'] }}">
+                        <td>{{ $item['register_name'] }}</td><td><time datetime="{{ $item['closed_at'] }}">{{ $item['closed_at'] }}</time></td><td class="ui-cash-reference">{{ $item['cash_session_id'] }}</td><td class="ui-cash-history-amount">$ {{ $item['expected_cash'] }}</td><td class="ui-cash-history-amount">$ {{ $item['counted_cash'] }}</td><td class="ui-cash-history-amount">$ {{ $item['difference'] }}</td>
+                        <td><button type="button" wire:click="showClosing('{{ $item['cash_session_id'] }}')" wire:loading.attr="disabled" class="ui-shell-button" data-cash-history-summary="{{ $item['cash_session_id'] }}" aria-label="Ver resumen del cierre" title="Ver resumen del cierre" aria-haspopup="dialog"><x-ui.icon name="eye" /></button></td>
+                    </tr>
+                @empty<tr><td colspan="7">No hay cierres para estos filtros.</td></tr>@endforelse</tbody>
+            </table>
+        </div>
         <nav aria-label="Páginas de cierres" class="ui-admin-actions"><button type="button" wire:click="changePage({{ max(1,$page-1) }})" @disabled($page<=1) wire:loading.attr="disabled" class="ui-button ui-button--secondary">Anterior</button><button type="button" wire:click="changePage({{ $page+1 }})" @disabled($page*10 >= $history['total']) wire:loading.attr="disabled" class="ui-button ui-button--secondary">Siguiente</button></nav>
     </div>
 </section>

@@ -43,7 +43,7 @@ class CashPresentationTest extends TestCase
         };
         $old = Blade::render(FixtureData::source($name, true), $data);
         $new = Blade::render(FixtureData::source($name), $data);
-        $this->assertSame($this->contract($old), $this->contract($new));
+        $this->assertSame($name === 'closing-panel' ? $this->closingContract($old) : $this->contract($old), $name === 'closing-panel' ? $this->closingContract($new) : $this->contract($new));
         $this->assertStringNotContainsString('<script>alert(', $new);
         if ($name === 'cash-desk' && $state === 'blind') {
             $this->assertStringNotContainsString('100.0000', $new);
@@ -65,6 +65,33 @@ class CashPresentationTest extends TestCase
             $this->assertNotEmpty($before[0]);
             $this->assertSame($before[0], $after[0]);
         }
+    }
+
+    private function closingContract(string $html): array
+    {
+        $document = new DOMDocument;
+        @$document->loadHTML('<?xml encoding="UTF-8">'.$html, LIBXML_NONET);
+        $dom = new DOMXPath($document);
+        $text = fn ($node) => $node ? trim(preg_replace('/\s+/u', ' ', $node->textContent)) : '';
+        $controls = [];
+        foreach ($dom->query('//form | //input | //select | //textarea | //option | //label | //button[@*[starts-with(name(), "wire:")]] | //a') as $node) {
+            $attributes = [];
+            foreach ($node->attributes as $attribute) {
+                if (! in_array($attribute->name, ['class', 'style', 'title', 'aria-label', 'aria-haspopup', 'data-cash-history-summary'], true)) {
+                    $attributes[$attribute->name] = in_array($attribute->name, ['disabled', 'required'], true) ? true : $attribute->value;
+                }
+            }
+            ksort($attributes);
+            $controls[] = [$node->nodeName, $attributes, $node->getAttribute('aria-label') ?: $text($node)];
+        }
+        $messages = [];
+        foreach ($dom->query('//*[@role="alert" or @role="status"]') as $node) {
+            if (! $node->hasAttribute('wire:target')) {
+                $messages[] = $text($node);
+            }
+        }
+
+        return ['controls' => $controls, 'messages' => $messages, 'receipt' => $text($dom->query('//*[@data-closing-receipt]')->item(0))];
     }
 
     private function contract(string $html): array

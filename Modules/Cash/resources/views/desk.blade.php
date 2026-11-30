@@ -5,6 +5,7 @@
 @endpush
 @push('scripts')
     <script src="{{ asset('js/ui/cash-tabs.js') }}" defer></script>
+    <script src="{{ asset('js/ui/cash-history.js') }}" defer></script>
 @endpush
 @section('content')
     <x-ui.admin-assets />

@@ -1,0 +1,7 @@
+{
+  "scope": "Real Blade fixtures, mocked browser requests, simulated Livewire DOM/effects; backend event covered separately by Livewire PHP tests. No operational SQL or financial writes.",
+  "states": [],
+  "modalChecks": [],
+  "errors": [],
+  "failure": "Error: Focus remains inside modal\n    at assert (C:\\Repos\\FresaPOSBack\\docs\\ui-ux\\qa\\cash-history-05\\browser.cjs:5:64)\n    at C:\\Repos\\FresaPOSBack\\docs\\ui-ux\\qa\\cash-history-05\\browser.cjs:79:8"
+}

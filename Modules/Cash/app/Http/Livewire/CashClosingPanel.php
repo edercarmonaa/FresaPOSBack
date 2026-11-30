@@ -206,6 +206,7 @@ final class CashClosingPanel extends Component
         $this->attempt(function () use ($actor, $sessionId): void {
             // Consultar historial no cambia la intención actual ni su UUID.
             $this->receipt = app(CashClosings::class)->reconciliation($actor, $sessionId);
+            $this->dispatch('cash-closing-summary-ready');
         });
     }
 

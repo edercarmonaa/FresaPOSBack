@@ -1,5 +1,5 @@
 <x-ui.nav-group label="Ventas" id="ui-nav-sales">@include('sales::navigation')</x-ui.nav-group>
-<x-ui.nav-group label="Caja" id="ui-nav-cash">@include('cash::navigation')</x-ui.nav-group>
+@include('cash::navigation')
 @unless(request()->routeIs('sales.pos'))
     <x-ui.nav-group label="Catálogo" id="ui-nav-catalog">@include('catalog::navigation')</x-ui.nav-group>
 @endunless
