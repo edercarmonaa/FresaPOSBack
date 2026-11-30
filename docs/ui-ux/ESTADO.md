@@ -4,6 +4,8 @@ Iteración posterior al cierre, solicitada el 30/11/2026: [barra superior con me
 
 Ajuste posterior de la cabecera: [nombre del usuario y botón de cierre de sesión junto al tema](qa/header-02/README.md), implementado y validado para revisión.
 
+Reubicación solicitada: [Mi cuenta dentro de Administración](qa/account-03/README.md), implementada y validada; expectativa histórica ajustada con autorización expresa. Suite web y arquitectura: 448 pruebas, 2606 aserciones, aprobadas.
+
 Actualizado: 30/11/2026. Índice vivo; las entregas y evidencias históricas conservan su contenido. Los marcadores de merge recibidos se corrigieron conservando las copias de entrada en [QA inicial](qa/ui-11/initial-status-document.md.txt) y en el [registro de aceptación](aceptaciones/ui-11/estado-recibido.md.txt).
 
 | Etapa | Estado | Evidencia |

@@ -49,7 +49,14 @@ class LayoutNavigationTest extends TestCase
                 $legacy .= Blade::render(file_get_contents(base_path('tests/Fixtures/UI03/'.$fixture.'.blade.php')));
             }
             $current = view('layouts.partials.navigation')->render();
-            $this->assertSame($this->links($legacy), $this->links($current), $routeName.' / '.implode(',', $abilities));
+            $expectedLinks = [];
+            foreach ($this->links($legacy) as $link) {
+                if ($link === [route('auth.account'), 'Mi cuenta'] && in_array($link, $expectedLinks, true)) {
+                    continue;
+                }
+                $expectedLinks[] = $link;
+            }
+            $this->assertSame($expectedLinks, $this->links($current), $routeName.' / '.implode(',', $abilities));
         }
     }
 
