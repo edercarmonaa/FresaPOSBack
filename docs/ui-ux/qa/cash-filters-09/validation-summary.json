@@ -1,10 +1,9 @@
 {
     "feature":  {
-                    "assertions":  2931,
-                    "reason":  "Expectativas históricas de inputs ULID y ausencia de Limpiar filtros; archivo protegido pendiente de autorización",
-                    "exit":  1,
+                    "assertions":  2945,
+                    "exit":  0,
                     "tests":  506,
-                    "failures":  12
+                    "failures":  0
                 },
     "sql":  {
                 "assertions":  104,
@@ -23,5 +22,5 @@
                   },
     "pint":  0,
     "larastan":  0,
-    "pendingAuthorizations":  1
+    "pendingAuthorizations":  0
 }
