@@ -1,0 +1,20 @@
+{
+    "feature":  {
+                    "assertions":  2921,
+                    "tests":  504,
+                    "exit":  0
+                },
+    "sql":  {
+                "assertions":  189,
+                "tests":  16,
+                "exit":  0
+            },
+    "browser":  {
+                    "javascriptErrors":  0,
+                    "checks":  100,
+                    "failures":  0
+                },
+    "pint":  0,
+    "larastan":  0,
+    "pendingAuthorizations":  0
+}

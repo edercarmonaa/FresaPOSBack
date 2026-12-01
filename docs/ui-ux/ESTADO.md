@@ -38,3 +38,5 @@ Actualizado: 30/11/2026. Índice vivo; las entregas y evidencias históricas con
 Aplicación operativa: http://127.0.0.1:8080. QA aislado de cierre: http://127.0.0.1:8105/after-home.html.
 
 Los prototipos UI-01 y UI-02 se documentaron en http://127.0.0.1:8091 y http://127.0.0.1:8092. Su disponibilidad actual no se presume a partir de ese registro histórico. El cierre con observaciones queda registrado en la aceptación de UI-11; no se inicia otra etapa automáticamente.
+
+01/12/2026: [Caja: fechas, responsable y modal de arqueo](qa/cash-count-modal-08/README.md), implementado y validado. 504 pruebas web/arquitectura, 16 SQL y 100 comprobaciones de navegador aprobadas; Pint y Larastan sin errores. Adaptación de CashPresentationTest autorizada expresamente.

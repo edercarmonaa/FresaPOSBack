@@ -165,6 +165,9 @@ final class CashClosingPanel extends Component
     public function confirmClosing(): void
     {
         $actor = $this->actor('cash.close');
+        if ($this->receipt !== []) {
+            return;
+        }
         if (! $this->submitted) {
             try {
                 DecimalCapture::require($this->countedCash, 'countedCash');
@@ -189,6 +192,7 @@ final class CashClosingPanel extends Component
             $this->receipt = app(CashClosings::class)->close($actor, $this->cashSessionId, $this->countedCash, $this->observation, $this->key);
             $this->pending = false;
             $this->formOpen = false;
+            $this->clearCount();
             $this->dispatch('cash-session-closed');
         });
     }
@@ -205,8 +209,40 @@ final class CashClosingPanel extends Component
             if (in_array($state->state, ['completed', 'expired'], true) && $state->operation === 'cash.session.close' && $state->resourceId === $this->cashSessionId) {
                 $this->receipt = app(CashClosings::class)->reconciliation($actor, $this->cashSessionId);
                 $this->formOpen = false;
+                $this->clearCount();
                 $this->dispatch('cash-session-closed');
             }
+        });
+    }
+
+    private function clearCount(): void
+    {
+        $this->countedCash = '';
+        $this->observation = '';
+    }
+
+    public function cancelClosing(): void
+    {
+        $actor = $this->actor('cash.close');
+        $this->attempt(function () use ($actor): void {
+            if ($this->submitted) {
+                $this->queryClosing();
+                if ($this->receipt !== []) {
+                    return;
+                }
+                $state = app(IdempotentOperations::class)->status(OperationIntent::context($actor), $this->key);
+                if ($state->state !== 'failed') {
+                    $this->addError('closing', 'El resultado del cierre aún no está confirmado. Conserva el conteo y consulta o reintenta la misma intención.');
+
+                    return;
+                }
+            }
+            $this->clearCount();
+            $this->submitted = false;
+            $this->formOpen = false;
+            $this->pending = false;
+            $this->remember();
+            $this->dispatch('cash-count-cancelled');
         });
     }
 

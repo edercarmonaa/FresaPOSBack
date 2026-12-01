@@ -1,0 +1,816 @@
+{
+  "scope": "Fixtures Blade actuales sin SQL, sesión ni hidratación Livewire. Se simulan únicamente los eventos de respuesta del servidor para comprobar el diálogo nativo; limpieza y registro reales se verifican en PHPUnit SQL.",
+  "engines": [
+    {
+      "engine": "chrome",
+      "version": "158.0.8127.37"
+    },
+    {
+      "engine": "edge",
+      "version": "158.0.4370.45"
+    }
+  ],
+  "checks": [
+    {
+      "name": "Initially closed",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Server event opens modal and focuses type",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Only confirm and cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Rejects three decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Accepts two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Tab cycles to first control",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Fits viewport and controls have touch height",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "geometry": {
+        "x": 373,
+        "y": 96,
+        "width": 620,
+        "height": 652,
+        "viewportWidth": 1366,
+        "viewportHeight": 844,
+        "overflow": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Escape requests server cancellation before closing",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Server close restores focus",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Initially closed",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Server event opens modal and focuses type",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Only confirm and cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Rejects three decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Accepts two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Tab cycles to first control",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Fits viewport and controls have touch height",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "geometry": {
+        "x": 373,
+        "y": 96,
+        "width": 620,
+        "height": 652,
+        "viewportWidth": 1366,
+        "viewportHeight": 844,
+        "overflow": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Escape requests server cancellation before closing",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Server close restores focus",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Initially closed",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Server event opens modal and focuses type",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Only confirm and cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Rejects three decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Accepts two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Tab cycles to first control",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Fits viewport and controls have touch height",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "x": 17,
+        "y": 90.25,
+        "width": 356,
+        "height": 663.5,
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "overflow": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Escape requests server cancellation before closing",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Server close restores focus",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Initially closed",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Server event opens modal and focuses type",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Only confirm and cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Rejects three decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Accepts two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Tab cycles to first control",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Fits viewport and controls have touch height",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "x": 17,
+        "y": 90.25,
+        "width": 356,
+        "height": 663.5,
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "overflow": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Escape requests server cancellation before closing",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Server close restores focus",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Initially closed",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "Server event opens modal and focuses type",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "Only confirm and cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "Rejects three decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "Accepts two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "Tab cycles to first control",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "Fits viewport and controls have touch height",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "geometry": {
+        "x": 17,
+        "y": 50.5,
+        "width": 286,
+        "height": 743,
+        "viewportWidth": 320,
+        "viewportHeight": 844,
+        "overflow": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Escape requests server cancellation before closing",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "Server close restores focus",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "Initially closed",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "Server event opens modal and focuses type",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "Only confirm and cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "Rejects three decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "Accepts two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "Tab cycles to first control",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "Fits viewport and controls have touch height",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "geometry": {
+        "x": 17,
+        "y": 50.5,
+        "width": 286,
+        "height": 743,
+        "viewportWidth": 320,
+        "viewportHeight": 844,
+        "overflow": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Escape requests server cancellation before closing",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "Server close restores focus",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "Initially closed",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Server event opens modal and focuses type",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Only confirm and cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Rejects three decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Accepts two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Tab cycles to first control",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Fits viewport and controls have touch height",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "geometry": {
+        "x": 373,
+        "y": 96,
+        "width": 620,
+        "height": 652,
+        "viewportWidth": 1366,
+        "viewportHeight": 844,
+        "overflow": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Escape requests server cancellation before closing",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Server close restores focus",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Initially closed",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Server event opens modal and focuses type",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Only confirm and cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Rejects three decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Accepts two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Tab cycles to first control",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Fits viewport and controls have touch height",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "geometry": {
+        "x": 373,
+        "y": 96,
+        "width": 620,
+        "height": 652,
+        "viewportWidth": 1366,
+        "viewportHeight": 844,
+        "overflow": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Escape requests server cancellation before closing",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Server close restores focus",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Initially closed",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Server event opens modal and focuses type",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Only confirm and cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Rejects three decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Accepts two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Tab cycles to first control",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Fits viewport and controls have touch height",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "x": 17,
+        "y": 90.25,
+        "width": 356,
+        "height": 663.5,
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "overflow": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Escape requests server cancellation before closing",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Server close restores focus",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Initially closed",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Server event opens modal and focuses type",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Only confirm and cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Rejects three decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Accepts two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Tab cycles to first control",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Fits viewport and controls have touch height",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "x": 17,
+        "y": 90.25,
+        "width": 356,
+        "height": 663.5,
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "overflow": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Escape requests server cancellation before closing",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Server close restores focus",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    }
+  ],
+  "errors": []
+}

@@ -48,6 +48,13 @@ final class CashDesk extends Component
         $this->status = 'Estado actualizado. Para otro turno registra una nueva apertura expresamente.';
     }
 
+    #[On('cash-count-cancelled')]
+    public function cancelBlindCount(): void
+    {
+        $this->actor('cash.close');
+        $this->counting = false;
+    }
+
     public function mount(): void
     {
         $this->actorContext = app(CashAccess::class)->require()->id;

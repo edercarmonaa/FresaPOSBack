@@ -13,6 +13,7 @@ use Modules\Core\Contracts\DecimalCapture;
 use Modules\Core\Contracts\IdempotentOperations;
 use Modules\Core\Contracts\OperationIntent;
 use Modules\Core\Contracts\OperationRejected;
+use Modules\Users\Contracts\IdentityAccess;
 
 final class CashMovementsPanel extends Component
 {
@@ -74,7 +75,7 @@ final class CashMovementsPanel extends Component
         if ($this->pending) {
             $this->status = 'La operación sigue en proceso. Consulta su estado antes de preparar otra.';
         } elseif ($this->resolved) {
-            $this->status = $state->state === 'completed' ? 'Operación confirmada. Consulta su movimiento en el historial antes de preparar otra.' : 'La intención fue rechazada. Puedes preparar otra operación explícitamente.';
+            $this->status = $state->state === 'completed' ? 'Movimiento confirmado' : 'La intención fue rechazada. Puedes preparar otra operación explícitamente.';
             if ($state->state === 'completed') {
                 $this->clearMovementFields();
                 $this->dispatch('cash-movement-modal-close');
@@ -149,9 +150,9 @@ final class CashMovementsPanel extends Component
 
                 return;
             }
-            $movement = app(CashMovements::class)->record($actor, $this->cashSessionId, $this->movementType, $this->amount, $this->concept, $this->movementKey);
+            app(CashMovements::class)->record($actor, $this->cashSessionId, $this->movementType, $this->amount, $this->concept, $this->movementKey);
             $this->resolved = true;
-            $this->status = 'Movimiento confirmado: '.$movement->id.'. No se duplicará al reintentar.';
+            $this->status = 'Movimiento confirmado';
             $this->page = 1;
             $this->clearMovementFields();
             $this->dispatch('cash-movement-modal-close');
@@ -186,6 +187,14 @@ final class CashMovementsPanel extends Component
             $this->cashSessionId = $history['balance']['cash_session_id'];
         }
 
-        return view('cash::livewire.movements-panel', compact('history', 'canMove'));
+        $responsibles = [];
+        foreach ($history['items'] as $movement) {
+            if (! array_key_exists($movement->createdBy, $responsibles)) {
+                $identity = app(IdentityAccess::class)->inspect($movement->createdBy);
+                $responsibles[$movement->createdBy] = $identity === null ? 'Usuario no disponible' : $identity->name;
+            }
+        }
+
+        return view('cash::livewire.movements-panel', compact('history', 'canMove', 'responsibles'));
     }
 }

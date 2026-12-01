@@ -6,6 +6,7 @@ use DOMDocument;
 use DOMXPath;
 use Illuminate\Support\Facades\Blade;
 use Illuminate\Support\Facades\Schema;
+use Modules\Cash\Http\CashDateTime;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\Fixtures\UI07C\FixtureData;
 use Tests\Support\DecimalPresentationExpectations;
@@ -44,6 +45,10 @@ class CashPresentationTest extends TestCase
         };
         $old = Blade::render(FixtureData::source($name, true), $data);
         $new = Blade::render(FixtureData::source($name), $data);
+        $old = $this->updatedPresentation($old, $name);
+        if ($name === 'closing-panel') {
+            $new = $this->normalizeCountMarkup($new);
+        }
         if ($name === 'movements-panel') {
             $old = $this->normalizeMovementMarkup($old);
             $new = $this->normalizeMovementMarkup($new);
@@ -70,6 +75,59 @@ class CashPresentationTest extends TestCase
             $this->assertNotEmpty($before[0]);
             $this->assertSame($before[0], $after[0]);
         }
+    }
+
+    private function updatedPresentation(string $html, string $name): string
+    {
+        $document = new DOMDocument;
+        @$document->loadHTML('<?xml encoding="UTF-8">'.$html, LIBXML_NONET);
+        $dom = new DOMXPath($document);
+        if ($name !== 'closing-panel') {
+            foreach ($dom->query('//time') as $node) {
+                $node->textContent = CashDateTime::format($node->getAttribute('datetime'));
+            }
+        }
+        foreach ($dom->query('//dt[text()="Apertura UTC"]/following-sibling::dd[1]') as $node) {
+            $node->textContent = CashDateTime::format(trim($node->textContent));
+        }
+        foreach ($dom->query('//dt[text()="Apertura (UTC)" or text()="Apertura UTC"]') as $node) {
+            $node->textContent = 'Apertura';
+        }
+        foreach ($dom->query('//p[text()="El fondo inicial es efectivo de apertura; no representa ingresos por ventas. El cierre requiere un conteo físico y resuelve la sesión completa."]') as $node) {
+            $node->parentNode->removeChild($node);
+        }
+        if ($name === 'movements-panel') {
+            foreach ($dom->query('//th[text()="Fecha UTC / referencia"]') as $node) {
+                $node->textContent = 'Fecha / referencia';
+            }
+            foreach ($dom->query('//td[@data-label="Fecha UTC"]') as $node) {
+                $node->setAttribute('data-label', 'Fecha');
+            }
+            // La fixture histórica no contiene el mapa de identidades; no mostrar su ULID como nombre.
+            foreach ($dom->query('//td[@data-label="Concepto"]/span') as $node) {
+                $node->textContent = 'Usuario no disponible';
+            }
+        }
+        foreach ($dom->query('//button[@type="submit" and text()="Confirmar conteo y cerrar caja"]') as $node) {
+            $node->textContent = 'Confirmar arqueo y cerrar caja';
+        }
+
+        return $document->saveHTML();
+    }
+
+    private function normalizeCountMarkup(string $html): string
+    {
+        $document = new DOMDocument;
+        @$document->loadHTML('<?xml encoding="UTF-8">'.$html, LIBXML_NONET);
+        $dom = new DOMXPath($document);
+        foreach ($dom->query('//*[@data-cash-count-errors or @data-cash-count-cancel]') as $node) {
+            $node->parentNode->removeChild($node);
+        }
+        foreach ($dom->query('//*[@data-cash-count-open]') as $node) {
+            $node->removeAttribute('data-cash-count-open');
+        }
+
+        return $document->saveHTML();
     }
 
     private function closingContract(string $html): array

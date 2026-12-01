@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="CLI Arguments" tests="7" assertions="86" errors="0" failures="0" skipped="0" time="32.459506">
+    <testsuite name="Tests\Integration\CashReconciliationLivewireTest" file="C:\Repos\FresaPOSBack\tests\Integration\CashReconciliationLivewireTest.php" tests="3" assertions="36" errors="0" failures="0" skipped="0" time="23.224051">
+      <testcase name="test_native_blind_form_double_click_old_snapshot_lost_response_and_reload" file="C:\Repos\FresaPOSBack\tests\Integration\CashReconciliationLivewireTest.php" line="61" class="Tests\Integration\CashReconciliationLivewireTest" classname="Tests.Integration.CashReconciliationLivewireTest" assertions="13" time="7.999700"/>
+      <testcase name="test_pending_sales_block_form_and_pending_intention_keeps_uuid" file="C:\Repos\FresaPOSBack\tests\Integration\CashReconciliationLivewireTest.php" line="79" class="Tests\Integration\CashReconciliationLivewireTest" classname="Tests.Integration.CashReconciliationLivewireTest" assertions="9" time="7.129729"/>
+      <testcase name="test_real_pin_switch_invalidates_old_closing_snapshot_and_attributes_new_actor" file="C:\Repos\FresaPOSBack\tests\Integration\CashReconciliationLivewireTest.php" line="99" class="Tests\Integration\CashReconciliationLivewireTest" classname="Tests.Integration.CashReconciliationLivewireTest" assertions="14" time="8.094623"/>
+    </testsuite>
+    <testsuite name="Tests\Integration\CashMovementModalSqlServerTest" file="C:\Repos\FresaPOSBack\tests\Integration\CashMovementModalSqlServerTest.php" tests="4" assertions="50" errors="0" failures="0" skipped="0" time="9.235455">
+      <testcase name="test_open_and_cancel_clear_all_fields_without_recording_money" file="C:\Repos\FresaPOSBack\tests\Integration\CashMovementModalSqlServerTest.php" line="21" class="Tests\Integration\CashMovementModalSqlServerTest" classname="Tests.Integration.CashMovementModalSqlServerTest" assertions="11" time="2.342272"/>
+      <testcase name="test_confirm_clears_fields_and_next_open_creates_an_explicit_new_intention" file="C:\Repos\FresaPOSBack\tests\Integration\CashMovementModalSqlServerTest.php" line="32" class="Tests\Integration\CashMovementModalSqlServerTest" classname="Tests.Integration.CashMovementModalSqlServerTest" assertions="15" time="2.405381"/>
+      <testcase name="test_validation_keeps_capture_until_cancel_without_closing_modal" file="C:\Repos\FresaPOSBack\tests\Integration\CashMovementModalSqlServerTest.php" line="46" class="Tests\Integration\CashMovementModalSqlServerTest" classname="Tests.Integration.CashMovementModalSqlServerTest" assertions="11" time="1.974484"/>
+      <testcase name="test_cancel_does_not_erase_or_replace_a_pending_financial_intention" file="C:\Repos\FresaPOSBack\tests\Integration\CashMovementModalSqlServerTest.php" line="55" class="Tests\Integration\CashMovementModalSqlServerTest" classname="Tests.Integration.CashMovementModalSqlServerTest" assertions="13" time="2.513317"/>
+    </testsuite>
+  </testsuite>
+</testsuites>
