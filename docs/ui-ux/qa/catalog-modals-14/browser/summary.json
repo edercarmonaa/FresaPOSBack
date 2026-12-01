@@ -1,0 +1,4636 @@
+{
+  "scope": "Fixtures Blade sin sesión real, SQL ni hidratación Livewire. Se simula la inserción y retirada del formulario por el servidor, sin guardar datos. Persistencia y permisos reales se prueban en PHPUnit SQL.",
+  "engines": [
+    {
+      "engine": "chrome",
+      "version": "158.0.8127.37"
+    },
+    {
+      "engine": "edge",
+      "version": "158.0.4370.45"
+    }
+  ],
+  "checks": [
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create",
+      "geometry": {
+        "x": 273,
+        "y": 16,
+        "right": 1093,
+        "bottom": 828,
+        "viewportWidth": 1366,
+        "viewportHeight": 844,
+        "headerTop": 41,
+        "footerBottom": 803,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Category search and image upload remain inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit",
+      "geometry": {
+        "x": 273,
+        "y": 16,
+        "right": 1093,
+        "bottom": 828,
+        "viewportWidth": 1366,
+        "viewportHeight": 844,
+        "headerTop": 41,
+        "footerBottom": 803,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Category search and image upload remain inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create",
+      "geometry": {
+        "x": 273,
+        "y": 159.4375,
+        "right": 1093,
+        "bottom": 684.546875,
+        "viewportWidth": 1366,
+        "viewportHeight": 844,
+        "headerTop": 184.4375,
+        "footerBottom": 659.546875,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit",
+      "geometry": {
+        "x": 273,
+        "y": 85.1875,
+        "right": 1093,
+        "bottom": 758.796875,
+        "viewportWidth": 1366,
+        "viewportHeight": 844,
+        "headerTop": 110.1875,
+        "footerBottom": 733.796875,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create",
+      "geometry": {
+        "x": 273,
+        "y": 16,
+        "right": 1093,
+        "bottom": 828,
+        "viewportWidth": 1366,
+        "viewportHeight": 844,
+        "headerTop": 41,
+        "footerBottom": 803,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Category search and image upload remain inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit",
+      "geometry": {
+        "x": 273,
+        "y": 16,
+        "right": 1093,
+        "bottom": 828,
+        "viewportWidth": 1366,
+        "viewportHeight": 844,
+        "headerTop": 41,
+        "footerBottom": 803,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Category search and image upload remain inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create",
+      "geometry": {
+        "x": 273,
+        "y": 159.4375,
+        "right": 1093,
+        "bottom": 684.546875,
+        "viewportWidth": 1366,
+        "viewportHeight": 844,
+        "headerTop": 184.4375,
+        "footerBottom": 659.546875,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit",
+      "geometry": {
+        "x": 273,
+        "y": 85.1875,
+        "right": 1093,
+        "bottom": 758.796875,
+        "viewportWidth": 1366,
+        "viewportHeight": 844,
+        "headerTop": 110.1875,
+        "footerBottom": 733.796875,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create",
+      "geometry": {
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 828,
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "headerTop": 37,
+        "footerBottom": 807,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Category search and image upload remain inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit",
+      "geometry": {
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 828,
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "headerTop": 37,
+        "footerBottom": 807,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Category search and image upload remain inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create",
+      "geometry": {
+        "x": 17,
+        "y": 163.4375,
+        "right": 373,
+        "bottom": 680.546875,
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "headerTop": 184.4375,
+        "footerBottom": 659.546875,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit",
+      "geometry": {
+        "x": 17,
+        "y": 89.1875,
+        "right": 373,
+        "bottom": 754.796875,
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "headerTop": 110.1875,
+        "footerBottom": 733.796875,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create",
+      "geometry": {
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 828,
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "headerTop": 37,
+        "footerBottom": 807,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Category search and image upload remain inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit",
+      "geometry": {
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 828,
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "headerTop": 37,
+        "footerBottom": 807,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Category search and image upload remain inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create",
+      "geometry": {
+        "x": 17,
+        "y": 163.4375,
+        "right": 373,
+        "bottom": 680.546875,
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "headerTop": 184.4375,
+        "footerBottom": 659.546875,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit",
+      "geometry": {
+        "x": 17,
+        "y": 89.1875,
+        "right": 373,
+        "bottom": 754.796875,
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "headerTop": 110.1875,
+        "footerBottom": 733.796875,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "create",
+      "geometry": {
+        "x": 17,
+        "y": 16,
+        "right": 303,
+        "bottom": 828,
+        "viewportWidth": 320,
+        "viewportHeight": 844,
+        "headerTop": 33,
+        "footerBottom": 811,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Category search and image upload remain inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit",
+      "geometry": {
+        "x": 17,
+        "y": 16,
+        "right": 303,
+        "bottom": 828,
+        "viewportWidth": 320,
+        "viewportHeight": 844,
+        "headerTop": 33,
+        "footerBottom": 811,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Category search and image upload remain inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create",
+      "geometry": {
+        "x": 17,
+        "y": 139.4375,
+        "right": 303,
+        "bottom": 704.546875,
+        "viewportWidth": 320,
+        "viewportHeight": 844,
+        "headerTop": 156.4375,
+        "footerBottom": 687.546875,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit",
+      "geometry": {
+        "x": 17,
+        "y": 33.6875,
+        "right": 303,
+        "bottom": 810.296875,
+        "viewportWidth": 320,
+        "viewportHeight": 844,
+        "headerTop": 50.6875,
+        "footerBottom": 793.296875,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create",
+      "geometry": {
+        "x": 17,
+        "y": 16,
+        "right": 303,
+        "bottom": 828,
+        "viewportWidth": 320,
+        "viewportHeight": 844,
+        "headerTop": 33,
+        "footerBottom": 811,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Category search and image upload remain inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit",
+      "geometry": {
+        "x": 17,
+        "y": 16,
+        "right": 303,
+        "bottom": 828,
+        "viewportWidth": 320,
+        "viewportHeight": 844,
+        "headerTop": 33,
+        "footerBottom": 811,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Category search and image upload remain inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create",
+      "geometry": {
+        "x": 17,
+        "y": 139.4375,
+        "right": 303,
+        "bottom": 704.546875,
+        "viewportWidth": 320,
+        "viewportHeight": 844,
+        "headerTop": 156.4375,
+        "footerBottom": 687.546875,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit",
+      "geometry": {
+        "x": 17,
+        "y": 33.6875,
+        "right": 303,
+        "bottom": 810.296875,
+        "viewportWidth": 320,
+        "viewportHeight": 844,
+        "headerTop": 50.6875,
+        "footerBottom": 793.296875,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create",
+      "geometry": {
+        "x": 273,
+        "y": 16,
+        "right": 1093,
+        "bottom": 828,
+        "viewportWidth": 1366,
+        "viewportHeight": 844,
+        "headerTop": 41,
+        "footerBottom": 803,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Category search and image upload remain inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit",
+      "geometry": {
+        "x": 273,
+        "y": 16,
+        "right": 1093,
+        "bottom": 828,
+        "viewportWidth": 1366,
+        "viewportHeight": 844,
+        "headerTop": 41,
+        "footerBottom": 803,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Category search and image upload remain inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create",
+      "geometry": {
+        "x": 273,
+        "y": 159.4375,
+        "right": 1093,
+        "bottom": 684.546875,
+        "viewportWidth": 1366,
+        "viewportHeight": 844,
+        "headerTop": 184.4375,
+        "footerBottom": 659.546875,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit",
+      "geometry": {
+        "x": 273,
+        "y": 85.1875,
+        "right": 1093,
+        "bottom": 758.796875,
+        "viewportWidth": 1366,
+        "viewportHeight": 844,
+        "headerTop": 110.1875,
+        "footerBottom": 733.796875,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create",
+      "geometry": {
+        "x": 273,
+        "y": 16,
+        "right": 1093,
+        "bottom": 828,
+        "viewportWidth": 1366,
+        "viewportHeight": 844,
+        "headerTop": 41,
+        "footerBottom": 803,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Category search and image upload remain inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit",
+      "geometry": {
+        "x": 273,
+        "y": 16,
+        "right": 1093,
+        "bottom": 828,
+        "viewportWidth": 1366,
+        "viewportHeight": 844,
+        "headerTop": 41,
+        "footerBottom": 803,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Category search and image upload remain inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create",
+      "geometry": {
+        "x": 273,
+        "y": 159.4375,
+        "right": 1093,
+        "bottom": 684.546875,
+        "viewportWidth": 1366,
+        "viewportHeight": 844,
+        "headerTop": 184.4375,
+        "footerBottom": 659.546875,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit",
+      "geometry": {
+        "x": 273,
+        "y": 85.1875,
+        "right": 1093,
+        "bottom": 758.796875,
+        "viewportWidth": 1366,
+        "viewportHeight": 844,
+        "headerTop": 110.1875,
+        "footerBottom": 733.796875,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create",
+      "geometry": {
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 828,
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "headerTop": 37,
+        "footerBottom": 807,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Category search and image upload remain inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit",
+      "geometry": {
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 828,
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "headerTop": 37,
+        "footerBottom": 807,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Category search and image upload remain inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create",
+      "geometry": {
+        "x": 17,
+        "y": 163.4375,
+        "right": 373,
+        "bottom": 680.546875,
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "headerTop": 184.4375,
+        "footerBottom": 659.546875,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit",
+      "geometry": {
+        "x": 17,
+        "y": 89.1875,
+        "right": 373,
+        "bottom": 754.796875,
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "headerTop": 110.1875,
+        "footerBottom": 733.796875,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create",
+      "geometry": {
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 828,
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "headerTop": 37,
+        "footerBottom": 807,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Category search and image upload remain inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "create"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit",
+      "geometry": {
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 828,
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "headerTop": 37,
+        "footerBottom": 807,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Category search and image upload remain inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products",
+      "state": "edit"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create",
+      "geometry": {
+        "x": 17,
+        "y": 163.4375,
+        "right": 373,
+        "bottom": 680.546875,
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "headerTop": 184.4375,
+        "footerBottom": 659.546875,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "create"
+    },
+    {
+      "name": "Listing initially has no dialog",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Server form opens as native modal and focuses name",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Correct create or edit title",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Save and cancel retain server actions",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Dialog header footer and controls fit viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit",
+      "geometry": {
+        "x": 17,
+        "y": 89.1875,
+        "right": 373,
+        "bottom": 754.796875,
+        "viewportWidth": 390,
+        "viewportHeight": 844,
+        "headerTop": 110.1875,
+        "footerBottom": 733.796875,
+        "horizontal": false,
+        "small": false
+      }
+    },
+    {
+      "name": "Validation errors visible inside modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Tab cycles to first input",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Shift Tab cycles to cancel",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Escape requests server cancellation before dismissal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Replaced open dialog recovers modal state",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    },
+    {
+      "name": "Server close restores focus and releases scroll",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories",
+      "state": "edit"
+    }
+  ],
+  "errors": []
+}

@@ -50,3 +50,5 @@ Los prototipos UI-01 y UI-02 se documentaron en http://127.0.0.1:8091 y http://1
 01/12/2026: [Columna Cierre y fecha del historial](qa/cash-history-date-12/README.md), implementada y validada. 45 pruebas de presentación con 285 aserciones, 100 comprobaciones de navegador, Pint y Larastan aprobados. Adaptación de CashHistoryPresentationTest autorizada y aplicada; sin autorizaciones pendientes para este ajuste.
 
 01/12/2026: [Botones del arqueo en la misma fila](qa/cash-count-actions-13/README.md), implementados mediante CSS. 35 pruebas de presentación y 110 comprobaciones de navegador aprobadas; Pint y Larastan sin errores. Sin cambios de pruebas existentes ni operaciones financieras.
+
+01/12/2026: [Formularios de productos y categorías en modales](qa/catalog-modals-14/README.md), implementados y validados. 515 pruebas web/arquitectura, 44 SQL y 460 comprobaciones de navegador aprobadas; Pint y Larastan sin errores. Adaptación de CatalogPresentationTest autorizada y aplicada; sin aprobaciones pendientes.

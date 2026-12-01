@@ -9,8 +9,11 @@
     </x-ui.filters>
     <p class="text-sm text-slate-600">Orden: prioridad ascendente, nombre e identificador. Edita la prioridad para cambiar el orden.</p>
     @if($formOpen)
+        <dialog class="ui-catalog-dialog" data-catalog-dialog wire:ignore.self aria-labelledby="catalog-form-title">
         <form wire:submit="save" class="ui-catalog-form" aria-label="Formulario de categoría">
-            <h2 class="text-lg font-semibold">{{ $editingId ? 'Editar categoría' : 'Nueva categoría' }}</h2>
+            <h2 id="catalog-form-title" class="text-lg font-semibold">{{ $editingId ? 'Editar categoría' : 'Nueva categoría' }}</h2>
+            <div class="ui-catalog-dialog-fields">
+            @if($errors->any())<div role="alert" class="ui-catalog-errors" data-catalog-modal-errors><ul>@foreach($errors->all() as $error)<li>{{ $error }}</li>@endforeach</ul></div>@endif
             <label class="ui-catalog-label">Nombre<x-ui.input id="category-name" wire:model="name" required maxlength="150" aria-invalid="{{ $errors->has('name') ? 'true' : 'false' }}" aria-describedby="category-name-errors" /></label>
             @include('catalog::field-error', ['field' => 'name', 'id' => 'category-name-errors'])
             <label class="ui-catalog-label">Descripción<x-ui.textarea id="category-description" wire:model="description" maxlength="1000" rows="3" aria-invalid="{{ $errors->has('description') ? 'true' : 'false' }}" aria-describedby="category-description-errors"></x-ui.textarea></label>
@@ -19,8 +22,10 @@
             @include('catalog::field-error', ['field' => 'displayOrder', 'aliases' => ['display_order'], 'id' => 'category-order-errors'])
             <label class="ui-catalog-check"><input id="category-active" type="checkbox" wire:model="isActive" aria-invalid="{{ $errors->hasAny(['isActive', 'is_active']) ? 'true' : 'false' }}" aria-describedby="category-active-errors"> Categoría activa</label>
             @include('catalog::field-error', ['field' => 'isActive', 'aliases' => ['is_active'], 'id' => 'category-active-errors'])
+            </div>
             <div class="ui-admin-actions"><x-ui.button variant="primary" type="submit" wire:loading.attr="disabled">Guardar categoría</x-ui.button><x-ui.button variant="secondary" type="button" wire:click="closeForm" wire:loading.attr="disabled">Cancelar</x-ui.button></div>
         </form>
+        </dialog>
     @endif
     <div wire:loading role="status" class="text-sm text-slate-600">Procesando…</div>
     <x-ui.table class="overflow-x-auto" caption="Listado de categorías"><thead class="bg-slate-100"><tr><th scope="col">Nombre y descripción</th><th scope="col">Estado</th><th scope="col">Prioridad</th><th scope="col">Acciones</th></tr></thead><tbody>

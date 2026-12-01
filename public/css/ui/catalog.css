@@ -44,3 +44,13 @@
 .ui-root .ui-catalog-module[aria-label="Administración de productos"] .ui-table :is(th,td):nth-child(5){white-space:nowrap}
 
 .ui-root .ui-catalog-module :is(.ui-input,.ui-select,.ui-textarea)[aria-invalid=true]{border-color:var(--ui-error);border-width:2px}
+
+.ui-root[data-catalog-modal-open=true]{overflow:hidden}
+.ui-root .ui-catalog-dialog{position:fixed;inset:0;box-sizing:border-box;width:min(820px,calc(100% - 32px));max-height:calc(100dvh - 32px);overflow:hidden;margin:auto;padding:0;border:1px solid var(--ui-control-border);border-radius:var(--ui-radius-md);background:var(--ui-surface);color:var(--ui-text);box-shadow:var(--ui-shadow)}
+.ui-root .ui-catalog-dialog::backdrop{background:#07101db3}
+.ui-root .ui-catalog-dialog .ui-catalog-form{display:flex;flex-direction:column;box-sizing:border-box;max-height:calc(100dvh - 34px);border:0;margin:0}
+.ui-root .ui-catalog-dialog .ui-catalog-form>h2,.ui-root .ui-catalog-dialog .ui-catalog-form>.ui-admin-actions{flex-shrink:0;margin:0}
+.ui-root .ui-catalog-dialog-fields{display:grid;gap:16px;min-height:0;overflow:auto;padding:4px}
+.ui-root .ui-catalog-dialog-fields>.ui-catalog-check{display:flex;align-items:center;gap:12px;min-height:44px;cursor:pointer}
+.ui-root .ui-catalog-dialog-fields>.ui-button{justify-self:start}
+.ui-root .ui-catalog-dialog .ui-catalog-form>.ui-admin-actions{padding-top:16px;border-top:1px solid var(--ui-line)}

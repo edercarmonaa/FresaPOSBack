@@ -56,6 +56,10 @@ class CatalogPresentationTest extends TestCase
         $document = new DOMDocument;
         @$document->loadHTML('<?xml encoding="UTF-8">'.$html, LIBXML_NONET);
         $dom = new DOMXPath($document);
+        // Elementos nuevos del modal, cubiertos por CatalogModalTest; se comparan todos los controles originales.
+        foreach ($dom->query('//*[@data-catalog-modal-errors or @data-catalog-modal-category-search]') as $node) {
+            $node->parentNode->removeChild($node);
+        }
         $controls = [];
         foreach ($dom->query('//input | //textarea | //select | //option | //button | //form | //img | //tr[@*[name()="wire:key"]] | //*[@role] | //p[@aria-live]') as $node) {
             $attributes = [];

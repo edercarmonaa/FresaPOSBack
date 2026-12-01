@@ -15,12 +15,16 @@
     </x-ui.filters>
     @can('catalog.products.restore')<label class="ui-catalog-label">Vista<x-ui.select wire:model.live="deleted"><option value="without">Productos vigentes</option><option value="only">Papelera (solo eliminados)</option></x-ui.select></label>@endcan
     @if($formOpen)
+        <dialog class="ui-catalog-dialog" data-catalog-dialog wire:ignore.self aria-labelledby="catalog-form-title">
         <form wire:submit="save" class="ui-catalog-form" aria-label="Formulario de producto">
-            <h2 class="text-lg font-semibold">{{ $editingId ? 'Editar producto' : 'Nuevo producto' }}</h2>
+            <h2 id="catalog-form-title" class="text-lg font-semibold">{{ $editingId ? 'Editar producto' : 'Nuevo producto' }}</h2>
+            <div class="ui-catalog-dialog-fields">
+            @if($errors->any())<div role="alert" class="ui-catalog-errors" data-catalog-modal-errors><ul>@foreach($errors->all() as $error)<li>{{ $error }}</li>@endforeach</ul></div>@endif
             <label class="ui-catalog-label">Nombre<x-ui.input id="product-name" wire:model="name" required maxlength="150" aria-invalid="{{ $errors->has('name') ? 'true' : 'false' }}" aria-describedby="product-name-errors" /></label>
             @include('catalog::field-error', ['field' => 'name', 'id' => 'product-name-errors'])
             <label class="ui-catalog-label">Descripción<x-ui.textarea id="product-description" wire:model="description" maxlength="2000" rows="3" aria-invalid="{{ $errors->has('description') ? 'true' : 'false' }}" aria-describedby="product-description-errors"></x-ui.textarea></label>
             @include('catalog::field-error', ['field' => 'description', 'id' => 'product-description-errors'])
+            <label class="ui-catalog-label" data-catalog-modal-category-search>Buscar categoría<x-ui.input id="product-category-search" type="search" wire:model.live.debounce.350ms="categorySearch" maxlength="100" placeholder="Acota las primeras 100 coincidencias" /></label>
             <label class="ui-catalog-label">Categoría (activa para nuevas asignaciones)<x-ui.select id="product-category" wire:model="categoryId" required aria-invalid="{{ $errors->hasAny(['categoryId', 'category_id']) ? 'true' : 'false' }}" aria-describedby="product-category-errors"><option value="">Selecciona una categoría</option>@foreach($activeCategories as $category)<option value="{{ $category->id }}">{{ $category->name }}</option>@endforeach
                 @if($originalCategory && !collect($activeCategories)->contains('id', $originalCategory->id))<option value="{{ $originalCategory->id }}">{{ $originalCategory->name }} (actual)</option>@endif
             </x-ui.select></label>
@@ -41,8 +45,10 @@
                 @if($currentImageUrl && $editingId)<x-ui.button variant="danger" type="button" wire:click="removeImage" wire:confirm="¿Eliminar la imagen de este producto? Los otros campos del formulario no se guardarán con esta acción." wire:loading.attr="disabled">Eliminar imagen</x-ui.button>@endif
                 <span wire:loading wire:target="image" role="status">Subiendo imagen…</span>
             @endcan
+            </div>
             <div class="ui-admin-actions"><x-ui.button variant="primary" type="submit" wire:loading.attr="disabled">Guardar producto</x-ui.button><x-ui.button variant="secondary" type="button" wire:click="closeForm" wire:loading.attr="disabled">Cancelar</x-ui.button></div>
         </form>
+        </dialog>
     @endif
     <div wire:loading role="status" class="text-sm text-slate-600">Procesando…</div>
     <x-ui.table class="overflow-x-auto" caption="Listado de productos"><thead class="bg-slate-100"><tr><th scope="col">Imagen</th><th scope="col">Producto</th><th scope="col">Categoría</th><th scope="col">Precio</th><th scope="col">Estado</th><th scope="col">Acciones</th></tr></thead><tbody>
