@@ -1,5 +1,9 @@
 # Estado actual de la modernización visual
 
+01/12/2026: [Movimientos de efectivo en modal](qa/cash-movement-modal-07/README.md), implementado: botón de apertura, Confirmar movimiento y Cancelar, limpieza al confirmar/cancelar y conservación de intenciones pendientes. 499 pruebas web/arquitectura, 15 pruebas nuevas/SQL y 100 comprobaciones de navegador aprobadas; Pint y Larastan pasan. CashPresentationTest adaptada con autorización expresa; entrega validada.
+
+01/12/2026: [Presentación, captura y regla monetaria de dos decimales](qa/decimal-06/README.md), implementadas. Migración local aplicada con huellas históricas idénticas. 493 pruebas web/arquitectura aprobadas, Pint y Larastan sin errores, 137 comprobaciones de navegador. Siete ajustes SQL autorizados y aplicados: 85/86 pruebas aprobadas; único fallo de navegación ajeno a decimales documentado. Las 64 pruebas financieras pasan. No se declara aprobada toda la suite SQL.
+
 Iteración posterior al cierre, solicitada el 30/11/2026: [barra superior con menú principal y submenús](navbar-01.md). Disponible para revisión del responsable; conserva la aceptación histórica de UI-11.
 
 Ajuste posterior de la cabecera: [nombre del usuario y botón de cierre de sesión junto al tema](qa/header-02/README.md), implementado y validado para revisión.
@@ -7,6 +11,8 @@ Ajuste posterior de la cabecera: [nombre del usuario y botón de cierre de sesi�
 Reubicación solicitada: [Mi cuenta dentro de Administración](qa/account-03/README.md), implementada y validada; expectativa histórica ajustada con autorización expresa. Suite web y arquitectura: 448 pruebas, 2606 aserciones, aprobadas.
 
 Ajuste de Caja: [Movimientos de efectivo y Arqueo y cierre en pestañas](qa/cash-tabs-04/README.md), implementado y validado. Formularios y condiciones del arqueo ciego conservados; sin modificaciones de pruebas existentes.
+
+01/12/2026: [Caja con acceso directo, historial en tabla y resumen en modal](qa/cash-history-05/README.md), implementado y validado. 463 pruebas web/arquitectura y 3 pruebas SQL de Livewire aprobadas; 48 estados y 8 comprobaciones de modal en navegador. Excepción de CashPresentationTest autorizada expresamente.
 
 Actualizado: 30/11/2026. Índice vivo; las entregas y evidencias históricas conservan su contenido. Los marcadores de merge recibidos se corrigieron conservando las copias de entrada en [QA inicial](qa/ui-11/initial-status-document.md.txt) y en el [registro de aceptación](aceptaciones/ui-11/estado-recibido.md.txt).
 

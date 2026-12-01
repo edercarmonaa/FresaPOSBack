@@ -13,6 +13,7 @@ use Modules\Cash\Contracts\CashClosings;
 use Modules\Cash\Contracts\CashOperations;
 use Modules\Cash\Http\CashAccess;
 use Modules\Core\Contracts\ApiCode;
+use Modules\Core\Contracts\DecimalCapture;
 use Modules\Core\Contracts\IdempotentOperations;
 use Modules\Core\Contracts\OperationIntent;
 use Modules\Core\Contracts\OperationRejected;
@@ -164,6 +165,15 @@ final class CashClosingPanel extends Component
     public function confirmClosing(): void
     {
         $actor = $this->actor('cash.close');
+        if (! $this->submitted) {
+            try {
+                DecimalCapture::require($this->countedCash, 'countedCash');
+            } catch (ValidationException $exception) {
+                $this->addError('countedCash', $exception->errors()['countedCash'][0]);
+
+                return;
+            }
+        }
         if ($this->written) {
             return;
         }

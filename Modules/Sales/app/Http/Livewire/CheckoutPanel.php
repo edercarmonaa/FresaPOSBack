@@ -13,6 +13,8 @@ use Modules\Cash\Contracts\CashSessionUnavailable;
 use Modules\Cash\Contracts\PaymentMethods;
 use Modules\Core\Contracts\ApiCode;
 use Modules\Core\Contracts\DecimalAmount;
+use Modules\Core\Contracts\DecimalCapture;
+use Modules\Core\Contracts\DecimalDisplay;
 use Modules\Core\Contracts\IdempotentOperations;
 use Modules\Core\Contracts\OperationIntent;
 use Modules\Core\Contracts\OperationRejected;
@@ -146,7 +148,11 @@ class CheckoutPanel extends Component
             $methods = app(PaymentMethods::class)->available($actor);
             $cash = array_values(array_filter($methods, fn ($m) => $m->code === 'cash'));
             $defaultId = isset($cash[0]) ? $cash[0]->id : (isset($methods[0]) ? $methods[0]->id : '');
-            $this->payments = $sale->sale->total === '0.0000' ? [] : [['payment_method_id' => $defaultId, 'applied_amount' => $sale->sale->total, 'received_cash' => isset($cash[0]) ? $sale->sale->total : null, 'reference' => null]];
+            if (DecimalAmount::from($sale->sale->total)->cents()->value !== $sale->sale->total) {
+                throw new SalesConflict('Esta venta conserva fracciones históricas de centavo. Requiere una revisión autorizada antes de cobrar; no se redondeará el saldo silenciosamente.');
+            }
+            $capturedTotal = DecimalDisplay::format($sale->sale->total);
+            $this->payments = $sale->sale->total === '0.0000' ? [] : [['payment_method_id' => $defaultId, 'applied_amount' => $capturedTotal, 'received_cash' => isset($cash[0]) ? $capturedTotal : null, 'reference' => null]];
             $this->preview = ['total' => $sale->sale->total, 'change' => '0.0000', 'remaining' => $sale->sale->total];
             $this->opened = true;
             $this->submitted = false;
@@ -189,6 +195,7 @@ class CheckoutPanel extends Component
     private function input(): array
     {
         $this->validate(['payments' => ['array', 'list', 'max:20'], 'payments.*' => ['array:payment_method_id,applied_amount,received_cash,reference']]);
+        DecimalCapture::payments($this->payments);
 
         return array_map(function (array $p): array {
             foreach (['received_cash', 'reference'] as $field) {

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="Tests\Integration\CashFinanceLivewireTest" file="C:\Repos\FresaPOSBack\tests\Integration\CashFinanceLivewireTest.php" tests="5" assertions="65" errors="0" failures="0" skipped="0" time="22.199802">
+    <testcase name="test_native_double_click_lost_response_and_refresh_preserve_the_same_intention" file="C:\Repos\FresaPOSBack\tests\Integration\CashFinanceLivewireTest.php" line="63" class="Tests\Integration\CashFinanceLivewireTest" classname="Tests.Integration.CashFinanceLivewireTest" assertions="15" time="6.966246"/>
+    <testcase name="test_validation_insufficient_funds_and_closed_session_show_safe_errors" file="C:\Repos\FresaPOSBack\tests\Integration\CashFinanceLivewireTest.php" line="83" class="Tests\Integration\CashFinanceLivewireTest" classname="Tests.Integration.CashFinanceLivewireTest" assertions="18" time="3.570984"/>
+    <testcase name="test_pending_sql_lock_prevents_key_replacement_and_recovers" file="C:\Repos\FresaPOSBack\tests\Integration\CashFinanceLivewireTest.php" line="94" class="Tests\Integration\CashFinanceLivewireTest" classname="Tests.Integration.CashFinanceLivewireTest" assertions="9" time="2.903900"/>
+    <testcase name="test_pin_switch_rejects_previous_actor_snapshot_and_attributes_new_movement_to_employee" file="C:\Repos\FresaPOSBack\tests\Integration\CashFinanceLivewireTest.php" line="115" class="Tests\Integration\CashFinanceLivewireTest" classname="Tests.Integration.CashFinanceLivewireTest" assertions="15" time="6.216429"/>
+    <testcase name="test_fresh_permission_revocation_blocks_submit_and_hides_form" file="C:\Repos\FresaPOSBack\tests\Integration\CashFinanceLivewireTest.php" line="137" class="Tests\Integration\CashFinanceLivewireTest" classname="Tests.Integration.CashFinanceLivewireTest" assertions="8" time="2.542243"/>
+  </testsuite>
+</testsuites>

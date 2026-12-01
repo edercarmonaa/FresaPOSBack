@@ -5,6 +5,7 @@ namespace Modules\Sales\Infrastructure\Persistence;
 use Carbon\CarbonImmutable;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Schema;
 use LogicException;
 use Modules\Sales\Application\Ports\SalesStore;
 use Modules\Sales\Contracts\DiningTableSnapshot;
@@ -39,6 +40,10 @@ final class EloquentSalesStore implements SalesStore
     public function createSale(array $values): SaleSnapshot
     {
         $this->requireTransaction();
+        // Los esquemas previos siguen siendo legibles durante una actualización.
+        if (Schema::hasColumn('sales_sales', 'monetary_scale')) {
+            $values['monetary_scale'] = 2;
+        }
         $model = Sale::query()->create($values);
 
         return $this->findSale($model->id);
@@ -157,7 +162,8 @@ final class EloquentSalesStore implements SalesStore
             $sale->cancellation_reason, $sale->created_at->toISOString(), $sale->updated_at->toISOString(), $sale->getAttribute('closed_by'), $sale->getAttribute('cancellation_reason_snapshot'),
             $sale->getAttribute('discount_type') === null ? null : ['type' => $sale->getAttribute('discount_type'),
                 'value' => $sale->getAttribute('discount_type') === 'percent' ? (int) $sale->getAttribute('discount_value') : $sale->getAttribute('discount_value'),
-                'authorized_by' => $sale->getAttribute('discount_authorized_by'), 'authorized_at' => $sale->getAttribute('discount_authorized_at')?->toISOString()]);
+                'authorized_by' => $sale->getAttribute('discount_authorized_by'), 'authorized_at' => $sale->getAttribute('discount_authorized_at')?->toISOString()],
+            (int) ($sale->getAttribute('monetary_scale') ?? 4));
     }
 
     private function item(SaleItem $item): SaleItemSnapshot

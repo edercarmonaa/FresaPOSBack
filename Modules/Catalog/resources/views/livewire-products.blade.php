@@ -26,9 +26,9 @@
             </x-ui.select></label>
             @include('catalog::field-error', ['field' => 'categoryId', 'aliases' => ['category_id'], 'id' => 'product-category-errors'])
             <p class="text-sm text-slate-600">Usa «Buscar categoría» para acotar las opciones de asignación.</p>
-            <label class="ui-catalog-label">Precio<x-ui.input id="product-price" type="text" inputmode="decimal" wire:model="price" required placeholder="0.0000" aria-invalid="{{ $errors->has('price') ? 'true' : 'false' }}" aria-describedby="price-help product-price-errors" /></label>
+            <label class="ui-catalog-label">Precio<x-ui.input id="product-price" type="text" maxlength="18" inputmode="decimal" pattern="[0-9]{1,15}(\.[0-9]{1,2})?" wire:model="price" required placeholder="0.00" aria-invalid="{{ $errors->has('price') ? 'true' : 'false' }}" aria-describedby="price-help product-price-errors" /></label>
             @include('catalog::field-error', ['field' => 'price', 'id' => 'product-price-errors'])
-            <p id="price-help" class="text-sm text-slate-600">Punto decimal, hasta 4 decimales y sin separadores de miles.</p>
+            <p id="price-help" class="text-sm text-slate-600">Punto decimal, hasta 2 decimales y sin separadores de miles.</p>
             @if(!$editingId || auth('web')->user()->can('catalog.products.deactivate'))<label class="ui-catalog-check"><input id="product-active" type="checkbox" wire:model="isActive" aria-invalid="{{ $errors->hasAny(['isActive', 'is_active']) ? 'true' : 'false' }}" aria-describedby="product-active-errors"> Producto activo</label>
                 @include('catalog::field-error', ['field' => 'isActive', 'aliases' => ['is_active'], 'id' => 'product-active-errors'])
             @endif

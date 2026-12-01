@@ -154,7 +154,7 @@ class CashHttpTest extends CashSqlServerTestCase
         $this->web('GET', '/account')->assertSee(route('cash.desk'));
         $this->web('GET', '/cash')->assertOk()->assertSee('Sin sesión abierta')->assertSee('Confirmar apertura de caja');
         Livewire::test(CashDesk::class)->set('openingFund', '-2')->call('openSession')->assertHasErrors('opening_fund')->assertSet('openingFund', '-2');
-        $component = Livewire::test(CashDesk::class)->set('openingFund', '10.25')->call('openSession')->assertHasNoErrors()->assertSee('Sesión de caja abierta correctamente')->assertSee('10.2500');
+        $component = Livewire::test(CashDesk::class)->set('openingFund', '10.25')->call('openSession')->assertHasNoErrors()->assertSee('Sesión de caja abierta correctamente')->assertSeeText('10.25');
         $component->call('openSession')->assertHasNoErrors()->call('refreshState')->assertSee('Abierta');
         $this->assertSame(1, $this->database->table('cash_sessions')->count());
         Livewire::test(PointOfSale::class)->assertSee('Sesión de caja activa')->assertSee('idempotencia durable')

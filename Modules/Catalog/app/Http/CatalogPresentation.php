@@ -7,6 +7,7 @@ use Modules\Catalog\Contracts\CatalogAdministration;
 use Modules\Catalog\Contracts\CatalogPage;
 use Modules\Catalog\Contracts\ProductSnapshot;
 use Modules\Catalog\Http\Resources\ProductResource;
+use Modules\Core\Contracts\DecimalDisplay;
 
 final class CatalogPresentation
 {
@@ -32,10 +33,6 @@ final class CatalogPresentation
 
     public static function money(string $price): string
     {
-        // Agrupar únicamente caracteres; nunca usar number_format con un float.
-        [$integer, $fraction] = explode('.', $price);
-        $integer = preg_replace('/\B(?=(\d{3})+(?!\d))/', ',', $integer) ?? $integer;
-
-        return '$'.$integer.'.'.$fraction;
+        return '$'.DecimalDisplay::format($price, true);
     }
 }

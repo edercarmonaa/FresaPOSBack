@@ -69,7 +69,7 @@ class ReportExportsTest extends ReceiptsSqlServerTestCase
                     $this->assertSame(DataType::TYPE_STRING, $cell->getDataType());
                 }if ((string) $cell->getValue() === '123.4567') {
                     $this->assertSame(DataType::TYPE_NUMERIC, $cell->getDataType());
-                    $this->assertStringContainsString('123.4567', $cell->getFormattedValue());
+                    $this->assertStringContainsString('123.46', $cell->getFormattedValue());
                 }
             }
         }

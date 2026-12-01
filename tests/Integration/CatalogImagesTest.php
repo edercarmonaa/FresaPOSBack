@@ -258,7 +258,7 @@ class CatalogImagesTest extends CatalogSqlServerTestCase
     public function test_livewire_create_with_preview_replace_remove_and_preserved_form_fields(): void
     {
         $this->webLogin();
-        $screen = Livewire::test(Products::class)->call('create')->set('name', 'Producto con foto')->set('categoryId', $this->category)->set('price', '2.1234')->set('image', $this->imageFile())->assertHasNoErrors()->assertSee('Vista previa')->call('save')->assertHasNoErrors()->assertSet('formOpen', false);
+        $screen = Livewire::test(Products::class)->call('create')->set('name', 'Producto con foto')->set('categoryId', $this->category)->set('price', '2.12')->set('image', $this->imageFile())->assertHasNoErrors()->assertSee('Vista previa')->call('save')->assertHasNoErrors()->assertSet('formOpen', false);
         $id = $this->database->table('catalog_products')->where('name', 'Producto con foto')->value('id');
         $old = $this->catalog->product($this->admin, $id)->image;
         $screen->call('edit', $id)->assertSee('Eliminar imagen')->set('image', $this->imageFile('jpeg'))->call('save')->assertHasNoErrors();
@@ -266,7 +266,7 @@ class CatalogImagesTest extends CatalogSqlServerTestCase
         $screen->call('edit', $id)->set('name', 'Sin guardar todavía')->call('removeImage')->assertSet('name', 'Sin guardar todavía')->assertSet('currentImageUrl', null)->assertHasNoErrors();
         $this->assertNull($this->catalog->product($this->admin, $id)->image);
         $this->assertSame('Producto con foto', $this->catalog->product($this->admin, $id)->name);
-        $this->assertSame('2.1234', $this->catalog->product($this->admin, $id)->price);
+        $this->assertSame('2.1200', $this->catalog->product($this->admin, $id)->price);
     }
 
     public function test_livewire_invalid_upload_keeps_form_values_and_does_not_create_product(): void

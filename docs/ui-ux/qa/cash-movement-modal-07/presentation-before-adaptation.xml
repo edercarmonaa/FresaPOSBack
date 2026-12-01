@@ -1,0 +1,1768 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="Tests\Feature\CashPresentationTest" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" tests="30" assertions="61" errors="0" failures="5" skipped="0" time="4.139203">
+    <testsuite name="Tests\Feature\CashPresentationTest::test_cash_presentation_keeps_controls_text_financial_values_and_permission_states" tests="29" assertions="57" errors="0" failures="5" skipped="0" time="4.069178">
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;cash-desk unprovisioned&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.307545"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;cash-desk ready&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.109122"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;cash-desk inactive&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.088649"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;cash-desk read-only&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.080291"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;cash-desk open&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.071926"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;cash-desk blind&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="4" time="0.076156"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;cash-desk schema-missing&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.074419"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;cash-desk status&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.079463"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;cash-desk error&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.093973"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;movements-panel open&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="1" time="0.544806">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\CashPresentationTest::test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set "movements-panel open"&#13;
+Failed asserting that two arrays are identical.
+--- Expected
++++ Actual
+@@ @@
+             1 =&gt; Array &amp;39 [],
+         ],
+         19 =&gt; Array &amp;40 [
++            0 =&gt; 'button',
++            1 =&gt; Array &amp;41 [
++                'aria-haspopup' =&gt; 'dialog',
++                'data-cash-movement-open' =&gt; '',
++                'type' =&gt; 'button',
++                'wire:click' =&gt; 'openMovement',
++                'wire:loading.attr' =&gt; 'disabled',
++            ],
++        ],
++        20 =&gt; Array &amp;42 [
++            0 =&gt; 'dialog',
++            1 =&gt; Array &amp;43 [
++                'aria-labelledby' =&gt; 'cash-movement-dialog-title',
++                'data-cash-movement-dialog' =&gt; '',
++                'wire:ignore.self' =&gt; '',
++            ],
++        ],
++        21 =&gt; Array &amp;44 [
++            0 =&gt; 'h2',
++            1 =&gt; Array &amp;45 [
++                'id' =&gt; 'cash-movement-dialog-title',
++            ],
++        ],
++        22 =&gt; Array &amp;46 [
+             0 =&gt; 'form',
+-            1 =&gt; Array &amp;41 [
++            1 =&gt; Array &amp;47 [
+                 'aria-label' =&gt; 'Registrar movimiento de efectivo',
+                 'wire:submit' =&gt; 'recordMovement',
+             ],
+         ],
+-        20 =&gt; Array &amp;42 [
++        23 =&gt; Array &amp;48 [
+             0 =&gt; 'label',
+-            1 =&gt; Array &amp;43 [
++            1 =&gt; Array &amp;49 [
+                 'for' =&gt; 'cash-movement-type',
+             ],
+         ],
+-        21 =&gt; Array &amp;44 [
++        24 =&gt; Array &amp;50 [
+             0 =&gt; 'select',
+-            1 =&gt; Array &amp;45 [
++            1 =&gt; Array &amp;51 [
+                 'id' =&gt; 'cash-movement-type',
+                 'wire:model' =&gt; 'movementType',
+             ],
+         ],
+-        22 =&gt; Array &amp;46 [
++        25 =&gt; Array &amp;52 [
+             0 =&gt; 'option',
+-            1 =&gt; Array &amp;47 [
++            1 =&gt; Array &amp;53 [
+                 'value' =&gt; 'cash_in',
+             ],
+         ],
+-        23 =&gt; Array &amp;48 [
++        26 =&gt; Array &amp;54 [
+             0 =&gt; 'option',
+-            1 =&gt; Array &amp;49 [
++            1 =&gt; Array &amp;55 [
+                 'value' =&gt; 'cash_out',
+             ],
+         ],
+-        24 =&gt; Array &amp;50 [
++        27 =&gt; Array &amp;56 [
+             0 =&gt; 'label',
+-            1 =&gt; Array &amp;51 [
++            1 =&gt; Array &amp;57 [
+                 'for' =&gt; 'cash-movement-amount',
+             ],
+         ],
+-        25 =&gt; Array &amp;52 [
++        28 =&gt; Array &amp;58 [
+             0 =&gt; 'input',
+-            1 =&gt; Array &amp;53 [
++            1 =&gt; Array &amp;59 [
+                 'aria-describedby' =&gt; 'cash-movement-help',
+                 'aria-invalid' =&gt; 'false',
+                 'autocomplete' =&gt; 'off',
+@@ @@
+                 'wire:model' =&gt; 'amount',
+             ],
+         ],
+-        26 =&gt; Array &amp;54 [
++        29 =&gt; Array &amp;60 [
+             0 =&gt; 'label',
+-            1 =&gt; Array &amp;55 [
++            1 =&gt; Array &amp;61 [
+                 'for' =&gt; 'cash-movement-concept',
+             ],
+         ],
+-        27 =&gt; Array &amp;56 [
++        30 =&gt; Array &amp;62 [
+             0 =&gt; 'textarea',
+-            1 =&gt; Array &amp;57 [
++            1 =&gt; Array &amp;63 [
+                 'aria-invalid' =&gt; 'false',
+                 'id' =&gt; 'cash-movement-concept',
+                 'maxlength' =&gt; '200',
+@@ @@
+                 'wire:model' =&gt; 'concept',
+             ],
+         ],
+-        28 =&gt; Array &amp;58 [
++        31 =&gt; Array &amp;64 [
+             0 =&gt; 'p',
+-            1 =&gt; Array &amp;59 [
++            1 =&gt; Array &amp;65 [
+                 'id' =&gt; 'cash-movement-help',
+             ],
+         ],
+-        29 =&gt; Array &amp;60 [
++        32 =&gt; Array &amp;66 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;61 [
++            1 =&gt; Array &amp;67 [
+                 'type' =&gt; 'submit',
+                 'wire:loading.attr' =&gt; 'disabled',
+             ],
+         ],
+-        30 =&gt; Array &amp;62 [
++        33 =&gt; Array &amp;68 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;63 [
++            1 =&gt; Array &amp;69 [
++                'data-cash-movement-cancel' =&gt; '',
+                 'type' =&gt; 'button',
+-                'wire:click' =&gt; 'prepareMovement',
++                'wire:click' =&gt; 'cancelMovement',
+                 'wire:loading.attr' =&gt; 'disabled',
+             ],
+         ],
+-        31 =&gt; Array &amp;64 [
++        34 =&gt; Array &amp;70 [
+             0 =&gt; 'h3',
+-            1 =&gt; Array &amp;65 [],
++            1 =&gt; Array &amp;71 [],
+         ],
+-        32 =&gt; Array &amp;66 [
++        35 =&gt; Array &amp;72 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;67 [
++            1 =&gt; Array &amp;73 [
+                 'type' =&gt; 'button',
+                 'wire:click' =&gt; 'resolveMovement',
+                 'wire:loading.attr' =&gt; 'disabled',
+             ],
+         ],
+-        33 =&gt; Array &amp;68 [
++        36 =&gt; Array &amp;74 [
+             0 =&gt; 'table',
+-            1 =&gt; Array &amp;69 [],
++            1 =&gt; Array &amp;75 [],
+         ],
+-        34 =&gt; Array &amp;70 [
++        37 =&gt; Array &amp;76 [
+             0 =&gt; 'thead',
+-            1 =&gt; Array &amp;71 [],
++            1 =&gt; Array &amp;77 [],
+         ],
+-        35 =&gt; Array &amp;72 [
++        38 =&gt; Array &amp;78 [
+             0 =&gt; 'tr',
+-            1 =&gt; Array &amp;73 [],
++            1 =&gt; Array &amp;79 [],
+         ],
+-        36 =&gt; Array &amp;74 [
++        39 =&gt; Array &amp;80 [
+             0 =&gt; 'th',
+-            1 =&gt; Array &amp;75 [
++            1 =&gt; Array &amp;81 [
+                 'scope' =&gt; 'col',
+             ],
+         ],
+-        37 =&gt; Array &amp;76 [
++        40 =&gt; Array &amp;82 [
+             0 =&gt; 'th',
+-            1 =&gt; Array &amp;77 [
++            1 =&gt; Array &amp;83 [
+                 'scope' =&gt; 'col',
+             ],
+         ],
+-        38 =&gt; Array &amp;78 [
++        41 =&gt; Array &amp;84 [
+             0 =&gt; 'th',
+-            1 =&gt; Array &amp;79 [
++            1 =&gt; Array &amp;85 [
+                 'scope' =&gt; 'col',
+             ],
+         ],
+-        39 =&gt; Array &amp;80 [
++        42 =&gt; Array &amp;86 [
+             0 =&gt; 'tbody',
+-            1 =&gt; Array &amp;81 [],
++            1 =&gt; Array &amp;87 [],
+         ],
+-        40 =&gt; Array &amp;82 [
++        43 =&gt; Array &amp;88 [
+             0 =&gt; 'tr',
+-            1 =&gt; Array &amp;83 [
++            1 =&gt; Array &amp;89 [
+                 'wire:key' =&gt; 'movement-01ARZ3NDEKTSV4RRFFQ69G5FAY',
+             ],
+         ],
+-        41 =&gt; Array &amp;84 [
++        44 =&gt; Array &amp;90 [
+             0 =&gt; 'td',
+-            1 =&gt; Array &amp;85 [
++            1 =&gt; Array &amp;91 [
+                 'data-label' =&gt; 'Fecha UTC',
+             ],
+         ],
+-        42 =&gt; Array &amp;86 [
++        45 =&gt; Array &amp;92 [
+             0 =&gt; 'time',
+-            1 =&gt; Array &amp;87 [
++            1 =&gt; Array &amp;93 [
+                 'datetime' =&gt; '2026-11-27T13:00:00Z',
+             ],
+         ],
+-        43 =&gt; Array &amp;88 [
++        46 =&gt; Array &amp;94 [
+             0 =&gt; 'br',
+-            1 =&gt; Array &amp;89 [],
++            1 =&gt; Array &amp;95 [],
+         ],
+-        44 =&gt; Array &amp;90 [
++        47 =&gt; Array &amp;96 [
+             0 =&gt; 'span',
+-            1 =&gt; Array &amp;91 [],
++            1 =&gt; Array &amp;97 [],
+         ],
+-        45 =&gt; Array &amp;92 [
++        48 =&gt; Array &amp;98 [
+             0 =&gt; 'td',
+-            1 =&gt; Array &amp;93 [
++            1 =&gt; Array &amp;99 [
+                 'data-label' =&gt; 'Movimiento',
+             ],
+         ],
+-        46 =&gt; Array &amp;94 [
++        49 =&gt; Array &amp;100 [
+             0 =&gt; 'br',
+-            1 =&gt; Array &amp;95 [],
++            1 =&gt; Array &amp;101 [],
+         ],
+-        47 =&gt; Array &amp;96 [
++        50 =&gt; Array &amp;102 [
+             0 =&gt; 'strong',
+-            1 =&gt; Array &amp;97 [],
++            1 =&gt; Array &amp;103 [],
+         ],
+-        48 =&gt; Array &amp;98 [
++        51 =&gt; Array &amp;104 [
+             0 =&gt; 'td',
+-            1 =&gt; Array &amp;99 [
++            1 =&gt; Array &amp;105 [
+                 'data-label' =&gt; 'Concepto',
+             ],
+         ],
+-        49 =&gt; Array &amp;100 [
++        52 =&gt; Array &amp;106 [
+             0 =&gt; 'br',
+-            1 =&gt; Array &amp;101 [],
++            1 =&gt; Array &amp;107 [],
+         ],
+-        50 =&gt; Array &amp;102 [
++        53 =&gt; Array &amp;108 [
+             0 =&gt; 'span',
+-            1 =&gt; Array &amp;103 [],
++            1 =&gt; Array &amp;109 [],
+         ],
+-        51 =&gt; Array &amp;104 [
++        54 =&gt; Array &amp;110 [
+             0 =&gt; 'nav',
+-            1 =&gt; Array &amp;105 [
++            1 =&gt; Array &amp;111 [
+                 'aria-label' =&gt; 'Paginación de movimientos',
+             ],
+         ],
+-        52 =&gt; Array &amp;106 [
++        55 =&gt; Array &amp;112 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;107 [
++            1 =&gt; Array &amp;113 [
+                 'disabled' =&gt; true,
+                 'type' =&gt; 'button',
+                 'wire:click' =&gt; 'changePage(1)',
+             ],
+         ],
+-        53 =&gt; Array &amp;108 [
++        56 =&gt; Array &amp;114 [
+             0 =&gt; 'span',
+-            1 =&gt; Array &amp;109 [],
++            1 =&gt; Array &amp;115 [],
+         ],
+-        54 =&gt; Array &amp;110 [
++        57 =&gt; Array &amp;116 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;111 [
++            1 =&gt; Array &amp;117 [
+                 'type' =&gt; 'button',
+                 'wire:click' =&gt; 'changePage(2)',
+             ],
+         ],
+     ],
+-    'text' =&gt; Array &amp;112 [
++    'text' =&gt; Array &amp;118 [
+         0 =&gt; 'Movimientos de efectivo',
+         1 =&gt; 'Entradas y salidas manuales autorizadas. El saldo también incluye el efectivo neto de ventas cobradas.',
+         2 =&gt; 'Procesando… Espera la confirmación antes de preparar otro movimiento.',
+@@ @@
+         9 =&gt; 'Efectivo neto confirmado de ventas:',
+         10 =&gt; '$ 0.00',
+         11 =&gt; '. Fondo inicial contado una sola vez. Las ventas abiertas y los pagos preparados no aportan ingresos.',
+-        12 =&gt; 'Tipo',
+-        13 =&gt; 'Entrada de efectivo',
+-        14 =&gt; 'Salida de efectivo',
+-        15 =&gt; 'Importe',
+-        16 =&gt; 'Concepto obligatorio',
+-        17 =&gt; 'Importe positivo, punto decimal y hasta dos decimales. El saldo y los permisos se verifican en el servidor.',
+-        18 =&gt; 'Confirmar movimiento',
+-        19 =&gt; 'Preparar otro movimiento',
+-        20 =&gt; 'Historial de la sesión actual',
+-        21 =&gt; 'Actualizar historial y estado',
+-        22 =&gt; 'Fecha UTC / referencia',
+-        23 =&gt; 'Tipo / importe',
+-        24 =&gt; 'Concepto / responsable',
+-        25 =&gt; '2026-11-27T13:00:00Z',
+-        26 =&gt; '01ARZ3NDEKTSV4RRFFQ69G5FAY',
+-        27 =&gt; 'Entrada',
+-        28 =&gt; '$ 10.25',
+-        29 =&gt; 'Concepto ficticio &lt;script&gt;alert("escaped")&lt;/script&gt;',
+-        30 =&gt; '01ARZ3NDEKTSV4RRFFQ69G5FAX',
+-        31 =&gt; 'Anteriores',
+-        32 =&gt; 'Página 1',
+-        33 =&gt; 'Siguientes',
++        12 =&gt; 'Nuevo movimiento',
++        13 =&gt; 'Nuevo movimiento de efectivo',
++        14 =&gt; 'Tipo',
++        15 =&gt; 'Entrada de efectivo',
++        16 =&gt; 'Salida de efectivo',
++        17 =&gt; 'Importe',
++        18 =&gt; 'Concepto obligatorio',
++        19 =&gt; 'Importe positivo, punto decimal y hasta dos decimales. El saldo y los permisos se verifican en el servidor.',
++        20 =&gt; 'Confirmar movimiento',
++        21 =&gt; 'Cancelar',
++        22 =&gt; 'Historial de la sesión actual',
++        23 =&gt; 'Actualizar historial y estado',
++        24 =&gt; 'Fecha UTC / referencia',
++        25 =&gt; 'Tipo / importe',
++        26 =&gt; 'Concepto / responsable',
++        27 =&gt; '2026-11-27T13:00:00Z',
++        28 =&gt; '01ARZ3NDEKTSV4RRFFQ69G5FAY',
++        29 =&gt; 'Entrada',
++        30 =&gt; '$ 10.25',
++        31 =&gt; 'Concepto ficticio &lt;script&gt;alert("escaped")&lt;/script&gt;',
++        32 =&gt; '01ARZ3NDEKTSV4RRFFQ69G5FAX',
++        33 =&gt; 'Anteriores',
++        34 =&gt; 'Página 1',
++        35 =&gt; 'Siguientes',
+     ],
+ ]
+&#13;
+C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php:47</failure>
+      </testcase>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;movements-panel pending&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.143314"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;movements-panel resolved&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="1" time="0.223667">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\CashPresentationTest::test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set "movements-panel resolved"&#13;
+Failed asserting that two arrays are identical.
+--- Expected
++++ Actual
+@@ @@
+             1 =&gt; Array &amp;39 [],
+         ],
+         19 =&gt; Array &amp;40 [
++            0 =&gt; 'button',
++            1 =&gt; Array &amp;41 [
++                'aria-haspopup' =&gt; 'dialog',
++                'data-cash-movement-open' =&gt; '',
++                'type' =&gt; 'button',
++                'wire:click' =&gt; 'openMovement',
++                'wire:loading.attr' =&gt; 'disabled',
++            ],
++        ],
++        20 =&gt; Array &amp;42 [
++            0 =&gt; 'dialog',
++            1 =&gt; Array &amp;43 [
++                'aria-labelledby' =&gt; 'cash-movement-dialog-title',
++                'data-cash-movement-dialog' =&gt; '',
++                'wire:ignore.self' =&gt; '',
++            ],
++        ],
++        21 =&gt; Array &amp;44 [
++            0 =&gt; 'h2',
++            1 =&gt; Array &amp;45 [
++                'id' =&gt; 'cash-movement-dialog-title',
++            ],
++        ],
++        22 =&gt; Array &amp;46 [
+             0 =&gt; 'form',
+-            1 =&gt; Array &amp;41 [
++            1 =&gt; Array &amp;47 [
+                 'aria-label' =&gt; 'Registrar movimiento de efectivo',
+                 'wire:submit' =&gt; 'recordMovement',
+             ],
+         ],
+-        20 =&gt; Array &amp;42 [
++        23 =&gt; Array &amp;48 [
+             0 =&gt; 'label',
+-            1 =&gt; Array &amp;43 [
++            1 =&gt; Array &amp;49 [
+                 'for' =&gt; 'cash-movement-type',
+             ],
+         ],
+-        21 =&gt; Array &amp;44 [
++        24 =&gt; Array &amp;50 [
+             0 =&gt; 'select',
+-            1 =&gt; Array &amp;45 [
++            1 =&gt; Array &amp;51 [
+                 'disabled' =&gt; true,
+                 'id' =&gt; 'cash-movement-type',
+                 'wire:model' =&gt; 'movementType',
+             ],
+         ],
+-        22 =&gt; Array &amp;46 [
++        25 =&gt; Array &amp;52 [
+             0 =&gt; 'option',
+-            1 =&gt; Array &amp;47 [
++            1 =&gt; Array &amp;53 [
+                 'value' =&gt; 'cash_in',
+             ],
+         ],
+-        23 =&gt; Array &amp;48 [
++        26 =&gt; Array &amp;54 [
+             0 =&gt; 'option',
+-            1 =&gt; Array &amp;49 [
++            1 =&gt; Array &amp;55 [
+                 'value' =&gt; 'cash_out',
+             ],
+         ],
+-        24 =&gt; Array &amp;50 [
++        27 =&gt; Array &amp;56 [
+             0 =&gt; 'label',
+-            1 =&gt; Array &amp;51 [
++            1 =&gt; Array &amp;57 [
+                 'for' =&gt; 'cash-movement-amount',
+             ],
+         ],
+-        25 =&gt; Array &amp;52 [
++        28 =&gt; Array &amp;58 [
+             0 =&gt; 'input',
+-            1 =&gt; Array &amp;53 [
++            1 =&gt; Array &amp;59 [
+                 'aria-describedby' =&gt; 'cash-movement-help',
+                 'aria-invalid' =&gt; 'false',
+                 'autocomplete' =&gt; 'off',
+@@ @@
+                 'wire:model' =&gt; 'amount',
+             ],
+         ],
+-        26 =&gt; Array &amp;54 [
++        29 =&gt; Array &amp;60 [
+             0 =&gt; 'label',
+-            1 =&gt; Array &amp;55 [
++            1 =&gt; Array &amp;61 [
+                 'for' =&gt; 'cash-movement-concept',
+             ],
+         ],
+-        27 =&gt; Array &amp;56 [
++        30 =&gt; Array &amp;62 [
+             0 =&gt; 'textarea',
+-            1 =&gt; Array &amp;57 [
++            1 =&gt; Array &amp;63 [
+                 'aria-invalid' =&gt; 'false',
+                 'disabled' =&gt; true,
+                 'id' =&gt; 'cash-movement-concept',
+@@ @@
+                 'wire:model' =&gt; 'concept',
+             ],
+         ],
+-        28 =&gt; Array &amp;58 [
++        31 =&gt; Array &amp;64 [
+             0 =&gt; 'p',
+-            1 =&gt; Array &amp;59 [
++            1 =&gt; Array &amp;65 [
+                 'id' =&gt; 'cash-movement-help',
+             ],
+         ],
+-        29 =&gt; Array &amp;60 [
++        32 =&gt; Array &amp;66 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;61 [
++            1 =&gt; Array &amp;67 [
+                 'disabled' =&gt; true,
+                 'type' =&gt; 'submit',
+                 'wire:loading.attr' =&gt; 'disabled',
+             ],
+         ],
+-        30 =&gt; Array &amp;62 [
++        33 =&gt; Array &amp;68 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;63 [
++            1 =&gt; Array &amp;69 [
++                'data-cash-movement-cancel' =&gt; '',
+                 'type' =&gt; 'button',
+-                'wire:click' =&gt; 'prepareMovement',
++                'wire:click' =&gt; 'cancelMovement',
+                 'wire:loading.attr' =&gt; 'disabled',
+             ],
+         ],
+-        31 =&gt; Array &amp;64 [
++        34 =&gt; Array &amp;70 [
+             0 =&gt; 'h3',
+-            1 =&gt; Array &amp;65 [],
++            1 =&gt; Array &amp;71 [],
+         ],
+-        32 =&gt; Array &amp;66 [
++        35 =&gt; Array &amp;72 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;67 [
++            1 =&gt; Array &amp;73 [
+                 'type' =&gt; 'button',
+                 'wire:click' =&gt; 'resolveMovement',
+                 'wire:loading.attr' =&gt; 'disabled',
+             ],
+         ],
+-        33 =&gt; Array &amp;68 [
++        36 =&gt; Array &amp;74 [
+             0 =&gt; 'table',
+-            1 =&gt; Array &amp;69 [],
++            1 =&gt; Array &amp;75 [],
+         ],
+-        34 =&gt; Array &amp;70 [
++        37 =&gt; Array &amp;76 [
+             0 =&gt; 'thead',
+-            1 =&gt; Array &amp;71 [],
++            1 =&gt; Array &amp;77 [],
+         ],
+-        35 =&gt; Array &amp;72 [
++        38 =&gt; Array &amp;78 [
+             0 =&gt; 'tr',
+-            1 =&gt; Array &amp;73 [],
++            1 =&gt; Array &amp;79 [],
+         ],
+-        36 =&gt; Array &amp;74 [
++        39 =&gt; Array &amp;80 [
+             0 =&gt; 'th',
+-            1 =&gt; Array &amp;75 [
++            1 =&gt; Array &amp;81 [
+                 'scope' =&gt; 'col',
+             ],
+         ],
+-        37 =&gt; Array &amp;76 [
++        40 =&gt; Array &amp;82 [
+             0 =&gt; 'th',
+-            1 =&gt; Array &amp;77 [
++            1 =&gt; Array &amp;83 [
+                 'scope' =&gt; 'col',
+             ],
+         ],
+-        38 =&gt; Array &amp;78 [
++        41 =&gt; Array &amp;84 [
+             0 =&gt; 'th',
+-            1 =&gt; Array &amp;79 [
++            1 =&gt; Array &amp;85 [
+                 'scope' =&gt; 'col',
+             ],
+         ],
+-        39 =&gt; Array &amp;80 [
++        42 =&gt; Array &amp;86 [
+             0 =&gt; 'tbody',
+-            1 =&gt; Array &amp;81 [],
++            1 =&gt; Array &amp;87 [],
+         ],
+-        40 =&gt; Array &amp;82 [
++        43 =&gt; Array &amp;88 [
+             0 =&gt; 'tr',
+-            1 =&gt; Array &amp;83 [
++            1 =&gt; Array &amp;89 [
+                 'wire:key' =&gt; 'movement-01ARZ3NDEKTSV4RRFFQ69G5FAY',
+             ],
+         ],
+-        41 =&gt; Array &amp;84 [
++        44 =&gt; Array &amp;90 [
+             0 =&gt; 'td',
+-            1 =&gt; Array &amp;85 [
++            1 =&gt; Array &amp;91 [
+                 'data-label' =&gt; 'Fecha UTC',
+             ],
+         ],
+-        42 =&gt; Array &amp;86 [
++        45 =&gt; Array &amp;92 [
+             0 =&gt; 'time',
+-            1 =&gt; Array &amp;87 [
++            1 =&gt; Array &amp;93 [
+                 'datetime' =&gt; '2026-11-27T13:00:00Z',
+             ],
+         ],
+-        43 =&gt; Array &amp;88 [
++        46 =&gt; Array &amp;94 [
+             0 =&gt; 'br',
+-            1 =&gt; Array &amp;89 [],
++            1 =&gt; Array &amp;95 [],
+         ],
+-        44 =&gt; Array &amp;90 [
++        47 =&gt; Array &amp;96 [
+             0 =&gt; 'span',
+-            1 =&gt; Array &amp;91 [],
++            1 =&gt; Array &amp;97 [],
+         ],
+-        45 =&gt; Array &amp;92 [
++        48 =&gt; Array &amp;98 [
+             0 =&gt; 'td',
+-            1 =&gt; Array &amp;93 [
++            1 =&gt; Array &amp;99 [
+                 'data-label' =&gt; 'Movimiento',
+             ],
+         ],
+-        46 =&gt; Array &amp;94 [
++        49 =&gt; Array &amp;100 [
+             0 =&gt; 'br',
+-            1 =&gt; Array &amp;95 [],
++            1 =&gt; Array &amp;101 [],
+         ],
+-        47 =&gt; Array &amp;96 [
++        50 =&gt; Array &amp;102 [
+             0 =&gt; 'strong',
+-            1 =&gt; Array &amp;97 [],
++            1 =&gt; Array &amp;103 [],
+         ],
+-        48 =&gt; Array &amp;98 [
++        51 =&gt; Array &amp;104 [
+             0 =&gt; 'td',
+-            1 =&gt; Array &amp;99 [
++            1 =&gt; Array &amp;105 [
+                 'data-label' =&gt; 'Concepto',
+             ],
+         ],
+-        49 =&gt; Array &amp;100 [
++        52 =&gt; Array &amp;106 [
+             0 =&gt; 'br',
+-            1 =&gt; Array &amp;101 [],
++            1 =&gt; Array &amp;107 [],
+         ],
+-        50 =&gt; Array &amp;102 [
++        53 =&gt; Array &amp;108 [
+             0 =&gt; 'span',
+-            1 =&gt; Array &amp;103 [],
++            1 =&gt; Array &amp;109 [],
+         ],
+-        51 =&gt; Array &amp;104 [
++        54 =&gt; Array &amp;110 [
+             0 =&gt; 'nav',
+-            1 =&gt; Array &amp;105 [
++            1 =&gt; Array &amp;111 [
+                 'aria-label' =&gt; 'Paginación de movimientos',
+             ],
+         ],
+-        52 =&gt; Array &amp;106 [
++        55 =&gt; Array &amp;112 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;107 [
++            1 =&gt; Array &amp;113 [
+                 'disabled' =&gt; true,
+                 'type' =&gt; 'button',
+                 'wire:click' =&gt; 'changePage(1)',
+             ],
+         ],
+-        53 =&gt; Array &amp;108 [
++        56 =&gt; Array &amp;114 [
+             0 =&gt; 'span',
+-            1 =&gt; Array &amp;109 [],
++            1 =&gt; Array &amp;115 [],
+         ],
+-        54 =&gt; Array &amp;110 [
++        57 =&gt; Array &amp;116 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;111 [
++            1 =&gt; Array &amp;117 [
+                 'type' =&gt; 'button',
+                 'wire:click' =&gt; 'changePage(2)',
+             ],
+         ],
+     ],
+-    'text' =&gt; Array &amp;112 [
++    'text' =&gt; Array &amp;118 [
+         0 =&gt; 'Movimientos de efectivo',
+         1 =&gt; 'Entradas y salidas manuales autorizadas. El saldo también incluye el efectivo neto de ventas cobradas.',
+         2 =&gt; 'Procesando… Espera la confirmación antes de preparar otro movimiento.',
+@@ @@
+         9 =&gt; 'Efectivo neto confirmado de ventas:',
+         10 =&gt; '$ 0.00',
+         11 =&gt; '. Fondo inicial contado una sola vez. Las ventas abiertas y los pagos preparados no aportan ingresos.',
+-        12 =&gt; 'Tipo',
+-        13 =&gt; 'Entrada de efectivo',
+-        14 =&gt; 'Salida de efectivo',
+-        15 =&gt; 'Importe',
+-        16 =&gt; 'Concepto obligatorio',
+-        17 =&gt; 'Importe positivo, punto decimal y hasta dos decimales. El saldo y los permisos se verifican en el servidor.',
+-        18 =&gt; 'Confirmar movimiento',
+-        19 =&gt; 'Preparar otro movimiento',
+-        20 =&gt; 'Historial de la sesión actual',
+-        21 =&gt; 'Actualizar historial y estado',
+-        22 =&gt; 'Fecha UTC / referencia',
+-        23 =&gt; 'Tipo / importe',
+-        24 =&gt; 'Concepto / responsable',
+-        25 =&gt; '2026-11-27T13:00:00Z',
+-        26 =&gt; '01ARZ3NDEKTSV4RRFFQ69G5FAY',
+-        27 =&gt; 'Entrada',
+-        28 =&gt; '$ 10.25',
+-        29 =&gt; 'Concepto ficticio &lt;script&gt;alert("escaped")&lt;/script&gt;',
+-        30 =&gt; '01ARZ3NDEKTSV4RRFFQ69G5FAX',
+-        31 =&gt; 'Anteriores',
+-        32 =&gt; 'Página 1',
+-        33 =&gt; 'Siguientes',
++        12 =&gt; 'Nuevo movimiento',
++        13 =&gt; 'Nuevo movimiento de efectivo',
++        14 =&gt; 'Tipo',
++        15 =&gt; 'Entrada de efectivo',
++        16 =&gt; 'Salida de efectivo',
++        17 =&gt; 'Importe',
++        18 =&gt; 'Concepto obligatorio',
++        19 =&gt; 'Importe positivo, punto decimal y hasta dos decimales. El saldo y los permisos se verifican en el servidor.',
++        20 =&gt; 'Confirmar movimiento',
++        21 =&gt; 'Cancelar',
++        22 =&gt; 'Historial de la sesión actual',
++        23 =&gt; 'Actualizar historial y estado',
++        24 =&gt; 'Fecha UTC / referencia',
++        25 =&gt; 'Tipo / importe',
++        26 =&gt; 'Concepto / responsable',
++        27 =&gt; '2026-11-27T13:00:00Z',
++        28 =&gt; '01ARZ3NDEKTSV4RRFFQ69G5FAY',
++        29 =&gt; 'Entrada',
++        30 =&gt; '$ 10.25',
++        31 =&gt; 'Concepto ficticio &lt;script&gt;alert("escaped")&lt;/script&gt;',
++        32 =&gt; '01ARZ3NDEKTSV4RRFFQ69G5FAX',
++        33 =&gt; 'Anteriores',
++        34 =&gt; 'Página 1',
++        35 =&gt; 'Siguientes',
+     ],
+ ]
+&#13;
+C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php:47</failure>
+      </testcase>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;movements-panel read-only&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.126446"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;movements-panel no-session&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.114561"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;movements-panel empty&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="1" time="0.146099">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\CashPresentationTest::test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set "movements-panel empty"&#13;
+Failed asserting that two arrays are identical.
+--- Expected
++++ Actual
+@@ @@
+             1 =&gt; Array &amp;39 [],
+         ],
+         19 =&gt; Array &amp;40 [
++            0 =&gt; 'button',
++            1 =&gt; Array &amp;41 [
++                'aria-haspopup' =&gt; 'dialog',
++                'data-cash-movement-open' =&gt; '',
++                'type' =&gt; 'button',
++                'wire:click' =&gt; 'openMovement',
++                'wire:loading.attr' =&gt; 'disabled',
++            ],
++        ],
++        20 =&gt; Array &amp;42 [
++            0 =&gt; 'dialog',
++            1 =&gt; Array &amp;43 [
++                'aria-labelledby' =&gt; 'cash-movement-dialog-title',
++                'data-cash-movement-dialog' =&gt; '',
++                'wire:ignore.self' =&gt; '',
++            ],
++        ],
++        21 =&gt; Array &amp;44 [
++            0 =&gt; 'h2',
++            1 =&gt; Array &amp;45 [
++                'id' =&gt; 'cash-movement-dialog-title',
++            ],
++        ],
++        22 =&gt; Array &amp;46 [
+             0 =&gt; 'form',
+-            1 =&gt; Array &amp;41 [
++            1 =&gt; Array &amp;47 [
+                 'aria-label' =&gt; 'Registrar movimiento de efectivo',
+                 'wire:submit' =&gt; 'recordMovement',
+             ],
+         ],
+-        20 =&gt; Array &amp;42 [
++        23 =&gt; Array &amp;48 [
+             0 =&gt; 'label',
+-            1 =&gt; Array &amp;43 [
++            1 =&gt; Array &amp;49 [
+                 'for' =&gt; 'cash-movement-type',
+             ],
+         ],
+-        21 =&gt; Array &amp;44 [
++        24 =&gt; Array &amp;50 [
+             0 =&gt; 'select',
+-            1 =&gt; Array &amp;45 [
++            1 =&gt; Array &amp;51 [
+                 'id' =&gt; 'cash-movement-type',
+                 'wire:model' =&gt; 'movementType',
+             ],
+         ],
+-        22 =&gt; Array &amp;46 [
++        25 =&gt; Array &amp;52 [
+             0 =&gt; 'option',
+-            1 =&gt; Array &amp;47 [
++            1 =&gt; Array &amp;53 [
+                 'value' =&gt; 'cash_in',
+             ],
+         ],
+-        23 =&gt; Array &amp;48 [
++        26 =&gt; Array &amp;54 [
+             0 =&gt; 'option',
+-            1 =&gt; Array &amp;49 [
++            1 =&gt; Array &amp;55 [
+                 'value' =&gt; 'cash_out',
+             ],
+         ],
+-        24 =&gt; Array &amp;50 [
++        27 =&gt; Array &amp;56 [
+             0 =&gt; 'label',
+-            1 =&gt; Array &amp;51 [
++            1 =&gt; Array &amp;57 [
+                 'for' =&gt; 'cash-movement-amount',
+             ],
+         ],
+-        25 =&gt; Array &amp;52 [
++        28 =&gt; Array &amp;58 [
+             0 =&gt; 'input',
+-            1 =&gt; Array &amp;53 [
++            1 =&gt; Array &amp;59 [
+                 'aria-describedby' =&gt; 'cash-movement-help',
+                 'aria-invalid' =&gt; 'false',
+                 'autocomplete' =&gt; 'off',
+@@ @@
+                 'wire:model' =&gt; 'amount',
+             ],
+         ],
+-        26 =&gt; Array &amp;54 [
++        29 =&gt; Array &amp;60 [
+             0 =&gt; 'label',
+-            1 =&gt; Array &amp;55 [
++            1 =&gt; Array &amp;61 [
+                 'for' =&gt; 'cash-movement-concept',
+             ],
+         ],
+-        27 =&gt; Array &amp;56 [
++        30 =&gt; Array &amp;62 [
+             0 =&gt; 'textarea',
+-            1 =&gt; Array &amp;57 [
++            1 =&gt; Array &amp;63 [
+                 'aria-invalid' =&gt; 'false',
+                 'id' =&gt; 'cash-movement-concept',
+                 'maxlength' =&gt; '200',
+@@ @@
+                 'wire:model' =&gt; 'concept',
+             ],
+         ],
+-        28 =&gt; Array &amp;58 [
++        31 =&gt; Array &amp;64 [
+             0 =&gt; 'p',
+-            1 =&gt; Array &amp;59 [
++            1 =&gt; Array &amp;65 [
+                 'id' =&gt; 'cash-movement-help',
+             ],
+         ],
+-        29 =&gt; Array &amp;60 [
++        32 =&gt; Array &amp;66 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;61 [
++            1 =&gt; Array &amp;67 [
+                 'type' =&gt; 'submit',
+                 'wire:loading.attr' =&gt; 'disabled',
+             ],
+         ],
+-        30 =&gt; Array &amp;62 [
++        33 =&gt; Array &amp;68 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;63 [
++            1 =&gt; Array &amp;69 [
++                'data-cash-movement-cancel' =&gt; '',
+                 'type' =&gt; 'button',
+-                'wire:click' =&gt; 'prepareMovement',
++                'wire:click' =&gt; 'cancelMovement',
+                 'wire:loading.attr' =&gt; 'disabled',
+             ],
+         ],
+-        31 =&gt; Array &amp;64 [
++        34 =&gt; Array &amp;70 [
+             0 =&gt; 'h3',
+-            1 =&gt; Array &amp;65 [],
++            1 =&gt; Array &amp;71 [],
+         ],
+-        32 =&gt; Array &amp;66 [
++        35 =&gt; Array &amp;72 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;67 [
++            1 =&gt; Array &amp;73 [
+                 'type' =&gt; 'button',
+                 'wire:click' =&gt; 'resolveMovement',
+                 'wire:loading.attr' =&gt; 'disabled',
+             ],
+         ],
+-        33 =&gt; Array &amp;68 [
++        36 =&gt; Array &amp;74 [
+             0 =&gt; 'p',
+-            1 =&gt; Array &amp;69 [],
++            1 =&gt; Array &amp;75 [],
+         ],
+     ],
+-    'text' =&gt; Array &amp;70 [
++    'text' =&gt; Array &amp;76 [
+         0 =&gt; 'Movimientos de efectivo',
+         1 =&gt; 'Entradas y salidas manuales autorizadas. El saldo también incluye el efectivo neto de ventas cobradas.',
+         2 =&gt; 'Procesando… Espera la confirmación antes de preparar otro movimiento.',
+@@ @@
+         9 =&gt; 'Efectivo neto confirmado de ventas:',
+         10 =&gt; '$ 0.00',
+         11 =&gt; '. Fondo inicial contado una sola vez. Las ventas abiertas y los pagos preparados no aportan ingresos.',
+-        12 =&gt; 'Tipo',
+-        13 =&gt; 'Entrada de efectivo',
+-        14 =&gt; 'Salida de efectivo',
+-        15 =&gt; 'Importe',
+-        16 =&gt; 'Concepto obligatorio',
+-        17 =&gt; 'Importe positivo, punto decimal y hasta dos decimales. El saldo y los permisos se verifican en el servidor.',
+-        18 =&gt; 'Confirmar movimiento',
+-        19 =&gt; 'Preparar otro movimiento',
+-        20 =&gt; 'Historial de la sesión actual',
+-        21 =&gt; 'Actualizar historial y estado',
+-        22 =&gt; 'No hay movimientos para mostrar.',
++        12 =&gt; 'Nuevo movimiento',
++        13 =&gt; 'Nuevo movimiento de efectivo',
++        14 =&gt; 'Tipo',
++        15 =&gt; 'Entrada de efectivo',
++        16 =&gt; 'Salida de efectivo',
++        17 =&gt; 'Importe',
++        18 =&gt; 'Concepto obligatorio',
++        19 =&gt; 'Importe positivo, punto decimal y hasta dos decimales. El saldo y los permisos se verifican en el servidor.',
++        20 =&gt; 'Confirmar movimiento',
++        21 =&gt; 'Cancelar',
++        22 =&gt; 'Historial de la sesión actual',
++        23 =&gt; 'Actualizar historial y estado',
++        24 =&gt; 'No hay movimientos para mostrar.',
+     ],
+ ]
+&#13;
+C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php:47</failure>
+      </testcase>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;movements-panel last-page&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="1" time="0.105385">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\CashPresentationTest::test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set "movements-panel last-page"&#13;
+Failed asserting that two arrays are identical.
+--- Expected
++++ Actual
+@@ @@
+             1 =&gt; Array &amp;39 [],
+         ],
+         19 =&gt; Array &amp;40 [
++            0 =&gt; 'button',
++            1 =&gt; Array &amp;41 [
++                'aria-haspopup' =&gt; 'dialog',
++                'data-cash-movement-open' =&gt; '',
++                'type' =&gt; 'button',
++                'wire:click' =&gt; 'openMovement',
++                'wire:loading.attr' =&gt; 'disabled',
++            ],
++        ],
++        20 =&gt; Array &amp;42 [
++            0 =&gt; 'dialog',
++            1 =&gt; Array &amp;43 [
++                'aria-labelledby' =&gt; 'cash-movement-dialog-title',
++                'data-cash-movement-dialog' =&gt; '',
++                'wire:ignore.self' =&gt; '',
++            ],
++        ],
++        21 =&gt; Array &amp;44 [
++            0 =&gt; 'h2',
++            1 =&gt; Array &amp;45 [
++                'id' =&gt; 'cash-movement-dialog-title',
++            ],
++        ],
++        22 =&gt; Array &amp;46 [
+             0 =&gt; 'form',
+-            1 =&gt; Array &amp;41 [
++            1 =&gt; Array &amp;47 [
+                 'aria-label' =&gt; 'Registrar movimiento de efectivo',
+                 'wire:submit' =&gt; 'recordMovement',
+             ],
+         ],
+-        20 =&gt; Array &amp;42 [
++        23 =&gt; Array &amp;48 [
+             0 =&gt; 'label',
+-            1 =&gt; Array &amp;43 [
++            1 =&gt; Array &amp;49 [
+                 'for' =&gt; 'cash-movement-type',
+             ],
+         ],
+-        21 =&gt; Array &amp;44 [
++        24 =&gt; Array &amp;50 [
+             0 =&gt; 'select',
+-            1 =&gt; Array &amp;45 [
++            1 =&gt; Array &amp;51 [
+                 'id' =&gt; 'cash-movement-type',
+                 'wire:model' =&gt; 'movementType',
+             ],
+         ],
+-        22 =&gt; Array &amp;46 [
++        25 =&gt; Array &amp;52 [
+             0 =&gt; 'option',
+-            1 =&gt; Array &amp;47 [
++            1 =&gt; Array &amp;53 [
+                 'value' =&gt; 'cash_in',
+             ],
+         ],
+-        23 =&gt; Array &amp;48 [
++        26 =&gt; Array &amp;54 [
+             0 =&gt; 'option',
+-            1 =&gt; Array &amp;49 [
++            1 =&gt; Array &amp;55 [
+                 'value' =&gt; 'cash_out',
+             ],
+         ],
+-        24 =&gt; Array &amp;50 [
++        27 =&gt; Array &amp;56 [
+             0 =&gt; 'label',
+-            1 =&gt; Array &amp;51 [
++            1 =&gt; Array &amp;57 [
+                 'for' =&gt; 'cash-movement-amount',
+             ],
+         ],
+-        25 =&gt; Array &amp;52 [
++        28 =&gt; Array &amp;58 [
+             0 =&gt; 'input',
+-            1 =&gt; Array &amp;53 [
++            1 =&gt; Array &amp;59 [
+                 'aria-describedby' =&gt; 'cash-movement-help',
+                 'aria-invalid' =&gt; 'false',
+                 'autocomplete' =&gt; 'off',
+@@ @@
+                 'wire:model' =&gt; 'amount',
+             ],
+         ],
+-        26 =&gt; Array &amp;54 [
++        29 =&gt; Array &amp;60 [
+             0 =&gt; 'label',
+-            1 =&gt; Array &amp;55 [
++            1 =&gt; Array &amp;61 [
+                 'for' =&gt; 'cash-movement-concept',
+             ],
+         ],
+-        27 =&gt; Array &amp;56 [
++        30 =&gt; Array &amp;62 [
+             0 =&gt; 'textarea',
+-            1 =&gt; Array &amp;57 [
++            1 =&gt; Array &amp;63 [
+                 'aria-invalid' =&gt; 'false',
+                 'id' =&gt; 'cash-movement-concept',
+                 'maxlength' =&gt; '200',
+@@ @@
+                 'wire:model' =&gt; 'concept',
+             ],
+         ],
+-        28 =&gt; Array &amp;58 [
++        31 =&gt; Array &amp;64 [
+             0 =&gt; 'p',
+-            1 =&gt; Array &amp;59 [
++            1 =&gt; Array &amp;65 [
+                 'id' =&gt; 'cash-movement-help',
+             ],
+         ],
+-        29 =&gt; Array &amp;60 [
++        32 =&gt; Array &amp;66 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;61 [
++            1 =&gt; Array &amp;67 [
+                 'type' =&gt; 'submit',
+                 'wire:loading.attr' =&gt; 'disabled',
+             ],
+         ],
+-        30 =&gt; Array &amp;62 [
++        33 =&gt; Array &amp;68 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;63 [
++            1 =&gt; Array &amp;69 [
++                'data-cash-movement-cancel' =&gt; '',
+                 'type' =&gt; 'button',
+-                'wire:click' =&gt; 'prepareMovement',
++                'wire:click' =&gt; 'cancelMovement',
+                 'wire:loading.attr' =&gt; 'disabled',
+             ],
+         ],
+-        31 =&gt; Array &amp;64 [
++        34 =&gt; Array &amp;70 [
+             0 =&gt; 'h3',
+-            1 =&gt; Array &amp;65 [],
++            1 =&gt; Array &amp;71 [],
+         ],
+-        32 =&gt; Array &amp;66 [
++        35 =&gt; Array &amp;72 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;67 [
++            1 =&gt; Array &amp;73 [
+                 'type' =&gt; 'button',
+                 'wire:click' =&gt; 'resolveMovement',
+                 'wire:loading.attr' =&gt; 'disabled',
+             ],
+         ],
+-        33 =&gt; Array &amp;68 [
++        36 =&gt; Array &amp;74 [
+             0 =&gt; 'table',
+-            1 =&gt; Array &amp;69 [],
++            1 =&gt; Array &amp;75 [],
+         ],
+-        34 =&gt; Array &amp;70 [
++        37 =&gt; Array &amp;76 [
+             0 =&gt; 'thead',
+-            1 =&gt; Array &amp;71 [],
++            1 =&gt; Array &amp;77 [],
+         ],
+-        35 =&gt; Array &amp;72 [
++        38 =&gt; Array &amp;78 [
+             0 =&gt; 'tr',
+-            1 =&gt; Array &amp;73 [],
++            1 =&gt; Array &amp;79 [],
+         ],
+-        36 =&gt; Array &amp;74 [
++        39 =&gt; Array &amp;80 [
+             0 =&gt; 'th',
+-            1 =&gt; Array &amp;75 [
++            1 =&gt; Array &amp;81 [
+                 'scope' =&gt; 'col',
+             ],
+         ],
+-        37 =&gt; Array &amp;76 [
++        40 =&gt; Array &amp;82 [
+             0 =&gt; 'th',
+-            1 =&gt; Array &amp;77 [
++            1 =&gt; Array &amp;83 [
+                 'scope' =&gt; 'col',
+             ],
+         ],
+-        38 =&gt; Array &amp;78 [
++        41 =&gt; Array &amp;84 [
+             0 =&gt; 'th',
+-            1 =&gt; Array &amp;79 [
++            1 =&gt; Array &amp;85 [
+                 'scope' =&gt; 'col',
+             ],
+         ],
+-        39 =&gt; Array &amp;80 [
++        42 =&gt; Array &amp;86 [
+             0 =&gt; 'tbody',
+-            1 =&gt; Array &amp;81 [],
++            1 =&gt; Array &amp;87 [],
+         ],
+-        40 =&gt; Array &amp;82 [
++        43 =&gt; Array &amp;88 [
+             0 =&gt; 'tr',
+-            1 =&gt; Array &amp;83 [
++            1 =&gt; Array &amp;89 [
+                 'wire:key' =&gt; 'movement-01ARZ3NDEKTSV4RRFFQ69G5FAY',
+             ],
+         ],
+-        41 =&gt; Array &amp;84 [
++        44 =&gt; Array &amp;90 [
+             0 =&gt; 'td',
+-            1 =&gt; Array &amp;85 [
++            1 =&gt; Array &amp;91 [
+                 'data-label' =&gt; 'Fecha UTC',
+             ],
+         ],
+-        42 =&gt; Array &amp;86 [
++        45 =&gt; Array &amp;92 [
+             0 =&gt; 'time',
+-            1 =&gt; Array &amp;87 [
++            1 =&gt; Array &amp;93 [
+                 'datetime' =&gt; '2026-11-27T13:00:00Z',
+             ],
+         ],
+-        43 =&gt; Array &amp;88 [
++        46 =&gt; Array &amp;94 [
+             0 =&gt; 'br',
+-            1 =&gt; Array &amp;89 [],
++            1 =&gt; Array &amp;95 [],
+         ],
+-        44 =&gt; Array &amp;90 [
++        47 =&gt; Array &amp;96 [
+             0 =&gt; 'span',
+-            1 =&gt; Array &amp;91 [],
++            1 =&gt; Array &amp;97 [],
+         ],
+-        45 =&gt; Array &amp;92 [
++        48 =&gt; Array &amp;98 [
+             0 =&gt; 'td',
+-            1 =&gt; Array &amp;93 [
++            1 =&gt; Array &amp;99 [
+                 'data-label' =&gt; 'Movimiento',
+             ],
+         ],
+-        46 =&gt; Array &amp;94 [
++        49 =&gt; Array &amp;100 [
+             0 =&gt; 'br',
+-            1 =&gt; Array &amp;95 [],
++            1 =&gt; Array &amp;101 [],
+         ],
+-        47 =&gt; Array &amp;96 [
++        50 =&gt; Array &amp;102 [
+             0 =&gt; 'strong',
+-            1 =&gt; Array &amp;97 [],
++            1 =&gt; Array &amp;103 [],
+         ],
+-        48 =&gt; Array &amp;98 [
++        51 =&gt; Array &amp;104 [
+             0 =&gt; 'td',
+-            1 =&gt; Array &amp;99 [
++            1 =&gt; Array &amp;105 [
+                 'data-label' =&gt; 'Concepto',
+             ],
+         ],
+-        49 =&gt; Array &amp;100 [
++        52 =&gt; Array &amp;106 [
+             0 =&gt; 'br',
+-            1 =&gt; Array &amp;101 [],
++            1 =&gt; Array &amp;107 [],
+         ],
+-        50 =&gt; Array &amp;102 [
++        53 =&gt; Array &amp;108 [
+             0 =&gt; 'span',
+-            1 =&gt; Array &amp;103 [],
++            1 =&gt; Array &amp;109 [],
+         ],
+-        51 =&gt; Array &amp;104 [
++        54 =&gt; Array &amp;110 [
+             0 =&gt; 'nav',
+-            1 =&gt; Array &amp;105 [
++            1 =&gt; Array &amp;111 [
+                 'aria-label' =&gt; 'Paginación de movimientos',
+             ],
+         ],
+-        52 =&gt; Array &amp;106 [
++        55 =&gt; Array &amp;112 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;107 [
++            1 =&gt; Array &amp;113 [
+                 'type' =&gt; 'button',
+                 'wire:click' =&gt; 'changePage(1)',
+             ],
+         ],
+-        53 =&gt; Array &amp;108 [
++        56 =&gt; Array &amp;114 [
+             0 =&gt; 'span',
+-            1 =&gt; Array &amp;109 [],
++            1 =&gt; Array &amp;115 [],
+         ],
+-        54 =&gt; Array &amp;110 [
++        57 =&gt; Array &amp;116 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;111 [
++            1 =&gt; Array &amp;117 [
+                 'disabled' =&gt; true,
+                 'type' =&gt; 'button',
+                 'wire:click' =&gt; 'changePage(3)',
+@@ @@
+             ],
+         ],
+     ],
+-    'text' =&gt; Array &amp;112 [
++    'text' =&gt; Array &amp;118 [
+         0 =&gt; 'Movimientos de efectivo',
+         1 =&gt; 'Entradas y salidas manuales autorizadas. El saldo también incluye el efectivo neto de ventas cobradas.',
+         2 =&gt; 'Procesando… Espera la confirmación antes de preparar otro movimiento.',
+@@ @@
+         9 =&gt; 'Efectivo neto confirmado de ventas:',
+         10 =&gt; '$ 0.00',
+         11 =&gt; '. Fondo inicial contado una sola vez. Las ventas abiertas y los pagos preparados no aportan ingresos.',
+-        12 =&gt; 'Tipo',
+-        13 =&gt; 'Entrada de efectivo',
+-        14 =&gt; 'Salida de efectivo',
+-        15 =&gt; 'Importe',
+-        16 =&gt; 'Concepto obligatorio',
+-        17 =&gt; 'Importe positivo, punto decimal y hasta dos decimales. El saldo y los permisos se verifican en el servidor.',
+-        18 =&gt; 'Confirmar movimiento',
+-        19 =&gt; 'Preparar otro movimiento',
+-        20 =&gt; 'Historial de la sesión actual',
+-        21 =&gt; 'Actualizar historial y estado',
+-        22 =&gt; 'Fecha UTC / referencia',
+-        23 =&gt; 'Tipo / importe',
+-        24 =&gt; 'Concepto / responsable',
+-        25 =&gt; '2026-11-27T13:00:00Z',
+-        26 =&gt; '01ARZ3NDEKTSV4RRFFQ69G5FAY',
+-        27 =&gt; 'Entrada',
+-        28 =&gt; '$ 10.25',
+-        29 =&gt; 'Concepto ficticio &lt;script&gt;alert("escaped")&lt;/script&gt;',
+-        30 =&gt; '01ARZ3NDEKTSV4RRFFQ69G5FAX',
+-        31 =&gt; 'Anteriores',
+-        32 =&gt; 'Página 2',
+-        33 =&gt; 'Siguientes',
++        12 =&gt; 'Nuevo movimiento',
++        13 =&gt; 'Nuevo movimiento de efectivo',
++        14 =&gt; 'Tipo',
++        15 =&gt; 'Entrada de efectivo',
++        16 =&gt; 'Salida de efectivo',
++        17 =&gt; 'Importe',
++        18 =&gt; 'Concepto obligatorio',
++        19 =&gt; 'Importe positivo, punto decimal y hasta dos decimales. El saldo y los permisos se verifican en el servidor.',
++        20 =&gt; 'Confirmar movimiento',
++        21 =&gt; 'Cancelar',
++        22 =&gt; 'Historial de la sesión actual',
++        23 =&gt; 'Actualizar historial y estado',
++        24 =&gt; 'Fecha UTC / referencia',
++        25 =&gt; 'Tipo / importe',
++        26 =&gt; 'Concepto / responsable',
++        27 =&gt; '2026-11-27T13:00:00Z',
++        28 =&gt; '01ARZ3NDEKTSV4RRFFQ69G5FAY',
++        29 =&gt; 'Entrada',
++        30 =&gt; '$ 10.25',
++        31 =&gt; 'Concepto ficticio &lt;script&gt;alert("escaped")&lt;/script&gt;',
++        32 =&gt; '01ARZ3NDEKTSV4RRFFQ69G5FAX',
++        33 =&gt; 'Anteriores',
++        34 =&gt; 'Página 2',
++        35 =&gt; 'Siguientes',
+     ],
+ ]
+&#13;
+C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php:47</failure>
+      </testcase>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;movements-panel error&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="1" time="0.099837">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\CashPresentationTest::test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set "movements-panel error"&#13;
+Failed asserting that two arrays are identical.
+--- Expected
++++ Actual
+@@ @@
+             1 =&gt; Array &amp;49 [],
+         ],
+         24 =&gt; Array &amp;50 [
++            0 =&gt; 'button',
++            1 =&gt; Array &amp;51 [
++                'aria-haspopup' =&gt; 'dialog',
++                'data-cash-movement-open' =&gt; '',
++                'type' =&gt; 'button',
++                'wire:click' =&gt; 'openMovement',
++                'wire:loading.attr' =&gt; 'disabled',
++            ],
++        ],
++        25 =&gt; Array &amp;52 [
++            0 =&gt; 'dialog',
++            1 =&gt; Array &amp;53 [
++                'aria-labelledby' =&gt; 'cash-movement-dialog-title',
++                'data-cash-movement-dialog' =&gt; '',
++                'wire:ignore.self' =&gt; '',
++            ],
++        ],
++        26 =&gt; Array &amp;54 [
++            0 =&gt; 'h2',
++            1 =&gt; Array &amp;55 [
++                'id' =&gt; 'cash-movement-dialog-title',
++            ],
++        ],
++        27 =&gt; Array &amp;56 [
++            0 =&gt; 'div',
++            1 =&gt; Array &amp;57 [
++                'data-cash-movement-errors' =&gt; '',
++                'role' =&gt; 'alert',
++            ],
++        ],
++        28 =&gt; Array &amp;58 [
++            0 =&gt; 'strong',
++            1 =&gt; Array &amp;59 [],
++        ],
++        29 =&gt; Array &amp;60 [
++            0 =&gt; 'ul',
++            1 =&gt; Array &amp;61 [],
++        ],
++        30 =&gt; Array &amp;62 [
++            0 =&gt; 'li',
++            1 =&gt; Array &amp;63 [],
++        ],
++        31 =&gt; Array &amp;64 [
++            0 =&gt; 'li',
++            1 =&gt; Array &amp;65 [],
++        ],
++        32 =&gt; Array &amp;66 [
+             0 =&gt; 'form',
+-            1 =&gt; Array &amp;51 [
++            1 =&gt; Array &amp;67 [
+                 'aria-label' =&gt; 'Registrar movimiento de efectivo',
+                 'wire:submit' =&gt; 'recordMovement',
+             ],
+         ],
+-        25 =&gt; Array &amp;52 [
++        33 =&gt; Array &amp;68 [
+             0 =&gt; 'label',
+-            1 =&gt; Array &amp;53 [
++            1 =&gt; Array &amp;69 [
+                 'for' =&gt; 'cash-movement-type',
+             ],
+         ],
+-        26 =&gt; Array &amp;54 [
++        34 =&gt; Array &amp;70 [
+             0 =&gt; 'select',
+-            1 =&gt; Array &amp;55 [
++            1 =&gt; Array &amp;71 [
+                 'id' =&gt; 'cash-movement-type',
+                 'wire:model' =&gt; 'movementType',
+             ],
+         ],
+-        27 =&gt; Array &amp;56 [
++        35 =&gt; Array &amp;72 [
+             0 =&gt; 'option',
+-            1 =&gt; Array &amp;57 [
++            1 =&gt; Array &amp;73 [
+                 'value' =&gt; 'cash_in',
+             ],
+         ],
+-        28 =&gt; Array &amp;58 [
++        36 =&gt; Array &amp;74 [
+             0 =&gt; 'option',
+-            1 =&gt; Array &amp;59 [
++            1 =&gt; Array &amp;75 [
+                 'value' =&gt; 'cash_out',
+             ],
+         ],
+-        29 =&gt; Array &amp;60 [
++        37 =&gt; Array &amp;76 [
+             0 =&gt; 'label',
+-            1 =&gt; Array &amp;61 [
++            1 =&gt; Array &amp;77 [
+                 'for' =&gt; 'cash-movement-amount',
+             ],
+         ],
+-        30 =&gt; Array &amp;62 [
++        38 =&gt; Array &amp;78 [
+             0 =&gt; 'input',
+-            1 =&gt; Array &amp;63 [
++            1 =&gt; Array &amp;79 [
+                 'aria-describedby' =&gt; 'cash-movement-help',
+                 'aria-invalid' =&gt; 'true',
+                 'autocomplete' =&gt; 'off',
+@@ @@
+                 'wire:model' =&gt; 'amount',
+             ],
+         ],
+-        31 =&gt; Array &amp;64 [
++        39 =&gt; Array &amp;80 [
+             0 =&gt; 'label',
+-            1 =&gt; Array &amp;65 [
++            1 =&gt; Array &amp;81 [
+                 'for' =&gt; 'cash-movement-concept',
+             ],
+         ],
+-        32 =&gt; Array &amp;66 [
++        40 =&gt; Array &amp;82 [
+             0 =&gt; 'textarea',
+-            1 =&gt; Array &amp;67 [
++            1 =&gt; Array &amp;83 [
+                 'aria-invalid' =&gt; 'true',
+                 'id' =&gt; 'cash-movement-concept',
+                 'maxlength' =&gt; '200',
+@@ @@
+                 'wire:model' =&gt; 'concept',
+             ],
+         ],
+-        33 =&gt; Array &amp;68 [
++        41 =&gt; Array &amp;84 [
+             0 =&gt; 'p',
+-            1 =&gt; Array &amp;69 [
++            1 =&gt; Array &amp;85 [
+                 'id' =&gt; 'cash-movement-help',
+             ],
+         ],
+-        34 =&gt; Array &amp;70 [
++        42 =&gt; Array &amp;86 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;71 [
++            1 =&gt; Array &amp;87 [
+                 'type' =&gt; 'submit',
+                 'wire:loading.attr' =&gt; 'disabled',
+             ],
+         ],
+-        35 =&gt; Array &amp;72 [
++        43 =&gt; Array &amp;88 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;73 [
++            1 =&gt; Array &amp;89 [
++                'data-cash-movement-cancel' =&gt; '',
+                 'type' =&gt; 'button',
+-                'wire:click' =&gt; 'prepareMovement',
++                'wire:click' =&gt; 'cancelMovement',
+                 'wire:loading.attr' =&gt; 'disabled',
+             ],
+         ],
+-        36 =&gt; Array &amp;74 [
++        44 =&gt; Array &amp;90 [
+             0 =&gt; 'h3',
+-            1 =&gt; Array &amp;75 [],
++            1 =&gt; Array &amp;91 [],
+         ],
+-        37 =&gt; Array &amp;76 [
++        45 =&gt; Array &amp;92 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;77 [
++            1 =&gt; Array &amp;93 [
+                 'type' =&gt; 'button',
+                 'wire:click' =&gt; 'resolveMovement',
+                 'wire:loading.attr' =&gt; 'disabled',
+             ],
+         ],
+-        38 =&gt; Array &amp;78 [
++        46 =&gt; Array &amp;94 [
+             0 =&gt; 'table',
+-            1 =&gt; Array &amp;79 [],
++            1 =&gt; Array &amp;95 [],
+         ],
+-        39 =&gt; Array &amp;80 [
++        47 =&gt; Array &amp;96 [
+             0 =&gt; 'thead',
+-            1 =&gt; Array &amp;81 [],
++            1 =&gt; Array &amp;97 [],
+         ],
+-        40 =&gt; Array &amp;82 [
++        48 =&gt; Array &amp;98 [
+             0 =&gt; 'tr',
+-            1 =&gt; Array &amp;83 [],
++            1 =&gt; Array &amp;99 [],
+         ],
+-        41 =&gt; Array &amp;84 [
++        49 =&gt; Array &amp;100 [
+             0 =&gt; 'th',
+-            1 =&gt; Array &amp;85 [
++            1 =&gt; Array &amp;101 [
+                 'scope' =&gt; 'col',
+             ],
+         ],
+-        42 =&gt; Array &amp;86 [
++        50 =&gt; Array &amp;102 [
+             0 =&gt; 'th',
+-            1 =&gt; Array &amp;87 [
++            1 =&gt; Array &amp;103 [
+                 'scope' =&gt; 'col',
+             ],
+         ],
+-        43 =&gt; Array &amp;88 [
++        51 =&gt; Array &amp;104 [
+             0 =&gt; 'th',
+-            1 =&gt; Array &amp;89 [
++            1 =&gt; Array &amp;105 [
+                 'scope' =&gt; 'col',
+             ],
+         ],
+-        44 =&gt; Array &amp;90 [
++        52 =&gt; Array &amp;106 [
+             0 =&gt; 'tbody',
+-            1 =&gt; Array &amp;91 [],
++            1 =&gt; Array &amp;107 [],
+         ],
+-        45 =&gt; Array &amp;92 [
++        53 =&gt; Array &amp;108 [
+             0 =&gt; 'tr',
+-            1 =&gt; Array &amp;93 [
++            1 =&gt; Array &amp;109 [
+                 'wire:key' =&gt; 'movement-01ARZ3NDEKTSV4RRFFQ69G5FAY',
+             ],
+         ],
+-        46 =&gt; Array &amp;94 [
++        54 =&gt; Array &amp;110 [
+             0 =&gt; 'td',
+-            1 =&gt; Array &amp;95 [
++            1 =&gt; Array &amp;111 [
+                 'data-label' =&gt; 'Fecha UTC',
+             ],
+         ],
+-        47 =&gt; Array &amp;96 [
++        55 =&gt; Array &amp;112 [
+             0 =&gt; 'time',
+-            1 =&gt; Array &amp;97 [
++            1 =&gt; Array &amp;113 [
+                 'datetime' =&gt; '2026-11-27T13:00:00Z',
+             ],
+         ],
+-        48 =&gt; Array &amp;98 [
++        56 =&gt; Array &amp;114 [
+             0 =&gt; 'br',
+-            1 =&gt; Array &amp;99 [],
++            1 =&gt; Array &amp;115 [],
+         ],
+-        49 =&gt; Array &amp;100 [
++        57 =&gt; Array &amp;116 [
+             0 =&gt; 'span',
+-            1 =&gt; Array &amp;101 [],
++            1 =&gt; Array &amp;117 [],
+         ],
+-        50 =&gt; Array &amp;102 [
++        58 =&gt; Array &amp;118 [
+             0 =&gt; 'td',
+-            1 =&gt; Array &amp;103 [
++            1 =&gt; Array &amp;119 [
+                 'data-label' =&gt; 'Movimiento',
+             ],
+         ],
+-        51 =&gt; Array &amp;104 [
++        59 =&gt; Array &amp;120 [
+             0 =&gt; 'br',
+-            1 =&gt; Array &amp;105 [],
++            1 =&gt; Array &amp;121 [],
+         ],
+-        52 =&gt; Array &amp;106 [
++        60 =&gt; Array &amp;122 [
+             0 =&gt; 'strong',
+-            1 =&gt; Array &amp;107 [],
++            1 =&gt; Array &amp;123 [],
+         ],
+-        53 =&gt; Array &amp;108 [
++        61 =&gt; Array &amp;124 [
+             0 =&gt; 'td',
+-            1 =&gt; Array &amp;109 [
++            1 =&gt; Array &amp;125 [
+                 'data-label' =&gt; 'Concepto',
+             ],
+         ],
+-        54 =&gt; Array &amp;110 [
++        62 =&gt; Array &amp;126 [
+             0 =&gt; 'br',
+-            1 =&gt; Array &amp;111 [],
++            1 =&gt; Array &amp;127 [],
+         ],
+-        55 =&gt; Array &amp;112 [
++        63 =&gt; Array &amp;128 [
+             0 =&gt; 'span',
+-            1 =&gt; Array &amp;113 [],
++            1 =&gt; Array &amp;129 [],
+         ],
+-        56 =&gt; Array &amp;114 [
++        64 =&gt; Array &amp;130 [
+             0 =&gt; 'nav',
+-            1 =&gt; Array &amp;115 [
++            1 =&gt; Array &amp;131 [
+                 'aria-label' =&gt; 'Paginación de movimientos',
+             ],
+         ],
+-        57 =&gt; Array &amp;116 [
++        65 =&gt; Array &amp;132 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;117 [
++            1 =&gt; Array &amp;133 [
+                 'disabled' =&gt; true,
+                 'type' =&gt; 'button',
+                 'wire:click' =&gt; 'changePage(1)',
+             ],
+         ],
+-        58 =&gt; Array &amp;118 [
++        66 =&gt; Array &amp;134 [
+             0 =&gt; 'span',
+-            1 =&gt; Array &amp;119 [],
++            1 =&gt; Array &amp;135 [],
+         ],
+-        59 =&gt; Array &amp;120 [
++        67 =&gt; Array &amp;136 [
+             0 =&gt; 'button',
+-            1 =&gt; Array &amp;121 [
++            1 =&gt; Array &amp;137 [
+                 'type' =&gt; 'button',
+                 'wire:click' =&gt; 'changePage(2)',
+             ],
+         ],
+     ],
+-    'text' =&gt; Array &amp;122 [
++    'text' =&gt; Array &amp;138 [
+         0 =&gt; 'Movimientos de efectivo',
+         1 =&gt; 'Entradas y salidas manuales autorizadas. El saldo también incluye el efectivo neto de ventas cobradas.',
+         2 =&gt; 'No se registró el movimiento.',
+@@ @@
+         12 =&gt; 'Efectivo neto confirmado de ventas:',
+         13 =&gt; '$ 0.00',
+         14 =&gt; '. Fondo inicial contado una sola vez. Las ventas abiertas y los pagos preparados no aportan ingresos.',
+-        15 =&gt; 'Tipo',
+-        16 =&gt; 'Entrada de efectivo',
+-        17 =&gt; 'Salida de efectivo',
+-        18 =&gt; 'Importe',
+-        19 =&gt; 'Concepto obligatorio',
+-        20 =&gt; 'Importe positivo, punto decimal y hasta dos decimales. El saldo y los permisos se verifican en el servidor.',
+-        21 =&gt; 'Confirmar movimiento',
+-        22 =&gt; 'Preparar otro movimiento',
+-        23 =&gt; 'Historial de la sesión actual',
+-        24 =&gt; 'Actualizar historial y estado',
+-        25 =&gt; 'Fecha UTC / referencia',
+-        26 =&gt; 'Tipo / importe',
+-        27 =&gt; 'Concepto / responsable',
+-        28 =&gt; '2026-11-27T13:00:00Z',
+-        29 =&gt; '01ARZ3NDEKTSV4RRFFQ69G5FAY',
+-        30 =&gt; 'Entrada',
+-        31 =&gt; '$ 10.25',
+-        32 =&gt; 'Concepto ficticio &lt;script&gt;alert("escaped")&lt;/script&gt;',
+-        33 =&gt; '01ARZ3NDEKTSV4RRFFQ69G5FAX',
+-        34 =&gt; 'Anteriores',
+-        35 =&gt; 'Página 1',
+-        36 =&gt; 'Siguientes',
++        15 =&gt; 'Nuevo movimiento',
++        16 =&gt; 'Nuevo movimiento de efectivo',
++        17 =&gt; 'No se registró el movimiento.',
++        18 =&gt; 'El importe requiere revisión.',
++        19 =&gt; 'Indica el concepto.',
++        20 =&gt; 'Tipo',
++        21 =&gt; 'Entrada de efectivo',
++        22 =&gt; 'Salida de efectivo',
++        23 =&gt; 'Importe',
++        24 =&gt; 'Concepto obligatorio',
++        25 =&gt; 'Importe positivo, punto decimal y hasta dos decimales. El saldo y los permisos se verifican en el servidor.',
++        26 =&gt; 'Confirmar movimiento',
++        27 =&gt; 'Cancelar',
++        28 =&gt; 'Historial de la sesión actual',
++        29 =&gt; 'Actualizar historial y estado',
++        30 =&gt; 'Fecha UTC / referencia',
++        31 =&gt; 'Tipo / importe',
++        32 =&gt; 'Concepto / responsable',
++        33 =&gt; '2026-11-27T13:00:00Z',
++        34 =&gt; '01ARZ3NDEKTSV4RRFFQ69G5FAY',
++        35 =&gt; 'Entrada',
++        36 =&gt; '$ 10.25',
++        37 =&gt; 'Concepto ficticio &lt;script&gt;alert("escaped")&lt;/script&gt;',
++        38 =&gt; '01ARZ3NDEKTSV4RRFFQ69G5FAX',
++        39 =&gt; 'Anteriores',
++        40 =&gt; 'Página 1',
++        41 =&gt; 'Siguientes',
+     ],
+ ]
+&#13;
+C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php:47</failure>
+      </testcase>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;closing-panel idle&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.087068"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;closing-panel blind&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="4" time="0.103754"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;closing-panel pending&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.083975"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;closing-panel blocked&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.169323"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;closing-panel balanced&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.172908"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;closing-panel shortage&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.138922"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;closing-panel surplus&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.124287"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;closing-panel no-payments&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.127272"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;closing-panel empty&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.234705"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;closing-panel last-page&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.162748"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;closing-panel read-only&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.099112"/>
+      <testcase name="test_cash_presentation_keeps_controls_text_financial_values_and_permission_states with data set &quot;closing-panel error&quot;" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="29" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="2" time="0.079445"/>
+    </testsuite>
+    <testcase name="test_operational_script_and_child_component_keys_are_byte_identical" file="C:\Repos\FresaPOSBack\tests\Feature\CashPresentationTest.php" line="59" class="Tests\Feature\CashPresentationTest" classname="Tests.Feature.CashPresentationTest" assertions="4" time="0.070025"/>
+  </testsuite>
+</testsuites>

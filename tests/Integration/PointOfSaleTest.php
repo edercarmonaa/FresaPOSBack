@@ -171,7 +171,7 @@ class PointOfSaleTest extends SalesSqlServerTestCase
         $id = $this->sale();
         app(CatalogAdministration::class)->changePrice($this->admin, $this->product, '99.0000');
         $this->login();
-        Livewire::test(PointOfSale::class)->call('selectSale', $id)->assertSee('20.2468')->assertSee('Precio aplicado')->assertSee('Sin hielo')->assertSet('saleNote', 'Nota histórica')
+        Livewire::test(PointOfSale::class)->call('selectSale', $id)->assertSeeText('20.25')->assertSee('Precio aplicado')->assertSee('Sin hielo')->assertSet('saleNote', 'Nota histórica')
             ->assertSet('currentSale.items.0.unit_price', '10.1234')->assertSet('currentSale.total', '20.2468')->assertDontSee('cash_session_id');
     }
 

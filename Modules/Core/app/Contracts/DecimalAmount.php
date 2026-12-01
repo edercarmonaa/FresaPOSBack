@@ -46,6 +46,12 @@ final readonly class DecimalAmount
         return self::scaled(strrev($result));
     }
 
+    /** Redondeo monetario a centavos, conservando el almacenamiento de escala cuatro. */
+    public function cents(): self
+    {
+        return self::parse(DecimalDisplay::format($this->value));
+    }
+
     public function multiply(mixed $quantity): self
     {
         if (! is_int($quantity) || $quantity < 1 || $quantity > 2147483647) {

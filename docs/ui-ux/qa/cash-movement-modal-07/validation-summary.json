@@ -1,0 +1,20 @@
+{
+    "pintExit":  0,
+    "pendingAuthorizations":  0,
+    "browser":  {
+                    "errors":  0,
+                    "checks":  100,
+                    "failures":  0
+                },
+    "larastanExit":  0,
+    "sql":  {
+                "assertions":  115,
+                "tests":  9,
+                "failures":  0
+            },
+    "feature":  {
+                    "assertions":  2900,
+                    "tests":  499,
+                    "exit":  0
+                }
+}

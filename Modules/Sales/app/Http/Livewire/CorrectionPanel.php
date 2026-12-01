@@ -14,6 +14,7 @@ use Modules\Cash\Contracts\PaymentMethods;
 use Modules\Catalog\Contracts\CatalogAdministration;
 use Modules\Catalog\Contracts\ProductQuery;
 use Modules\Core\Contracts\DecimalAmount;
+use Modules\Core\Contracts\DecimalCapture;
 use Modules\Core\Contracts\IdempotentOperations;
 use Modules\Core\Contracts\OperationIntent;
 use Modules\Core\Contracts\OperationRejected;
@@ -184,6 +185,12 @@ class CorrectionPanel extends Component
 
     private function input(): array
     {
+        if ($this->action === 'discount' && $this->discountType === 'fixed') {
+            DecimalCapture::require($this->discountValue, 'discountValue');
+        }
+        if ($this->action === 'confirm') {
+            DecimalCapture::payments($this->payments);
+        }
         if (in_array($this->action, ['add', 'quantity'], true) && preg_match('/\A(?:[1-9][0-9]?|100)\z/', $this->quantity) !== 1) {
             throw ValidationException::withMessages(['quantity' => 'Usa una cantidad entera de 1 a 100.']);
         }

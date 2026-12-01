@@ -1,5 +1,7 @@
 # Persistencia — etapa 1.2b
 
+Actualización autorizada del 01/12/2026: [precisión monetaria de operaciones nuevas y conservación histórica](precision-monetaria.md). La escala técnica SQL/JSON sigue siendo cuatro; los formularios web y la presentación usan dos decimales.
+
 ## Decisión ULID: reutilizar Laravel
 
 Se utiliza `Illuminate\Database\Eloquent\Concerns\HasUlids` en los modelos que necesiten ese identificador y `$table->ulid('id')->primary()` en sus futuras migraciones. No se crea trait, generador ni modelo base propio: el framework ya genera claves string no incrementales, permite recuperarlas y serializarlas. Solo existe un modelo técnico en tests para comprobarlo; no se introduce una entidad de negocio.

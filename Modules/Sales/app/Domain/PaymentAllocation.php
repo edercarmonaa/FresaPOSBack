@@ -12,12 +12,18 @@ use Modules\Sales\Contracts\PreparedPayment;
 final class PaymentAllocation
 {
     /** @param list<PaymentMethodSnapshot> $methods */
-    public static function calculate(mixed $total, array $methods, array $payments, bool $allowOther = false, bool $requireComplete = true): PaymentPlan
+    public static function calculate(mixed $total, array $methods, array $payments, bool $allowOther = false, bool $requireComplete = true, int $monetaryScale = 4): PaymentPlan
     {
         if (! array_is_list($payments) || count($payments) > 20) {
             throw new InvalidArgumentException('Usa una lista de hasta veinte aplicaciones de pago.');
         }
         $total = DecimalAmount::parse($total);
+        if (! in_array($monetaryScale, [2, 4], true)) {
+            throw new InvalidArgumentException('Versión monetaria no compatible.');
+        }
+        if ($monetaryScale === 2 && $total->cents()->value !== $total->value) {
+            throw new InvalidArgumentException('El saldo de esta venta requiere centavos completos.');
+        }
         $applied = DecimalAmount::from('0.0000');
         $cash = $applied;
         $prepared = [];
@@ -39,6 +45,9 @@ final class PaymentAllocation
                 throw new InvalidArgumentException('Método de pago no disponible o no autorizado.');
             }
             $amount = DecimalAmount::parse($payment['applied_amount'] ?? null);
+            if ($monetaryScale === 2 && $amount->cents()->value !== $amount->value) {
+                throw new InvalidArgumentException('El importe aplicado requiere como máximo dos decimales significativos.');
+            }
             if ($amount->value === '0.0000') {
                 throw new InvalidArgumentException('El importe aplicado debe ser positivo.');
             }
@@ -46,6 +55,9 @@ final class PaymentAllocation
             $change = null;
             if ($method->code === 'cash') {
                 $received = DecimalAmount::parse($payment['received_cash'] ?? null);
+                if ($monetaryScale === 2 && $received->cents()->value !== $received->value) {
+                    throw new InvalidArgumentException('El efectivo recibido requiere como máximo dos decimales significativos.');
+                }
                 $change = $received->subtract($amount);
                 $cash = $cash->add($amount);
             } elseif (($payment['received_cash'] ?? null) !== null) {

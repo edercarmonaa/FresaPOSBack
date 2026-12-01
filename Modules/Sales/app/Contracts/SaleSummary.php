@@ -17,5 +17,6 @@ final readonly class SaleSummary
         public ?string $closedBy = null,
         public ?array $reasonSnapshot = null,
         public ?array $discountAuthorization = null,
+        public int $monetaryScale = 4,
     ) {}
 }

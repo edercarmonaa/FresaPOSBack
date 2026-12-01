@@ -82,9 +82,9 @@ class CashFinanceLivewireTest extends FinanceSqlServerTestCase
 
     public function test_validation_insufficient_funds_and_closed_session_show_safe_errors(): void
     {
-        $panel = Livewire::test(CashMovementsPanel::class)->assertSee('100.0000')->set('amount', '0')->set('concept', 'Validar')->call('recordMovement')->assertHasErrors('amount');
+        $panel = Livewire::test(CashMovementsPanel::class)->assertSeeText('100.00')->set('amount', '0')->set('concept', 'Validar')->call('recordMovement')->assertHasErrors('amount');
         $panel->set('amount', '1')->set('concept', '')->call('recordMovement')->assertHasErrors('concept');
-        $panel->set('amount', '100.0001')->set('concept', 'Retiro')->set('movementType', 'cash_out')->call('recordMovement')->assertHasErrors('amount')->assertSee('Saldo insuficiente');
+        $panel->set('amount', '100.01')->set('concept', 'Retiro')->set('movementType', 'cash_out')->call('recordMovement')->assertHasErrors('amount')->assertSee('Saldo insuficiente');
         $panel->call('prepareMovement')->assertHasNoErrors();
         $this->closeFixture();
         $panel->set('amount', '1')->set('concept', 'Sesión cerrada')->call('recordMovement')->assertHasErrors('cash_session_id');

@@ -1,0 +1,39 @@
+{
+    "database": "fresapos",
+    "precision_column": true,
+    "tables": {
+        "sales_sales": {
+            "rows": 5,
+            "sha256": "329c646dbe1a8bc2d7e018bbeafdf2695dc00079a39b1bb36e4d3d8114751214"
+        },
+        "sales_items": {
+            "rows": 6,
+            "sha256": "30dec518a1244058f14e977373628b4ce6de90444f2d92be7d7c69700f7d1c23"
+        },
+        "sales_payments": {
+            "rows": 5,
+            "sha256": "8fdcaff575d8561575cc37ea977397d8e6b2d9f64c8e54d69ec3e1a47138fbb2"
+        },
+        "sales_corrections": {
+            "rows": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "catalog_products": {
+            "rows": 2,
+            "sha256": "cbecca52f5fbc7e3b2e31d444c5e21dc18526a2059cba6a57c9cd2cc1af3a55f"
+        },
+        "cash_sessions": {
+            "rows": 4,
+            "sha256": "67161b44fd591d950d1890a142a901e35d77784904170f26ec12b82695cf55a4"
+        },
+        "cash_movements": {
+            "rows": 4,
+            "sha256": "db8c9c6615811ebe37581e287e478cdbb1a77f2b803fb65a9e18b3fb2f77f88e"
+        },
+        "cash_reconciliations": {
+            "rows": 4,
+            "sha256": "7b0f168b5e97b15539339fdb8415e1526982d6deac898d49ab28f70fffcea334"
+        }
+    },
+    "open_sales_with_subcents": 0
+}

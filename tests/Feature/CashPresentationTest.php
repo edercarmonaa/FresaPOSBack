@@ -8,6 +8,7 @@ use Illuminate\Support\Facades\Blade;
 use Illuminate\Support\Facades\Schema;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\Fixtures\UI07C\FixtureData;
+use Tests\Support\DecimalPresentationExpectations;
 use Tests\TestCase;
 
 class CashPresentationTest extends TestCase
@@ -43,7 +44,11 @@ class CashPresentationTest extends TestCase
         };
         $old = Blade::render(FixtureData::source($name, true), $data);
         $new = Blade::render(FixtureData::source($name), $data);
-        $this->assertSame($name === 'closing-panel' ? $this->closingContract($old) : $this->contract($old), $name === 'closing-panel' ? $this->closingContract($new) : $this->contract($new));
+        if ($name === 'movements-panel') {
+            $old = $this->normalizeMovementMarkup($old);
+            $new = $this->normalizeMovementMarkup($new);
+        }
+        $this->assertSame($name === 'closing-panel' ? $this->closingContract(DecimalPresentationExpectations::html($old)) : $this->contract(DecimalPresentationExpectations::html($old)), $name === 'closing-panel' ? $this->closingContract($new) : $this->contract($new));
         $this->assertStringNotContainsString('<script>alert(', $new);
         if ($name === 'cash-desk' && $state === 'blind') {
             $this->assertStringNotContainsString('100.0000', $new);
@@ -92,6 +97,24 @@ class CashPresentationTest extends TestCase
         }
 
         return ['controls' => $controls, 'messages' => $messages, 'receipt' => $text($dom->query('//*[@data-closing-receipt]')->item(0))];
+    }
+
+    private function normalizeMovementMarkup(string $html): string
+    {
+        $document = new DOMDocument;
+        @$document->loadHTML('<?xml encoding="UTF-8">'.$html, LIBXML_NONET);
+        $dom = new DOMXPath($document);
+        foreach ($dom->query('//*[@data-cash-movement-open or @data-cash-movement-errors or @id="cash-movement-dialog-title"] | //button[@*[name()="wire:click"]="prepareMovement" or @*[name()="wire:click"]="cancelMovement"]') as $node) {
+            $node->parentNode->removeChild($node);
+        }
+        foreach ($dom->query('//dialog[@data-cash-movement-dialog]') as $dialog) {
+            while ($dialog->firstChild) {
+                $dialog->parentNode->insertBefore($dialog->firstChild, $dialog);
+            }
+            $dialog->parentNode->removeChild($dialog);
+        }
+
+        return $document->saveHTML();
     }
 
     private function contract(string $html): array

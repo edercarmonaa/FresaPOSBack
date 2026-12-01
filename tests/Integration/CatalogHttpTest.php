@@ -309,9 +309,11 @@ class CatalogHttpTest extends CatalogSqlServerTestCase
         $cat = $this->category();
         $this->webLogin();
         $screen = Livewire::test(Products::class)->call('create')->set('name', 'Producto UI')->set('categoryId', $cat)->set('price', '-1')->call('save')->assertHasErrors('price')->assertSet('name', 'Producto UI')->assertSet('formOpen', true)
-            ->set('price', '1.0001')->call('save')->assertHasNoErrors()->assertSee('$1.0001');
+            ->set('price', '1.0001')->call('save')->assertHasErrors('price')
+            ->set('price', '1.01')->call('save')->assertHasNoErrors()->assertSeeText('$1.01');
         $id = $this->database->table('catalog_products')->value('id');
-        $screen->call('edit', $id)->set('price', '999999999999999.9999')->set('name', 'Producto editado')->call('save')->assertHasNoErrors()->assertSee('$999,999,999,999,999.9999')
+        $screen->call('edit', $id)->set('price', '999999999999999.9999')->call('save')->assertHasErrors('price')
+            ->set('price', '999999999999999.99')->set('name', 'Producto editado')->call('save')->assertHasNoErrors()->assertSeeText('$999,999,999,999,999.99')
             ->call('toggle', $id)->assertSee('Inactivo')->call('toggle', $id)->call('remove', $id)->assertDontSee('Producto editado')->set('deleted', 'only')->assertSee('Producto editado')->call('restore', $id)->assertDontSee('Producto editado')->set('deleted', 'without')->assertSee('Producto editado');
         $this->assertTrue($this->catalog->product($this->admin, $id)->isActive);
         foreach (['created', 'price_changed', 'deleted', 'restored'] as $event) {

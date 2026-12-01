@@ -3,6 +3,7 @@
 namespace Modules\Reports\Application;
 
 use Carbon\CarbonImmutable;
+use Modules\Core\Contracts\DecimalDisplay;
 
 final class ReportPresentation
 {
@@ -31,7 +32,10 @@ final class ReportPresentation
             return CarbonImmutable::parse((string) $value)->format('d/m/Y');
         }
         if ($type === 'money') {
-            return '$'.(string) $value;
+            return '$'.DecimalDisplay::format((string) $value);
+        }
+        if ($type === 'decimal') {
+            return DecimalDisplay::format((string) $value);
         }
         $labels = ['counter' => 'Mostrador', 'table' => 'Mesa', 'open' => 'Abierta', 'closed' => 'Cerrada', 'paused' => 'Pausada', 'cancelled' => 'Cancelada', 'active' => 'Activa',
             'confirmed' => 'Confirmada', 'unchanged' => 'Sin cambios', 'discarded' => 'Descartada', 'cash' => 'Efectivo', 'card' => 'Tarjeta', 'transfer' => 'Transferencia', 'other' => 'Otro autorizado',
@@ -42,6 +46,16 @@ final class ReportPresentation
             'opening_fund' => 'Fondo inicial', 'difference' => 'Diferencia', 'expected_cash' => 'Esperado'];
 
         return $type === 'text' ? ($labels[(string) $value] ?? (string) $value) : (string) $value;
+    }
+
+    public static function metric(mixed $value): string
+    {
+        if ($value === null) {
+            return 'No disponible';
+        }
+
+        return is_string($value) && preg_match('/\A-?[0-9]+\.[0-9]+\z/', $value)
+            ? DecimalDisplay::format($value) : (string) $value;
     }
 
     public static function maximum(array $series, string $key): string

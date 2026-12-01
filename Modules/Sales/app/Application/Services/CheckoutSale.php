@@ -109,7 +109,7 @@ final class CheckoutSale implements SaleCheckout
                     throw new SalesConflict('El cierre sin pagos requiere un descuento total autorizado.');
                 }
                 $actor = $this->identities->inspect($actorId);
-                $plan = PaymentAllocation::calculate($totals['total'], $this->methods->available($actorId), $payments, in_array('cash.administrative.execute', $actor->permissions, true));
+                $plan = PaymentAllocation::calculate($totals['total'], $this->methods->available($actorId), $payments, in_array('cash.administrative.execute', $actor->permissions, true), monetaryScale: $sale->sale->monetaryScale);
                 $closedAt = CarbonImmutable::now('UTC');
                 $folio = $this->folios->next($closedAt);
                 $this->payments->persist($actorId, $saleId, $sale->sale->cashSessionId, $plan, $closedAt);

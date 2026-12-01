@@ -10,6 +10,8 @@ use Livewire\Attributes\Locked;
 use Livewire\Attributes\On;
 use Livewire\Component;
 use Modules\Auth\Contracts\AuthenticatedRequestAccess;
+use Modules\Core\Contracts\DecimalCapture;
+use Modules\Core\Contracts\DecimalDisplay;
 use Modules\Core\Contracts\IdempotentOperations;
 use Modules\Core\Contracts\OperationIntent;
 use Modules\Core\Contracts\OperationRejected;
@@ -88,6 +90,9 @@ class DiscountPanel extends Component
             [$this->key,$this->revision,$this->removing,$this->frozen] = $intent;
             $this->type = $this->frozen['type'] ?? 'percent';
             $this->value = (string) ($this->frozen['value'] ?? '');
+            if ($this->type === 'fixed' && $this->value !== '') {
+                $this->value = DecimalDisplay::format($this->value);
+            }
             $this->submitted = $this->opened = true;
             $this->queryOperation();
         }
@@ -123,6 +128,9 @@ class DiscountPanel extends Component
         $this->frozen = $this->result = $this->preview = [];
         $this->type = $sale->sale->discountAuthorization['type'] ?? 'percent';
         $this->value = (string) ($sale->sale->discountAuthorization['value'] ?? '');
+        if ($this->type === 'fixed' && $this->value !== '') {
+            $this->value = DecimalDisplay::format($this->value);
+        }
     }
 
     private function proposal(): ?DiscountProposal
@@ -132,6 +140,9 @@ class DiscountPanel extends Component
         }
         if ($this->type === 'percent' && preg_match('/\A(?:[1-9]|[1-9][0-9]|100)\z/', $this->value) !== 1) {
             throw new \InvalidArgumentException('Usa un porcentaje entero entre 1 y 100.');
+        }
+        if ($this->type === 'fixed') {
+            DecimalCapture::require($this->value, 'value');
         }
 
         return new DiscountProposal($this->type, $this->type === 'percent' ? (int) $this->value : $this->value);

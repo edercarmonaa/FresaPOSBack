@@ -15,6 +15,8 @@ use Modules\Catalog\Http\CatalogFilters;
 use Modules\Catalog\Http\CatalogPresentation;
 use Modules\Catalog\Http\CatalogValidation;
 use Modules\Catalog\Http\Resources\ProductResource;
+use Modules\Core\Contracts\DecimalCapture;
+use Modules\Core\Contracts\DecimalDisplay;
 
 class Products extends CatalogScreen
 {
@@ -94,6 +96,14 @@ class Products extends CatalogScreen
 
     public string $price = '';
 
+    #[Locked]
+    public bool $priceWasEdited = false;
+
+    public function updatedPrice(): void
+    {
+        $this->priceWasEdited = true;
+    }
+
     public string $categoryFilter = '';
 
     public string $categorySearch = '';
@@ -127,6 +137,7 @@ class Products extends CatalogScreen
         $this->currentImageUrl = null;
         $this->resetErrorBag();
         $this->editingId = $this->originalCategoryId = null;
+        $this->priceWasEdited = false;
         $this->name = $this->description = $this->categoryId = $this->price = $this->status = '';
         $this->isActive = true;
         $this->formOpen = true;
@@ -143,7 +154,8 @@ class Products extends CatalogScreen
         $this->name = $record->name;
         $this->description = $record->description ?? '';
         $this->categoryId = $record->categoryId;
-        $this->price = $record->price;
+        $this->price = DecimalDisplay::format($record->price);
+        $this->priceWasEdited = false;
         $this->isActive = $record->isActive;
         $this->formOpen = true;
     }
@@ -151,6 +163,7 @@ class Products extends CatalogScreen
     public function save(): void
     {
         $actor = $this->requireAction($this->editingId === null ? 'catalog.products.create' : 'catalog.products.update');
+        DecimalCapture::require($this->price, 'price');
         $data = $this->validate(['name' => ['required', 'string', 'max:150'], 'description' => ['nullable', 'string', 'max:2000'],
             'categoryId' => ['required', 'ulid'], 'price' => ['required', 'string'], 'isActive' => ['boolean']], CatalogValidation::messages());
         if ($this->attempt(function () use ($actor, $data): void {
@@ -159,6 +172,10 @@ class Products extends CatalogScreen
                 $values['is_active'] = $data['isActive'];
             } else {
                 $current = $this->catalog()->product($actor, $this->editingId);
+                if (! $this->priceWasEdited) {
+                    // Editar nombre o imagen no redondea un precio histórico.
+                    $values['price'] = $current->price;
+                }
                 if ($current->isActive !== $this->isActive) {
                     app(CatalogAccess::class)->requireAny(['catalog.products.deactivate']);
                     $values['is_active'] = $data['isActive'];

@@ -12,6 +12,8 @@ use Modules\Cash\Contracts\CashConflict;
 use Modules\Cash\Contracts\CashOperations;
 use Modules\Cash\Http\CashAccess;
 use Modules\Cash\Http\Resources\SessionResource;
+use Modules\Core\Contracts\DecimalCapture;
+use Modules\Core\Contracts\DecimalDisplay;
 use Modules\Users\Contracts\IdentityAccess;
 
 final class CashDesk extends Component
@@ -22,7 +24,7 @@ final class CashDesk extends Component
     #[Locked]
     public string $openingKey;
 
-    public string $openingFund = '0.0000';
+    public string $openingFund = '0.00';
 
     #[Locked]
     public string $status = '';
@@ -63,6 +65,7 @@ final class CashDesk extends Component
         $actor = $this->actor('cash.open');
         $this->resetErrorBag();
         try {
+            DecimalCapture::require($this->openingFund, 'opening_fund');
             $cash = app(CashOperations::class);
             $registers = $cash->registers($actor);
             if (count($registers) !== 1) {
@@ -71,7 +74,7 @@ final class CashDesk extends Component
                 return;
             }
             $session = $cash->open($actor, $registers[0]->id, $this->openingFund, $this->openingKey);
-            $this->openingFund = $session->openingFund;
+            $this->openingFund = DecimalDisplay::format($session->openingFund);
             $this->status = 'Sesión de caja abierta correctamente.';
         } catch (ValidationException $exception) {
             foreach ($exception->errors() as $key => $messages) {

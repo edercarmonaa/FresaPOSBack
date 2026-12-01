@@ -1,0 +1,17 @@
+{
+    "stored_scale_four": {
+        "subtotal": "1.1000",
+        "discount": "0.0550",
+        "total": "1.0450"
+    },
+    "independent_display_rounding": {
+        "subtotal": "1.10",
+        "discount": "0.06",
+        "total": "1.05"
+    },
+    "proposed_new_operation_rule": {
+        "subtotal": "1.10",
+        "discount": "0.06",
+        "total": "1.04"
+    }
+}

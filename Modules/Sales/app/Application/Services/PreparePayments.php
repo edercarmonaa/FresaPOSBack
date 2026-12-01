@@ -32,7 +32,7 @@ final class PreparePayments
             }
             $this->cash->requireActive($actorId, $sale->sale->cashSessionId);
 
-            return PaymentAllocation::calculate($sale->sale->total, $this->methods->available($actorId), $payments, in_array('cash.administrative.execute', $actor->permissions, true), $requireComplete);
+            return PaymentAllocation::calculate($sale->sale->total, $this->methods->available($actorId), $payments, in_array('cash.administrative.execute', $actor->permissions, true), $requireComplete, $sale->sale->monetaryScale);
         });
     }
 }

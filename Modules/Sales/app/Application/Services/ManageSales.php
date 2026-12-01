@@ -11,6 +11,7 @@ use Illuminate\Validation\ValidationException;
 use InvalidArgumentException;
 use Modules\Cash\Contracts\ActiveCashSession;
 use Modules\Catalog\Contracts\CatalogReader;
+use Modules\Core\Contracts\DecimalAmount;
 use Modules\Core\Contracts\SaleDiscountAudit;
 use Modules\Core\Contracts\SaleOperationAudit;
 use Modules\Core\Contracts\SecurityEvent;
@@ -97,12 +98,13 @@ final class ManageSales implements SalesOperations
     {
         return $this->mutate($actorId, $saleId, 'item_added', function (SaleSnapshot $sale) use ($actorId, $input): bool {
             $product = $this->catalog->forSale($actorId, SalesText::id($input->productId));
+            $price = $sale->sale->monetaryScale === 2 ? DecimalAmount::from($product->price)->cents()->value : $product->price;
             $maximum = $this->quantities->maximumFor($product->productId);
             $quantity = SalesText::quantity($input->quantity, $maximum);
             $note = SalesText::normalize($input->note, 100);
             foreach ($sale->items as $item) {
                 if ($item->removedAt === null && [$item->productId, $item->name, $item->categoryId, $item->categoryName, $item->unitPrice, $item->note]
-                    === [$product->productId, $product->name, $product->categoryId, $product->categoryName, $product->price, $note]) {
+                    === [$product->productId, $product->name, $product->categoryId, $product->categoryName, $price, $note]) {
                     $quantity = SalesText::quantity($item->quantity + $quantity, $maximum);
                     $this->store->updateItem($sale->sale->id, $item->id, ['quantity' => $quantity, 'line_total' => Amount::from($item->unitPrice)->multiply($quantity)->value]);
 
@@ -114,8 +116,8 @@ final class ManageSales implements SalesOperations
                 throw new SalesConflict('La venta superó el límite de posiciones.');
             }
             $this->store->createItem($sale->sale->id, ['product_id' => $product->productId, 'product_name' => $product->name,
-                'category_id' => $product->categoryId, 'category_name' => $product->categoryName, 'unit_price' => $product->price,
-                'quantity' => $quantity, 'note' => $note, 'line_total' => Amount::from($product->price)->multiply($quantity)->value, 'position' => $position]);
+                'category_id' => $product->categoryId, 'category_name' => $product->categoryName, 'unit_price' => $price,
+                'quantity' => $quantity, 'note' => $note, 'line_total' => Amount::from($price)->multiply($quantity)->value, 'position' => $position]);
 
             return true;
         });
@@ -136,8 +138,9 @@ final class ManageSales implements SalesOperations
             }
             if ($quantity > $item->quantity) {
                 $product = $this->catalog->forSale($actorId, $item->productId);
+                $price = $sale->sale->monetaryScale === 2 ? DecimalAmount::from($product->price)->cents()->value : $product->price;
                 if ([$item->name, $item->categoryId, $item->categoryName, $item->unitPrice]
-                    !== [$product->name, $product->categoryId, $product->categoryName, $product->price]) {
+                    !== [$product->name, $product->categoryId, $product->categoryName, $price]) {
                     throw new SalesConflict('El producto cambió; incorpora las unidades nuevas con la instantánea vigente.');
                 }
             }

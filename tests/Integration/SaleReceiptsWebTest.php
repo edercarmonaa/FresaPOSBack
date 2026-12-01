@@ -126,7 +126,7 @@ class SaleReceiptsWebTest extends ReceiptsSqlServerTestCase
         $this->web('GET', $path)->assertConflict()->assertSee('corrección activa');
         $this->correction($row, 'confirm', ['payments' => [$this->payment()]]);
         $this->web('POST', $path.'/print', compact('intent'))->assertConflict();
-        $this->web('GET', $path)->assertOk()->assertSee('360.0000')->assertSee('Venta corregida')->assertSee($sale->sale->folio);
+        $this->web('GET', $path)->assertOk()->assertSeeText('360.00')->assertSee('Venta corregida')->assertSee($sale->sale->folio);
         $this->web('GET', '/pos?sale='.$sale->sale->id)->assertOk()->assertSee('Ver ticket / preparar impresión')->assertSee($path, false);
     }
 

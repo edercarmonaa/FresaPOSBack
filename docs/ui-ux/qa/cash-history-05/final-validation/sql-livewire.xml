@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="Tests\Integration\CashReconciliationLivewireTest" file="C:\Repos\FresaPOSBack\tests\Integration\CashReconciliationLivewireTest.php" tests="3" assertions="36" errors="0" failures="0" skipped="0" time="10.153979">
+    <testcase name="test_native_blind_form_double_click_old_snapshot_lost_response_and_reload" file="C:\Repos\FresaPOSBack\tests\Integration\CashReconciliationLivewireTest.php" line="61" class="Tests\Integration\CashReconciliationLivewireTest" classname="Tests.Integration.CashReconciliationLivewireTest" assertions="13" time="3.719853"/>
+    <testcase name="test_pending_sales_block_form_and_pending_intention_keeps_uuid" file="C:\Repos\FresaPOSBack\tests\Integration\CashReconciliationLivewireTest.php" line="79" class="Tests\Integration\CashReconciliationLivewireTest" classname="Tests.Integration.CashReconciliationLivewireTest" assertions="9" time="1.718930"/>
+    <testcase name="test_real_pin_switch_invalidates_old_closing_snapshot_and_attributes_new_actor" file="C:\Repos\FresaPOSBack\tests\Integration\CashReconciliationLivewireTest.php" line="99" class="Tests\Integration\CashReconciliationLivewireTest" classname="Tests.Integration.CashReconciliationLivewireTest" assertions="14" time="4.715196"/>
+  </testsuite>
+</testsuites>

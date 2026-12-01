@@ -57,9 +57,11 @@
 .ui-root[data-cash-summary-open=true]{overflow:hidden}
 .ui-root .ui-cash-summary-dialog{box-sizing:border-box;width:min(960px,calc(100% - 32px));max-height:calc(100dvh - 32px);overflow:auto;margin:auto;padding:24px;border:1px solid var(--ui-control-border);border-radius:var(--ui-radius-md);background:var(--ui-surface);color:var(--ui-text);box-shadow:var(--ui-shadow)}
 .ui-root .ui-cash-summary-dialog::backdrop{background:#07101db3}
+.ui-root .ui-cash-summary-dialog[open]{display:flex;flex-direction:column;overflow:hidden}
 .ui-root .ui-cash-summary-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px}
 .ui-root .ui-cash-summary-heading h2{margin:0}
-.ui-root .ui-cash-summary-dialog .ui-cash-receipt{border:0;padding:0;box-shadow:none}
+.ui-root .ui-cash-summary-dialog .ui-cash-receipt{min-height:0;flex:1;overflow:auto;border:0;padding:0;box-shadow:none}
+.ui-root .ui-cash-summary-heading,.ui-root .ui-cash-summary-footer{flex-shrink:0}
 .ui-root .ui-cash-summary-footer{display:flex;justify-content:flex-end;margin-top:24px;padding-top:20px;border-top:1px solid var(--ui-line)}
 @media(max-width:767px){.ui-root .ui-cash-summary-dialog{padding:20px}.ui-root .ui-cash-summary-heading{align-items:flex-start}}
 .ui-root .ui-cash-history-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
@@ -73,3 +75,11 @@
 @media(max-width:767px){.ui-root .ui-cash-details,.ui-root .ui-cash-form-grid,.ui-root .ui-cash-filter-grid,.ui-root .ui-cash-totals{grid-template-columns:minmax(0,1fr)}.ui-root .ui-cash-card,.ui-root .ui-cash-panel,.ui-root .ui-cash-receipt,.ui-root .ui-cash-history-card{padding:20px}}
 @media(max-width:640px){.ui-root .cash-movement-table thead{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.ui-root .cash-movement-table tr{display:block;border-bottom:1px solid var(--ui-line);padding:12px 0}.ui-root .cash-movement-table td{display:block;padding:8px 0;border:0}.ui-root .cash-movement-table td::before{content:attr(data-label) ': ';font-weight:var(--ui-weight-medium)}}
 @media(max-width:359px){.ui-root .ui-cash-card,.ui-root .ui-cash-panel,.ui-root .ui-cash-receipt,.ui-root .ui-cash-history-card{padding:16px}}
+
+.ui-root[data-cash-movement-open=true]{overflow:hidden}
+.ui-root .ui-cash-movement-dialog{box-sizing:border-box;width:min(620px,calc(100% - 32px));max-height:calc(100dvh - 32px);overflow:auto;margin:auto;padding:24px;border:1px solid var(--ui-control-border);border-radius:var(--ui-radius-md);background:var(--ui-surface);color:var(--ui-text);box-shadow:var(--ui-shadow)}
+.ui-root .ui-cash-movement-dialog::backdrop{background:#07101db3}
+.ui-root .ui-cash-movement-dialog h2{margin:0 0 24px}
+.ui-root .ui-cash-movement-dialog .ui-cash-error{margin-bottom:20px}
+.ui-root .ui-cash-movement-dialog .ui-cash-form-grid{margin:0}
+@media(max-width:767px){.ui-root .ui-cash-movement-dialog{padding:20px}}

@@ -11,6 +11,7 @@ use Modules\Reports\Domain\ReportDefinition;
 use Modules\Users\Infrastructure\Persistence\Models\User;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\Fixtures\UI07D\FixtureData;
+use Tests\Support\DecimalPresentationExpectations;
 use Tests\TestCase;
 
 class ReportAdministrationPresentationTest extends TestCase
@@ -36,7 +37,7 @@ class ReportAdministrationPresentationTest extends TestCase
             $values = ['data' => FixtureData::make($report, $state), 'reportNames' => ReportDefinition::NAMES];
             $old = Blade::render(file_get_contents(base_path('tests/Fixtures/UI07D/index.blade.php')), $values);
             $new = view('reports::index', $values)->render();
-            $this->assertSame($this->contract($old), $this->contract($new), $report.' '.$state);
+            $this->assertSame($this->contract(DecimalPresentationExpectations::html($old)), $this->contract($new), $report.' '.$state);
             $this->assertStringNotContainsString('<script>alert(', $new);
         }
     }
@@ -47,7 +48,7 @@ class ReportAdministrationPresentationTest extends TestCase
             $values = ['message' => '<script>alert("escaped")</script>', 'validation' => $validation];
             $old = Blade::render(file_get_contents(base_path('tests/Fixtures/UI07D/error.blade.php')), $values);
             $new = view('reports::error', $values)->render();
-            $this->assertSame($this->contract($old), $this->contract($new));
+            $this->assertSame($this->contract(DecimalPresentationExpectations::html($old)), $this->contract($new));
             $this->assertStringNotContainsString('<script>alert(', $new);
             $this->assertStringNotContainsString('<img src=x', $new);
         }

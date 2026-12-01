@@ -1,0 +1,31 @@
+{
+    "pendingIntegrationTestAuthorization":  0,
+    "browser":  {
+                    "pages":  137,
+                    "errors":  0,
+                    "violations":  0
+                },
+    "larastanExit":  0,
+    "pintExit":  0,
+    "financialSql":  {
+                         "assertions":  538,
+                         "tests":  64,
+                         "exit":  0
+                     },
+    "protectedFilesChanged":  0,
+    "feature":  {
+                    "assertions":  2858,
+                    "tests":  493,
+                    "exit":  0
+                },
+    "authorizedIntegration":  {
+                                  "passed":  85,
+                                  "remainingFailure":  "PointOfSaleTest::test_pin_switch_rejects_snapshot_of_previous_employee_and_removes_admin_navigation",
+                                  "errors":  0,
+                                  "assertions":  1295,
+                                  "tests":  86,
+                                  "failures":  1,
+                                  "exit":  1
+                              },
+    "testDatabaseUserTables":  0
+}

@@ -243,7 +243,7 @@ final class CorrectPaidSale implements SaleCorrections
             throw new SalesConflict('Esta corrección requiere devolución de dinero y no puede confirmarse. Descarta el borrador o corrígelo.');
         }
         $actor = $this->identities->inspect($actorId);
-        $plan = PaymentAllocation::calculate($difference->value, $this->methods->available($actorId), $payments, in_array('cash.administrative.execute', $actor->permissions, true));
+        $plan = PaymentAllocation::calculate($difference->value, $this->methods->available($actorId), $payments, in_array('cash.administrative.execute', $actor->permissions, true), monetaryScale: $draft->sale->monetaryScale);
         $changes = self::changes($original, $draft);
         if ($changes !== []) {
             $this->store->apply($row, $draft);

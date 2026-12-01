@@ -1,0 +1,1853 @@
+{
+  "scope": "104 vistas Blade actuales con datos ficticios. Sin SQL, sesión ni acciones de negocio; valores de captura representados estáticamente. Las transacciones reales se verifican en PHPUnit SQL.",
+  "engines": [
+    {
+      "engine": "chrome",
+      "version": "158.0.8127.37"
+    },
+    {
+      "engine": "edge",
+      "version": "158.0.4370.45"
+    }
+  ],
+  "pages": [
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "ticket.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "cash/after-blind.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "closing-counted",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "cash/after-blocked.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "cash-movement-amount",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "cash/after-closed.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "cash-fund",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "cash/after-empty.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "cash-movement-amount",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "cash/after-error.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "cash-fund",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "cash-movement-amount",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "closing-counted",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "cash/after-movement-pending.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "cash/after-open.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "cash-movement-amount",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "cash/after-pending.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "closing-counted",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "cash/after-read-only.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "cash/after-ready.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "cash-fund",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "cash/after-resolved.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "cash-movement-amount",
+          "disabled": true,
+          "accepts": true,
+          "rejects": false,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "cash/after-unprovisioned.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "catalog/after-categories-edit.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "catalog/after-categories-empty.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "catalog/after-categories-list.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "catalog/after-products-create.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "product-price",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "catalog/after-products-deleted.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "catalog/after-products-edit.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "product-price",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "catalog/after-products-empty.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "catalog/after-products-list.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-checkout-panel-cash.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "checkout-applied-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "checkout-received-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-checkout-panel-error.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "checkout-applied-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "checkout-received-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-checkout-panel-idle.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-checkout-panel-mixed.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "checkout-applied-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "checkout-received-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "checkout-applied-1",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-checkout-panel-pending.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "checkout-applied-0",
+          "disabled": true,
+          "accepts": true,
+          "rejects": false,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "checkout-received-0",
+          "disabled": true,
+          "accepts": true,
+          "rejects": false,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-checkout-panel-receipt-zero.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-checkout-panel-receipt.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-checkout-panel-submitted.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "checkout-applied-0",
+          "disabled": true,
+          "accepts": true,
+          "rejects": false,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "checkout-received-0",
+          "disabled": true,
+          "accepts": true,
+          "rejects": false,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-checkout-panel-zero.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "checkout-applied-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "checkout-received-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-correction-panel-add.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-correction-panel-confirm.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "correction-amount-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-received-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-amount-1",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-correction-panel-discard.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-correction-panel-discount-remove.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-correction-panel-discount.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "correction-discount-value",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-correction-panel-error.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "correction-amount-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-received-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-amount-1",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-correction-panel-history.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-correction-panel-idle.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-correction-panel-item-note.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-correction-panel-long.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "correction-amount-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-received-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-amount-1",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-correction-panel-no-confirm.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "correction-amount-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-received-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-amount-1",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-correction-panel-no-difference.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "correction-amount-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-received-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-amount-1",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-correction-panel-no-discount.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "correction-amount-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-received-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-amount-1",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-correction-panel-no-reasons.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-correction-panel-note.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-correction-panel-quantity.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-correction-panel-read-only.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-correction-panel-refund.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "correction-amount-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-received-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-amount-1",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-correction-panel-remove.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-correction-panel-reopen.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-correction-panel-submitted.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "correction-amount-0",
+          "disabled": true,
+          "accepts": true,
+          "rejects": false,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-received-0",
+          "disabled": true,
+          "accepts": true,
+          "rejects": false,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-amount-1",
+          "disabled": true,
+          "accepts": true,
+          "rejects": false,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-discount-panel-closed.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-discount-panel-error.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "discount-value",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-discount-panel-fixed.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "discount-value",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-discount-panel-idle.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-discount-panel-percent.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "discount-value",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-discount-panel-removing.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-discount-panel-submitted.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "discount-value",
+          "disabled": true,
+          "accepts": true,
+          "rejects": false,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-discount-panel-zero.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "discount-value",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-sale-actions-panel-cancel.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-sale-actions-panel-closed.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-sale-actions-panel-error.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-sale-actions-panel-idle.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-sale-actions-panel-no-reasons.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-sale-actions-panel-pending.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-sale-actions-panel-read-only.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-sale-actions-panel-remove.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-sale-actions-panel-result.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "finance/after-sale-actions-panel-submitted.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "pos/after-add-editor.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "pos/after-cancelled.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "pos/after-closed.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "pos/after-empty.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "pos/after-error.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "pos/after-item-editor.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "pos/after-long.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "pos/after-no-cash.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "pos/after-no-critical.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "pos/after-open.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "pos/after-paused.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "pos/after-pending.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "pos/after-read-only.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "pos/after-stale.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "pos/after-table-selected.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "pos/after-tables.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "reports/after-cash-movements.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "reports/after-cash-reconciliations.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "reports/after-cash-sessions.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "reports/after-corrections.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "reports/after-discounts.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "reports/after-empty.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "reports/after-error-validation.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "reports/after-error.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "reports/after-last-page.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "reports/after-limits.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "reports/after-no-export.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "reports/after-payments.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "reports/after-pdf-limit.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "reports/after-pdf-overflow.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "reports/after-preset.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "reports/after-products.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "reports/after-sales.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "reports/after-summary.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "file": "reports/after-xlsx-limit.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "file": "catalog/after-products-edit.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "product-price",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "file": "cash/after-open.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "cash-movement-amount",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "file": "cash/after-closed.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "cash-fund",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "file": "cash/after-ready.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "cash-fund",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "file": "finance/after-checkout-panel-cash.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "checkout-applied-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "checkout-received-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "file": "finance/after-discount-panel-fixed.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "discount-value",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "file": "finance/after-correction-panel-confirm.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "correction-amount-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-received-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-amount-1",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "file": "pos/after-open.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "file": "reports/after-summary.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "file": "reports/after-products.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "file": "ticket.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "file": "catalog/after-products-edit.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "product-price",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "file": "cash/after-open.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "cash-movement-amount",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "file": "cash/after-closed.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "cash-fund",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "file": "cash/after-ready.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "cash-fund",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "file": "finance/after-checkout-panel-cash.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "checkout-applied-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "checkout-received-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "file": "finance/after-discount-panel-fixed.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "discount-value",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "file": "finance/after-correction-panel-confirm.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "correction-amount-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-received-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-amount-1",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "file": "pos/after-open.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "file": "reports/after-summary.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "file": "reports/after-products.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "file": "ticket.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "file": "catalog/after-products-edit.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "product-price",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "file": "cash/after-open.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "cash-movement-amount",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "file": "cash/after-closed.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "cash-fund",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "file": "cash/after-ready.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "cash-fund",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "file": "finance/after-checkout-panel-cash.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "checkout-applied-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "checkout-received-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "file": "finance/after-discount-panel-fixed.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "discount-value",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "file": "finance/after-correction-panel-confirm.html",
+      "wrong": [],
+      "inputs": [
+        {
+          "id": "correction-amount-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-received-0",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        },
+        {
+          "id": "correction-amount-1",
+          "disabled": false,
+          "accepts": true,
+          "rejects": true,
+          "pattern": "[0-9]{1,15}(\\.[0-9]{1,2})?",
+          "maxLength": 18
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "file": "pos/after-open.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "file": "reports/after-summary.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "file": "reports/after-products.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "file": "ticket.html",
+      "wrong": [],
+      "inputs": [],
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "violations": []
+}

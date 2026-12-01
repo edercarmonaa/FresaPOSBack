@@ -87,7 +87,7 @@ class CheckoutLivewireTest extends CheckoutSqlServerTestCase
         $sale = $this->sale();
         $panel = Livewire::test(CheckoutPanel::class, ['saleId' => $sale->sale->id])->call('openCheckout')->assertHasNoErrors();
         $key = $panel->get('key');
-        $panel->set('payments', [$this->payment('cash', '80', '100'), $this->payment('card', '100')])->call('calculate')->assertHasNoErrors()->assertSee('20.0000');
+        $panel->set('payments', [$this->payment('cash', '80', '100'), $this->payment('card', '100')])->call('calculate')->assertHasNoErrors()->assertSeeText('20.00');
         $panel->set('payments', [$this->payment('cash', '1', '1')])->call('confirmCheckout')->assertHasErrors('checkout');
         $panel->call('openCheckout')->assertHasNoErrors();
         $this->assertNotSame($key, $panel->get('key'));

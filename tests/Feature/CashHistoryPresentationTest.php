@@ -11,6 +11,7 @@ use Illuminate\Validation\ValidationException;
 use Livewire\Livewire;
 use Modules\Cash\Contracts\CashClosings;
 use Modules\Cash\Http\Livewire\CashClosingPanel;
+use Modules\Core\Contracts\DecimalDisplay;
 use Modules\Users\Contracts\IdentityAccess;
 use Modules\Users\Contracts\UserSnapshot;
 use Modules\Users\Infrastructure\Persistence\Models\User;
@@ -39,7 +40,7 @@ class CashHistoryPresentationTest extends TestCase
             $cells = $xpath->query('./td', $rows->item($index));
             $this->assertCount(7, $cells);
             foreach (['register_name', 'closed_at', 'cash_session_id', 'expected_cash', 'counted_cash', 'difference'] as $column => $field) {
-                $expected = $column >= 3 ? '$ '.$item[$field] : $item[$field];
+                $expected = $column >= 3 ? '$ '.DecimalDisplay::format($item[$field]) : $item[$field];
                 $this->assertSame($expected, trim($cells->item($column)->textContent));
             }
             $buttons = $xpath->query('./button[@type="button" and @aria-label="Ver resumen del cierre" and @aria-haspopup="dialog"]', $cells->item(6));

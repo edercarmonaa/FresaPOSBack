@@ -11,6 +11,7 @@ use Modules\Reports\Domain\ReportDefinition;
 use Modules\Users\Infrastructure\Persistence\Models\User;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\Fixtures\UI05\ReportFixture;
+use Tests\Support\DecimalPresentationExpectations;
 use Tests\TestCase;
 
 class ReportPresentationTest extends TestCase
@@ -36,7 +37,7 @@ class ReportPresentationTest extends TestCase
             $data = ['data' => ReportFixture::make($report, $total), 'reportNames' => ReportDefinition::NAMES];
             $old = Blade::render(file_get_contents(base_path('tests/Fixtures/UI05/index.blade.php')), $data);
             $new = view('reports::index', $data)->render();
-            $this->assertSame($this->contract($old), $this->contract($new), $report.' total '.$total);
+            $this->assertSame($this->contract(DecimalPresentationExpectations::html($old)), $this->contract($new), $report.' total '.$total);
         }
     }
 
@@ -45,7 +46,7 @@ class ReportPresentationTest extends TestCase
         $data = ['message' => '<script>message()</script>', 'validation' => ['range' => ['<img src=x onerror=bad()>']]];
         $old = Blade::render(file_get_contents(base_path('tests/Fixtures/UI05/error.blade.php')), $data);
         $new = view('reports::error', $data)->render();
-        $this->assertSame($this->contract($old), $this->contract($new));
+        $this->assertSame($this->contract(DecimalPresentationExpectations::html($old)), $this->contract($new));
         $this->assertStringContainsString('&lt;script&gt;message()&lt;/script&gt;', $new);
         $this->assertStringNotContainsString('<img src=x', $new);
         $this->assertStringContainsString('role="alert"', $new);

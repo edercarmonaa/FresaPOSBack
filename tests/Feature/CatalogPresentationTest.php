@@ -10,6 +10,7 @@ use Illuminate\Support\Facades\Gate;
 use Modules\Users\Infrastructure\Persistence\Models\User;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\Fixtures\UI07A\FixtureData;
+use Tests\Support\DecimalPresentationExpectations;
 use Tests\TestCase;
 
 class CatalogPresentationTest extends TestCase
@@ -34,7 +35,7 @@ class CatalogPresentationTest extends TestCase
                 $data = FixtureData::make($state);
                 $old = Blade::render(str_replace('catalog::', 'ui07legacy::', file_get_contents(base_path('tests/Fixtures/UI07A/'.$name.'.blade.php'))), $data);
                 $new = view('catalog::'.$name, $data)->render();
-                $this->assertSame($this->contract($old), $this->contract($new), $name.' '.$state);
+                $this->assertSame($this->contract(DecimalPresentationExpectations::html($old)), $this->contract($new), $name.' '.$state);
             }
         }
     }
@@ -46,7 +47,7 @@ class CatalogPresentationTest extends TestCase
             $data['page'] = $page;
             $old = Blade::render(file_get_contents(base_path('tests/Fixtures/UI07A/pagination.blade.php')), $data);
             $new = view('catalog::pagination', $data)->render();
-            $this->assertSame($this->contract($old), $this->contract($new));
+            $this->assertSame($this->contract(DecimalPresentationExpectations::html($old)), $this->contract($new));
         }
     }
 

@@ -15,7 +15,7 @@
         <form wire:submit="confirmClosing" class="space-y-4" aria-describedby="blind-count-help">
             <p id="blind-count-help" class="ui-cash-information">Introduce únicamente lo contado. Al confirmar se guardarán el arqueo y el cierre definitivo. La sesión no podrá reabrirse.</p>
             <p class="ui-cash-reference">Sesión: {{ $cashSessionId }}</p>
-            <div><label for="closing-counted" class="block font-semibold">Efectivo contado</label><input id="closing-counted" wire:model="countedCash" type="text" inputmode="decimal" maxlength="20" autocomplete="off" required aria-describedby="closing-precision"><p id="closing-precision" class="ui-cash-help">Puede ser cero. Usa punto y hasta cuatro decimales.</p></div>
+            <div><label for="closing-counted" class="block font-semibold">Efectivo contado</label><input id="closing-counted" wire:model="countedCash" type="text" inputmode="decimal" pattern="[0-9]{1,15}(\.[0-9]{1,2})?" maxlength="18" autocomplete="off" required aria-describedby="closing-precision"><p id="closing-precision" class="ui-cash-help">Puede ser cero. Usa punto y hasta dos decimales.</p></div>
             <div><label for="closing-observation" class="block font-semibold">Observación del conteo (obligatoria)</label><textarea id="closing-observation" wire:model="observation" maxlength="200" rows="3" required></textarea></div>
             <button type="submit" wire:loading.attr="disabled" @disabled($pending) class="ui-button ui-button--primary">Confirmar conteo y cerrar caja</button>
         </form>
@@ -27,10 +27,10 @@
             <h3 id="closing-result-title" class="ui-section-title">Caja cerrada · {{ ['balanced'=>'Caja cuadrada','shortage'=>'Faltante','surplus'=>'Sobrante'][$receipt['outcome']] }}</h3>
             <dl class="ui-cash-details">
                 @foreach(['register_name'=>'Caja','cash_session_id'=>'Sesión','id'=>'Arqueo','opened_by'=>'Usuario de apertura','opened_at'=>'Apertura UTC','closed_by'=>'Usuario de cierre','closed_at'=>'Cierre UTC','opening_fund'=>'Fondo inicial','closed_sales'=>'Ventas cobradas','total_sold'=>'Total vendido','confirmed_sales_cash'=>'Efectivo neto de ventas','cash_in'=>'Entradas autorizadas','cash_out'=>'Salidas autorizadas','expected_cash'=>'Efectivo esperado','counted_cash'=>'Efectivo contado','difference'=>'Diferencia','observation'=>'Observación'] as $field=>$label)
-                    <div><dt class="ui-cash-help">{{ $label }}</dt><dd class="font-semibold">{{ $receipt[$field] }}</dd></div>
+                    <div><dt class="ui-cash-help">{{ $label }}</dt><dd class="font-semibold">{{ in_array($field, ['opening_fund', 'total_sold', 'confirmed_sales_cash', 'cash_in', 'cash_out', 'expected_cash', 'counted_cash', 'difference'], true) ? \Modules\Core\Contracts\DecimalDisplay::format($receipt[$field]) : $receipt[$field] }}</dd></div>
                 @endforeach
             </dl>
-            <h4 class="font-bold">Pagos confirmados por método</h4><ul>@forelse($receipt['payment_methods'] as $method)<li>{{ ['cash'=>'Efectivo','card'=>'Tarjeta','transfer'=>'Transferencia','other'=>'Otro'][$method['method_code']] }}: $ {{ $method['applied_amount'] }} · {{ $method['payment_count'] }} pagos</li>@empty<li>Sin pagos de venta en esta sesión.</li>@endforelse</ul>
+            <h4 class="font-bold">Pagos confirmados por método</h4><ul>@forelse($receipt['payment_methods'] as $method)<li>{{ ['cash'=>'Efectivo','card'=>'Tarjeta','transfer'=>'Transferencia','other'=>'Otro'][$method['method_code']] }}: $ {{ \Modules\Core\Contracts\DecimalDisplay::format($method['applied_amount']) }} · {{ $method['payment_count'] }} pagos</li>@empty<li>Sin pagos de venta en esta sesión.</li>@endforelse</ul>
             <p>No se generan ajustes para compensar diferencias. Para otro turno, abre expresamente una nueva sesión y registra su fondo inicial.</p>
         </article>
             <div class="ui-cash-summary-footer"><button type="button" class="ui-button ui-button--secondary" data-cash-summary-close>Cerrar</button></div>
@@ -53,7 +53,7 @@
                 <thead><tr><th scope="col">Caja</th><th scope="col">Cierre UTC</th><th scope="col">Sesión</th><th scope="col">Esperado</th><th scope="col">Contado</th><th scope="col">Diferencia</th><th scope="col">Resumen</th></tr></thead>
                 <tbody>@forelse($history['items'] as $item)
                     <tr wire:key="cash-history-{{ $item['cash_session_id'] }}">
-                        <td>{{ $item['register_name'] }}</td><td><time datetime="{{ $item['closed_at'] }}">{{ $item['closed_at'] }}</time></td><td class="ui-cash-reference">{{ $item['cash_session_id'] }}</td><td class="ui-cash-history-amount">$ {{ $item['expected_cash'] }}</td><td class="ui-cash-history-amount">$ {{ $item['counted_cash'] }}</td><td class="ui-cash-history-amount">$ {{ $item['difference'] }}</td>
+                        <td>{{ $item['register_name'] }}</td><td><time datetime="{{ $item['closed_at'] }}">{{ $item['closed_at'] }}</time></td><td class="ui-cash-reference">{{ $item['cash_session_id'] }}</td><td class="ui-cash-history-amount">$ {{ \Modules\Core\Contracts\DecimalDisplay::format($item['expected_cash']) }}</td><td class="ui-cash-history-amount">$ {{ \Modules\Core\Contracts\DecimalDisplay::format($item['counted_cash']) }}</td><td class="ui-cash-history-amount">$ {{ \Modules\Core\Contracts\DecimalDisplay::format($item['difference']) }}</td>
                         <td><button type="button" wire:click="showClosing('{{ $item['cash_session_id'] }}')" wire:loading.attr="disabled" class="ui-shell-button" data-cash-history-summary="{{ $item['cash_session_id'] }}" aria-label="Ver resumen del cierre" title="Ver resumen del cierre" aria-haspopup="dialog"><x-ui.icon name="eye" /></button></td>
                     </tr>
                 @empty<tr><td colspan="7">No hay cierres para estos filtros.</td></tr>@endforelse</tbody>

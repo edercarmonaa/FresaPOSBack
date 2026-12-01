@@ -9,6 +9,7 @@ use Livewire\Attributes\Locked;
 use Livewire\Component;
 use Modules\Cash\Contracts\CashMovements;
 use Modules\Cash\Http\CashAccess;
+use Modules\Core\Contracts\DecimalCapture;
 use Modules\Core\Contracts\IdempotentOperations;
 use Modules\Core\Contracts\OperationIntent;
 use Modules\Core\Contracts\OperationRejected;
@@ -74,7 +75,37 @@ final class CashMovementsPanel extends Component
             $this->status = 'La operación sigue en proceso. Consulta su estado antes de preparar otra.';
         } elseif ($this->resolved) {
             $this->status = $state->state === 'completed' ? 'Operación confirmada. Consulta su movimiento en el historial antes de preparar otra.' : 'La intención fue rechazada. Puedes preparar otra operación explícitamente.';
+            if ($state->state === 'completed') {
+                $this->clearMovementFields();
+                $this->dispatch('cash-movement-modal-close');
+            }
         }
+    }
+
+    public function openMovement(): void
+    {
+        $this->prepareMovement();
+        if (! $this->pending) {
+            $this->dispatch('cash-movement-modal-open');
+        }
+    }
+
+    public function cancelMovement(): void
+    {
+        $this->actor();
+        $this->resolveMovement();
+        if (! $this->pending) {
+            $this->resetErrorBag();
+            $this->clearMovementFields();
+        }
+        $this->dispatch('cash-movement-modal-close');
+    }
+
+    private function clearMovementFields(): void
+    {
+        $this->movementType = 'cash_in';
+        $this->amount = '';
+        $this->concept = '';
     }
 
     public function prepareMovement(): void
@@ -90,8 +121,7 @@ final class CashMovementsPanel extends Component
         $this->resolved = false;
         $this->cashSessionId = null;
         $this->resetErrorBag();
-        $this->amount = '';
-        $this->concept = '';
+        $this->clearMovementFields();
         $this->status = 'Nueva intención preparada. Verifica el tipo, importe y concepto.';
     }
 
@@ -100,7 +130,15 @@ final class CashMovementsPanel extends Component
         $actor = $this->actor('cash.movements.create');
         if ($this->submitted) {
             return;
-        }$this->submitted = true;
+        }
+        try {
+            DecimalCapture::require($this->amount, 'amount');
+        } catch (ValidationException $exception) {
+            $this->addError('amount', $exception->errors()['amount'][0]);
+
+            return;
+        }
+        $this->submitted = true;
         $this->resetErrorBag();
         // La metadata del UUID se conserva antes de cualquier posible commit.
         session()->put($this->path(), $this->movementKey);
@@ -115,6 +153,8 @@ final class CashMovementsPanel extends Component
             $this->resolved = true;
             $this->status = 'Movimiento confirmado: '.$movement->id.'. No se duplicará al reintentar.';
             $this->page = 1;
+            $this->clearMovementFields();
+            $this->dispatch('cash-movement-modal-close');
         } catch (ValidationException $exception) {
             foreach ($exception->errors() as $field => $messages) {
                 $this->addError($field, $messages[0]);

@@ -12,6 +12,7 @@ use Illuminate\Support\ViewErrorBag;
 use Modules\Users\Infrastructure\Persistence\Models\User;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\Fixtures\UI08A\FixtureData;
+use Tests\Support\DecimalPresentationExpectations;
 use Tests\TestCase;
 
 class PosPresentationTest extends TestCase
@@ -45,7 +46,7 @@ class PosPresentationTest extends TestCase
                 $values = FixtureData::make($state, $permissions);
                 $old = Blade::render(FixtureData::source(true), $values);
                 $new = Blade::render(FixtureData::source(false), $values);
-                $this->assertSame($this->contract($old), $this->contract($new), $state);
+                $this->assertSame($this->contract(DecimalPresentationExpectations::html($old)), $this->contract($new), $state);
                 $this->assertStringNotContainsString('<script>alert(', $new);
                 $this->assertErrorTargets($new, $values['errors']);
             }
@@ -79,7 +80,7 @@ class PosPresentationTest extends TestCase
             $before = "@error('".$field."')<p id=\"".$id.'" class="pos-field-error">{{ $message }}</p>@enderror';
             $expected = str_replace($before, str_replace('@enderror', '@else<span id="'.$id.'" hidden></span>@enderror', $before), $expected);
         }
-        $this->assertSame($expected, $new);
+        $this->assertSame($expected, DecimalPresentationExpectations::withoutDisplayFormatting($new));
     }
 
     private function assertErrorTargets(string $html, ViewErrorBag $errors): void

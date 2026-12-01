@@ -14,6 +14,10 @@ final class SalesRevision
     {
         $data = json_decode(json_encode($snapshot, JSON_THROW_ON_ERROR), true, 512, JSON_THROW_ON_ERROR);
         if ($snapshot instanceof SaleSnapshot) {
+            if ($snapshot->sale->monetaryScale === 4) {
+                // La incorporación de la política no invalida tokens históricos.
+                unset($data['sale']['monetaryScale']);
+            }
             // Preservar revisiones/recibos anteriores cuando no hay nueva evidencia de motivo.
             if ($data['sale']['reasonSnapshot'] === null) {
                 unset($data['sale']['reasonSnapshot']);

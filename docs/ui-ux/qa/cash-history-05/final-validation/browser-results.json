@@ -1,0 +1,392 @@
+{
+  "scope": "Real Blade fixtures, mocked browser requests, simulated Livewire DOM/effects; backend event covered separately by Livewire PHP tests. No operational SQL or financial writes.",
+  "states": [
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "state": "open",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "state": "closed",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "state": "blind",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "state": "pending",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "state": "empty",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "state": "read-only",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "state": "open",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "state": "closed",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "state": "blind",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "state": "pending",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "state": "empty",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "state": "read-only",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "state": "open",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "state": "closed",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "state": "blind",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "state": "pending",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "state": "empty",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "state": "read-only",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "state": "open",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "state": "closed",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "state": "blind",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "state": "pending",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "state": "empty",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "state": "read-only",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "light",
+      "state": "open",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "light",
+      "state": "closed",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "light",
+      "state": "blind",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "light",
+      "state": "pending",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "light",
+      "state": "empty",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "light",
+      "state": "read-only",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "dark",
+      "state": "open",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "dark",
+      "state": "closed",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "dark",
+      "state": "blind",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "dark",
+      "state": "pending",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "dark",
+      "state": "empty",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "dark",
+      "state": "read-only",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "state": "open",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "state": "closed",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "state": "blind",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "state": "pending",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "state": "empty",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "state": "read-only",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "state": "open",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "state": "closed",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "state": "blind",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "state": "pending",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "state": "empty",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "state": "read-only",
+      "pass": true
+    }
+  ],
+  "modalChecks": [
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 320,
+      "theme": "dark",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "pass": true
+    }
+  ],
+  "errors": []
+}
