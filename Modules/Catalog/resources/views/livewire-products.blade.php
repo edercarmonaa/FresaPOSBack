@@ -24,12 +24,10 @@
             @include('catalog::field-error', ['field' => 'name', 'id' => 'product-name-errors'])
             <label class="ui-catalog-label">Descripción<x-ui.textarea id="product-description" wire:model="description" maxlength="2000" rows="3" aria-invalid="{{ $errors->has('description') ? 'true' : 'false' }}" aria-describedby="product-description-errors"></x-ui.textarea></label>
             @include('catalog::field-error', ['field' => 'description', 'id' => 'product-description-errors'])
-            <label class="ui-catalog-label" data-catalog-modal-category-search>Buscar categoría<x-ui.input id="product-category-search" type="search" wire:model.live.debounce.350ms="categorySearch" maxlength="100" placeholder="Acota las primeras 100 coincidencias" /></label>
             <label class="ui-catalog-label">Categoría (activa para nuevas asignaciones)<x-ui.select id="product-category" wire:model="categoryId" required aria-invalid="{{ $errors->hasAny(['categoryId', 'category_id']) ? 'true' : 'false' }}" aria-describedby="product-category-errors"><option value="">Selecciona una categoría</option>@foreach($activeCategories as $category)<option value="{{ $category->id }}">{{ $category->name }}</option>@endforeach
                 @if($originalCategory && !collect($activeCategories)->contains('id', $originalCategory->id))<option value="{{ $originalCategory->id }}">{{ $originalCategory->name }} (actual)</option>@endif
             </x-ui.select></label>
             @include('catalog::field-error', ['field' => 'categoryId', 'aliases' => ['category_id'], 'id' => 'product-category-errors'])
-            <p class="text-sm text-slate-600">Usa «Buscar categoría» para acotar las opciones de asignación.</p>
             <label class="ui-catalog-label">Precio<x-ui.input id="product-price" type="text" maxlength="18" inputmode="decimal" pattern="[0-9]{1,15}(\.[0-9]{1,2})?" wire:model="price" required placeholder="0.00" aria-invalid="{{ $errors->has('price') ? 'true' : 'false' }}" aria-describedby="price-help product-price-errors" /></label>
             @include('catalog::field-error', ['field' => 'price', 'id' => 'product-price-errors'])
             <p id="price-help" class="text-sm text-slate-600">Punto decimal, hasta 2 decimales y sin separadores de miles.</p>

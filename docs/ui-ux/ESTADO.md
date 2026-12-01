@@ -54,3 +54,5 @@ Los prototipos UI-01 y UI-02 se documentaron en http://127.0.0.1:8091 y http://1
 01/12/2026: [Formularios de productos y categorías en modales](qa/catalog-modals-14/README.md), implementados y validados. 515 pruebas web/arquitectura, 44 SQL y 460 comprobaciones de navegador aprobadas; Pint y Larastan sin errores. Adaptación de CatalogPresentationTest autorizada y aplicada; sin aprobaciones pendientes.
 
 01/12/2026: [Caja sin reabrir el resumen al volver a entrar](qa/cash-reentry-15/README.md), corregido. Recuperación inicial silenciosa y apertura explícita conservada; 515 pruebas web/arquitectura, 12 SQL y 100 comprobaciones de navegador aprobadas. Pint y Larastan sin errores; sin cambios de pruebas existentes.
+
+01/12/2026: [Producto sin buscador interior de categoría](qa/product-no-category-search-16/README.md), implementado y validado. Selector conservado; 14 pruebas de presentación y 460 comprobaciones de navegador aprobadas, Pint y Larastan sin errores. Ajustes de CatalogModalTest y CatalogPresentationTest autorizados y aplicados.

@@ -47,10 +47,9 @@ class CatalogModalTest extends TestCase
             $this->assertStringContainsString('Revisa el nombre de muestra.', $xpath->query('//dialog//*[@data-catalog-modal-errors]')->item(0)->textContent);
         }
         if ($kind === 'products') {
-            $search = $document->getElementById('product-category-search');
-            $this->assertSame('categorySearch', $search->getAttribute('wire:model.live.debounce.350ms'));
-            $this->assertSame('100', $search->getAttribute('maxlength'));
-            $this->assertCount(1, $xpath->query('//dialog//*[@id="product-category-search"]'));
+            $this->assertCount(0, $xpath->query('//dialog//*[@id="product-category-search"]'));
+            $this->assertCount(1, $xpath->query('//dialog//select[@id="product-category" and @*[name()="wire:model"]="categoryId"]'));
+            $this->assertCount(1, $xpath->query('//input[@*[name()="wire:model.live.debounce.350ms"]="categorySearch" and not(ancestor::dialog)]'));
             $this->assertCount((int) $canUpdate, $xpath->query('//dialog//input[@type="file" and @id="product-image"]'));
             $this->assertSame('[0-9]{1,15}(\.[0-9]{1,2})?', $document->getElementById('product-price')->getAttribute('pattern'));
         }

@@ -60,6 +60,9 @@ class CatalogPresentationTest extends TestCase
         foreach ($dom->query('//*[@data-catalog-modal-errors or @data-catalog-modal-category-search]') as $node) {
             $node->parentNode->removeChild($node);
         }
+        foreach ($dom->query('//p[text()="Usa «Buscar categoría» para acotar las opciones de asignación."]') as $node) {
+            $node->parentNode->removeChild($node);
+        }
         $controls = [];
         foreach ($dom->query('//input | //textarea | //select | //option | //button | //form | //img | //tr[@*[name()="wire:key"]] | //*[@role] | //p[@aria-live]') as $node) {
             $attributes = [];
