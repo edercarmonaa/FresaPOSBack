@@ -21,6 +21,8 @@
     const enhance = root => {
         let state = states.get(root);
         if (!state) {
+            // Una sustitución de Livewire puede copiar la barra sin sus manejadores de eventos.
+            root.querySelectorAll(':scope > .ui-cash-tabs').forEach(tabs => tabs.remove());
             const tabs = document.createElement('div');
             tabs.className = 'ui-cash-tabs';
             tabs.setAttribute('role', 'tablist');

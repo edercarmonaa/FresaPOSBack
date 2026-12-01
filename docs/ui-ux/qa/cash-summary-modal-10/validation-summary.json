@@ -1,0 +1,21 @@
+{
+    "feature":  {
+                    "assertions":  2945,
+                    "tests":  506,
+                    "exit":  0
+                },
+    "browserBefore":  {
+                          "checks":  70,
+                          "failures":  30
+                      },
+    "browserAfter":  {
+                         "javascriptErrors":  0,
+                         "checks":  80,
+                         "failures":  0
+                     },
+    "pint":  0,
+    "larastan":  0,
+    "existingTestsModified":  0,
+    "productionFinancialWrites":  0,
+    "pendingAuthorizations":  0
+}

@@ -1,0 +1,986 @@
+{
+  "scope": "Fixtures Blade sin sesión, SQL ni hidratación Livewire. Reproduce reemplazos DOM de un diálogo abierto y comprueba su estado modal nativo real.",
+  "engines": [
+    {
+      "engine": "chrome",
+      "version": "158.0.8127.37"
+    },
+    {
+      "engine": "edge",
+      "version": "158.0.4370.45"
+    }
+  ],
+  "checks": [
+    {
+      "name": "Confirmed closing opens a modal inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 203,
+        "y": 16,
+        "right": 1163,
+        "bottom": 708,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 683,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replaced open dialog is restored to native modal",
+      "passed": false,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "geometry": {
+        "modal": false,
+        "x": 203,
+        "y": 393.5,
+        "right": 1163,
+        "bottom": 1085.5,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 1060.5,
+        "articleScrollable": true,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Replacement keeps header footer and dialog inside viewport",
+      "passed": false,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "geometry": {
+        "modal": false,
+        "x": 203,
+        "y": 393.5,
+        "right": 1163,
+        "bottom": 1085.5,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 1060.5,
+        "articleScrollable": true,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Parent replacement preserves visible modal and closing tab",
+      "passed": false,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "geometry": {
+        "modal": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 0,
+        "articleScrollable": false,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Close button closes without reopening",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "History summary also opens natively",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Escape closes and releases scroll lock",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Confirmed closing opens a modal inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 203,
+        "y": 16,
+        "right": 1163,
+        "bottom": 708,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 683,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replaced open dialog is restored to native modal",
+      "passed": false,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "geometry": {
+        "modal": false,
+        "x": 203,
+        "y": 393.5,
+        "right": 1163,
+        "bottom": 1085.5,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 1060.5,
+        "articleScrollable": true,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Replacement keeps header footer and dialog inside viewport",
+      "passed": false,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "geometry": {
+        "modal": false,
+        "x": 203,
+        "y": 393.5,
+        "right": 1163,
+        "bottom": 1085.5,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 1060.5,
+        "articleScrollable": true,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Parent replacement preserves visible modal and closing tab",
+      "passed": false,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "geometry": {
+        "modal": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 0,
+        "articleScrollable": false,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Close button closes without reopening",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "History summary also opens natively",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Escape closes and releases scroll lock",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Confirmed closing opens a modal inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 708,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replaced open dialog is restored to native modal",
+      "passed": false,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "modal": false,
+        "x": 16,
+        "y": 439.296875,
+        "right": 374,
+        "bottom": 1131.296875,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 1110.296875,
+        "articleScrollable": true,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Replacement keeps header footer and dialog inside viewport",
+      "passed": false,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "modal": false,
+        "x": 16,
+        "y": 439.296875,
+        "right": 374,
+        "bottom": 1131.296875,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 1110.296875,
+        "articleScrollable": true,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Parent replacement preserves visible modal and closing tab",
+      "passed": false,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "modal": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 0,
+        "articleScrollable": false,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Close button closes without reopening",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "History summary also opens natively",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Escape closes and releases scroll lock",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Confirmed closing opens a modal inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 708,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replaced open dialog is restored to native modal",
+      "passed": false,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "modal": false,
+        "x": 16,
+        "y": 439.296875,
+        "right": 374,
+        "bottom": 1131.296875,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 1110.296875,
+        "articleScrollable": true,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Replacement keeps header footer and dialog inside viewport",
+      "passed": false,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "modal": false,
+        "x": 16,
+        "y": 439.296875,
+        "right": 374,
+        "bottom": 1131.296875,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 1110.296875,
+        "articleScrollable": true,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Parent replacement preserves visible modal and closing tab",
+      "passed": false,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "modal": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 0,
+        "articleScrollable": false,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Close button closes without reopening",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "History summary also opens natively",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Escape closes and releases scroll lock",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Confirmed closing opens a modal inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 303,
+        "bottom": 708,
+        "viewportWidth": 320,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replaced open dialog is restored to native modal",
+      "passed": false,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "geometry": {
+        "modal": false,
+        "x": 16,
+        "y": 440.796875,
+        "right": 304,
+        "bottom": 1132.796875,
+        "viewportWidth": 320,
+        "viewportHeight": 724,
+        "footerBottom": 1111.796875,
+        "articleScrollable": true,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Replacement keeps header footer and dialog inside viewport",
+      "passed": false,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "geometry": {
+        "modal": false,
+        "x": 16,
+        "y": 440.796875,
+        "right": 304,
+        "bottom": 1132.796875,
+        "viewportWidth": 320,
+        "viewportHeight": 724,
+        "footerBottom": 1111.796875,
+        "articleScrollable": true,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Parent replacement preserves visible modal and closing tab",
+      "passed": false,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "geometry": {
+        "modal": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0,
+        "viewportWidth": 320,
+        "viewportHeight": 724,
+        "footerBottom": 0,
+        "articleScrollable": false,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Close button closes without reopening",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "History summary also opens natively",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "Escape closes and releases scroll lock",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "Confirmed closing opens a modal inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 303,
+        "bottom": 708,
+        "viewportWidth": 320,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replaced open dialog is restored to native modal",
+      "passed": false,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "geometry": {
+        "modal": false,
+        "x": 16,
+        "y": 440.796875,
+        "right": 304,
+        "bottom": 1132.796875,
+        "viewportWidth": 320,
+        "viewportHeight": 724,
+        "footerBottom": 1111.796875,
+        "articleScrollable": true,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Replacement keeps header footer and dialog inside viewport",
+      "passed": false,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "geometry": {
+        "modal": false,
+        "x": 16,
+        "y": 440.796875,
+        "right": 304,
+        "bottom": 1132.796875,
+        "viewportWidth": 320,
+        "viewportHeight": 724,
+        "footerBottom": 1111.796875,
+        "articleScrollable": true,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Parent replacement preserves visible modal and closing tab",
+      "passed": false,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "geometry": {
+        "modal": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0,
+        "viewportWidth": 320,
+        "viewportHeight": 724,
+        "footerBottom": 0,
+        "articleScrollable": false,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Close button closes without reopening",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "History summary also opens natively",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "Escape closes and releases scroll lock",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "Confirmed closing opens a modal inside viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 203,
+        "y": 16,
+        "right": 1163,
+        "bottom": 708,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 683,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replaced open dialog is restored to native modal",
+      "passed": false,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "geometry": {
+        "modal": false,
+        "x": 203,
+        "y": 393.5,
+        "right": 1163,
+        "bottom": 1085.5,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 1060.5,
+        "articleScrollable": true,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Replacement keeps header footer and dialog inside viewport",
+      "passed": false,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "geometry": {
+        "modal": false,
+        "x": 203,
+        "y": 393.5,
+        "right": 1163,
+        "bottom": 1085.5,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 1060.5,
+        "articleScrollable": true,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Parent replacement preserves visible modal and closing tab",
+      "passed": false,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "geometry": {
+        "modal": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 0,
+        "articleScrollable": false,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Close button closes without reopening",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "History summary also opens natively",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Escape closes and releases scroll lock",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Confirmed closing opens a modal inside viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 203,
+        "y": 16,
+        "right": 1163,
+        "bottom": 708,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 683,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replaced open dialog is restored to native modal",
+      "passed": false,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "geometry": {
+        "modal": false,
+        "x": 203,
+        "y": 393.5,
+        "right": 1163,
+        "bottom": 1085.5,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 1060.5,
+        "articleScrollable": true,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Replacement keeps header footer and dialog inside viewport",
+      "passed": false,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "geometry": {
+        "modal": false,
+        "x": 203,
+        "y": 393.5,
+        "right": 1163,
+        "bottom": 1085.5,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 1060.5,
+        "articleScrollable": true,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Parent replacement preserves visible modal and closing tab",
+      "passed": false,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "geometry": {
+        "modal": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 0,
+        "articleScrollable": false,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Close button closes without reopening",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "History summary also opens natively",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Escape closes and releases scroll lock",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Confirmed closing opens a modal inside viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 708,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replaced open dialog is restored to native modal",
+      "passed": false,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "modal": false,
+        "x": 16,
+        "y": 439.296875,
+        "right": 374,
+        "bottom": 1131.296875,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 1110.296875,
+        "articleScrollable": true,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Replacement keeps header footer and dialog inside viewport",
+      "passed": false,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "modal": false,
+        "x": 16,
+        "y": 439.296875,
+        "right": 374,
+        "bottom": 1131.296875,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 1110.296875,
+        "articleScrollable": true,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Parent replacement preserves visible modal and closing tab",
+      "passed": false,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "modal": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 0,
+        "articleScrollable": false,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Close button closes without reopening",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "History summary also opens natively",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Escape closes and releases scroll lock",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Confirmed closing opens a modal inside viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 708,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replaced open dialog is restored to native modal",
+      "passed": false,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "modal": false,
+        "x": 16,
+        "y": 439.296875,
+        "right": 374,
+        "bottom": 1131.296875,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 1110.296875,
+        "articleScrollable": true,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Replacement keeps header footer and dialog inside viewport",
+      "passed": false,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "modal": false,
+        "x": 16,
+        "y": 439.296875,
+        "right": 374,
+        "bottom": 1131.296875,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 1110.296875,
+        "articleScrollable": true,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Parent replacement preserves visible modal and closing tab",
+      "passed": false,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "modal": false,
+        "x": 0,
+        "y": 0,
+        "right": 0,
+        "bottom": 0,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 0,
+        "articleScrollable": false,
+        "position": "absolute"
+      }
+    },
+    {
+      "name": "Close button closes without reopening",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "History summary also opens natively",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Escape closes and releases scroll lock",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    }
+  ],
+  "errors": []
+}
