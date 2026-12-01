@@ -48,3 +48,5 @@ Los prototipos UI-01 y UI-02 se documentaron en http://127.0.0.1:8091 y http://1
 01/12/2026: [Nombres y fechas del resumen de cierre](qa/cash-summary-details-11/README.md), implementados y validados. Usuarios por nombre y ambas fechas con segundos; recibo original intacto. 508 pruebas web/arquitectura, 9 SQL y 90 comprobaciones de navegador aprobadas; Pint y Larastan sin errores. Excepción de CashPresentationTest autorizada y aplicada.
 
 01/12/2026: [Columna Cierre y fecha del historial](qa/cash-history-date-12/README.md), implementada y validada. 45 pruebas de presentación con 285 aserciones, 100 comprobaciones de navegador, Pint y Larastan aprobados. Adaptación de CashHistoryPresentationTest autorizada y aplicada; sin autorizaciones pendientes para este ajuste.
+
+01/12/2026: [Botones del arqueo en la misma fila](qa/cash-count-actions-13/README.md), implementados mediante CSS. 35 pruebas de presentación y 110 comprobaciones de navegador aprobadas; Pint y Larastan sin errores. Sin cambios de pruebas existentes ni operaciones financieras.

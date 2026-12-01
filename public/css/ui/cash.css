@@ -83,3 +83,7 @@
 .ui-root .ui-cash-movement-dialog .ui-cash-error{margin-bottom:20px}
 .ui-root .ui-cash-movement-dialog .ui-cash-form-grid{margin:0}
 @media(max-width:767px){.ui-root .ui-cash-movement-dialog{padding:20px}}.ui-root[data-cash-count-open=true]{overflow:hidden}
+
+.ui-root [data-cash-count-dialog] form{grid-template-columns:minmax(0,1fr) auto;column-gap:12px}
+.ui-root [data-cash-count-dialog] form>:not(button){grid-column:1/-1}
+.ui-root [data-cash-count-dialog] form>button{justify-self:stretch;margin:0}
