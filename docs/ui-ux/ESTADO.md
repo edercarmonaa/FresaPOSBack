@@ -44,3 +44,5 @@ Los prototipos UI-01 y UI-02 se documentaron en http://127.0.0.1:8091 y http://1
 01/12/2026: [Filtros de Caja por nombre y limpieza](qa/cash-filters-09/README.md), implementados y validados; 506 pruebas web/arquitectura, 10 SQL y 70 comprobaciones de navegador aprobadas. Pint y Larastan sin errores. Adaptación de CashPresentationTest autorizada expresamente y aplicada; sin autorizaciones pendientes para este ajuste.
 
 01/12/2026: [Resumen de cierre fuera de pantalla](qa/cash-summary-modal-10/README.md), corregido. Se recupera el estado modal nativo tras reemplazos DOM y se fija el cuadro a la ventana. 506 pruebas web/arquitectura y 80 comprobaciones de navegador aprobadas; Pint y Larastan sin errores. Sin cambios de pruebas existentes ni operaciones financieras.
+
+01/12/2026: [Nombres y fechas del resumen de cierre](qa/cash-summary-details-11/README.md), implementados y validados. Usuarios por nombre y ambas fechas con segundos; recibo original intacto. 508 pruebas web/arquitectura, 9 SQL y 90 comprobaciones de navegador aprobadas; Pint y Larastan sin errores. Excepción de CashPresentationTest autorizada y aplicada.

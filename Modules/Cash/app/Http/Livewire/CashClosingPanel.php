@@ -17,6 +17,7 @@ use Modules\Core\Contracts\DecimalCapture;
 use Modules\Core\Contracts\IdempotentOperations;
 use Modules\Core\Contracts\OperationIntent;
 use Modules\Core\Contracts\OperationRejected;
+use Modules\Users\Contracts\IdentityLabels;
 use Symfony\Component\HttpKernel\Exception\HttpExceptionInterface;
 
 final class CashClosingPanel extends Component
@@ -310,6 +311,15 @@ final class CashClosingPanel extends Component
             }
         }
 
-        return view('cash::livewire.closing-panel', compact('history', 'canClose', 'filterOptions'));
+        $receiptUserNames = [];
+        if ($this->receipt !== []) {
+            $ids = array_values(array_unique(array_filter(
+                [$this->receipt['opened_by'] ?? null, $this->receipt['closed_by'] ?? null],
+                fn ($id) => is_string($id) && Str::isUlid($id),
+            )));
+            $receiptUserNames = app(IdentityLabels::class)->names($ids);
+        }
+
+        return view('cash::livewire.closing-panel', compact('history', 'canClose', 'filterOptions', 'receiptUserNames'));
     }
 }

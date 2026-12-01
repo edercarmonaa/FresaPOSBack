@@ -88,11 +88,18 @@ class CashPresentationTest extends TestCase
                 $node->textContent = CashDateTime::format($node->getAttribute('datetime'));
             }
         }
-        foreach ($dom->query('//dt[text()="Apertura UTC"]/following-sibling::dd[1]') as $node) {
+        foreach ($dom->query('//dt[text()="Apertura UTC" or text()="Cierre UTC"]/following-sibling::dd[1]') as $node) {
             $node->textContent = CashDateTime::format(trim($node->textContent));
         }
         foreach ($dom->query('//dt[text()="Apertura (UTC)" or text()="Apertura UTC"]') as $node) {
             $node->textContent = 'Apertura';
+        }
+        foreach ($dom->query('//dt[text()="Cierre UTC"]') as $node) {
+            $node->textContent = 'Cierre';
+        }
+        // Estas fixtures no aportan identidades válidas ni el mapa de nombres del recibo.
+        foreach ($dom->query('//dt[text()="Usuario de apertura" or text()="Usuario de cierre"]/following-sibling::dd[1]') as $node) {
+            $node->textContent = 'Usuario no disponible';
         }
         foreach ($dom->query('//p[text()="El fondo inicial es efectivo de apertura; no representa ingresos por ventas. El cierre requiere un conteo físico y resuelve la sesión completa."]') as $node) {
             $node->parentNode->removeChild($node);
