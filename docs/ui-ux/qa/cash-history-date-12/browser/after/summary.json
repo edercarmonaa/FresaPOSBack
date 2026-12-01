@@ -1,0 +1,1386 @@
+{
+  "scope": "Fixtures Blade sin sesión, SQL ni hidratación Livewire. Reproduce reemplazos DOM de un diálogo abierto y comprueba su estado modal nativo real.",
+  "engines": [
+    {
+      "engine": "chrome",
+      "version": "158.0.8127.37"
+    },
+    {
+      "engine": "edge",
+      "version": "158.0.4370.45"
+    }
+  ],
+  "checks": [
+    {
+      "name": "History heading date text and original timestamp",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "User names and both dates formatted with seconds",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "fields": {
+        "Caja": "Caja de QA",
+        "Sesión": "01ARZ3NDEKTSV4RRFFQ69G5FAV",
+        "Arqueo": "01ARZ3NDEKTSV4RRFFQ69G5FAZ",
+        "Usuario de apertura": "Ana apertura",
+        "Apertura": "2026-11-27 12:00:00",
+        "Usuario de cierre": "Eder cierre",
+        "Cierre": "2026-11-27 18:00:00",
+        "Fondo inicial": "100.00",
+        "Ventas cobradas": "1",
+        "Total vendido": "50.00",
+        "Efectivo neto de ventas": "0.00",
+        "Entradas autorizadas": "0.00",
+        "Salidas autorizadas": "0.00",
+        "Efectivo esperado": "100.00",
+        "Efectivo contado": "99.00",
+        "Diferencia": "-1.00",
+        "Observación": "Observación ficticia <script>alert(\"escaped\")</script>"
+      }
+    },
+    {
+      "name": "Confirmed closing opens a modal inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 203,
+        "y": 16,
+        "right": 1163,
+        "bottom": 708,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 683,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replaced open dialog is restored to native modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 203,
+        "y": 16,
+        "right": 1163,
+        "bottom": 708,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 683,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replacement keeps header footer and dialog inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 203,
+        "y": 16,
+        "right": 1163,
+        "bottom": 708,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 683,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Parent replacement preserves visible modal and closing tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 203,
+        "y": 16,
+        "right": 1163,
+        "bottom": 708,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 683,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Only one working tab bar after parent replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Close button closes without reopening",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "History summary also opens natively",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Escape closes and releases scroll lock",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "History heading date text and original timestamp",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "User names and both dates formatted with seconds",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "fields": {
+        "Caja": "Caja de QA",
+        "Sesión": "01ARZ3NDEKTSV4RRFFQ69G5FAV",
+        "Arqueo": "01ARZ3NDEKTSV4RRFFQ69G5FAZ",
+        "Usuario de apertura": "Ana apertura",
+        "Apertura": "2026-11-27 12:00:00",
+        "Usuario de cierre": "Eder cierre",
+        "Cierre": "2026-11-27 18:00:00",
+        "Fondo inicial": "100.00",
+        "Ventas cobradas": "1",
+        "Total vendido": "50.00",
+        "Efectivo neto de ventas": "0.00",
+        "Entradas autorizadas": "0.00",
+        "Salidas autorizadas": "0.00",
+        "Efectivo esperado": "100.00",
+        "Efectivo contado": "99.00",
+        "Diferencia": "-1.00",
+        "Observación": "Observación ficticia <script>alert(\"escaped\")</script>"
+      }
+    },
+    {
+      "name": "Confirmed closing opens a modal inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 203,
+        "y": 16,
+        "right": 1163,
+        "bottom": 708,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 683,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replaced open dialog is restored to native modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 203,
+        "y": 16,
+        "right": 1163,
+        "bottom": 708,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 683,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replacement keeps header footer and dialog inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 203,
+        "y": 16,
+        "right": 1163,
+        "bottom": 708,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 683,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Parent replacement preserves visible modal and closing tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 203,
+        "y": 16,
+        "right": 1163,
+        "bottom": 708,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 683,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Only one working tab bar after parent replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Close button closes without reopening",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "History summary also opens natively",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Escape closes and releases scroll lock",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "History heading date text and original timestamp",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "User names and both dates formatted with seconds",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "fields": {
+        "Caja": "Caja de QA",
+        "Sesión": "01ARZ3NDEKTSV4RRFFQ69G5FAV",
+        "Arqueo": "01ARZ3NDEKTSV4RRFFQ69G5FAZ",
+        "Usuario de apertura": "Ana apertura",
+        "Apertura": "2026-11-27 12:00:00",
+        "Usuario de cierre": "Eder cierre",
+        "Cierre": "2026-11-27 18:00:00",
+        "Fondo inicial": "100.00",
+        "Ventas cobradas": "1",
+        "Total vendido": "50.00",
+        "Efectivo neto de ventas": "0.00",
+        "Entradas autorizadas": "0.00",
+        "Salidas autorizadas": "0.00",
+        "Efectivo esperado": "100.00",
+        "Efectivo contado": "99.00",
+        "Diferencia": "-1.00",
+        "Observación": "Observación ficticia <script>alert(\"escaped\")</script>"
+      }
+    },
+    {
+      "name": "Confirmed closing opens a modal inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 708,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replaced open dialog is restored to native modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 708,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replacement keeps header footer and dialog inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 708,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Parent replacement preserves visible modal and closing tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 708,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Only one working tab bar after parent replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Close button closes without reopening",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "History summary also opens natively",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Escape closes and releases scroll lock",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "History heading date text and original timestamp",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "User names and both dates formatted with seconds",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "fields": {
+        "Caja": "Caja de QA",
+        "Sesión": "01ARZ3NDEKTSV4RRFFQ69G5FAV",
+        "Arqueo": "01ARZ3NDEKTSV4RRFFQ69G5FAZ",
+        "Usuario de apertura": "Ana apertura",
+        "Apertura": "2026-11-27 12:00:00",
+        "Usuario de cierre": "Eder cierre",
+        "Cierre": "2026-11-27 18:00:00",
+        "Fondo inicial": "100.00",
+        "Ventas cobradas": "1",
+        "Total vendido": "50.00",
+        "Efectivo neto de ventas": "0.00",
+        "Entradas autorizadas": "0.00",
+        "Salidas autorizadas": "0.00",
+        "Efectivo esperado": "100.00",
+        "Efectivo contado": "99.00",
+        "Diferencia": "-1.00",
+        "Observación": "Observación ficticia <script>alert(\"escaped\")</script>"
+      }
+    },
+    {
+      "name": "Confirmed closing opens a modal inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 708,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replaced open dialog is restored to native modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 708,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replacement keeps header footer and dialog inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 708,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Parent replacement preserves visible modal and closing tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 708,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Only one working tab bar after parent replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Close button closes without reopening",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "History summary also opens natively",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Escape closes and releases scroll lock",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "History heading date text and original timestamp",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "User names and both dates formatted with seconds",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "fields": {
+        "Caja": "Caja de QA",
+        "Sesión": "01ARZ3NDEKTSV4RRFFQ69G5FAV",
+        "Arqueo": "01ARZ3NDEKTSV4RRFFQ69G5FAZ",
+        "Usuario de apertura": "Ana apertura",
+        "Apertura": "2026-11-27 12:00:00",
+        "Usuario de cierre": "Eder cierre",
+        "Cierre": "2026-11-27 18:00:00",
+        "Fondo inicial": "100.00",
+        "Ventas cobradas": "1",
+        "Total vendido": "50.00",
+        "Efectivo neto de ventas": "0.00",
+        "Entradas autorizadas": "0.00",
+        "Salidas autorizadas": "0.00",
+        "Efectivo esperado": "100.00",
+        "Efectivo contado": "99.00",
+        "Diferencia": "-1.00",
+        "Observación": "Observación ficticia <script>alert(\"escaped\")</script>"
+      }
+    },
+    {
+      "name": "Confirmed closing opens a modal inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 303,
+        "bottom": 708,
+        "viewportWidth": 320,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replaced open dialog is restored to native modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 303,
+        "bottom": 708,
+        "viewportWidth": 320,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replacement keeps header footer and dialog inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 303,
+        "bottom": 708,
+        "viewportWidth": 320,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Parent replacement preserves visible modal and closing tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 303,
+        "bottom": 708,
+        "viewportWidth": 320,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Only one working tab bar after parent replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "Close button closes without reopening",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "History summary also opens natively",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "Escape closes and releases scroll lock",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "History heading date text and original timestamp",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "User names and both dates formatted with seconds",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "fields": {
+        "Caja": "Caja de QA",
+        "Sesión": "01ARZ3NDEKTSV4RRFFQ69G5FAV",
+        "Arqueo": "01ARZ3NDEKTSV4RRFFQ69G5FAZ",
+        "Usuario de apertura": "Ana apertura",
+        "Apertura": "2026-11-27 12:00:00",
+        "Usuario de cierre": "Eder cierre",
+        "Cierre": "2026-11-27 18:00:00",
+        "Fondo inicial": "100.00",
+        "Ventas cobradas": "1",
+        "Total vendido": "50.00",
+        "Efectivo neto de ventas": "0.00",
+        "Entradas autorizadas": "0.00",
+        "Salidas autorizadas": "0.00",
+        "Efectivo esperado": "100.00",
+        "Efectivo contado": "99.00",
+        "Diferencia": "-1.00",
+        "Observación": "Observación ficticia <script>alert(\"escaped\")</script>"
+      }
+    },
+    {
+      "name": "Confirmed closing opens a modal inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 303,
+        "bottom": 708,
+        "viewportWidth": 320,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replaced open dialog is restored to native modal",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 303,
+        "bottom": 708,
+        "viewportWidth": 320,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replacement keeps header footer and dialog inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 303,
+        "bottom": 708,
+        "viewportWidth": 320,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Parent replacement preserves visible modal and closing tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 303,
+        "bottom": 708,
+        "viewportWidth": 320,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Only one working tab bar after parent replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "Close button closes without reopening",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "History summary also opens natively",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "Escape closes and releases scroll lock",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "History heading date text and original timestamp",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "User names and both dates formatted with seconds",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "fields": {
+        "Caja": "Caja de QA",
+        "Sesión": "01ARZ3NDEKTSV4RRFFQ69G5FAV",
+        "Arqueo": "01ARZ3NDEKTSV4RRFFQ69G5FAZ",
+        "Usuario de apertura": "Ana apertura",
+        "Apertura": "2026-11-27 12:00:00",
+        "Usuario de cierre": "Eder cierre",
+        "Cierre": "2026-11-27 18:00:00",
+        "Fondo inicial": "100.00",
+        "Ventas cobradas": "1",
+        "Total vendido": "50.00",
+        "Efectivo neto de ventas": "0.00",
+        "Entradas autorizadas": "0.00",
+        "Salidas autorizadas": "0.00",
+        "Efectivo esperado": "100.00",
+        "Efectivo contado": "99.00",
+        "Diferencia": "-1.00",
+        "Observación": "Observación ficticia <script>alert(\"escaped\")</script>"
+      }
+    },
+    {
+      "name": "Confirmed closing opens a modal inside viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 203,
+        "y": 16,
+        "right": 1163,
+        "bottom": 708,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 683,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replaced open dialog is restored to native modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 203,
+        "y": 16,
+        "right": 1163,
+        "bottom": 708,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 683,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replacement keeps header footer and dialog inside viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 203,
+        "y": 16,
+        "right": 1163,
+        "bottom": 708,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 683,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Parent replacement preserves visible modal and closing tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 203,
+        "y": 16,
+        "right": 1163,
+        "bottom": 708,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 683,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Only one working tab bar after parent replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Close button closes without reopening",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "History summary also opens natively",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Escape closes and releases scroll lock",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "History heading date text and original timestamp",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "User names and both dates formatted with seconds",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "fields": {
+        "Caja": "Caja de QA",
+        "Sesión": "01ARZ3NDEKTSV4RRFFQ69G5FAV",
+        "Arqueo": "01ARZ3NDEKTSV4RRFFQ69G5FAZ",
+        "Usuario de apertura": "Ana apertura",
+        "Apertura": "2026-11-27 12:00:00",
+        "Usuario de cierre": "Eder cierre",
+        "Cierre": "2026-11-27 18:00:00",
+        "Fondo inicial": "100.00",
+        "Ventas cobradas": "1",
+        "Total vendido": "50.00",
+        "Efectivo neto de ventas": "0.00",
+        "Entradas autorizadas": "0.00",
+        "Salidas autorizadas": "0.00",
+        "Efectivo esperado": "100.00",
+        "Efectivo contado": "99.00",
+        "Diferencia": "-1.00",
+        "Observación": "Observación ficticia <script>alert(\"escaped\")</script>"
+      }
+    },
+    {
+      "name": "Confirmed closing opens a modal inside viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 203,
+        "y": 16,
+        "right": 1163,
+        "bottom": 708,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 683,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replaced open dialog is restored to native modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 203,
+        "y": 16,
+        "right": 1163,
+        "bottom": 708,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 683,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replacement keeps header footer and dialog inside viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 203,
+        "y": 16,
+        "right": 1163,
+        "bottom": 708,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 683,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Parent replacement preserves visible modal and closing tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 203,
+        "y": 16,
+        "right": 1163,
+        "bottom": 708,
+        "viewportWidth": 1366,
+        "viewportHeight": 724,
+        "footerBottom": 683,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Only one working tab bar after parent replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Close button closes without reopening",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "History summary also opens natively",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Escape closes and releases scroll lock",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "History heading date text and original timestamp",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "User names and both dates formatted with seconds",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "fields": {
+        "Caja": "Caja de QA",
+        "Sesión": "01ARZ3NDEKTSV4RRFFQ69G5FAV",
+        "Arqueo": "01ARZ3NDEKTSV4RRFFQ69G5FAZ",
+        "Usuario de apertura": "Ana apertura",
+        "Apertura": "2026-11-27 12:00:00",
+        "Usuario de cierre": "Eder cierre",
+        "Cierre": "2026-11-27 18:00:00",
+        "Fondo inicial": "100.00",
+        "Ventas cobradas": "1",
+        "Total vendido": "50.00",
+        "Efectivo neto de ventas": "0.00",
+        "Entradas autorizadas": "0.00",
+        "Salidas autorizadas": "0.00",
+        "Efectivo esperado": "100.00",
+        "Efectivo contado": "99.00",
+        "Diferencia": "-1.00",
+        "Observación": "Observación ficticia <script>alert(\"escaped\")</script>"
+      }
+    },
+    {
+      "name": "Confirmed closing opens a modal inside viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 708,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replaced open dialog is restored to native modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 708,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replacement keeps header footer and dialog inside viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 708,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Parent replacement preserves visible modal and closing tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 708,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Only one working tab bar after parent replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Close button closes without reopening",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "History summary also opens natively",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Escape closes and releases scroll lock",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "History heading date text and original timestamp",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "User names and both dates formatted with seconds",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "fields": {
+        "Caja": "Caja de QA",
+        "Sesión": "01ARZ3NDEKTSV4RRFFQ69G5FAV",
+        "Arqueo": "01ARZ3NDEKTSV4RRFFQ69G5FAZ",
+        "Usuario de apertura": "Ana apertura",
+        "Apertura": "2026-11-27 12:00:00",
+        "Usuario de cierre": "Eder cierre",
+        "Cierre": "2026-11-27 18:00:00",
+        "Fondo inicial": "100.00",
+        "Ventas cobradas": "1",
+        "Total vendido": "50.00",
+        "Efectivo neto de ventas": "0.00",
+        "Entradas autorizadas": "0.00",
+        "Salidas autorizadas": "0.00",
+        "Efectivo esperado": "100.00",
+        "Efectivo contado": "99.00",
+        "Diferencia": "-1.00",
+        "Observación": "Observación ficticia <script>alert(\"escaped\")</script>"
+      }
+    },
+    {
+      "name": "Confirmed closing opens a modal inside viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 708,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replaced open dialog is restored to native modal",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 708,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Replacement keeps header footer and dialog inside viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 708,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Parent replacement preserves visible modal and closing tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "modal": true,
+        "x": 17,
+        "y": 16,
+        "right": 373,
+        "bottom": 708,
+        "viewportWidth": 390,
+        "viewportHeight": 724,
+        "footerBottom": 687,
+        "articleScrollable": true,
+        "position": "fixed"
+      }
+    },
+    {
+      "name": "Only one working tab bar after parent replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Close button closes without reopening",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "History summary also opens natively",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Escape closes and releases scroll lock",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    }
+  ],
+  "errors": []
+}

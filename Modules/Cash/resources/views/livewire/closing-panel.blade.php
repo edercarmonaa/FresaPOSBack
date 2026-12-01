@@ -56,10 +56,10 @@
         <div class="ui-cash-history-scroll" role="region" aria-label="Historial de cierres de caja" tabindex="0">
             <table class="ui-cash-history-table">
                 <caption class="ui-sr-only">Historial de cierres de caja</caption>
-                <thead><tr><th scope="col">Caja</th><th scope="col">Cierre UTC</th><th scope="col">Sesión</th><th scope="col">Esperado</th><th scope="col">Contado</th><th scope="col">Diferencia</th><th scope="col">Resumen</th></tr></thead>
+                <thead><tr><th scope="col">Caja</th><th scope="col">Cierre</th><th scope="col">Sesión</th><th scope="col">Esperado</th><th scope="col">Contado</th><th scope="col">Diferencia</th><th scope="col">Resumen</th></tr></thead>
                 <tbody>@forelse($history['items'] as $item)
                     <tr wire:key="cash-history-{{ $item['cash_session_id'] }}">
-                        <td>{{ $item['register_name'] }}</td><td><time datetime="{{ $item['closed_at'] }}">{{ $item['closed_at'] }}</time></td><td class="ui-cash-reference">{{ $item['cash_session_id'] }}</td><td class="ui-cash-history-amount">$ {{ \Modules\Core\Contracts\DecimalDisplay::format($item['expected_cash']) }}</td><td class="ui-cash-history-amount">$ {{ \Modules\Core\Contracts\DecimalDisplay::format($item['counted_cash']) }}</td><td class="ui-cash-history-amount">$ {{ \Modules\Core\Contracts\DecimalDisplay::format($item['difference']) }}</td>
+                        <td>{{ $item['register_name'] }}</td><td><time datetime="{{ $item['closed_at'] }}">{{ \Modules\Cash\Http\CashDateTime::format($item['closed_at']) }}</time></td><td class="ui-cash-reference">{{ $item['cash_session_id'] }}</td><td class="ui-cash-history-amount">$ {{ \Modules\Core\Contracts\DecimalDisplay::format($item['expected_cash']) }}</td><td class="ui-cash-history-amount">$ {{ \Modules\Core\Contracts\DecimalDisplay::format($item['counted_cash']) }}</td><td class="ui-cash-history-amount">$ {{ \Modules\Core\Contracts\DecimalDisplay::format($item['difference']) }}</td>
                         <td><button type="button" wire:click="showClosing('{{ $item['cash_session_id'] }}')" wire:loading.attr="disabled" class="ui-shell-button" data-cash-history-summary="{{ $item['cash_session_id'] }}" aria-label="Ver resumen del cierre" title="Ver resumen del cierre" aria-haspopup="dialog"><x-ui.icon name="eye" /></button></td>
                     </tr>
                 @empty<tr><td colspan="7">No hay cierres para estos filtros.</td></tr>@endforelse</tbody>

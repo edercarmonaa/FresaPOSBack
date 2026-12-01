@@ -10,6 +10,7 @@ use Illuminate\Support\Facades\Gate;
 use Illuminate\Validation\ValidationException;
 use Livewire\Livewire;
 use Modules\Cash\Contracts\CashClosings;
+use Modules\Cash\Http\CashDateTime;
 use Modules\Cash\Http\Livewire\CashClosingPanel;
 use Modules\Core\Contracts\DecimalDisplay;
 use Modules\Users\Contracts\IdentityAccess;
@@ -34,15 +35,17 @@ class CashHistoryPresentationTest extends TestCase
         @$dom->loadHTML('<?xml encoding="UTF-8">'.Blade::render(FixtureData::source($view), $data), LIBXML_NONET);
         $xpath = new DOMXPath($dom);
         $this->assertCount(7, $xpath->query('//table/thead/tr/th[@scope="col"]'));
+        $this->assertSame('Cierre', $xpath->query('//table/thead/tr/th')->item(1)->textContent);
         $rows = $xpath->query('//table/tbody/tr');
         $this->assertCount(max(1, count($data['history']['items'])), $rows);
         foreach ($data['history']['items'] as $index => $item) {
             $cells = $xpath->query('./td', $rows->item($index));
             $this->assertCount(7, $cells);
             foreach (['register_name', 'closed_at', 'cash_session_id', 'expected_cash', 'counted_cash', 'difference'] as $column => $field) {
-                $expected = $column >= 3 ? '$ '.DecimalDisplay::format($item[$field]) : $item[$field];
+                $expected = $field === 'closed_at' ? CashDateTime::format($item[$field]) : ($column >= 3 ? '$ '.DecimalDisplay::format($item[$field]) : $item[$field]);
                 $this->assertSame($expected, trim($cells->item($column)->textContent));
             }
+            $this->assertSame($item['closed_at'], $xpath->query('./time', $cells->item(1))->item(0)->getAttribute('datetime'));
             $buttons = $xpath->query('./button[@type="button" and @aria-label="Ver resumen del cierre" and @aria-haspopup="dialog"]', $cells->item(6));
             $this->assertCount(1, $buttons);
             $this->assertSame("showClosing('".$item['cash_session_id']."')", $buttons->item(0)->getAttribute('wire:click'));
