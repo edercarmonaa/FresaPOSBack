@@ -87,7 +87,7 @@ final class CashClosingPanel extends Component
         $this->submitted = $metadata['submitted'] ?? false;
         $this->formOpen = $this->submitted;
         if ($this->key !== '') {
-            $this->queryClosing();
+            $this->recoverClosing(false);
         }
         if ($this->formOpen && $this->receipt === []) {
             $this->dispatch('cash-count-started');
@@ -200,18 +200,25 @@ final class CashClosingPanel extends Component
 
     public function queryClosing(): void
     {
+        $this->recoverClosing(true);
+    }
+
+    private function recoverClosing(bool $announceCompletion): void
+    {
         $actor = $this->actor();
         if ($this->key === '' || $this->cashSessionId === null) {
             return;
         }
-        $this->attempt(function () use ($actor): void {
+        $this->attempt(function () use ($actor, $announceCompletion): void {
             $state = app(IdempotentOperations::class)->status(OperationIntent::context($actor), $this->key);
             $this->pending = $state->state === 'pending';
             if (in_array($state->state, ['completed', 'expired'], true) && $state->operation === 'cash.session.close' && $state->resourceId === $this->cashSessionId) {
                 $this->receipt = app(CashClosings::class)->reconciliation($actor, $this->cashSessionId);
                 $this->formOpen = false;
                 $this->clearCount();
-                $this->dispatch('cash-session-closed');
+                if ($announceCompletion) {
+                    $this->dispatch('cash-session-closed');
+                }
             }
         });
     }

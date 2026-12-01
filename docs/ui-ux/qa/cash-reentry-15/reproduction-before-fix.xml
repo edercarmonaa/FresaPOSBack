@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="Tests\Integration\CashClosingReentrySqlServerTest" file="C:\Repos\FresaPOSBack\tests\Integration\CashClosingReentrySqlServerTest.php" tests="1" assertions="7" errors="0" failures="1" skipped="0" time="3.449929">
+    <testcase name="test_completed_closing_is_recovered_without_reopening_summary_on_reentry" file="C:\Repos\FresaPOSBack\tests\Integration\CashClosingReentrySqlServerTest.php" line="21" class="Tests\Integration\CashClosingReentrySqlServerTest" classname="Tests.Integration.CashClosingReentrySqlServerTest" assertions="7" time="3.449929">
+      <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Integration\CashClosingReentrySqlServerTest::test_completed_closing_is_recovered_without_reopening_summary_on_reentry&#13;
+Failed asserting that an event [cash-session-closed] was not fired.
+Failed asserting that true is false.
+&#13;
+C:\Repos\FresaPOSBack\vendor\livewire\livewire\src\Features\SupportEvents\TestsEvents.php:32
+C:\Repos\FresaPOSBack\tests\Integration\CashClosingReentrySqlServerTest.php:29</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

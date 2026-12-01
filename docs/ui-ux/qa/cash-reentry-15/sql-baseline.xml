@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="CLI Arguments" tests="9" assertions="94" errors="0" failures="0" skipped="0" time="45.558938">
+    <testsuite name="Tests\Integration\CashReconciliationLivewireTest" file="C:\Repos\FresaPOSBack\tests\Integration\CashReconciliationLivewireTest.php" tests="3" assertions="36" errors="0" failures="0" skipped="0" time="27.875868">
+      <testcase name="test_native_blind_form_double_click_old_snapshot_lost_response_and_reload" file="C:\Repos\FresaPOSBack\tests\Integration\CashReconciliationLivewireTest.php" line="61" class="Tests\Integration\CashReconciliationLivewireTest" classname="Tests.Integration.CashReconciliationLivewireTest" assertions="13" time="10.521480"/>
+      <testcase name="test_pending_sales_block_form_and_pending_intention_keeps_uuid" file="C:\Repos\FresaPOSBack\tests\Integration\CashReconciliationLivewireTest.php" line="79" class="Tests\Integration\CashReconciliationLivewireTest" classname="Tests.Integration.CashReconciliationLivewireTest" assertions="9" time="6.576138"/>
+      <testcase name="test_real_pin_switch_invalidates_old_closing_snapshot_and_attributes_new_actor" file="C:\Repos\FresaPOSBack\tests\Integration\CashReconciliationLivewireTest.php" line="99" class="Tests\Integration\CashReconciliationLivewireTest" classname="Tests.Integration.CashReconciliationLivewireTest" assertions="14" time="10.778250"/>
+    </testsuite>
+    <testsuite name="Tests\Integration\CashCountModalSqlServerTest" file="C:\Repos\FresaPOSBack\tests\Integration\CashCountModalSqlServerTest.php" tests="4" assertions="38" errors="0" failures="0" skipped="0" time="13.173542">
+      <testcase name="test_cancel_clears_capture_without_closing_the_session" file="C:\Repos\FresaPOSBack\tests\Integration\CashCountModalSqlServerTest.php" line="23" class="Tests\Integration\CashCountModalSqlServerTest" classname="Tests.Integration.CashCountModalSqlServerTest" assertions="13" time="5.986204"/>
+      <testcase name="test_confirm_clears_capture_and_repeated_calls_do_not_close_twice" file="C:\Repos\FresaPOSBack\tests\Integration\CashCountModalSqlServerTest.php" line="34" class="Tests\Integration\CashCountModalSqlServerTest" classname="Tests.Integration.CashCountModalSqlServerTest" assertions="10" time="2.794791"/>
+      <testcase name="test_pending_cancel_preserves_capture_and_original_key_for_recovery" file="C:\Repos\FresaPOSBack\tests\Integration\CashCountModalSqlServerTest.php" line="45" class="Tests\Integration\CashCountModalSqlServerTest" classname="Tests.Integration.CashCountModalSqlServerTest" assertions="11" time="2.420610"/>
+      <testcase name="test_movement_confirmation_is_exact_and_responsible_uses_the_user_name" file="C:\Repos\FresaPOSBack\tests\Integration\CashCountModalSqlServerTest.php" line="67" class="Tests\Integration\CashCountModalSqlServerTest" classname="Tests.Integration.CashCountModalSqlServerTest" assertions="4" time="1.971937"/>
+    </testsuite>
+    <testsuite name="Tests\Integration\CashSummaryDetailsSqlServerTest" file="C:\Repos\FresaPOSBack\tests\Integration\CashSummaryDetailsSqlServerTest.php" tests="2" assertions="20" errors="0" failures="0" skipped="0" time="4.509528">
+      <testcase name="test_historical_summary_resolves_distinct_names_without_changing_persisted_receipt" file="C:\Repos\FresaPOSBack\tests\Integration\CashSummaryDetailsSqlServerTest.php" line="23" class="Tests\Integration\CashSummaryDetailsSqlServerTest" classname="Tests.Integration.CashSummaryDetailsSqlServerTest" assertions="10" time="2.577713"/>
+      <testcase name="test_confirmed_and_recovered_summary_keeps_raw_ids_and_displays_names" file="C:\Repos\FresaPOSBack\tests\Integration\CashSummaryDetailsSqlServerTest.php" line="41" class="Tests\Integration\CashSummaryDetailsSqlServerTest" classname="Tests.Integration.CashSummaryDetailsSqlServerTest" assertions="10" time="1.931815"/>
+    </testsuite>
+  </testsuite>
+</testsuites>
