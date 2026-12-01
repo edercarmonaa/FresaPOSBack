@@ -53,6 +53,14 @@ final class ClosingStore
         }
     }
 
+    /** @return list<string> */
+    public function closingUsers(): array
+    {
+        $this->transaction();
+
+        return DB::table('cash_reconciliations')->distinct()->orderBy('counted_by')->pluck('counted_by')->all();
+    }
+
     public function history(array $filters): array
     {
         $this->transaction();

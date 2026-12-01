@@ -260,6 +260,23 @@ final class CashClosingPanel extends Component
     {
         $this->actor();
         $this->page = 1;
+        $this->clearFilterErrors();
+    }
+
+    public function clearFilters(): void
+    {
+        $this->actor();
+        $this->date = '';
+        $this->closedBy = '';
+        $this->registerId = '';
+        $this->historyStatus = 'closed';
+        $this->page = 1;
+        $this->clearFilterErrors();
+    }
+
+    private function clearFilterErrors(): void
+    {
+        $this->resetErrorBag(['date', 'closed_by', 'register_id', 'status', 'filters', 'page', 'per_page']);
     }
 
     public function changePage(int $page): void
@@ -280,9 +297,11 @@ final class CashClosingPanel extends Component
             }
         }
         $history = ['items' => [], 'total' => 0, 'page' => 1, 'perPage' => 10];
+        $filterOptions = ['users' => [], 'registers' => []];
         // Mientras otro proceso trabaja, consultar status no espera el bloqueo financiero.
         if (! $this->pending) {
             try {
+                $filterOptions = app(CashClosings::class)->filterOptions($actor);
                 $history = app(CashClosings::class)->history($actor, $filters);
             } catch (ValidationException $e) {
                 foreach ($e->errors() as $field => $messages) {
@@ -291,6 +310,6 @@ final class CashClosingPanel extends Component
             }
         }
 
-        return view('cash::livewire.closing-panel', compact('history', 'canClose'));
+        return view('cash::livewire.closing-panel', compact('history', 'canClose', 'filterOptions'));
     }
 }

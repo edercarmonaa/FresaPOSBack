@@ -1,0 +1,546 @@
+{
+  "scope": "Fixtures Blade con nombres ficticios, sin SQL, sesión ni hidratación Livewire. La búsqueda y la limpieza reales se verifican con PHPUnit contra SQL Server.",
+  "engines": [
+    {
+      "engine": "chrome",
+      "version": "158.0.8127.37"
+    },
+    {
+      "engine": "edge",
+      "version": "158.0.4370.45"
+    }
+  ],
+  "checks": [
+    {
+      "name": "Named users",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Named registers",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Selection uses original IDs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Date and status usable",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Clear is a server action without submitting",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Clear is keyboard accessible",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Four filters and two actions fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "geometry": {
+        "overflow": false,
+        "buttons": 2
+      }
+    },
+    {
+      "name": "Named users",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Named registers",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Selection uses original IDs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Date and status usable",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Clear is a server action without submitting",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Clear is keyboard accessible",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Four filters and two actions fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "geometry": {
+        "overflow": false,
+        "buttons": 2
+      }
+    },
+    {
+      "name": "Named users",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Named registers",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Selection uses original IDs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Date and status usable",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Clear is a server action without submitting",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Clear is keyboard accessible",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Four filters and two actions fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "overflow": false,
+        "buttons": 2
+      }
+    },
+    {
+      "name": "Named users",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Named registers",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Selection uses original IDs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Date and status usable",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Clear is a server action without submitting",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Clear is keyboard accessible",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Four filters and two actions fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "overflow": false,
+        "buttons": 2
+      }
+    },
+    {
+      "name": "Named users",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "Named registers",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "Selection uses original IDs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "Date and status usable",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "Clear is a server action without submitting",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "Clear is keyboard accessible",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light"
+    },
+    {
+      "name": "Four filters and two actions fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "light",
+      "geometry": {
+        "overflow": false,
+        "buttons": 2
+      }
+    },
+    {
+      "name": "Named users",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "Named registers",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "Selection uses original IDs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "Date and status usable",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "Clear is a server action without submitting",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "Clear is keyboard accessible",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark"
+    },
+    {
+      "name": "Four filters and two actions fit viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 320,
+      "theme": "dark",
+      "geometry": {
+        "overflow": false,
+        "buttons": 2
+      }
+    },
+    {
+      "name": "Named users",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Named registers",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Selection uses original IDs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Date and status usable",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Clear is a server action without submitting",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Clear is keyboard accessible",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Four filters and two actions fit viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "geometry": {
+        "overflow": false,
+        "buttons": 2
+      }
+    },
+    {
+      "name": "Named users",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Named registers",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Selection uses original IDs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Date and status usable",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Clear is a server action without submitting",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Clear is keyboard accessible",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Four filters and two actions fit viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "geometry": {
+        "overflow": false,
+        "buttons": 2
+      }
+    },
+    {
+      "name": "Named users",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Named registers",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Selection uses original IDs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Date and status usable",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Clear is a server action without submitting",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Clear is keyboard accessible",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Four filters and two actions fit viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "overflow": false,
+        "buttons": 2
+      }
+    },
+    {
+      "name": "Named users",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Named registers",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Selection uses original IDs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Date and status usable",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Clear is a server action without submitting",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Clear is keyboard accessible",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Four filters and two actions fit viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "overflow": false,
+        "buttons": 2
+      }
+    }
+  ],
+  "errors": []
+}

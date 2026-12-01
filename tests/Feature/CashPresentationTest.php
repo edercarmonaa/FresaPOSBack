@@ -47,6 +47,7 @@ class CashPresentationTest extends TestCase
         $new = Blade::render(FixtureData::source($name), $data);
         $old = $this->updatedPresentation($old, $name);
         if ($name === 'closing-panel') {
+            $old = $this->updatedFilterPresentation($old);
             $new = $this->normalizeCountMarkup($new);
         }
         if ($name === 'movements-panel') {
@@ -125,6 +126,36 @@ class CashPresentationTest extends TestCase
         }
         foreach ($dom->query('//*[@data-cash-count-open]') as $node) {
             $node->removeAttribute('data-cash-count-open');
+        }
+
+        return $document->saveHTML();
+    }
+
+    private function updatedFilterPresentation(string $html): string
+    {
+        $document = new DOMDocument;
+        @$document->loadHTML('<?xml encoding="UTF-8">'.$html, LIBXML_NONET);
+        $dom = new DOMXPath($document);
+        foreach (['closing-user' => ['Usuario de cierre', 'Todos los usuarios'], 'closing-register' => ['Caja', 'Todas las cajas']] as $id => [$label, $empty]) {
+            $input = $document->getElementById($id);
+            if (! $input) {
+                continue;
+            }
+            $select = $document->createElement('select');
+            $select->setAttribute('id', $id);
+            $select->setAttribute('wire:model', $input->getAttribute('wire:model'));
+            $option = $document->createElement('option', $empty);
+            $option->setAttribute('value', '');
+            $select->appendChild($option);
+            $input->parentNode->replaceChild($select, $input);
+            $dom->query('//label[@for="'.$id.'"]')->item(0)->textContent = $label;
+        }
+        foreach ($dom->query('//form[@*[name()="wire:submit"]="filterHistory"]') as $form) {
+            $button = $document->createElement('button', 'Limpiar filtros');
+            $button->setAttribute('type', 'button');
+            $button->setAttribute('wire:click', 'clearFilters');
+            $button->setAttribute('wire:loading.attr', 'disabled');
+            $form->appendChild($button);
         }
 
         return $document->saveHTML();

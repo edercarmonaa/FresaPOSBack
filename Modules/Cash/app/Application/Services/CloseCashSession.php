@@ -23,13 +23,15 @@ use Modules\Core\Contracts\OperationResult;
 use Modules\Core\Contracts\SecurityEvent;
 use Modules\Core\Contracts\TransactionManager;
 use Modules\Users\Contracts\IdentityAccess;
+use Modules\Users\Contracts\IdentityLabels;
 use Modules\Users\Contracts\UserSnapshot;
 
 final class CloseCashSession implements CashClosings
 {
     public function __construct(private readonly TransactionManager $transactions, private readonly IdempotentOperations $operations,
         private readonly IdentityAccess $identities, private readonly CashPolicy $policy, private readonly CashStore $cash,
-        private readonly FinancialStore $finance, private readonly SessionSales $sales, private readonly ClosingStore $store) {}
+        private readonly FinancialStore $finance, private readonly SessionSales $sales, private readonly ClosingStore $store,
+        private readonly IdentityLabels $identityLabels) {}
 
     private function authorize(string $actorId, bool $write, bool $locking): UserSnapshot
     {
@@ -167,6 +169,25 @@ final class CloseCashSession implements CashClosings
 
             // Historial de cierres: open devuelve una página vacía; no calcula saldos de sesiones activas.
             return $this->store->history($filters);
+        });
+    }
+
+    public function filterOptions(string $actorId): array
+    {
+        return $this->transactions->run(function () use ($actorId): array {
+            $this->authorize($actorId, false, true);
+            $ids = $this->store->closingUsers();
+            $names = [];
+            foreach (array_chunk($ids, 1000) as $chunk) {
+                $names += $this->identityLabels->names($chunk);
+            }
+            $users = array_map(fn (string $id): array => ['id' => $id, 'name' => $names[$id] ?? 'Usuario no disponible'], $ids);
+            $registers = array_map(fn ($register): array => ['id' => $register->id, 'name' => $register->name], $this->cash->registers());
+            $byName = fn (array $a, array $b): int => strnatcasecmp($a['name'], $b['name']) ?: strcmp($a['id'], $b['id']);
+            usort($users, $byName);
+            usort($registers, $byName);
+
+            return compact('users', 'registers');
         });
     }
 }

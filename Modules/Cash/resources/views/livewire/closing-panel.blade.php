@@ -45,10 +45,11 @@
         <h3 class="ui-section-title">Historial de cierres</h3>
         <form wire:submit="filterHistory" class="ui-cash-filter-grid">
             <div><label for="closing-date">Fecha de cierre UTC</label><input id="closing-date" type="date" wire:model="date"></div>
-            <div><label for="closing-user">Usuario de cierre (ULID)</label><input id="closing-user" type="text" maxlength="26" wire:model="closedBy"></div>
-            <div><label for="closing-register">Caja (ULID)</label><input id="closing-register" type="text" maxlength="26" wire:model="registerId"></div>
+            <div><label for="closing-user">Usuario de cierre</label><select id="closing-user" wire:model="closedBy"><option value="">Todos los usuarios</option>@foreach(($filterOptions['users'] ?? []) as $user)<option value="{{ $user['id'] }}">{{ $user['name'] }}</option>@endforeach</select></div>
+            <div><label for="closing-register">Caja</label><select id="closing-register" wire:model="registerId"><option value="">Todas las cajas</option>@foreach(($filterOptions['registers'] ?? []) as $register)<option value="{{ $register['id'] }}">{{ $register['name'] }}</option>@endforeach</select></div>
             <div><label for="closing-state">Estado</label><select id="closing-state" wire:model="historyStatus"><option value="closed">Cerradas</option><option value="open">Abiertas (sin cierre histórico)</option></select></div>
             <button type="submit" wire:loading.attr="disabled" class="ui-button ui-button--secondary">Filtrar historial</button>
+            <button type="button" wire:click="clearFilters" wire:loading.attr="disabled" class="ui-button ui-button--secondary">Limpiar filtros</button>
         </form>
         <p>{{ $history['total'] }} cierres · Página {{ $history['page'] }}</p>
         <p wire:loading wire:target="showClosing" role="status">Cargando resumen del cierre…</p>

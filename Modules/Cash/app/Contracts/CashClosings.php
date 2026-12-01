@@ -12,4 +12,7 @@ interface CashClosings
     public function reconciliation(string $actorId, string $sessionId): array;
 
     public function history(string $actorId, array $filters = []): array;
+
+    /** Opciones de consulta histórica; no contienen saldos ni datos de sesiones abiertas. */
+    public function filterOptions(string $actorId): array;
 }
