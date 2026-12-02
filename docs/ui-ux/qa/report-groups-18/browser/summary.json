@@ -1,0 +1,6616 @@
+{
+  "scope": "Vistas Blade con datos ficticios, sin SQL ni sesión operativa. Enlaces GET reales entre fixtures; permisos y exportaciones también se verifican por PHPUnit.",
+  "checks": [
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Ventas"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Ventas"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Caja"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Caja"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Resumen"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Resumen"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Ventas"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Ventas"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Caja"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Caja"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Resumen"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Resumen"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Ventas"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Ventas"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Caja"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Caja"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Resumen"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Resumen"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Ventas"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Ventas"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Caja"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Caja"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Resumen"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Resumen"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Ventas"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Ventas"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Caja"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Caja"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Resumen"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Resumen"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Ventas"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Ventas"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Caja"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Caja"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Resumen"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Resumen"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Ventas"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Ventas"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Caja"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Caja"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Resumen"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary",
+      "label": "Resumen"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Ventas"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Ventas"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Caja"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Caja"
+    },
+    {
+      "name": "Main submenu link visible and reachable",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Resumen"
+    },
+    {
+      "name": "Main submenu opens correct report",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary",
+      "label": "Resumen"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "summary",
+      "report": "summary"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "sales"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "products"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "sales",
+      "report": "payments"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "discounts"
+    },
+    {
+      "name": "Exactly three main submenu links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Current submenu matches active group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Only the current groups tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "One active tab",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Tab destinations and order match requested group",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Period retained by all tabs",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Tab touch targets at least 44px",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Keyboard follows native tab link",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Financial table and exports remain available",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    },
+    {
+      "name": "Page does not overflow horizontally",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "group": "cash",
+      "report": "corrections"
+    }
+  ],
+  "errors": [],
+  "engines": [
+    {
+      "engine": "chrome",
+      "version": "158.0.8127.37"
+    },
+    {
+      "engine": "edge",
+      "version": "158.0.4370.45"
+    }
+  ]
+}

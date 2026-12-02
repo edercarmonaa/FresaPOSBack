@@ -23,7 +23,7 @@
     $selectLabels=['sale_type'=>'Tipo de venta','payment_method'=>'Ventas que usaron este método','discount_type'=>'Descuento','movement_type'=>'Tipo de movimiento','state'=>'Estado'];
 @endphp
 <header class="ui-report-heading mb-5"><p class="text-sm text-slate-600">Información operativa y financiera</p><h1 class="ui-report-title">Reportes</h1><p class="mt-2 text-sm text-slate-600">{{ $data->filters['from'] }} al {{ $data->filters['until'] }} · {{ $data->timezone }} · Generado {{ $presentation::value($data->generatedAt,'datetime',$data->timezone) }}</p></header>
-<nav class="report-nav mb-6" aria-label="Elegir reporte">@foreach($reportNames  as $key=>$name)<a href="{{ route('reports.show',['report'=>$key,'range'=>'custom','from'=>$filters['from'],'until'=>$filters['until']]) }}" @if($key===$data->report) aria-current="page" @endif>{{ $name }}</a>@endforeach</nav>
+@include('reports::tabs')
 <section class="ui-report-card rounded-xl border border-slate-200 bg-white p-4 mb-6" aria-labelledby="filters-heading"><h2 id="filters-heading" class="text-xl font-semibold mb-4">{{ $data->title }}</h2>
 <form method="get" action="{{ route('reports.show',['report'=>$data->report]) }}" class="report-filters">
 <label>Período<select class="ui-select" name="range" data-report-range>@foreach(['today'=>'Hoy','yesterday'=>'Ayer','last_seven_days'=>'Últimos siete días','current_month'=>'Mes actual','previous_month'=>'Mes anterior','custom'=>'Personalizado'] as $value=>$label)<option value="{{ $value }}" @selected($value===($filters['range']??'custom'))>{{ $label }}</option>@endforeach</select></label>

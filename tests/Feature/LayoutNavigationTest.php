@@ -51,11 +51,19 @@ class LayoutNavigationTest extends TestCase
             $current = view('layouts.partials.navigation')->render();
             $expectedLinks = [];
             foreach ($this->links($legacy) as $link) {
+                if ($link === [route('reports.index'), 'Reportes']) {
+                    array_push($expectedLinks, [route('reports.index'), 'Resumen'],
+                        [route('reports.show', ['report' => 'sales']), 'Ventas'],
+                        [route('reports.show', ['report' => 'cash-movements']), 'Caja']);
+
+                    continue;
+                }
                 if ($link === [route('auth.account'), 'Mi cuenta'] && in_array($link, $expectedLinks, true)) {
                     continue;
                 }
                 $expectedLinks[] = $link;
             }
+            sort($expectedLinks);
             $this->assertSame($expectedLinks, $this->links($current), $routeName.' / '.implode(',', $abilities));
         }
     }
