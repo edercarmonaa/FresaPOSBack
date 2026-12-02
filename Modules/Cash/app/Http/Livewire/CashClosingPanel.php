@@ -17,6 +17,7 @@ use Modules\Core\Contracts\DecimalCapture;
 use Modules\Core\Contracts\IdempotentOperations;
 use Modules\Core\Contracts\OperationIntent;
 use Modules\Core\Contracts\OperationRejected;
+use Modules\Core\Contracts\TableOrder;
 use Modules\Users\Contracts\IdentityLabels;
 use Symfony\Component\HttpKernel\Exception\HttpExceptionInterface;
 
@@ -62,6 +63,10 @@ final class CashClosingPanel extends Component
     public string $historyStatus = 'closed';
 
     public int $page = 1;
+
+    public string $sort = 'closed_at';
+
+    public string $direction = 'desc';
 
     private bool $written = false;
 
@@ -293,12 +298,19 @@ final class CashClosingPanel extends Component
         $this->page = max(1, min(1000000, $page));
     }
 
+    public function sortBy(string $field): void
+    {
+        $this->actor();
+        [$this->sort, $this->direction] = TableOrder::next($field, $this->sort, $this->direction, ['register_name', 'closed_at', 'cash_session_id', 'expected_cash', 'counted_cash', 'difference']);
+        $this->page = 1;
+    }
+
     public function render(): View
     {
         $actor = $this->actor();
         $permissions = app(CashAccess::class)->require()->permissions;
         $canClose = in_array('cash.close', $permissions, true) && in_array('sales.view', $permissions, true);
-        $filters = ['page' => $this->page, 'per_page' => 10, 'status' => $this->historyStatus];
+        $filters = ['page' => $this->page, 'per_page' => 10, 'status' => $this->historyStatus, 'sort' => $this->sort, 'direction' => $this->direction];
         foreach (['date' => $this->date, 'closed_by' => $this->closedBy, 'register_id' => $this->registerId] as $field => $value) {
             if ($value !== '') {
                 $filters[$field] = $value;

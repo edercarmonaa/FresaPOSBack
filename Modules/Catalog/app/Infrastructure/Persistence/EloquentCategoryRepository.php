@@ -54,7 +54,11 @@ final class EloquentCategoryRepository implements CategoryRepository
         if ($query->isActive !== null) {
             $builder->where('is_active', $query->isActive);
         }
-        $page = $builder->orderBy('display_order')->orderBy('name')->orderBy('id')->paginate($query->perPage, ['*'], 'page', $query->page);
+        $builder->orderBy($query->sort, $query->direction);
+        if ($query->sort !== 'name') {
+            $builder->orderBy('name');
+        }
+        $page = $builder->orderBy('id')->paginate($query->perPage, ['*'], 'page', $query->page);
 
         return new CatalogPage($page->getCollection()->map(fn (Category $category) => $this->snapshot($category))->all(), $page->total(), $query->page, $query->perPage);
     }

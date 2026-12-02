@@ -10,6 +10,7 @@ use Modules\Auth\Infrastructure\Models\AccessSession;
 use Modules\Auth\Infrastructure\Models\AccessToken;
 use Modules\Auth\Policies\SessionPolicy;
 use Modules\Core\Contracts\SecurityEvent;
+use Modules\Core\Contracts\TableOrder;
 use Modules\Core\Contracts\TransactionManager;
 use Modules\Users\Contracts\IdentityAccess;
 use Modules\Users\Contracts\UserSnapshot;
@@ -165,11 +166,21 @@ final class SessionRegistry implements AuthenticatedRequestAccess
     }
 
     /** @return list<array<string,mixed>> */
-    public function listAuthorized(string $actorId, string $userId): array
+    public function listAuthorized(string $actorId, string $userId, string $sort = 'default', string $direction = 'asc'): array
     {
         $this->authorize($actorId, $userId);
 
-        return AccessSession::query()->with('accessToken')->where('user_id', $userId)->orderBy('revoked_at')->orderByDesc('expires_at')->limit(50)->get()->map(fn ($session) => [
+        TableOrder::validate($sort, $direction, ['default', 'channel', 'created_at', 'last_activity_at', 'expires_at', 'state']);
+        $query = AccessSession::query()->with('accessToken')->where('user_id', $userId);
+        if ($sort === 'default') {
+            $query->orderBy('revoked_at')->orderByDesc('expires_at');
+        } elseif ($sort === 'state') {
+            $query->orderByRaw('CASE WHEN revoked_at IS NOT NULL THEN 2 WHEN expires_at <= ? THEN 1 ELSE 0 END '.$direction, [now()->utc()]);
+        } else {
+            $query->orderBy($sort, $direction);
+        }
+
+        return $query->orderBy('id')->limit(50)->get()->map(fn ($session) => [
             'id' => $session->getKey(), 'user_id' => $session->user_id, 'channel' => $session->channel, 'client_name' => $session->accessToken?->getAttribute('name'),
             'state' => $session->revoked_at ? 'revoked' : ($session->expires_at->isFuture() ? 'active' : 'expired'), 'created_at' => $session->created_at->toISOString(),
             'last_activity_at' => $session->last_activity_at->toISOString(), 'expires_at' => $session->expires_at->toISOString(),

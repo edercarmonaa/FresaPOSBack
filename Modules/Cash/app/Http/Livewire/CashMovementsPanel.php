@@ -13,6 +13,7 @@ use Modules\Core\Contracts\DecimalCapture;
 use Modules\Core\Contracts\IdempotentOperations;
 use Modules\Core\Contracts\OperationIntent;
 use Modules\Core\Contracts\OperationRejected;
+use Modules\Core\Contracts\TableOrder;
 use Modules\Users\Contracts\IdentityAccess;
 
 final class CashMovementsPanel extends Component
@@ -42,6 +43,10 @@ final class CashMovementsPanel extends Component
     public string $concept = '';
 
     public int $page = 1;
+
+    public string $sort = 'occurred_at';
+
+    public string $direction = 'desc';
 
     private bool $submitted = false;
 
@@ -178,11 +183,18 @@ final class CashMovementsPanel extends Component
         $this->page = max(1, min(1000000, $page));
     }
 
+    public function sortBy(string $field): void
+    {
+        $this->actor();
+        [$this->sort, $this->direction] = TableOrder::next($field, $this->sort, $this->direction, ['occurred_at', 'amount', 'concept']);
+        $this->page = 1;
+    }
+
     public function render(): View
     {
         $actor = $this->actor();
         $canMove = in_array('cash.movements.create', app(CashAccess::class)->require()->permissions, true);
-        $history = $this->pending ? ['items' => [], 'balance' => null, 'page' => 1, 'per_page' => 10, 'total' => 0] : app(CashMovements::class)->search($actor, ['page' => $this->page, 'per_page' => 10]);
+        $history = $this->pending ? ['items' => [], 'balance' => null, 'page' => 1, 'per_page' => 10, 'total' => 0] : app(CashMovements::class)->search($actor, ['page' => $this->page, 'per_page' => 10, 'sort' => $this->sort, 'direction' => $this->direction]);
         if ($this->cashSessionId === null && ! $this->resolved && $history['balance'] !== null) {
             $this->cashSessionId = $history['balance']['cash_session_id'];
         }

@@ -7,6 +7,7 @@ use Illuminate\Support\Facades\Auth;
 use Livewire\Attributes\Locked;
 use Livewire\Component;
 use Modules\Auth\Application\SessionRegistry;
+use Modules\Core\Contracts\TableOrder;
 use Modules\Users\Contracts\IdentityAccess;
 
 class Sessions extends Component
@@ -15,6 +16,10 @@ class Sessions extends Component
 
     public string $status = '';
 
+    public string $sort = 'default';
+
+    public string $direction = 'asc';
+
     #[Locked]
     public string $selectedUserId = '';
 
@@ -22,7 +27,7 @@ class Sessions extends Component
     {
         $this->validate(['userId' => ['nullable', 'ulid']]);
         $target = $this->userId === '' ? $this->actor() : $this->userId;
-        $sessions->listAuthorized($this->actor(), $target);
+        $sessions->listAuthorized($this->actor(), $target, $this->sort, $this->direction);
         $this->selectedUserId = $target;
         $this->status = '';
     }
@@ -56,10 +61,16 @@ class Sessions extends Component
         return $this->selectedUserId === '' ? $this->actor() : $this->selectedUserId;
     }
 
+    public function sortBy(string $field): void
+    {
+        app(SessionRegistry::class)->listAuthorized($this->actor(), $this->target());
+        [$this->sort, $this->direction] = TableOrder::next($field, $this->sort, $this->direction, ['channel', 'created_at', 'last_activity_at', 'expires_at', 'state']);
+    }
+
     public function render(): View
     {
         $target = $this->target();
-        $sessions = app(SessionRegistry::class)->listAuthorized($this->actor(), $target);
+        $sessions = app(SessionRegistry::class)->listAuthorized($this->actor(), $target, $this->sort, $this->direction);
 
         return view('auth::livewire-sessions', [
             'sessions' => $sessions,

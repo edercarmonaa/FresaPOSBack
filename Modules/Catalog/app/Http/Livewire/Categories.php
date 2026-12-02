@@ -6,10 +6,15 @@ use Illuminate\Contracts\View\View;
 use Modules\Catalog\Http\CatalogFilters;
 use Modules\Catalog\Http\CatalogPresentation;
 use Modules\Catalog\Http\CatalogValidation;
+use Modules\Core\Contracts\TableOrder;
 
 class Categories extends CatalogScreen
 {
     public int $displayOrder = 0;
+
+    public string $sort = 'display_order';
+
+    public string $direction = 'asc';
 
     protected function kind(): string
     {
@@ -77,10 +82,17 @@ class Categories extends CatalogScreen
         }
     }
 
+    public function sortBy(string $field): void
+    {
+        $this->actor();
+        [$this->sort, $this->direction] = TableOrder::next($field, $this->sort, $this->direction, ['display_order', 'name', 'is_active']);
+        $this->page = 1;
+    }
+
     public function render(): View
     {
         $actor = $this->actor();
-        $page = $this->catalog()->categories($actor, CatalogFilters::query($this->filterData(), false));
+        $page = $this->catalog()->categories($actor, CatalogFilters::query([...$this->filterData(), 'sort' => $this->sort, 'direction' => $this->direction], false));
 
         return view('catalog::livewire-categories', ['result' => $page, 'pagination' => CatalogPresentation::meta($page)['pagination']]);
     }

@@ -156,7 +156,8 @@ final class CloseCashSession implements CashClosings
             $this->authorize($actorId, false, true);
             $validator = validator($filters, ['page' => 'sometimes|integer|min:1|max:1000000', 'per_page' => 'sometimes|integer|in:10,25,50,100',
                 'date' => 'sometimes|date_format:Y-m-d', 'register_id' => 'sometimes|ulid', 'opened_by' => 'sometimes|ulid',
-                'closed_by' => 'sometimes|ulid', 'status' => 'sometimes|in:open,closed']);
+                'closed_by' => 'sometimes|ulid', 'status' => 'sometimes|in:open,closed',
+                'sort' => 'sometimes|in:register_name,closed_at,cash_session_id,expected_cash,counted_cash,difference', 'direction' => 'sometimes|in:asc,desc']);
             if (array_diff(array_keys($filters), array_keys($validator->getRules())) !== []) {
                 throw ValidationException::withMessages(['filters' => 'Filtros no permitidos.']);
             }

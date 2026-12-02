@@ -7,7 +7,7 @@
         <label>Por página<x-ui.select wire:model.live="perPage">@foreach([10,25,50,100] as $size)<option value="{{ $size }}">{{ $size }}</option>@endforeach</x-ui.select></label>
         <x-ui.button variant="primary" type="button" wire:click="create" wire:loading.attr="disabled">Crear categoría</x-ui.button>
     </x-ui.filters>
-    <p class="text-sm text-slate-600">Orden: prioridad ascendente, nombre e identificador. Edita la prioridad para cambiar el orden.</p>
+    <p class="text-sm text-slate-600">Orden inicial: prioridad, nombre e identificador. Usa los encabezados para ordenar el listado.</p>
     @if($formOpen)
         <dialog class="ui-catalog-dialog" data-catalog-dialog wire:ignore.self aria-labelledby="catalog-form-title">
         <form wire:submit="save" class="ui-catalog-form" aria-label="Formulario de categoría">

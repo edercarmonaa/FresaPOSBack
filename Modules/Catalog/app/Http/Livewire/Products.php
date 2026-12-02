@@ -17,6 +17,7 @@ use Modules\Catalog\Http\CatalogValidation;
 use Modules\Catalog\Http\Resources\ProductResource;
 use Modules\Core\Contracts\DecimalCapture;
 use Modules\Core\Contracts\DecimalDisplay;
+use Modules\Core\Contracts\TableOrder;
 
 class Products extends CatalogScreen
 {
@@ -222,6 +223,13 @@ class Products extends CatalogScreen
         }
     }
 
+    public function sortBy(string $field): void
+    {
+        $this->actor();
+        [$this->sort, $this->direction] = TableOrder::next($field, $this->sort, $this->direction, ['name', 'price', 'category', 'is_active']);
+        $this->page = 1;
+    }
+
     public function render(): View
     {
         $actor = $this->actor();
@@ -234,10 +242,18 @@ class Products extends CatalogScreen
         $items = array_map(fn (ProductSnapshot $product) => $presentation->product($product, request()), $page->items);
         $choiceQuery = ['search' => $this->categorySearch, 'per_page' => 100];
         $choices = $this->catalog()->categories($actor, CatalogFilters::query($choiceQuery, false));
+        $categories = $choices->items;
+        for ($choicePage = 2; count($categories) < $choices->total; $choicePage++) {
+            $next = $this->catalog()->categories($actor, CatalogFilters::query([...$choiceQuery, 'page' => $choicePage], false));
+            if ($next->items === []) {
+                break;
+            }
+            $categories = [...$categories, ...$next->items];
+        }
         $activeChoices = $this->catalog()->categories($actor, CatalogFilters::query([...$choiceQuery, 'is_active' => true], false));
         $originalCategory = $this->originalCategoryId === null ? null : $this->catalog()->category($actor, $this->originalCategoryId, true);
 
         return view('catalog::livewire-products', ['items' => $items, 'pagination' => CatalogPresentation::meta($page)['pagination'],
-            'categories' => $choices->items, 'activeCategories' => $activeChoices->items, 'originalCategory' => $originalCategory]);
+            'categories' => $categories, 'activeCategories' => $activeChoices->items, 'originalCategory' => $originalCategory]);
     }
 }

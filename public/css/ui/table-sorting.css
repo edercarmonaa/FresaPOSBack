@@ -1,0 +1,7 @@
+.ui-root .ui-table-sort{display:inline-flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-height:44px;padding:4px 0;border:0;background:transparent;color:inherit;font:inherit;font-weight:inherit;text-align:left;cursor:pointer;text-decoration:none;white-space:normal}
+.ui-root .ui-table-sort:hover{color:var(--ui-primary)}
+.ui-root .ui-table-sort:focus-visible{outline:3px solid var(--ui-focus);outline-offset:3px;border-radius:4px}
+.ui-root .ui-table-sort:disabled{opacity:.6;cursor:wait}
+.ui-root .ui-table-sort-indicator{flex-shrink:0;font-size:.75em;color:var(--ui-muted)}
+.ui-root th[aria-sort=ascending] .ui-table-sort-indicator,.ui-root th[aria-sort=descending] .ui-table-sort-indicator{color:var(--ui-primary)}
+.ui-root[data-table-sorting-ready=true] .report-filters label:has(select[name=sort]),.ui-root[data-table-sorting-ready=true] .report-filters label:has(select[name=direction]){display:none}

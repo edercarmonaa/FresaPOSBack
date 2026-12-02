@@ -132,7 +132,7 @@ class CatalogHttpTest extends CatalogSqlServerTestCase
         $this->catalog->setCategoryActive($this->admin, $b, false);
         $this->api('GET', 'catalog/categories?per_page=10', [], $token)->assertOk()->assertJsonPath('data.categories.0.id', $b)->assertJsonPath('meta.pagination.total', 2);
         $this->api('GET', 'catalog/categories?search=CAFE&is_active=true', [], $token)->assertOk()->assertJsonCount(1, 'data.categories')->assertJsonPath('data.categories.0.id', $a);
-        foreach (['per_page=11', 'page=0', 'sort=name', 'direction=desc', 'is_active=active', 'unknown=x', 'search[]=x'] as $query) {
+        foreach (['per_page=11', 'page=0', 'sort=invalid', 'direction=invalid', 'is_active=active', 'unknown=x', 'search[]=x'] as $query) {
             $this->api('GET', 'catalog/categories?'.$query, [], $token)->assertUnprocessable()->assertJsonPath('code', 'VALIDATION_ERROR');
         }
         foreach ([10, 25, 50, 100] as $size) {

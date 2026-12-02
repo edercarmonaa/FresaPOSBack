@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="Tests\Integration\TableSortingSqlServerTest" file="C:\Repos\FresaPOSBack\tests\Integration\TableSortingSqlServerTest.php" tests="1" assertions="8" errors="0" failures="0" skipped="0" time="4.133822">
+    <testcase name="test_product_header_keeps_filters_resets_page_and_category_combo_includes_more_than_one_hundred_choices" file="C:\Repos\FresaPOSBack\tests\Integration\TableSortingSqlServerTest.php" line="21" class="Tests\Integration\TableSortingSqlServerTest" classname="Tests.Integration.TableSortingSqlServerTest" assertions="8" time="4.133822"/>
+  </testsuite>
+</testsuites>

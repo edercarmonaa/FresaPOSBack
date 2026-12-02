@@ -49,7 +49,7 @@ class CatalogModalTest extends TestCase
         if ($kind === 'products') {
             $this->assertCount(0, $xpath->query('//dialog//*[@id="product-category-search"]'));
             $this->assertCount(1, $xpath->query('//dialog//select[@id="product-category" and @*[name()="wire:model"]="categoryId"]'));
-            $this->assertCount(1, $xpath->query('//input[@*[name()="wire:model.live.debounce.350ms"]="categorySearch" and not(ancestor::dialog)]'));
+            $this->assertCount(0, $xpath->query('//input[@*[name()="wire:model.live.debounce.350ms"]="categorySearch" and not(ancestor::dialog)]'));
             $this->assertCount((int) $canUpdate, $xpath->query('//dialog//input[@type="file" and @id="product-image"]'));
             $this->assertSame('[0-9]{1,15}(\.[0-9]{1,2})?', $document->getElementById('product-price')->getAttribute('pattern'));
         }

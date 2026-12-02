@@ -35,7 +35,7 @@ class CatalogPresentationTest extends TestCase
                 $data = FixtureData::make($state);
                 $old = Blade::render(str_replace('catalog::', 'ui07legacy::', file_get_contents(base_path('tests/Fixtures/UI07A/'.$name.'.blade.php'))), $data);
                 $new = view('catalog::'.$name, $data)->render();
-                $this->assertSame($this->contract(DecimalPresentationExpectations::html($old)), $this->contract($new), $name.' '.$state);
+                $this->assertSame($this->contract($this->updatedFilters(DecimalPresentationExpectations::html($old), $name)), $this->contract($new), $name.' '.$state);
             }
         }
     }
@@ -49,6 +49,29 @@ class CatalogPresentationTest extends TestCase
             $new = view('catalog::pagination', $data)->render();
             $this->assertSame($this->contract(DecimalPresentationExpectations::html($old)), $this->contract($new));
         }
+    }
+
+    private function updatedFilters(string $html, string $name): string
+    {
+        if ($name === 'livewire-categories') {
+            return str_replace('Orden: prioridad ascendente, nombre e identificador. Edita la prioridad para cambiar el orden.', 'Orden inicial: prioridad, nombre e identificador. Usa los encabezados para ordenar el listado.', $html);
+        }
+
+        $document = new DOMDocument;
+        @$document->loadHTML('<?xml encoding="UTF-8">'.$html, LIBXML_NONET);
+        $dom = new DOMXPath($document);
+        foreach (['categorySearch', 'sort', 'direction'] as $field) {
+            $node = $dom->query('//*[@*[starts-with(name(), "wire:model") and .="'.$field.'"]]/parent::label')->item(0);
+            $node->parentNode->removeChild($node);
+        }
+        $search = $dom->query('//input[@*[name()="wire:model.live.debounce.350ms"]="search"]/parent::label')->item(0);
+        $category = $dom->query('//select[@*[name()="wire:model.live"]="categoryFilter"]/parent::label')->item(0);
+        $search->parentNode->insertBefore($category, $search->nextSibling);
+        $size = $dom->query('//select[@*[name()="wire:model.live"]="perPage"]/parent::label')->item(0);
+        $pagination = $dom->query('//nav[@aria-label="Paginación"]')->item(0);
+        $pagination->appendChild($size);
+
+        return $document->saveHTML();
     }
 
     private function contract(string $html): array

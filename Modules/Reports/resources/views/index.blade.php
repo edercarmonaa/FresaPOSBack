@@ -4,6 +4,12 @@
     <link rel="stylesheet" href="{{ asset('css/ui/reports.css') }}">
     <link rel="stylesheet" href="{{ asset('css/ui/report-admin.css') }}">
 @endpush
+@push('scripts')
+@php
+    $tableSorting = ['fields' => array_keys($data->columns), 'allowed' => \Modules\Reports\Domain\ReportDefinition::sorts($data->report), 'sort' => $data->filters['sort'] ?? '', 'direction' => $data->filters['direction'] ?? 'desc', 'filters' => [...$data->filters, 'per_page' => $data->perPage]];
+@endphp
+<script type="application/json" id="report-table-sorting">@json($tableSorting)</script>
+@endpush
 @section('content')
 @php
     $presentation=\Modules\Reports\Application\ReportPresentation::class;

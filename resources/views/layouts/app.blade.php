@@ -13,6 +13,8 @@
     <link rel="stylesheet" href="{{ asset('css/ui/layouts.css') }}">
     <link rel="stylesheet" href="{{ asset('css/ui/accessibility.css') }}">
     <script src="{{ asset('js/ui/layout.js') }}" defer></script>
+    <link rel="stylesheet" href="{{ asset('css/ui/table-sorting.css') }}">
+    <script src="{{ asset('js/ui/table-sorting.js') }}" defer></script>
     @stack('styles')
     @livewireStyles
 </head>

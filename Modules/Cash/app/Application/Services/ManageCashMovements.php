@@ -23,6 +23,7 @@ use Modules\Core\Contracts\OperationIntent;
 use Modules\Core\Contracts\OperationRejected;
 use Modules\Core\Contracts\OperationResult;
 use Modules\Core\Contracts\SecurityEvent;
+use Modules\Core\Contracts\TableOrder;
 use Modules\Core\Contracts\TransactionManager;
 use Modules\Users\Contracts\IdentityAccess;
 use Modules\Users\Contracts\UserSnapshot;
@@ -124,6 +125,9 @@ final class ManageCashMovements implements CashMovements
             if (isset($filters['created_by']) && (! Str::isUlid($filters['created_by']) || strtolower($filters['created_by']) !== $actorId && ! $this->policy->allows($actor, 'cash.administrative.execute'))) {
                 throw new AuthorizationException;
             }
+            $sort = $filters['sort'] ?? 'occurred_at';
+            $direction = $filters['direction'] ?? 'desc';
+            TableOrder::validate($sort, $direction, ['occurred_at', 'amount', 'concept']);
             $query = DB::table('cash_movements')->where('cash_session_id', $session->id ?? '');
             foreach (['type', 'created_by'] as $field) {
                 if (isset($filters[$field])) {
@@ -139,7 +143,7 @@ final class ManageCashMovements implements CashMovements
                 $query->where('occurred_at', '>=', $from)->where('occurred_at', '<', $from->copy()->addDay());
             }
             $total = $query->count();
-            $items = $query->orderByDesc('occurred_at')->orderByDesc('id')->forPage($page, $perPage)->get()->map(fn ($row) => $this->store->movement($row))->all();
+            $items = $query->orderBy($sort, $direction)->orderBy('id', $direction)->forPage($page, $perPage)->get()->map(fn ($row) => $this->store->movement($row))->all();
 
             return ['items' => $items, 'page' => $page, 'per_page' => $perPage, 'total' => $total, 'balance' => $session ? $this->store->balance($session->id, $session->openingFund) : null];
         });

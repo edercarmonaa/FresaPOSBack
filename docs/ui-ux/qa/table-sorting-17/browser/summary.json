@@ -1,0 +1,3664 @@
+{
+  "scope": "Fixtures Blade sin SQL ni sesión. Se simula solamente la respuesta Livewire; el orden global real se verifica en PHPUnit SQL Server.",
+  "checks": [
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Product filters and footer size",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "movements"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "movements"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "movements"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "movements"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "movements"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "summary"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "summary"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "summary"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "sales"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "sales"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "sales"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "products"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "products"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "products"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "payments"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "payments"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "payments"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "cash-movements"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "discounts"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "discounts"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "discounts"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "corrections"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "corrections"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "report": "corrections"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Product filters and footer size",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "movements"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "movements"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "movements"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "movements"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "movements"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "summary"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "summary"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "summary"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "sales"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "sales"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "sales"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "products"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "products"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "products"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "payments"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "payments"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "payments"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "cash-movements"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "discounts"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "discounts"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "discounts"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "corrections"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "corrections"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "report": "corrections"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Product filters and footer size",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "movements"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "movements"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "movements"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "movements"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "movements"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "summary"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "summary"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "summary"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "sales"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "sales"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "sales"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "products"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "products"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "products"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "payments"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "payments"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "payments"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "cash-movements"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "discounts"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "discounts"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "discounts"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "corrections"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "corrections"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "report": "corrections"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Product filters and footer size",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "movements"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "movements"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "movements"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "movements"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "movements"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "summary"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "summary"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "summary"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "sales"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "sales"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "sales"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "products"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "products"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "products"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "payments"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "payments"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "payments"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "cash-movements"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "discounts"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "discounts"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "discounts"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "corrections"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "corrections"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "report": "corrections"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Product filters and footer size",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "movements"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "movements"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "movements"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "movements"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "movements"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "summary"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "summary"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "summary"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "sales"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "sales"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "sales"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "products"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "products"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "products"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "payments"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "payments"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "payments"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "cash-movements"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "discounts"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "discounts"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "discounts"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "corrections"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "corrections"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "report": "corrections"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Product filters and footer size",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "movements"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "movements"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "movements"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "movements"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "movements"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "summary"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "summary"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "summary"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "sales"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "sales"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "sales"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "products"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "products"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "products"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "payments"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "payments"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "payments"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "cash-movements"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "discounts"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "discounts"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "discounts"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "corrections"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "corrections"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "report": "corrections"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Product filters and footer size",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "movements"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "movements"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "movements"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "movements"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "movements"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "closings"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "sessions"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "summary"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "summary"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "summary"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "sales"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "sales"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "sales"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "products"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "products"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "products"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "payments"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "payments"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "payments"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "cash-movements"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "discounts"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "discounts"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "discounts"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "corrections"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "corrections"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "report": "corrections"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Product filters and footer size",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "movements"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "movements"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "movements"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "movements"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "movements"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "closings"
+    },
+    {
+      "name": "Sortable headers present",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "Keyboard ascending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "Keyboard descending order",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "Only sort action requested",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "No duplicate headings after DOM replacement",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "Image and action headings remain static",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "sessions"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "summary"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "summary"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "summary"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "sales"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "sales"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "sales"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "products"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "products"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "products"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "payments"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "payments"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "payments"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "cash-movements"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "cash-movements"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "cash-sessions"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "cash-reconciliations"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "discounts"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "discounts"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "discounts"
+    },
+    {
+      "name": "All allowed report columns have heading links",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "corrections"
+    },
+    {
+      "name": "Sort selects hidden with progressive fallback",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "corrections"
+    },
+    {
+      "name": "Links preserve filters reset page and toggle direction",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "report": "corrections"
+    }
+  ],
+  "errors": [],
+  "engines": [
+    {
+      "engine": "chrome",
+      "version": "158.0.8127.37"
+    },
+    {
+      "engine": "edge",
+      "version": "158.0.4370.45"
+    }
+  ]
+}

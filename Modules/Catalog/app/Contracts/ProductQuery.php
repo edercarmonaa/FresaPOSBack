@@ -24,7 +24,7 @@ final readonly class ProductQuery
     ) {
         $this->name = CatalogText::normalize($name, 100, false);
         $this->categoryId = $categoryId === null ? null : CatalogText::id($categoryId);
-        if (! in_array($deleted, ['without', 'with', 'only'], true) || ! in_array($sort, ['name', 'price'], true)
+        if (! in_array($deleted, ['without', 'with', 'only'], true) || ! in_array($sort, ['name', 'price', 'category', 'is_active'], true)
             || ! in_array($direction, ['asc', 'desc'], true) || $page < 1 || $page > 1000000 || $perPage < 1 || $perPage > 100
             || count(explode(' ', $this->name)) > 8) {
             throw new InvalidArgumentException('Filtros, orden o paginación de productos inválidos.');

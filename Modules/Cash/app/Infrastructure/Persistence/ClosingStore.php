@@ -6,6 +6,7 @@ use Carbon\CarbonImmutable;
 use Illuminate\Database\Eloquent\ModelNotFoundException;
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\DB;
+use Modules\Core\Contracts\TableOrder;
 
 final class ClosingStore
 {
@@ -77,7 +78,16 @@ final class ClosingStore
         $total = $query->count();
         $page = $filters['page'] ?? 1;
         $perPage = $filters['per_page'] ?? 25;
-        $items = $query->select('r.summary')->orderByDesc('r.confirmed_at')->orderByDesc('r.id')->forPage($page, $perPage)->get()
+        $sort = $filters['sort'] ?? 'closed_at';
+        $direction = $filters['direction'] ?? 'desc';
+        $columns = ['closed_at' => 'r.confirmed_at', 'cash_session_id' => 's.id', 'expected_cash' => 'r.expected_cash', 'counted_cash' => 'r.counted_cash', 'difference' => 'r.difference', 'register_name' => "JSON_VALUE(r.summary, '$.register_name')"];
+        TableOrder::validate($sort, $direction, array_keys($columns));
+        if ($sort === 'register_name') {
+            $query->orderByRaw($columns[$sort].' '.$direction);
+        } else {
+            $query->orderBy($columns[$sort], $direction);
+        }
+        $items = $query->select('r.summary')->orderBy('r.id', $direction)->forPage($page, $perPage)->get()
             ->map(fn ($row) => json_decode($row->summary, true, 512, JSON_THROW_ON_ERROR))->all();
 
         return compact('items', 'page', 'perPage', 'total');

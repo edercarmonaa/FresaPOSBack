@@ -9,6 +9,7 @@ use Modules\Catalog\Contracts\ProductQuery;
 use Modules\Catalog\Contracts\ProductSnapshot;
 use Modules\Catalog\Contracts\SaleProductSnapshot;
 use Modules\Catalog\Domain\CatalogConflict;
+use Modules\Catalog\Infrastructure\Models\Category;
 use Modules\Catalog\Infrastructure\Models\Product;
 
 final class EloquentProductRepository implements ProductRepository
@@ -74,7 +75,10 @@ final class EloquentProductRepository implements ProductRepository
         if ($query->isActive !== null) {
             $builder->where('is_active', $query->isActive);
         }
-        $page = $builder->orderBy($query->sort, $query->direction)->orderBy('id')->paginate($query->perPage, ['*'], 'page', $query->page);
+        $column = $query->sort === 'category'
+            ? Category::withTrashed()->select('name')->whereColumn('catalog_categories.id', 'catalog_products.category_id')
+            : $query->sort;
+        $page = $builder->orderBy($column, $query->direction)->orderBy('id')->paginate($query->perPage, ['*'], 'page', $query->page);
 
         return new CatalogPage($page->getCollection()->map(fn (Product $product) => $this->snapshot($product))->all(), $page->total(), $query->page, $query->perPage);
     }

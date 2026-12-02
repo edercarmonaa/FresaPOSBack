@@ -56,3 +56,5 @@ Los prototipos UI-01 y UI-02 se documentaron en http://127.0.0.1:8091 y http://1
 01/12/2026: [Caja sin reabrir el resumen al volver a entrar](qa/cash-reentry-15/README.md), corregido. Recuperación inicial silenciosa y apertura explícita conservada; 515 pruebas web/arquitectura, 12 SQL y 100 comprobaciones de navegador aprobadas. Pint y Larastan sin errores; sin cambios de pruebas existentes.
 
 01/12/2026: [Producto sin buscador interior de categoría](qa/product-no-category-search-16/README.md), implementado y validado. Selector conservado; 14 pruebas de presentación y 460 comprobaciones de navegador aprobadas, Pint y Larastan sin errores. Ajustes de CatalogModalTest y CatalogPresentationTest autorizados y aplicados.
+
+02/12/2026: [Filtros de Productos y encabezados ordenables](qa/table-sorting-17/README.md), implementados y validados en las seis tablas web. 518 pruebas web/arquitectura, 105 SQL seleccionadas y 456 comprobaciones de navegador aprobadas; Pint y Larastan sin errores. Tres ajustes de pruebas existentes autorizados y aplicados. QA de navegador con datos ficticios; sesión Livewire real de extremo a extremo pendiente.

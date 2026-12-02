@@ -3,15 +3,9 @@
     @if($errors->any())<div role="alert" class="ui-catalog-errors"><ul>@foreach($errors->all() as $error)<li>{{ $error }}</li>@endforeach</ul></div>@endif
     <x-ui.filters label="Filtros de catálogo">
         <label class="ui-catalog-label">Buscar producto<x-ui.input type="search" wire:model.live.debounce.350ms="search" maxlength="100" /></label>
-        <label>Estado<x-ui.select wire:model.live="stateFilter"><option value="">Todos</option><option value="active">Activos</option><option value="inactive">Inactivos</option></x-ui.select></label>
-        <label>Por página<x-ui.select wire:model.live="perPage">@foreach([10,25,50,100] as $size)<option value="{{ $size }}">{{ $size }}</option>@endforeach</x-ui.select></label>
-        @can('catalog.products.create')<x-ui.button variant="primary" type="button" wire:click="create" wire:loading.attr="disabled">Crear producto</x-ui.button>@endcan
-    </x-ui.filters>
-    <x-ui.filters label="Categoría y orden">
-        <label>Buscar categoría<x-ui.input type="search" wire:model.live.debounce.350ms="categorySearch" maxlength="100" placeholder="Acota las primeras 100 coincidencias" /></label>
         <label>Categoría<x-ui.select wire:model.live="categoryFilter"><option value="">Todas</option>@foreach($categories as $category)<option value="{{ $category->id }}">{{ $category->name }}{{ $category->isActive ? '' : ' (inactiva)' }}</option>@endforeach</x-ui.select></label>
-        <label>Ordenar por<x-ui.select wire:model.live="sort"><option value="name">Nombre</option><option value="price">Precio</option></x-ui.select></label>
-        <label>Dirección<x-ui.select wire:model.live="direction"><option value="asc">Ascendente</option><option value="desc">Descendente</option></x-ui.select></label>
+        <label>Estado<x-ui.select wire:model.live="stateFilter"><option value="">Todos</option><option value="active">Activos</option><option value="inactive">Inactivos</option></x-ui.select></label>
+        @can('catalog.products.create')<x-ui.button variant="primary" type="button" wire:click="create" wire:loading.attr="disabled">Crear producto</x-ui.button>@endcan
     </x-ui.filters>
     @can('catalog.products.restore')<label class="ui-catalog-label">Vista<x-ui.select wire:model.live="deleted"><option value="without">Productos vigentes</option><option value="only">Papelera (solo eliminados)</option></x-ui.select></label>@endcan
     @if($formOpen)
@@ -62,5 +56,5 @@
             </div></td></tr>
         @empty<tr><td colspan="6" class="ui-catalog-empty">No hay productos para estos filtros.</td></tr>@endforelse
         </tbody></x-ui.table>
-    @include('catalog::pagination')
+    @include('catalog::pagination', ['showPageSize' => true])
 </section>
