@@ -8,6 +8,7 @@ use Illuminate\Support\Facades\Gate;
 use Illuminate\Support\ServiceProvider;
 use Modules\Core\Contracts\ApiCode;
 use Modules\Core\Contracts\ApiExceptionMappings;
+use Modules\Core\Contracts\ReportFilterOptions;
 use Modules\Users\Application\Ports\SecurityStore;
 use Modules\Users\Application\Services\ManageUsers;
 use Modules\Users\Application\Services\UserIdentityAccess;
@@ -20,6 +21,7 @@ use Modules\Users\Infrastructure\Persistence\ActiveUserProvider;
 use Modules\Users\Infrastructure\Persistence\EloquentSecurityStore;
 use Modules\Users\Infrastructure\Persistence\Models\User;
 use Modules\Users\Infrastructure\Persistence\ReadIdentityLabels;
+use Modules\Users\Infrastructure\Persistence\ReadReportEmployeeOptions;
 use Modules\Users\Policies\UserPolicy;
 use Nwidart\Modules\Support\ModuleServiceProvider;
 
@@ -43,6 +45,7 @@ class UsersServiceProvider extends ModuleServiceProvider
         $this->app->bind(UserAdministration::class, ManageUsers::class);
         $this->app->bind(IdentityAccess::class, UserIdentityAccess::class);
         $this->app->bind(IdentityLabels::class, ReadIdentityLabels::class);
+        $this->app->tag([ReadReportEmployeeOptions::class], ReportFilterOptions::class);
     }
 
     public function boot(): void

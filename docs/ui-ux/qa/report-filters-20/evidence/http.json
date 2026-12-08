@@ -1,0 +1,10 @@
+[
+    {
+        "url":  "http://127.0.0.1:8080/up",
+        "status":  200
+    },
+    {
+        "url":  "http://127.0.0.1:8080/js/ui/report-filters.js",
+        "status":  200
+    }
+]

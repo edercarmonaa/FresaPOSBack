@@ -22,8 +22,10 @@ use Modules\Catalog\Infrastructure\Images\FilesystemProductImages;
 use Modules\Catalog\Infrastructure\Images\GdImageProcessor;
 use Modules\Catalog\Infrastructure\Persistence\EloquentCategoryRepository;
 use Modules\Catalog\Infrastructure\Persistence\EloquentProductRepository;
+use Modules\Catalog\Infrastructure\Persistence\ReadReportCatalogOptions;
 use Modules\Core\Contracts\ApiCode;
 use Modules\Core\Contracts\ApiExceptionMappings;
+use Modules\Core\Contracts\ReportFilterOptions;
 use Nwidart\Modules\Support\ModuleServiceProvider;
 
 class CatalogServiceProvider extends ModuleServiceProvider
@@ -37,6 +39,7 @@ class CatalogServiceProvider extends ModuleServiceProvider
         $this->app->bind(ProductRepository::class, EloquentProductRepository::class);
         $this->app->bind(CatalogAdministration::class, ManageCatalog::class);
         $this->app->bind(CatalogReader::class, ManageCatalog::class);
+        $this->app->tag([ReadReportCatalogOptions::class], ReportFilterOptions::class);
     }
 
     public function boot(): void

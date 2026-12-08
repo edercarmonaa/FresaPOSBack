@@ -13,6 +13,7 @@ use Modules\Core\Contracts\ApiResponder;
 use Modules\Core\Contracts\ExceptionDiagnostic;
 use Modules\Core\Contracts\OperationRejected;
 use Modules\Reports\Application\ExportOperationalReport;
+use Modules\Reports\Application\ReportFilterChoices;
 use Modules\Reports\Contracts\GeneratedReport;
 use Modules\Reports\Contracts\OperationalReports;
 use Modules\Reports\Domain\ReportDefinition;
@@ -53,7 +54,9 @@ final class ReportController
             $actor = $this->actor($request);
             $data = $this->reports->read($actor, $report, $request->criteria(), fn () => $this->access->requireWeb($request, $actor));
 
-            return response()->view('reports::index', ['data' => $data, 'reportNames' => ReportDefinition::NAMES]);
+            return response()->view('reports::index', ['data' => $data, 'reportNames' => ReportDefinition::NAMES,
+                'filterOptions' => app(ReportFilterChoices::class)->read($actor, $report),
+                'selectedRange' => $request->input('range', $request->hasAny(['from', 'until']) ? 'custom' : 'today')]);
         } catch (\Throwable $exception) {
             return $this->error($exception);
         }

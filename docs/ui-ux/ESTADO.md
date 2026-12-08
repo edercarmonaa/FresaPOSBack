@@ -62,3 +62,5 @@ Los prototipos UI-01 y UI-02 se documentaron en http://127.0.0.1:8091 y http://1
 02/12/2026: [Reportes: Resumen, Ventas y Caja con pestañas](qa/report-groups-18/README.md), implementado y validado. 529 pruebas web/arquitectura, 22 SQL y 728 comprobaciones de navegador aprobadas; Pint y Larastan sin errores. Tres expectativas de navegación adaptadas con autorización; sin cambios financieros ni de permisos.
 
 08/12/2026: [Iconos representativos de navegación](qa/menu-icons-19/README.md), implementados en menú principal y submenús. 32 pruebas y 40 comprobaciones visuales aprobadas; Pint y Larastan sin errores. Destinos y permisos conservados; sin cambios de pruebas existentes.
+
+08/12/2026: [Filtros de Reportes por nombre y período](qa/report-filters-20/README.md), implementados en los nueve reportes. Fechas solo para Personalizado; Tipo de pago, Limpiar y selectores de nombres. 584 pruebas web/arquitectura, 25 SQL y 976 comprobaciones de navegador aprobadas; Pint y Larastan sin errores. Dos expectativas históricas adaptadas con autorización; cálculos y matriz de dependencias conservados.
