@@ -12,6 +12,7 @@ use Modules\Users\Infrastructure\Persistence\Models\User;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\Fixtures\UI05\ReportFixture;
 use Tests\Support\DecimalPresentationExpectations;
+use Tests\Support\ReportCriteriaExpectations;
 use Tests\Support\ReportFilterExpectations;
 use Tests\Support\ReportNavigationExpectations;
 use Tests\TestCase;
@@ -40,6 +41,7 @@ class ReportPresentationTest extends TestCase
             $old = Blade::render(file_get_contents(base_path('tests/Fixtures/UI05/index.blade.php')), $data);
             $new = view('reports::index', $data)->render();
             $expected = ReportFilterExpectations::html(ReportNavigationExpectations::html(DecimalPresentationExpectations::html($old), $report), $data['data']->filters);
+            $expected = ReportCriteriaExpectations::html($expected);
             $this->assertSame($this->contract($expected), $this->contract($new), $report.' total '.$total);
         }
     }
