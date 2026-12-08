@@ -1,0 +1,6787 @@
+{
+  "phase": "before",
+  "scope": "Vistas actuales con datos ficticios; sin SQL ni operaciones.",
+  "checks": [
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": false,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": false,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": false,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": false,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": false,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": false,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "products",
+      "state": "list"
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Native controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "No duplicated metric keys",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    },
+    {
+      "name": "Sticky header remains above scrolling navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list"
+    }
+  ],
+  "errors": [],
+  "measurements": [
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1250,
+      "theme": "light",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 965.796875
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1008,
+      "theme": "light",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 849.296875
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1142,
+      "theme": "light",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 980.296875
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1250,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 965.796875
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1008,
+      "theme": "dark",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 849.296875
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1142,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 980.296875
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1250,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 965.796875
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1008,
+      "theme": "auto",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 849.296875
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1142,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 980.296875
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 1250,
+      "theme": "light",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 965.796875
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 990,
+      "theme": "light",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 849.296875
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 1142,
+      "theme": "light",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 980.296875
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 1250,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 965.796875
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 990,
+      "theme": "dark",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 849.296875
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 1142,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 980.296875
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 1250,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 965.796875
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 990,
+      "theme": "auto",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 849.296875
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 1142,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 980.296875
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 1248,
+      "theme": "light",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 617.28125
+        }
+      ],
+      "table": 963.96875
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 988,
+      "theme": "light",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 617.28125
+        }
+      ],
+      "table": 847.46875
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 1140,
+      "theme": "light",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 617.28125
+        }
+      ],
+      "table": 978.46875
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 1248,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 617.28125
+        }
+      ],
+      "table": 963.96875
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 988,
+      "theme": "dark",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 617.28125
+        }
+      ],
+      "table": 847.46875
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 1140,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 617.28125
+        }
+      ],
+      "table": 978.46875
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 1248,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 617.28125
+        }
+      ],
+      "table": 963.96875
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 988,
+      "theme": "auto",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 617.28125
+        }
+      ],
+      "table": 847.46875
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 1140,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 617.28125
+        }
+      ],
+      "table": 978.46875
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 1357,
+      "theme": "light",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 626.015625,
+          "bottom": 712.03125
+        }
+      ],
+      "table": 1073.21875
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 1039,
+      "theme": "light",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 610.015625
+        }
+      ],
+      "table": 840.203125
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 1492,
+      "theme": "light",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 626.015625,
+          "bottom": 712.03125
+        }
+      ],
+      "table": 1330.8125
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 1357,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 626.015625,
+          "bottom": 712.03125
+        }
+      ],
+      "table": 1073.21875
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 1039,
+      "theme": "dark",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 610.015625
+        }
+      ],
+      "table": 840.203125
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 1492,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 626.015625,
+          "bottom": 712.03125
+        }
+      ],
+      "table": 1330.8125
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 1357,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 626.015625,
+          "bottom": 712.03125
+        }
+      ],
+      "table": 1073.21875
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 1039,
+      "theme": "auto",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 610.015625
+        }
+      ],
+      "table": 840.203125
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 1492,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 626.015625,
+          "bottom": 712.03125
+        }
+      ],
+      "table": 1330.8125
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 1430,
+      "theme": "light",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 646.25,
+          "bottom": 732.265625
+        }
+      ],
+      "table": 1093.453125
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 1208,
+      "theme": "light",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 544.234375,
+          "bottom": 630.25
+        }
+      ],
+      "table": 860.4375
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 1585,
+      "theme": "light",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 646.25,
+          "bottom": 732.265625
+        }
+      ],
+      "table": 1351.046875
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 1430,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 646.25,
+          "bottom": 732.265625
+        }
+      ],
+      "table": 1093.453125
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 1208,
+      "theme": "dark",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 544.234375,
+          "bottom": 630.25
+        }
+      ],
+      "table": 860.4375
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 1585,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 646.25,
+          "bottom": 732.265625
+        }
+      ],
+      "table": 1351.046875
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 1430,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 646.25,
+          "bottom": 732.265625
+        }
+      ],
+      "table": 1093.453125
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 1208,
+      "theme": "auto",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 544.234375,
+          "bottom": 630.25
+        }
+      ],
+      "table": 860.4375
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 1585,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 646.25,
+          "bottom": 732.265625
+        }
+      ],
+      "table": 1351.046875
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 2175,
+      "theme": "light",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 869.734375,
+          "bottom": 954.125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 966.125,
+          "bottom": 1050.515625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 1062.515625,
+          "bottom": 1146.90625
+        }
+      ],
+      "table": 1857.1875
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 1516,
+      "theme": "light",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 869.734375,
+          "bottom": 954.125
+        }
+      ],
+      "table": 1187.8125
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 2316,
+      "theme": "light",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 869.734375,
+          "bottom": 954.125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 966.125,
+          "bottom": 1050.515625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 1062.515625,
+          "bottom": 1146.90625
+        }
+      ],
+      "table": 2101.78125
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 2175,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 869.734375,
+          "bottom": 954.125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 966.125,
+          "bottom": 1050.515625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 1062.515625,
+          "bottom": 1146.90625
+        }
+      ],
+      "table": 1857.1875
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 1516,
+      "theme": "dark",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 869.734375,
+          "bottom": 954.125
+        }
+      ],
+      "table": 1187.8125
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 2316,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 869.734375,
+          "bottom": 954.125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 966.125,
+          "bottom": 1050.515625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 1062.515625,
+          "bottom": 1146.90625
+        }
+      ],
+      "table": 2101.78125
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 2175,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 869.734375,
+          "bottom": 954.125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 966.125,
+          "bottom": 1050.515625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 1062.515625,
+          "bottom": 1146.90625
+        }
+      ],
+      "table": 1857.1875
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 1516,
+      "theme": "auto",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 869.734375,
+          "bottom": 954.125
+        }
+      ],
+      "table": 1187.8125
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 2316,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 869.734375,
+          "bottom": 954.125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 966.125,
+          "bottom": 1050.515625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 1062.515625,
+          "bottom": 1146.90625
+        }
+      ],
+      "table": 2101.78125
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1250,
+      "theme": "light",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 965.796875
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1008,
+      "theme": "light",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 849.296875
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1142,
+      "theme": "light",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 980.296875
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1250,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 965.796875
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1008,
+      "theme": "dark",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 849.296875
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1142,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 980.296875
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1250,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 965.796875
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1008,
+      "theme": "auto",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 849.296875
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1142,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 980.296875
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 1250,
+      "theme": "light",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 965.796875
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 990,
+      "theme": "light",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 849.296875
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 1142,
+      "theme": "light",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 980.296875
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 1250,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 965.796875
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 990,
+      "theme": "dark",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 849.296875
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 1142,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 980.296875
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 1250,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 965.796875
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 990,
+      "theme": "auto",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 849.296875
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 1142,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 619.109375
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 619.109375
+        }
+      ],
+      "table": 980.296875
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 1248,
+      "theme": "light",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 617.28125
+        }
+      ],
+      "table": 963.96875
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 988,
+      "theme": "light",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 617.28125
+        }
+      ],
+      "table": 847.46875
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 1140,
+      "theme": "light",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 617.28125
+        }
+      ],
+      "table": 978.46875
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 1248,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 617.28125
+        }
+      ],
+      "table": 963.96875
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 988,
+      "theme": "dark",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 617.28125
+        }
+      ],
+      "table": 847.46875
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 1140,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 617.28125
+        }
+      ],
+      "table": 978.46875
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 1248,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 617.28125
+        }
+      ],
+      "table": 963.96875
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 988,
+      "theme": "auto",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 617.28125
+        }
+      ],
+      "table": 847.46875
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 1140,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 617.28125
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 524,
+          "bottom": 617.28125
+        }
+      ],
+      "table": 978.46875
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 1357,
+      "theme": "light",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 626.015625,
+          "bottom": 712.03125
+        }
+      ],
+      "table": 1073.21875
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 1039,
+      "theme": "light",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 610.015625
+        }
+      ],
+      "table": 840.203125
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 1492,
+      "theme": "light",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 626.015625,
+          "bottom": 712.03125
+        }
+      ],
+      "table": 1330.8125
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 1357,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 626.015625,
+          "bottom": 712.03125
+        }
+      ],
+      "table": 1073.21875
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 1039,
+      "theme": "dark",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 610.015625
+        }
+      ],
+      "table": 840.203125
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 1492,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 626.015625,
+          "bottom": 712.03125
+        }
+      ],
+      "table": 1330.8125
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 1357,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 626.015625,
+          "bottom": 712.03125
+        }
+      ],
+      "table": 1073.21875
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 1039,
+      "theme": "auto",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 524,
+          "bottom": 610.015625
+        }
+      ],
+      "table": 840.203125
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 1492,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 524,
+          "bottom": 610.015625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 626.015625,
+          "bottom": 712.03125
+        }
+      ],
+      "table": 1330.8125
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 1430,
+      "theme": "light",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 646.25,
+          "bottom": 732.265625
+        }
+      ],
+      "table": 1093.453125
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 1208,
+      "theme": "light",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 544.234375,
+          "bottom": 630.25
+        }
+      ],
+      "table": 860.4375
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 1585,
+      "theme": "light",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 646.25,
+          "bottom": 732.265625
+        }
+      ],
+      "table": 1351.046875
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 1430,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 646.25,
+          "bottom": 732.265625
+        }
+      ],
+      "table": 1093.453125
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 1208,
+      "theme": "dark",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 544.234375,
+          "bottom": 630.25
+        }
+      ],
+      "table": 860.4375
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 1585,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 646.25,
+          "bottom": 732.265625
+        }
+      ],
+      "table": 1351.046875
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 1430,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 646.25,
+          "bottom": 732.265625
+        }
+      ],
+      "table": 1093.453125
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 1208,
+      "theme": "auto",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 544.234375,
+          "bottom": 630.25
+        }
+      ],
+      "table": 860.4375
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 1585,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 544.234375,
+          "bottom": 630.25
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 646.25,
+          "bottom": 732.265625
+        }
+      ],
+      "table": 1351.046875
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 2175,
+      "theme": "light",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 869.734375,
+          "bottom": 954.125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 966.125,
+          "bottom": 1050.515625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 1062.515625,
+          "bottom": 1146.90625
+        }
+      ],
+      "table": 1857.1875
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 1516,
+      "theme": "light",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 869.734375,
+          "bottom": 954.125
+        }
+      ],
+      "table": 1187.8125
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 2316,
+      "theme": "light",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 869.734375,
+          "bottom": 954.125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 966.125,
+          "bottom": 1050.515625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 1062.515625,
+          "bottom": 1146.90625
+        }
+      ],
+      "table": 2101.78125
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 2175,
+      "theme": "dark",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 869.734375,
+          "bottom": 954.125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 966.125,
+          "bottom": 1050.515625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 1062.515625,
+          "bottom": 1146.90625
+        }
+      ],
+      "table": 1857.1875
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 1516,
+      "theme": "dark",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 869.734375,
+          "bottom": 954.125
+        }
+      ],
+      "table": 1187.8125
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 2316,
+      "theme": "dark",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 869.734375,
+          "bottom": 954.125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 966.125,
+          "bottom": 1050.515625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 1062.515625,
+          "bottom": 1146.90625
+        }
+      ],
+      "table": 2101.78125
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 2175,
+      "theme": "auto",
+      "report": "sales",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 869.734375,
+          "bottom": 954.125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 966.125,
+          "bottom": 1050.515625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 1062.515625,
+          "bottom": 1146.90625
+        }
+      ],
+      "table": 1857.1875
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 1516,
+      "theme": "auto",
+      "report": "products",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Unidades vendidas\n    26",
+          "top": 869.734375,
+          "bottom": 954.125
+        }
+      ],
+      "table": 1187.8125
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 2316,
+      "theme": "auto",
+      "report": "payments",
+      "state": "list",
+      "kpis": [
+        {
+          "text": "Ingreso confirmado\n    $2,400.00",
+          "top": 869.734375,
+          "bottom": 954.125
+        },
+        {
+          "text": "Ventas pagadas\n    12",
+          "top": 966.125,
+          "bottom": 1050.515625
+        },
+        {
+          "text": "Ticket promedio (incluye ventas cero)\n    $200.00",
+          "top": 1062.515625,
+          "bottom": 1146.90625
+        }
+      ],
+      "table": 2101.78125
+    }
+  ],
+  "engines": [
+    {
+      "engine": "chrome",
+      "version": "158.0.8127.108"
+    },
+    {
+      "engine": "edge",
+      "version": "158.0.4370.61"
+    }
+  ]
+}

@@ -112,3 +112,78 @@
 @media(max-width:1199px){.ui-root .ui-report-admin-page .report-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.ui-root .ui-report-admin-page .report-analysis-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ui-root .ui-report-admin-page .report-group-cash{grid-column:span 1}.ui-root .ui-report-admin-page .report-group-cash .report-metric-list{grid-template-columns:1fr}.ui-root .ui-report-admin-page .ui-report-heading{flex-wrap:wrap}.ui-root .ui-report-admin-page .report-export-block{text-align:left}.ui-root .ui-report-admin-page .report-export-actions{justify-content:flex-start}}
 @media(max-width:767px){.ui-root .ui-report-admin-page{--report-padding:16px;--report-gap:12px;--report-control:44px}.ui-root .ui-report-admin-page .report-filter-main,.ui-root .ui-report-admin-page .report-filter-main:has([name=payment_method]){grid-template-columns:repeat(2,minmax(0,1fr))}.ui-root .ui-report-admin-page .report-filter-actions{flex-wrap:wrap}.ui-root .ui-report-admin-page .report-filter-actions .report-action{flex:1}.ui-root .ui-report-admin-page .report-analysis-grid{grid-template-columns:1fr}.ui-root .ui-report-admin-page :is(.report-income-card,.report-group-cash){grid-column:auto}.ui-root .ui-report-admin-page .ui-report-title{font-size:1.7rem}.ui-root .ui-report-admin-page .report-advanced-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.ui-root .ui-report-admin-page .report-kpi{padding:14px}.ui-root .ui-report-admin-page .report-kpi dd{font-size:1.65rem}.ui-root .ui-report-admin-page .report-kpi-icon{top:12px;right:12px}.ui-root .ui-report-admin-page .report-chart-row{grid-template-columns:80px minmax(30px,1fr) minmax(100px,auto)}.ui-root .ui-report-admin-page .report-table-footer{align-items:flex-start}.ui-root .ui-report-admin-page .report-pager{width:100%;justify-content:space-between}}
 @media(max-width:479px){.ui-root .ui-report-admin-page .report-kpis{grid-template-columns:1fr}.ui-root .ui-report-admin-page .report-filter-main,.ui-root .ui-report-admin-page .report-filter-main:has([name=payment_method]),.ui-root .ui-report-admin-page .report-advanced-fields{grid-template-columns:1fr}.ui-root .ui-report-admin-page .report-context{flex-direction:column}.ui-root .ui-report-admin-page .report-export-actions form{flex:1}.ui-root .ui-report-admin-page .report-export-actions button{width:100%}.ui-root .ui-report-admin-page .report-kpi dd{font-size:2rem}.ui-root .ui-report-admin-page .report-group-cash .report-metric-list{grid-template-columns:1fr}.ui-root .ui-report-admin-page .report-metric-list .report-metric{grid-template-columns:1fr;gap:5px}.ui-root .ui-report-admin-page .report-metric-list dd{text-align:left}}
+
+/* Especialización comercial: Ventas, Productos y Pagos; conserva Resumen y Caja. */
+.ui-root .ui-content.ui-report-commercial-page{padding-block:24px}
+.ui-root .ui-report-commercial-page .ui-report-heading{margin-bottom:12px}
+.ui-root .ui-report-commercial-page .report-nav.ui-report-tabs{margin-bottom:12px}
+.ui-root .ui-report-commercial-page .report-filter-card{padding-block:16px;margin-bottom:12px}
+.ui-root .ui-report-commercial-page .report-advanced{margin-top:8px}
+.ui-root body:has(.ui-report-commercial-page)>.ui-app-header{z-index:calc(var(--ui-z-sticky) + 1)}
+.ui-root .ui-report-commercial-page .report-description{font-size:var(--ui-font-sm);color:var(--ui-muted);margin:0 0 6px}
+.ui-root .report-sales .report-filter-main:has([name=state]){grid-template-columns:repeat(4,minmax(120px,1fr)) auto}
+.ui-root .report-products .report-filter-main{grid-template-columns:repeat(3,minmax(140px,1fr)) auto}
+.ui-root .ui-report-commercial-page .report-draft{display:flex;align-items:center;margin:10px 0 0;padding:8px 10px;border-left:3px solid var(--ui-info);color:var(--ui-info);background:var(--ui-info-bg);font-size:var(--ui-font-xs)}
+.ui-root .ui-report-commercial-page .report-draft[hidden]{display:none}
+.ui-root .ui-report-commercial-page .report-payment-reconciliation{padding:16px;border:1px solid var(--ui-line);border-radius:var(--ui-radius-md);background:var(--ui-surface-soft);margin-bottom:16px}
+.ui-root .ui-report-commercial-page .report-payment-reconciliation .report-section-heading{margin-bottom:12px}
+.ui-root .ui-report-commercial-page .report-payment-reconciliation .report-kpis{margin-bottom:0;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ui-root .ui-report-commercial-page .report-reconciliation-note{margin-top:10px}
+.ui-root .report-products .report-product-overview{display:grid;grid-template-columns:minmax(240px,300px) minmax(0,1fr);gap:16px;align-items:start;margin-bottom:16px}
+.ui-root .report-products .report-product-overview>.report-kpis{grid-template-columns:1fr;margin:0;gap:12px}
+.ui-root .ui-report-commercial-page .report-analysis-grid:not(:has(>.ui-report-card)){display:none}
+.ui-root .report-payments .report-analysis-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ui-root .report-payments .report-commercial-visual{grid-row:span 2}
+.ui-root .ui-report-commercial-page .report-commercial-bars{display:grid;gap:14px;max-height:260px;overflow:auto;padding:4px 2px;scrollbar-width:thin}
+.ui-root .ui-report-commercial-page .report-commercial-bar-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px 16px;padding-bottom:10px;border-bottom:1px solid var(--ui-line);font-size:var(--ui-font-sm)}
+.ui-root .ui-report-commercial-page .report-commercial-bar-row:last-child{border-bottom:0}
+.ui-root .ui-report-commercial-page .report-commercial-bar-label{display:grid;gap:3px;min-width:0;overflow-wrap:anywhere}
+.ui-root .ui-report-commercial-page .report-commercial-bar-label strong{font-weight:var(--ui-weight-medium)}
+.ui-root .ui-report-commercial-page .report-commercial-bar-label span,.ui-root .ui-report-commercial-page .report-commercial-bar-values span{color:var(--ui-muted);font-size:var(--ui-font-xs)}
+.ui-root .ui-report-commercial-page .report-commercial-bar-values{display:grid;align-content:start;gap:3px;text-align:right;font-variant-numeric:tabular-nums}
+.ui-root .ui-report-commercial-page .report-commercial-bar-row>svg{grid-column:1/-1;width:100%;height:7px;border-radius:3px;background:var(--ui-surface-soft);color:var(--ui-primary)}
+.ui-root .ui-report-commercial-page .report-commercial-bars:focus-visible{outline:3px solid var(--ui-focus);outline-offset:3px}
+.ui-root .ui-report-commercial-page .report-neutral{display:flex;align-items:flex-start;gap:10px;padding:16px 0;font-size:var(--ui-font-sm);color:var(--ui-muted)}
+.ui-root .ui-report-commercial-page .report-neutral .ui-icon{flex-shrink:0}
+.ui-root .ui-report-commercial-page .report-scroll-hint{display:flex;align-items:center;gap:6px;margin-top:6px}
+.ui-root .ui-report-commercial-page .report-scroll-hint .ui-icon{width:15px;height:15px;flex-shrink:0}
+.ui-root .ui-report-commercial-page .report-table th{overflow-wrap:normal;word-break:normal}
+.ui-root .ui-report-commercial-page .report-table th.money{min-width:105px}
+.ui-root .report-sales .report-group-commercial .report-metric-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}
+.ui-root .ui-report-commercial-page .report-share-value{display:block;font-variant-numeric:tabular-nums}
+.ui-root .ui-report-commercial-page .report-participation-bar{display:block;width:100%;max-width:140px;height:4px;margin:6px 0 0 auto;background:var(--ui-line);border-radius:2px;color:var(--ui-primary)}
+.ui-root .ui-report-commercial-page .report-state{display:inline-flex;padding:3px 7px;border:1px solid var(--ui-line);border-radius:var(--ui-radius-sm);font-size:var(--ui-font-xs);font-weight:var(--ui-weight-medium);color:var(--ui-text);background:var(--ui-surface-soft);white-space:nowrap}
+.ui-root .ui-report-commercial-page .report-state--closed{color:var(--ui-success);background:var(--ui-success-bg)}
+.ui-root .ui-report-commercial-page .report-state--paused{color:var(--ui-warning);background:var(--ui-warning-bg)}
+.ui-root .ui-report-commercial-page .report-state--open{color:var(--ui-info);background:var(--ui-info-bg)}
+.ui-root .ui-report-commercial-page .report-commercial-empty{padding:12px 8px;gap:8px;max-width:520px;margin:auto;white-space:normal}
+.ui-root .ui-report-commercial-page .report-commercial-empty strong{font-size:var(--ui-font-lg);color:var(--ui-text)}
+.ui-root .ui-report-commercial-page .report-commercial-empty p{font-weight:var(--ui-weight-normal)}
+.ui-root .report-sales .report-table:has(colgroup){min-width:1480px}
+.ui-root .report-sales .report-table th:first-child,.ui-root .report-sales .report-table td:first-child{position:sticky;left:0;min-width:130px;background:var(--ui-surface);z-index:2;font-weight:var(--ui-weight-medium)}
+.ui-root .report-sales .report-table th:first-child{background:var(--ui-surface-soft);z-index:3}
+.ui-root .report-sales .report-table tbody tr:nth-child(even) td:first-child{background:var(--ui-surface-soft)}
+.ui-root .report-sales .report-table tbody tr:hover td:first-child{background:var(--ui-selected)}
+@media(max-width:1199px){.ui-root .report-sales .report-filter-main:has([name=state]){grid-template-columns:repeat(2,minmax(0,1fr))}.ui-root .report-products .report-filter-main{grid-template-columns:repeat(2,minmax(0,1fr))}.ui-root .ui-report-commercial-page .report-payment-reconciliation .report-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:767px){.ui-root .report-products .report-product-overview{grid-template-columns:1fr}.ui-root .report-products .report-product-overview>.report-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.ui-root .report-payments .report-analysis-grid{grid-template-columns:1fr}.ui-root .report-payments .report-commercial-visual{grid-row:auto}.ui-root .ui-report-commercial-page .report-commercial-bar-row{grid-template-columns:1fr}.ui-root .ui-report-commercial-page .report-commercial-bar-values{text-align:left;display:flex;flex-wrap:wrap;gap:4px 12px}}
+@media(max-width:479px){.ui-root .report-sales .report-filter-main:has([name=state]),.ui-root .report-products .report-filter-main,.ui-root .report-products .report-product-overview>.report-kpis,.ui-root .ui-report-commercial-page .report-payment-reconciliation .report-kpis{grid-template-columns:1fr}.ui-root .ui-report-commercial-page .report-payment-reconciliation{padding:12px}.ui-root .ui-report-commercial-page .report-kpi dd{font-size:1.8rem}}
+@media(max-width:767px){.ui-root .report-sales .report-group-commercial .report-metric-list{grid-template-columns:1fr}}
+
+/* Densidad final: sin duplicar la distribución de pagos fuera de su tabla. */
+.ui-root .ui-report-commercial-page .report-payment-reconciliation{padding:0;border:0;background:transparent}
+.ui-root .ui-report-commercial-page .report-payment-reconciliation .report-section-heading{margin-bottom:8px}
+.ui-root .ui-report-commercial-page .report-payment-reconciliation .report-kpi{padding:14px}
+.ui-root .ui-report-commercial-page .report-reconciliation-note{margin-top:6px}
+.ui-root .ui-report-commercial-page .report-scroll-hint{display:inline-flex;margin:0 0 0 10px}
+.ui-root .report-products .report-commercial-visual .report-section-heading{margin-bottom:10px}
+.ui-root .report-products .report-commercial-bars{gap:10px}
+.ui-root .report-products .report-commercial-bar-row{gap:4px 16px;padding-bottom:6px}
+.ui-root .report-products .report-commercial-bar-row>svg{height:5px}
+.ui-root .report-payments .report-group-commercial .report-metric-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+.ui-root .report-payments .report-group-financial .report-metric-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ui-root .report-sales .report-table :is(th,td):nth-child(5){min-width:140px}
+.ui-root .ui-report-commercial-page .report-table th{padding-block:6px}
+.ui-root .report-payments .report-table td{padding-block:8px}
+.ui-root .report-payments .report-participation-bar{height:3px;margin-top:3px}
+@media(min-width:1200px){.ui-root .report-payments .report-payment-reconciliation .report-section-heading>div{display:flex;align-items:baseline;gap:12px}.ui-root .report-payments .report-payment-reconciliation .report-section-heading h2{flex-shrink:0}.ui-root .report-payments .report-payment-reconciliation .report-section-heading .report-help{margin:0}}
+@media(max-width:767px){.ui-root .report-payments .report-group-commercial .report-metric-list,.ui-root .report-payments .report-group-financial .report-metric-list{grid-template-columns:1fr}.ui-root .ui-report-commercial-page .report-scroll-hint{margin-left:0;margin-top:6px}}

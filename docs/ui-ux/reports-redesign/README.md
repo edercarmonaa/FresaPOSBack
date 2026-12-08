@@ -2,6 +2,8 @@
 
 08/12/2026. Intervención sobre el proyecto existente, sin nuevas dependencias ni cambios de negocio.
 
+Continuación posterior: [especialización de Ventas, Productos y Métodos de pago](commercial/README.md). El informe siguiente conserva la línea base y los resultados de la intervención compartida original; el enlace contiene los cambios y verificaciones de la especialización.
+
 ## Resumen ejecutivo
 
 Implementado el dashboard de `/reports/summary` y extendido el sistema visual a los otros ocho reportes. Encabezado contextual con exportaciones accesibles, filtros compactos y panel avanzado nativo, cuatro KPI prioritarios y las 19 métricas del Resumen conservadas una vez, gráficas SVG de datos existentes, grupos de pagos/conciliación y tabla administrativa con desplazamiento localizado.

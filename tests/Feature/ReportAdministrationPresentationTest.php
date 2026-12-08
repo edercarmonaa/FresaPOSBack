@@ -11,11 +11,11 @@ use Modules\Reports\Domain\ReportDefinition;
 use Modules\Users\Infrastructure\Persistence\Models\User;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\Fixtures\UI07D\FixtureData;
+use Tests\Support\CommercialReportContract;
 use Tests\Support\DecimalPresentationExpectations;
 use Tests\Support\ReportCriteriaExpectations;
 use Tests\Support\ReportFilterExpectations;
 use Tests\Support\ReportNavigationExpectations;
-use Tests\Support\ReportRedesignContract;
 use Tests\Support\ThousandsExpectations;
 use Tests\TestCase;
 
@@ -45,7 +45,7 @@ class ReportAdministrationPresentationTest extends TestCase
             $expected = ReportFilterExpectations::html(ReportNavigationExpectations::html(DecimalPresentationExpectations::html($old), $report), $values['data']->filters);
             $expected = ReportCriteriaExpectations::html($expected);
             $expected = ThousandsExpectations::html($expected);
-            $this->assertSame(ReportRedesignContract::from($expected), ReportRedesignContract::from($new), $report.' '.$state);
+            $this->assertSame(CommercialReportContract::from($expected), CommercialReportContract::from($new), $report.' '.$state);
             $this->assertStringNotContainsString('<script>alert(', $new);
         }
     }

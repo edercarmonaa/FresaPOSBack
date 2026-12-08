@@ -13,3 +13,18 @@
         sync();
     });
 })();
+
+/* Aviso visual local: distingue selecciones modificadas del reporte aplicado. */
+(() => {
+    'use strict';
+    const form = document.querySelector('.ui-report-commercial-page form.report-filters');
+    const notice = document.querySelector('.ui-report-commercial-page [data-report-draft]');
+    if (!form || !notice) return;
+    const values = () => JSON.stringify([...new FormData(form)].sort(([a], [b]) => a.localeCompare(b)));
+    const applied = values();
+    const update = event => {
+        if (event.target.form === form) notice.hidden = values() === applied;
+    };
+    document.addEventListener('input', update);
+    document.addEventListener('change', update);
+})();

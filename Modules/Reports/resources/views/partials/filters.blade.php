@@ -1,5 +1,5 @@
 @php
-    $mainFields = array_values(array_intersect(['employee_id', 'payment_method'], $filterFields));
+    $mainFields = array_values(array_intersect(match($data->report){'sales'=>['employee_id','payment_method','state'],'products'=>['product_id','category_id'],default=>['employee_id','payment_method']}, $filterFields));
     $advancedFields = array_values(array_diff($filterFields, $mainFields));
     $advancedActive = array_filter($advancedFields, fn ($field) => ($filters[$field] ?? '') !== '');
     $activeFields = array_filter($filterFields, fn ($field) => ($filters[$field] ?? '') !== '');
@@ -20,7 +20,7 @@
             <summary><x-ui.icon name="settings" /><span>Filtros avanzados</span><span class="report-help">{{ count($advancedActive) ? count($advancedActive).' activos' : 'Opcionales' }}</span></summary>
             <div class="report-advanced-fields">
                 @foreach($advancedFields as $field)@include('reports::partials.filter-field')@endforeach
-                <label>Ordenar<select class="ui-select" name="sort">@foreach($definitions::sorts($data->report) as $sort)<option value="{{ $sort }}" @selected($sort===($filters['sort']??''))>{{ $data->columns[$sort][0]??$sort }}</option>@endforeach</select></label>
+                <label>Ordenar<select class="ui-select" name="sort">@foreach($definitions::sorts($data->report) as $sort)<option value="{{ $sort }}" @selected($sort===($filters['sort']??''))>{{ $columnLabels[$sort]??$data->columns[$sort][0]??$sort }}</option>@endforeach</select></label>
                 <label>Dirección<select class="ui-select" name="direction"><option value="desc" @selected($filters['direction']==='desc')>Descendente</option><option value="asc" @selected($filters['direction']==='asc')>Ascendente</option></select></label>
             </div>
         </details>
@@ -29,4 +29,5 @@
         <ul class="report-active-filters" aria-label="Filtros activos">@foreach($activeFields as $field)<li><span>{{ $selectLabels[$field]??$filterLabels[$field]??$field }}:</span> {{ $selects[$field][$filters[$field]]??$filters[$field] }}</li>@endforeach</ul>
     @endif
     <p class="report-help report-filter-help">Hasta 366 días. El tipo de pago incluye ventas que usaron ese método, también en pagos mixtos.</p>
+    @if($commercial??false)<p class="report-draft" data-report-draft hidden role="status">Hay cambios sin consultar. Las exportaciones conservan los filtros del reporte aplicado.</p>@endif
 </section>

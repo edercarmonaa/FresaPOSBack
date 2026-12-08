@@ -1,0 +1,19 @@
+ M Modules/Reports/resources/views/index.blade.php
+ M Modules/Reports/resources/views/partials/filters.blade.php
+ M Modules/Reports/resources/views/partials/header.blade.php
+ M Modules/Reports/resources/views/partials/indicators.blade.php
+ M Modules/Reports/resources/views/partials/metric.blade.php
+ M docs/ui-ux/reports-redesign/README.md
+ M public/css/ui/report-admin.css
+ M public/js/ui/report-filters.js
+ M tests/Feature/ReportAdministrationPresentationTest.php
+ M tests/Feature/ReportDashboardTest.php
+ M tests/Feature/ReportPresentationTest.php
+?? Modules/Reports/resources/views/partials/commercial-cell.blade.php
+?? Modules/Reports/resources/views/partials/commercial-empty.blade.php
+?? Modules/Reports/resources/views/partials/product-visual.blade.php
+?? docs/ui-ux/reports-redesign/commercial/
+?? tests/Feature/CommercialReportPresentationTest.php
+?? tests/Fixtures/ReportsRedesign/CommercialBefore/
+?? tests/Fixtures/ReportsRedesign/CommercialFixture.php
+?? tests/Support/CommercialReportContract.php
