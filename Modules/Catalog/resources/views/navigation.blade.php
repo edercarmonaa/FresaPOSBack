@@ -4,11 +4,11 @@
             <span class="ui-nav-heading">Catálogo</span>
             @can('catalog.products.view')
                 @canany(['catalog.products.create', 'catalog.products.update', 'catalog.products.deactivate', 'catalog.products.restore'])
-                    <a href="{{ route('catalog.products') }}" aria-label="Productos" title="Productos" class="ui-nav-link rounded px-2 py-2 text-blue-700 underline" @if(request()->routeIs('catalog.products')) aria-current="page" @endif><x-ui.icon name="menu" /><span class="ui-nav-label">Productos</span></a>
+                    <a href="{{ route('catalog.products') }}" aria-label="Productos" title="Productos" class="ui-nav-link rounded px-2 py-2 text-blue-700 underline" @if(request()->routeIs('catalog.products')) aria-current="page" @endif><x-ui.icon name="package" /><span class="ui-nav-label">Productos</span></a>
                 @endcanany
             @endcan
             @can('catalog.categories.manage')
-                <a href="{{ route('catalog.categories') }}" aria-label="Categorías" title="Categorías" class="ui-nav-link rounded px-2 py-2 text-blue-700 underline" @if(request()->routeIs('catalog.categories')) aria-current="page" @endif><x-ui.icon name="menu" /><span class="ui-nav-label">Categorías</span></a>
+                <a href="{{ route('catalog.categories') }}" aria-label="Categorías" title="Categorías" class="ui-nav-link rounded px-2 py-2 text-blue-700 underline" @if(request()->routeIs('catalog.categories')) aria-current="page" @endif><x-ui.icon name="categories" /><span class="ui-nav-label">Categorías</span></a>
             @endcan
         </nav>
     @endif

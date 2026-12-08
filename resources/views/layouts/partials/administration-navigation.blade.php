@@ -11,7 +11,7 @@
     @endphp
     @if ($canSeeSalesAccount || $canSeeCatalogAccount)
         <nav aria-label="Cuenta personal">
-            <a href="{{ route('auth.account') }}" aria-label="Mi cuenta" title="Mi cuenta" class="ui-nav-link" @if(request()->routeIs('auth.account')) aria-current="page" @endif><x-ui.icon name="info" /><span class="ui-nav-label">Mi cuenta</span></a>
+            <a href="{{ route('auth.account') }}" aria-label="Mi cuenta" title="Mi cuenta" class="ui-nav-link" @if(request()->routeIs('auth.account')) aria-current="page" @endif><x-ui.icon name="account" /><span class="ui-nav-label">Mi cuenta</span></a>
         </nav>
     @endif
 @endauth

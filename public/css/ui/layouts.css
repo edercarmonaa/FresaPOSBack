@@ -37,6 +37,7 @@ body[data-ui-context=auth] .ui-content{max-width:640px;padding:48px 32px}
 .ui-nav-trigger:hover,.ui-nav-group[open]>.ui-nav-trigger,.ui-nav-group:has([aria-current=page])>.ui-nav-trigger{background:var(--ui-selected);color:var(--ui-selected-text)}
 .ui-nav-trigger:focus-visible{outline:3px solid var(--ui-focus);outline-offset:2px}
 .ui-nav-chevron{font-size:18px;line-height:1}.ui-nav-group[open] .ui-nav-chevron{transform:rotate(180deg)}
+.ui-nav-trigger>.ui-icon+span{margin-right:auto}
 .ui-nav-submenu{position:absolute;top:calc(100% + 6px);left:0;width:max-content;min-width:230px;max-width:min(360px,calc(100vw - 40px));max-height:60dvh;overflow:auto;padding:8px;background:var(--ui-surface);border:1px solid var(--ui-line);border-radius:var(--ui-radius-sm);box-shadow:var(--ui-shadow)}
 .ui-navigation nav{display:flex;flex-direction:column;gap:4px;margin:0;padding:0;border:0;align-items:stretch}
 .ui-navigation .ui-nav-heading{display:none}

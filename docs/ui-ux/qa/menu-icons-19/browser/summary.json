@@ -1,0 +1,278 @@
+{
+  "scope": "HTML Blade ficticio, sin SQL ni sesión operativa.",
+  "checks": [
+    {
+      "name": "Four group icons and direct cash icon",
+      "passed": true,
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Each submenu link has an icon",
+      "passed": true,
+      "width": 1366,
+      "theme": "light",
+      "id": "ui-nav-sales"
+    },
+    {
+      "name": "Icons visible decorative and sized",
+      "passed": true,
+      "width": 1366,
+      "theme": "light",
+      "id": "ui-nav-sales"
+    },
+    {
+      "name": "Each submenu link has an icon",
+      "passed": true,
+      "width": 1366,
+      "theme": "light",
+      "id": "ui-nav-catalog"
+    },
+    {
+      "name": "Icons visible decorative and sized",
+      "passed": true,
+      "width": 1366,
+      "theme": "light",
+      "id": "ui-nav-catalog"
+    },
+    {
+      "name": "Each submenu link has an icon",
+      "passed": true,
+      "width": 1366,
+      "theme": "light",
+      "id": "ui-nav-administration"
+    },
+    {
+      "name": "Icons visible decorative and sized",
+      "passed": true,
+      "width": 1366,
+      "theme": "light",
+      "id": "ui-nav-administration"
+    },
+    {
+      "name": "Each submenu link has an icon",
+      "passed": true,
+      "width": 1366,
+      "theme": "light",
+      "id": "ui-nav-reports"
+    },
+    {
+      "name": "Icons visible decorative and sized",
+      "passed": true,
+      "width": 1366,
+      "theme": "light",
+      "id": "ui-nav-reports"
+    },
+    {
+      "name": "No page overflow",
+      "passed": true,
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "Four group icons and direct cash icon",
+      "passed": true,
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Each submenu link has an icon",
+      "passed": true,
+      "width": 1366,
+      "theme": "dark",
+      "id": "ui-nav-sales"
+    },
+    {
+      "name": "Icons visible decorative and sized",
+      "passed": true,
+      "width": 1366,
+      "theme": "dark",
+      "id": "ui-nav-sales"
+    },
+    {
+      "name": "Each submenu link has an icon",
+      "passed": true,
+      "width": 1366,
+      "theme": "dark",
+      "id": "ui-nav-catalog"
+    },
+    {
+      "name": "Icons visible decorative and sized",
+      "passed": true,
+      "width": 1366,
+      "theme": "dark",
+      "id": "ui-nav-catalog"
+    },
+    {
+      "name": "Each submenu link has an icon",
+      "passed": true,
+      "width": 1366,
+      "theme": "dark",
+      "id": "ui-nav-administration"
+    },
+    {
+      "name": "Icons visible decorative and sized",
+      "passed": true,
+      "width": 1366,
+      "theme": "dark",
+      "id": "ui-nav-administration"
+    },
+    {
+      "name": "Each submenu link has an icon",
+      "passed": true,
+      "width": 1366,
+      "theme": "dark",
+      "id": "ui-nav-reports"
+    },
+    {
+      "name": "Icons visible decorative and sized",
+      "passed": true,
+      "width": 1366,
+      "theme": "dark",
+      "id": "ui-nav-reports"
+    },
+    {
+      "name": "No page overflow",
+      "passed": true,
+      "width": 1366,
+      "theme": "dark"
+    },
+    {
+      "name": "Four group icons and direct cash icon",
+      "passed": true,
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Each submenu link has an icon",
+      "passed": true,
+      "width": 390,
+      "theme": "light",
+      "id": "ui-nav-sales"
+    },
+    {
+      "name": "Icons visible decorative and sized",
+      "passed": true,
+      "width": 390,
+      "theme": "light",
+      "id": "ui-nav-sales"
+    },
+    {
+      "name": "Each submenu link has an icon",
+      "passed": true,
+      "width": 390,
+      "theme": "light",
+      "id": "ui-nav-catalog"
+    },
+    {
+      "name": "Icons visible decorative and sized",
+      "passed": true,
+      "width": 390,
+      "theme": "light",
+      "id": "ui-nav-catalog"
+    },
+    {
+      "name": "Each submenu link has an icon",
+      "passed": true,
+      "width": 390,
+      "theme": "light",
+      "id": "ui-nav-administration"
+    },
+    {
+      "name": "Icons visible decorative and sized",
+      "passed": true,
+      "width": 390,
+      "theme": "light",
+      "id": "ui-nav-administration"
+    },
+    {
+      "name": "Each submenu link has an icon",
+      "passed": true,
+      "width": 390,
+      "theme": "light",
+      "id": "ui-nav-reports"
+    },
+    {
+      "name": "Icons visible decorative and sized",
+      "passed": true,
+      "width": 390,
+      "theme": "light",
+      "id": "ui-nav-reports"
+    },
+    {
+      "name": "No page overflow",
+      "passed": true,
+      "width": 390,
+      "theme": "light"
+    },
+    {
+      "name": "Four group icons and direct cash icon",
+      "passed": true,
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "Each submenu link has an icon",
+      "passed": true,
+      "width": 390,
+      "theme": "dark",
+      "id": "ui-nav-sales"
+    },
+    {
+      "name": "Icons visible decorative and sized",
+      "passed": true,
+      "width": 390,
+      "theme": "dark",
+      "id": "ui-nav-sales"
+    },
+    {
+      "name": "Each submenu link has an icon",
+      "passed": true,
+      "width": 390,
+      "theme": "dark",
+      "id": "ui-nav-catalog"
+    },
+    {
+      "name": "Icons visible decorative and sized",
+      "passed": true,
+      "width": 390,
+      "theme": "dark",
+      "id": "ui-nav-catalog"
+    },
+    {
+      "name": "Each submenu link has an icon",
+      "passed": true,
+      "width": 390,
+      "theme": "dark",
+      "id": "ui-nav-administration"
+    },
+    {
+      "name": "Icons visible decorative and sized",
+      "passed": true,
+      "width": 390,
+      "theme": "dark",
+      "id": "ui-nav-administration"
+    },
+    {
+      "name": "Each submenu link has an icon",
+      "passed": true,
+      "width": 390,
+      "theme": "dark",
+      "id": "ui-nav-reports"
+    },
+    {
+      "name": "Icons visible decorative and sized",
+      "passed": true,
+      "width": 390,
+      "theme": "dark",
+      "id": "ui-nav-reports"
+    },
+    {
+      "name": "No page overflow",
+      "passed": true,
+      "width": 390,
+      "theme": "dark"
+    }
+  ],
+  "errors": []
+}

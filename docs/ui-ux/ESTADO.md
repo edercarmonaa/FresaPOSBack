@@ -60,3 +60,5 @@ Los prototipos UI-01 y UI-02 se documentaron en http://127.0.0.1:8091 y http://1
 02/12/2026: [Filtros de Productos y encabezados ordenables](qa/table-sorting-17/README.md), implementados y validados en las seis tablas web. 518 pruebas web/arquitectura, 105 SQL seleccionadas y 456 comprobaciones de navegador aprobadas; Pint y Larastan sin errores. Tres ajustes de pruebas existentes autorizados y aplicados. QA de navegador con datos ficticios; sesión Livewire real de extremo a extremo pendiente.
 
 02/12/2026: [Reportes: Resumen, Ventas y Caja con pestañas](qa/report-groups-18/README.md), implementado y validado. 529 pruebas web/arquitectura, 22 SQL y 728 comprobaciones de navegador aprobadas; Pint y Larastan sin errores. Tres expectativas de navegación adaptadas con autorización; sin cambios financieros ni de permisos.
+
+08/12/2026: [Iconos representativos de navegación](qa/menu-icons-19/README.md), implementados en menú principal y submenús. 32 pruebas y 40 comprobaciones visuales aprobadas; Pint y Larastan sin errores. Destinos y permisos conservados; sin cambios de pruebas existentes.

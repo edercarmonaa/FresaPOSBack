@@ -11,6 +11,16 @@
         'menu' => 'M4 6h16M4 12h16M4 18h16',
         'logout' => 'M9 4H4v16h5m5-12 4 4-4 4m-6-4h13',
         'eye' => 'M2 12s3-7 10-7 10 7 10 7-3 7-10 7S2 12 2 12m13 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0',
+        'receipt' => 'M5 3l2 2 2-2 3 2 3-2 2 2 2-2v18l-2-2-2 2-3-2-3 2-2-2-2 2V3m4 5h6m-6 4h6m-6 4h3',
+        'cash-register' => 'M4 13h16v8H4V13m1 0L6 3h11l2 10M8 6h7v4H8V6m0 11h2m4 0h2',
+        'package' => 'm12 3 9 5v9l-9 5-9-5V8l9-5M3 8l9 5 9-5m-9 5v9M7.5 5.5l9 5',
+        'categories' => 'M3 3h7v7H3V3m11 0h7v7h-7V3M3 14h7v7H3v-7m11 0h7v7h-7v-7',
+        'users' => 'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m20 0v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75M13 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0',
+        'account' => 'M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M16 9a4 4 0 1 1-8 0 4 4 0 0 1 8 0M5 19a7 7 0 0 1 14 0',
+        'settings' => 'M3 7h8m4 0h6M3 17h12m4 0h2M11 4v6m4 4v6',
+        'chart' => 'M4 3v17h17M8 16v-5m5 5V7m5 9V9',
+        'summary' => 'M21 13A9 9 0 1 1 11 3v10h10M14 2v8h8a9 9 0 0 0-8-8',
+        'clipboard-check' => 'M9 4H5v18h14V4h-4M9 2h6v4H9V2m-1 11 3 3 5-6',
     ];
 @endphp
 <svg {{ $attributes->class(['ui-icon']) }} viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="{{ $paths[$name] ?? $paths['info'] }}" /></svg>
