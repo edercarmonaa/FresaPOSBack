@@ -15,6 +15,7 @@ use Tests\Support\DecimalPresentationExpectations;
 use Tests\Support\ReportCriteriaExpectations;
 use Tests\Support\ReportFilterExpectations;
 use Tests\Support\ReportNavigationExpectations;
+use Tests\Support\ReportRedesignContract;
 use Tests\Support\ThousandsExpectations;
 use Tests\TestCase;
 
@@ -44,7 +45,7 @@ class ReportPresentationTest extends TestCase
             $expected = ReportFilterExpectations::html(ReportNavigationExpectations::html(DecimalPresentationExpectations::html($old), $report), $data['data']->filters);
             $expected = ReportCriteriaExpectations::html($expected);
             $expected = ThousandsExpectations::html($expected);
-            $this->assertSame($this->contract($expected), $this->contract($new), $report.' total '.$total);
+            $this->assertSame(ReportRedesignContract::from($expected), ReportRedesignContract::from($new), $report.' total '.$total);
         }
     }
 

@@ -1,0 +1,9 @@
+ M Modules/Reports/resources/views/index.blade.php
+ M public/css/ui/report-admin.css
+ M tests/Feature/ReportAdministrationPresentationTest.php
+ M tests/Feature/ReportPresentationTest.php
+?? Modules/Reports/resources/views/partials/
+?? docs/ui-ux/reports-redesign/
+?? tests/Feature/ReportDashboardTest.php
+?? tests/Fixtures/ReportsRedesign/
+?? tests/Support/ReportRedesignContract.php
