@@ -10,6 +10,7 @@ use Modules\Sales\Contracts\SalesOperations;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\Fixtures\UI08B\FixtureData;
 use Tests\Support\DecimalPresentationExpectations;
+use Tests\Support\ThousandsExpectations;
 use Tests\TestCase;
 
 class PosFinancePresentationTest extends TestCase
@@ -40,7 +41,7 @@ class PosFinancePresentationTest extends TestCase
         $data = FixtureData::make($panel, $state);
         $old = Blade::render(file_get_contents(base_path('tests/Fixtures/UI08B/'.$panel.'.blade.php')), $data);
         $new = view('sales::livewire.'.$panel, $data)->render();
-        $this->assertSame($this->contract(DecimalPresentationExpectations::html($old)), $this->contract($new));
+        $this->assertSame($this->contract(ThousandsExpectations::html(DecimalPresentationExpectations::html($old))), $this->contract($new));
         $this->assertStringNotContainsString('<script>alert(', $new);
     }
 
@@ -49,7 +50,7 @@ class PosFinancePresentationTest extends TestCase
         foreach (array_keys(FixtureData::CASES) as $panel) {
             $old = file_get_contents(base_path('tests/Fixtures/UI08B/'.$panel.'.blade.php'));
             $new = file_get_contents(base_path('Modules/Sales/resources/views/livewire/'.$panel.'.blade.php'));
-            $this->assertSame(preg_replace('/<section class="/', '<section class="ui-finance-panel ', DecimalPresentationExpectations::capture($old), 1), DecimalPresentationExpectations::withoutDisplayFormatting($new));
+            $this->assertSame(preg_replace('/<section class="/', '<section class="ui-finance-panel ', DecimalPresentationExpectations::capture($old), 1), DecimalPresentationExpectations::withoutDisplayFormatting(ThousandsExpectations::source($new)));
         }
         $old = file_get_contents(base_path('tests/Fixtures/UI08B/pos.blade.php'));
         $new = file_get_contents(base_path('Modules/Sales/resources/views/pos.blade.php'));

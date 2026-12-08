@@ -66,3 +66,6 @@ Los prototipos UI-01 y UI-02 se documentaron en http://127.0.0.1:8091 y http://1
 08/12/2026: [Filtros de Reportes por nombre y período](qa/report-filters-20/README.md), implementados en los nueve reportes. Fechas solo para Personalizado; Tipo de pago, Limpiar y selectores de nombres. 584 pruebas web/arquitectura, 25 SQL y 976 comprobaciones de navegador aprobadas; Pint y Larastan sin errores. Dos expectativas históricas adaptadas con autorización; cálculos y matriz de dependencias conservados.
 
 08/12/2026: [Reportes sin Criterios del reporte](qa/report-no-criteria-21/README.md), retirado de las nueve pantallas. 40 pruebas y 392 aserciones, 54 vistas renderizadas, Pint y Larastan aprobados. Dos expectativas históricas adaptadas con autorización; sin pendientes para este ajuste.
+
+
+08/12/2026: [Separadores de miles en importes y conteos](qa/thousands-22/README.md), implementados en pantallas, tickets y exportaciones. 597 pruebas web/arquitectura y 25 SQL seleccionadas aprobadas; Pint y Larastan sin errores. Cuatro ajustes de expectativas autorizados y aplicados. Captura, cálculos y datos conservados; revisión de navegador con datos ficticios documentada.

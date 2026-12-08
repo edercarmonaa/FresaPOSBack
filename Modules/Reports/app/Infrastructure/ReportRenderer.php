@@ -181,7 +181,7 @@ final class ReportRenderer
         // La preparación conserva texto decimal exacto; la librería serializa el tipo numérico Excel.
         $sheet->setCellValueExplicit($cell, $text, DataType::TYPE_NUMERIC);
         $sheet->getStyle($cell)->getNumberFormat()->setFormatCode(match ($type) {
-            'integer' => '#,##0','money' => '"$"#,##0.00;[Red]-"$"#,##0.00','decimal' => '0.00',default => 'General'
+            'integer' => '#,##0','money' => '"$"#,##0.00;[Red]-"$"#,##0.00','decimal' => '#,##0.00',default => 'General'
         });
     }
 

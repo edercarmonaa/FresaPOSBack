@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="Tests\Feature\GroupedNumberExportsTest" file="C:\Repos\FresaPOSBack\tests\Feature\GroupedNumberExportsTest.php" tests="2" assertions="12" errors="0" failures="0" skipped="0" time="0.755970">
+    <testcase name="test_pdf_view_groups_money_and_counts_and_the_real_pdf_is_generated" file="C:\Repos\FresaPOSBack\tests\Feature\GroupedNumberExportsTest.php" line="23" class="Tests\Feature\GroupedNumberExportsTest" classname="Tests.Feature.GroupedNumberExportsTest" assertions="5" time="0.547308"/>
+    <testcase name="test_excel_keeps_numeric_cells_and_uses_grouping_only_in_number_formats" file="C:\Repos\FresaPOSBack\tests\Feature\GroupedNumberExportsTest.php" line="36" class="Tests\Feature\GroupedNumberExportsTest" classname="Tests.Feature.GroupedNumberExportsTest" assertions="7" time="0.208662"/>
+  </testsuite>
+</testsuites>

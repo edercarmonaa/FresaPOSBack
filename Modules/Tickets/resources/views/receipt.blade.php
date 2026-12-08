@@ -41,19 +41,19 @@
     </section>
     <section class="receipt-section" aria-label="Productos históricos">
         <ol class="receipt-items">@foreach($ticket->items as $item)
-            <li class="receipt-line"><div class="receipt-row"><strong>{{ $item['name'] }}</strong><span class="receipt-amount">${{ \Modules\Core\Contracts\DecimalDisplay::format($item['line_total']) }}</span></div><p>{{ $item['quantity'] }} × ${{ \Modules\Core\Contracts\DecimalDisplay::format($item['unit_price']) }}</p>@if($item['note'] !== null)<p class="receipt-note">{{ $item['note'] }}</p>@endif</li>
+            <li class="receipt-line"><div class="receipt-row"><strong>{{ $item['name'] }}</strong><span class="receipt-amount">${{ \Modules\Core\Contracts\DecimalDisplay::format($item['line_total'], true) }}</span></div><p>{{ \Modules\Core\Contracts\IntegerDisplay::format($item['quantity']) }} × ${{ \Modules\Core\Contracts\DecimalDisplay::format($item['unit_price'], true) }}</p>@if($item['note'] !== null)<p class="receipt-note">{{ $item['note'] }}</p>@endif</li>
         @endforeach</ol>
     </section>
     @if($ticket->note !== null)<section class="receipt-section"><p class="receipt-note">{{ $ticket->note }}</p></section>@endif
     <section class="receipt-section" aria-label="Importes confirmados">
-        <p class="receipt-row"><span>Subtotal</span><span class="receipt-amount">${{ \Modules\Core\Contracts\DecimalDisplay::format($ticket->subtotal) }}</span></p>
+        <p class="receipt-row"><span>Subtotal</span><span class="receipt-amount">${{ \Modules\Core\Contracts\DecimalDisplay::format($ticket->subtotal, true) }}</span></p>
         @if($ticket->discount !== null || $ticket->discountAmount !== '0.0000')
-            <p class="receipt-row"><span>Descuento {{ ($ticket->discount['type'] ?? null)==='percent' ? \Modules\Core\Contracts\DecimalDisplay::format($ticket->discount['value']).' %' : 'fijo' }}</span><span class="receipt-amount">−${{ \Modules\Core\Contracts\DecimalDisplay::format($ticket->discountAmount) }}</span></p>
+            <p class="receipt-row"><span>Descuento {{ ($ticket->discount['type'] ?? null)==='percent' ? \Modules\Core\Contracts\DecimalDisplay::format($ticket->discount['value'], true).' %' : 'fijo' }}</span><span class="receipt-amount">−${{ \Modules\Core\Contracts\DecimalDisplay::format($ticket->discountAmount, true) }}</span></p>
         @endif
-        <p class="receipt-row receipt-total"><span>Total</span><span class="receipt-amount">${{ \Modules\Core\Contracts\DecimalDisplay::format($ticket->total) }}</span></p>
+        <p class="receipt-row receipt-total"><span>Total</span><span class="receipt-amount">${{ \Modules\Core\Contracts\DecimalDisplay::format($ticket->total, true) }}</span></p>
     </section>
     <section class="receipt-section" aria-label="Pagos confirmados">
-        @forelse($ticket->payments as $payment)<div class="receipt-line"><p class="receipt-row"><strong>{{ $payment['method_name'] }}</strong><span class="receipt-amount">${{ \Modules\Core\Contracts\DecimalDisplay::format($payment['applied_amount']) }}</span></p>@if($payment['method_code']==='cash')<p class="receipt-row"><span>Recibido</span><span class="receipt-amount">${{ \Modules\Core\Contracts\DecimalDisplay::format($payment['received_cash']) }}</span></p><p class="receipt-row"><span>Cambio</span><span class="receipt-amount">${{ \Modules\Core\Contracts\DecimalDisplay::format($payment['change_cash']) }}</span></p>@endif</div>
+        @forelse($ticket->payments as $payment)<div class="receipt-line"><p class="receipt-row"><strong>{{ $payment['method_name'] }}</strong><span class="receipt-amount">${{ \Modules\Core\Contracts\DecimalDisplay::format($payment['applied_amount'], true) }}</span></p>@if($payment['method_code']==='cash')<p class="receipt-row"><span>Recibido</span><span class="receipt-amount">${{ \Modules\Core\Contracts\DecimalDisplay::format($payment['received_cash'], true) }}</span></p><p class="receipt-row"><span>Cambio</span><span class="receipt-amount">${{ \Modules\Core\Contracts\DecimalDisplay::format($payment['change_cash'], true) }}</span></p>@endif</div>
         @empty<p>Descuento total autorizado. Sin cobro ni pagos.</p>@endforelse
     </section>
     @if(isset($ticket->establishment['footer']))<section class="receipt-section receipt-header"><p>{{ $ticket->establishment['footer'] }}</p></section>@endif

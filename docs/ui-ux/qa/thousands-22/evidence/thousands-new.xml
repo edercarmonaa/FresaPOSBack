@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="Tests\Feature\GroupedNumbersTest" file="C:\Repos\FresaPOSBack\tests\Feature\GroupedNumbersTest.php" tests="11" assertions="19" errors="0" failures="0" skipped="0" time="0.012283">
+    <testsuite name="Tests\Feature\GroupedNumbersTest::test_integer_grouping_is_exact_and_does_not_add_decimals" tests="8" assertions="8" errors="0" failures="0" skipped="0" time="0.008524">
+      <testcase name="test_integer_grouping_is_exact_and_does_not_add_decimals with data set #0" file="C:\Repos\FresaPOSBack\tests\Feature\GroupedNumbersTest.php" line="21" class="Tests\Feature\GroupedNumbersTest" classname="Tests.Feature.GroupedNumbersTest" assertions="1" time="0.002409"/>
+      <testcase name="test_integer_grouping_is_exact_and_does_not_add_decimals with data set #1" file="C:\Repos\FresaPOSBack\tests\Feature\GroupedNumbersTest.php" line="21" class="Tests\Feature\GroupedNumbersTest" classname="Tests.Feature.GroupedNumbersTest" assertions="1" time="0.000988"/>
+      <testcase name="test_integer_grouping_is_exact_and_does_not_add_decimals with data set #2" file="C:\Repos\FresaPOSBack\tests\Feature\GroupedNumbersTest.php" line="21" class="Tests\Feature\GroupedNumbersTest" classname="Tests.Feature.GroupedNumbersTest" assertions="1" time="0.000860"/>
+      <testcase name="test_integer_grouping_is_exact_and_does_not_add_decimals with data set #3" file="C:\Repos\FresaPOSBack\tests\Feature\GroupedNumbersTest.php" line="21" class="Tests\Feature\GroupedNumbersTest" classname="Tests.Feature.GroupedNumbersTest" assertions="1" time="0.000904"/>
+      <testcase name="test_integer_grouping_is_exact_and_does_not_add_decimals with data set #4" file="C:\Repos\FresaPOSBack\tests\Feature\GroupedNumbersTest.php" line="21" class="Tests\Feature\GroupedNumbersTest" classname="Tests.Feature.GroupedNumbersTest" assertions="1" time="0.000826"/>
+      <testcase name="test_integer_grouping_is_exact_and_does_not_add_decimals with data set #5" file="C:\Repos\FresaPOSBack\tests\Feature\GroupedNumbersTest.php" line="21" class="Tests\Feature\GroupedNumbersTest" classname="Tests.Feature.GroupedNumbersTest" assertions="1" time="0.000831"/>
+      <testcase name="test_integer_grouping_is_exact_and_does_not_add_decimals with data set #6" file="C:\Repos\FresaPOSBack\tests\Feature\GroupedNumbersTest.php" line="21" class="Tests\Feature\GroupedNumbersTest" classname="Tests.Feature.GroupedNumbersTest" assertions="1" time="0.000856"/>
+      <testcase name="test_integer_grouping_is_exact_and_does_not_add_decimals with data set #7" file="C:\Repos\FresaPOSBack\tests\Feature\GroupedNumbersTest.php" line="21" class="Tests\Feature\GroupedNumbersTest" classname="Tests.Feature.GroupedNumbersTest" assertions="1" time="0.000851"/>
+    </testsuite>
+    <testcase name="test_integer_display_rejects_preformatted_or_decimal_input" file="C:\Repos\FresaPOSBack\tests\Feature\GroupedNumbersTest.php" line="26" class="Tests\Feature\GroupedNumbersTest" classname="Tests.Feature.GroupedNumbersTest" assertions="1" time="0.000853"/>
+    <testcase name="test_report_money_counts_and_metrics_use_grouping_and_preserve_sign" file="C:\Repos\FresaPOSBack\tests\Feature\GroupedNumbersTest.php" line="32" class="Tests\Feature\GroupedNumbersTest" classname="Tests.Feature.GroupedNumbersTest" assertions="5" time="0.001953"/>
+    <testcase name="test_ids_folios_and_capture_values_keep_their_original_format" file="C:\Repos\FresaPOSBack\tests\Feature\GroupedNumbersTest.php" line="41" class="Tests\Feature\GroupedNumbersTest" classname="Tests.Feature.GroupedNumbersTest" assertions="5" time="0.000953"/>
+  </testsuite>
+</testsuites>

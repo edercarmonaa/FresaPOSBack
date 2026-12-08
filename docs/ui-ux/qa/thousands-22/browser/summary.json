@@ -1,0 +1,3792 @@
+{
+  "scope": "Vistas Blade con cifras ficticias grandes, sin SQL, sesión operativa ni escrituras. Las cifras grandes no representan operaciones válidas ni modifican límites de captura.",
+  "checks": [
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-summary"
+    },
+    {
+      "name": "SVG plot keeps unformatted numeric coordinates",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-products"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-products"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-products"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-products"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "cash"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "cash"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "cash"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "cash"
+    },
+    {
+      "name": "Cash summary stays inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "cash"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "pos"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "pos"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "pos"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "pos"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Folio date and free text unchanged",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Thermal receipt has no horizontal overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-summary"
+    },
+    {
+      "name": "SVG plot keeps unformatted numeric coordinates",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-products"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-products"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-products"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-products"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "cash"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "cash"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "cash"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "cash"
+    },
+    {
+      "name": "Cash summary stays inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "cash"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "pos"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "pos"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "pos"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "pos"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Folio date and free text unchanged",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Thermal receipt has no horizontal overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-summary"
+    },
+    {
+      "name": "SVG plot keeps unformatted numeric coordinates",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-products"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-products"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-products"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-products"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "cash"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "cash"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "cash"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "cash"
+    },
+    {
+      "name": "Cash summary stays inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "cash"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "pos"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "pos"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "pos"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "pos"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Folio date and free text unchanged",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Thermal receipt has no horizontal overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-summary"
+    },
+    {
+      "name": "SVG plot keeps unformatted numeric coordinates",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-products"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-products"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-products"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-products"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "cash"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "cash"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "cash"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "cash"
+    },
+    {
+      "name": "Cash summary stays inside viewport",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "cash"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "pos"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "pos"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "pos"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "pos"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Folio date and free text unchanged",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Thermal receipt has no horizontal overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-summary"
+    },
+    {
+      "name": "SVG plot keeps unformatted numeric coordinates",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-products"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-products"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-products"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-products"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "cash"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "cash"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "cash"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "cash"
+    },
+    {
+      "name": "Cash summary stays inside viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "cash"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "pos"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "pos"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "pos"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "pos"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Folio date and free text unchanged",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Thermal receipt has no horizontal overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-summary"
+    },
+    {
+      "name": "SVG plot keeps unformatted numeric coordinates",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-products"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-products"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-products"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-products"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "cash"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "cash"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "cash"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "cash"
+    },
+    {
+      "name": "Cash summary stays inside viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "cash"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "pos"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "pos"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "pos"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "pos"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Folio date and free text unchanged",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Thermal receipt has no horizontal overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-summary"
+    },
+    {
+      "name": "SVG plot keeps unformatted numeric coordinates",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-products"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-products"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-products"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-products"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "products"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "categories"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "cash"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "cash"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "cash"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "cash"
+    },
+    {
+      "name": "Cash summary stays inside viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "cash"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "pos"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "pos"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "pos"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "pos"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Folio date and free text unchanged",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Thermal receipt has no horizontal overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "light",
+      "kind": "ticket"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-summary"
+    },
+    {
+      "name": "SVG plot keeps unformatted numeric coordinates",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-summary"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-sales"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-products"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-products"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-products"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-products"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-payments"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-movements"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-sessions"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-cash-reconciliations"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-discounts"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "report-corrections"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "products"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "categories"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "cash"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "cash"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "cash"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "cash"
+    },
+    {
+      "name": "Cash summary stays inside viewport",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "cash"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "pos"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "pos"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "pos"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "pos"
+    },
+    {
+      "name": "Amounts grouped and kept to two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Counts grouped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Visible grouped amounts have two decimals",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Numeric form attributes retain machine values",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Folio date and free text unchanged",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "ticket"
+    },
+    {
+      "name": "Thermal receipt has no horizontal overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "theme": "dark",
+      "kind": "ticket"
+    }
+  ],
+  "errors": [],
+  "engines": [
+    {
+      "engine": "chrome",
+      "version": "158.0.8127.108"
+    },
+    {
+      "engine": "edge",
+      "version": "158.0.4370.61"
+    }
+  ]
+}

@@ -13,6 +13,7 @@ use Modules\Users\Infrastructure\Persistence\Models\User;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\Fixtures\UI08A\FixtureData;
 use Tests\Support\DecimalPresentationExpectations;
+use Tests\Support\ThousandsExpectations;
 use Tests\TestCase;
 
 class PosPresentationTest extends TestCase
@@ -46,7 +47,7 @@ class PosPresentationTest extends TestCase
                 $values = FixtureData::make($state, $permissions);
                 $old = Blade::render(FixtureData::source(true), $values);
                 $new = Blade::render(FixtureData::source(false), $values);
-                $this->assertSame($this->contract(DecimalPresentationExpectations::html($old)), $this->contract($new), $state);
+                $this->assertSame($this->contract(ThousandsExpectations::html(DecimalPresentationExpectations::html($old))), $this->contract($new), $state);
                 $this->assertStringNotContainsString('<script>alert(', $new);
                 $this->assertErrorTargets($new, $values['errors']);
             }
@@ -64,7 +65,8 @@ class PosPresentationTest extends TestCase
             $this->assertSame($before[0], $after[0]);
         }
         foreach (['styles', 'pagination'] as $partial) {
-            $this->assertSame(file_get_contents(base_path('tests/Fixtures/UI08A/'.$partial.'.blade.php')), file_get_contents(base_path('Modules/Sales/resources/views/partials/'.$partial.'.blade.php')));
+            $current = file_get_contents(base_path('Modules/Sales/resources/views/partials/'.$partial.'.blade.php'));
+            $this->assertSame(file_get_contents(base_path('tests/Fixtures/UI08A/'.$partial.'.blade.php')), $partial === 'pagination' ? ThousandsExpectations::source($current) : $current);
         }
     }
 
@@ -80,7 +82,7 @@ class PosPresentationTest extends TestCase
             $before = "@error('".$field."')<p id=\"".$id.'" class="pos-field-error">{{ $message }}</p>@enderror';
             $expected = str_replace($before, str_replace('@enderror', '@else<span id="'.$id.'" hidden></span>@enderror', $before), $expected);
         }
-        $this->assertSame($expected, DecimalPresentationExpectations::withoutDisplayFormatting($new));
+        $this->assertSame($expected, DecimalPresentationExpectations::withoutDisplayFormatting(ThousandsExpectations::source($new)));
     }
 
     private function assertErrorTargets(string $html, ViewErrorBag $errors): void

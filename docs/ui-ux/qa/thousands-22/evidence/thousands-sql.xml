@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="CLI Arguments" tests="25" assertions="552" errors="0" failures="0" skipped="0" time="66.705471">
+    <testsuite name="Tests\Integration\ReportExportsTest" file="C:\Repos\FresaPOSBack\tests\Integration\ReportExportsTest.php" tests="9" assertions="156" errors="0" failures="0" skipped="0" time="15.462470">
+      <testsuite name="Tests\Integration\ReportExportsTest::test_real_export_preserves_finances_and_records_one_safe_generation_event" tests="2" assertions="20" errors="0" failures="0" skipped="0" time="4.502416">
+        <testcase name="test_real_export_preserves_finances_and_records_one_safe_generation_event with data set #0" file="C:\Repos\FresaPOSBack\tests\Integration\ReportExportsTest.php" line="30" class="Tests\Integration\ReportExportsTest" classname="Tests.Integration.ReportExportsTest" assertions="10" time="2.835755"/>
+        <testcase name="test_real_export_preserves_finances_and_records_one_safe_generation_event with data set #1" file="C:\Repos\FresaPOSBack\tests\Integration\ReportExportsTest.php" line="30" class="Tests\Integration\ReportExportsTest" classname="Tests.Integration.ReportExportsTest" assertions="10" time="1.666661"/>
+      </testsuite>
+      <testcase name="test_saved_xlsx_has_typed_dates_exact_display_and_literal_formula_like_names" file="C:\Repos\FresaPOSBack\tests\Integration\ReportExportsTest.php" line="50" class="Tests\Integration\ReportExportsTest" classname="Tests.Integration.ReportExportsTest" assertions="107" time="1.210353"/>
+      <testcase name="test_audit_failure_does_not_deliver_export_or_mutate_finances" file="C:\Repos\FresaPOSBack\tests\Integration\ReportExportsTest.php" line="87" class="Tests\Integration\ReportExportsTest" classname="Tests.Integration.ReportExportsTest" assertions="3" time="1.470151"/>
+      <testsuite name="Tests\Integration\ReportExportsTest::test_pdf_size_and_xlsx_precision_limits_are_enforced" tests="2" assertions="2" errors="0" failures="0" skipped="0" time="2.417016">
+        <testcase name="test_pdf_size_and_xlsx_precision_limits_are_enforced with data set #0" file="C:\Repos\FresaPOSBack\tests\Integration\ReportExportsTest.php" line="112" class="Tests\Integration\ReportExportsTest" classname="Tests.Integration.ReportExportsTest" assertions="1" time="1.268835"/>
+        <testcase name="test_pdf_size_and_xlsx_precision_limits_are_enforced with data set #1" file="C:\Repos\FresaPOSBack\tests\Integration\ReportExportsTest.php" line="112" class="Tests\Integration\ReportExportsTest" classname="Tests.Integration.ReportExportsTest" assertions="1" time="1.148181"/>
+      </testsuite>
+      <testcase name="test_failed_snapshot_restores_connection_options_and_rolls_back" file="C:\Repos\FresaPOSBack\tests\Integration\ReportExportsTest.php" line="120" class="Tests\Integration\ReportExportsTest" classname="Tests.Integration.ReportExportsTest" assertions="4" time="1.244901"/>
+      <testcase name="test_owner_permission_revoked_during_render_blocks_final_delivery" file="C:\Repos\FresaPOSBack\tests\Integration\ReportExportsTest.php" line="139" class="Tests\Integration\ReportExportsTest" classname="Tests.Integration.ReportExportsTest" assertions="2" time="1.308213"/>
+      <testcase name="test_export_ignores_visible_page_and_contains_every_filtered_sale" file="C:\Repos\FresaPOSBack\tests\Integration\ReportExportsTest.php" line="163" class="Tests\Integration\ReportExportsTest" classname="Tests.Integration.ReportExportsTest" assertions="18" time="3.309419"/>
+    </testsuite>
+    <testsuite name="Tests\Integration\ReportsHttpTest" file="C:\Repos\FresaPOSBack\tests\Integration\ReportsHttpTest.php" tests="12" assertions="359" errors="0" failures="0" skipped="0" time="39.945588">
+      <testcase name="test_all_nine_authenticated_queries_use_the_same_application_results_without_mutations" file="C:\Repos\FresaPOSBack\tests\Integration\ReportsHttpTest.php" line="61" class="Tests\Integration\ReportsHttpTest" classname="Tests.Integration.ReportsHttpTest" assertions="74" time="3.840330"/>
+      <testcase name="test_web_api_and_both_authenticated_downloads_remain_read_only" file="C:\Repos\FresaPOSBack\tests\Integration\ReportsHttpTest.php" line="77" class="Tests\Integration\ReportsHttpTest" classname="Tests.Integration.ReportsHttpTest" assertions="49" time="7.095548"/>
+      <testcase name="test_validation_unauthenticated_unknown_report_and_wrong_format_have_safe_uniform_errors" file="C:\Repos\FresaPOSBack\tests\Integration\ReportsHttpTest.php" line="101" class="Tests\Integration\ReportsHttpTest" classname="Tests.Integration.ReportsHttpTest" assertions="44" time="2.506095"/>
+      <testsuite name="Tests\Integration\ReportsHttpTest::test_non_administrative_roles_cannot_use_reports_to_bypass_blind_count" tests="3" assertions="126" errors="0" failures="0" skipped="0" time="9.402378">
+        <testcase name="test_non_administrative_roles_cannot_use_reports_to_bypass_blind_count with data set #0" file="C:\Repos\FresaPOSBack\tests\Integration\ReportsHttpTest.php" line="123" class="Tests\Integration\ReportsHttpTest" classname="Tests.Integration.ReportsHttpTest" assertions="42" time="3.324841"/>
+        <testcase name="test_non_administrative_roles_cannot_use_reports_to_bypass_blind_count with data set #1" file="C:\Repos\FresaPOSBack\tests\Integration\ReportsHttpTest.php" line="123" class="Tests\Integration\ReportsHttpTest" classname="Tests.Integration.ReportsHttpTest" assertions="42" time="3.471070"/>
+        <testcase name="test_non_administrative_roles_cannot_use_reports_to_bypass_blind_count with data set #2" file="C:\Repos\FresaPOSBack\tests\Integration\ReportsHttpTest.php" line="123" class="Tests\Integration\ReportsHttpTest" classname="Tests.Integration.ReportsHttpTest" assertions="42" time="2.606467"/>
+      </testsuite>
+      <testsuite name="Tests\Integration\ReportsHttpTest::test_current_revocation_blocks_queries_and_exports" tests="3" assertions="27" errors="0" failures="0" skipped="0" time="6.706302">
+        <testcase name="test_current_revocation_blocks_queries_and_exports with data set #0" file="C:\Repos\FresaPOSBack\tests\Integration\ReportsHttpTest.php" line="144" class="Tests\Integration\ReportsHttpTest" classname="Tests.Integration.ReportsHttpTest" assertions="9" time="1.821863"/>
+        <testcase name="test_current_revocation_blocks_queries_and_exports with data set #1" file="C:\Repos\FresaPOSBack\tests\Integration\ReportsHttpTest.php" line="144" class="Tests\Integration\ReportsHttpTest" classname="Tests.Integration.ReportsHttpTest" assertions="9" time="2.276966"/>
+        <testcase name="test_current_revocation_blocks_queries_and_exports with data set #2" file="C:\Repos\FresaPOSBack\tests\Integration\ReportsHttpTest.php" line="144" class="Tests\Integration\ReportsHttpTest" classname="Tests.Integration.ReportsHttpTest" assertions="9" time="2.607473"/>
+      </testsuite>
+      <testcase name="test_pin_employee_switch_uses_current_permissions_for_reports_and_exports" file="C:\Repos\FresaPOSBack\tests\Integration\ReportsHttpTest.php" line="167" class="Tests\Integration\ReportsHttpTest" classname="Tests.Integration.ReportsHttpTest" assertions="9" time="4.389950"/>
+      <testsuite name="Tests\Integration\ReportsHttpTest::test_internal_failures_do_not_expose_financial_sql_paths_or_secrets" tests="2" assertions="30" errors="0" failures="0" skipped="0" time="6.004986">
+        <testcase name="test_internal_failures_do_not_expose_financial_sql_paths_or_secrets with data set #0" file="C:\Repos\FresaPOSBack\tests\Integration\ReportsHttpTest.php" line="184" class="Tests\Integration\ReportsHttpTest" classname="Tests.Integration.ReportsHttpTest" assertions="15" time="2.838497"/>
+        <testcase name="test_internal_failures_do_not_expose_financial_sql_paths_or_secrets with data set #1" file="C:\Repos\FresaPOSBack\tests\Integration\ReportsHttpTest.php" line="184" class="Tests\Integration\ReportsHttpTest" classname="Tests.Integration.ReportsHttpTest" assertions="15" time="3.166488"/>
+      </testsuite>
+    </testsuite>
+    <testsuite name="Tests\Integration\CashPresentationHttpTest" file="C:\Repos\FresaPOSBack\tests\Integration\CashPresentationHttpTest.php" tests="1" assertions="10" errors="0" failures="0" skipped="0" time="2.453889">
+      <testcase name="test_authorized_cash_page_loads_each_local_presentation_resource_once" file="C:\Repos\FresaPOSBack\tests\Integration\CashPresentationHttpTest.php" line="10" class="Tests\Integration\CashPresentationHttpTest" classname="Tests.Integration.CashPresentationHttpTest" assertions="10" time="2.453889"/>
+    </testsuite>
+    <testsuite name="Tests\Integration\PosPresentationHttpTest" file="C:\Repos\FresaPOSBack\tests\Integration\PosPresentationHttpTest.php" tests="1" assertions="7" errors="0" failures="0" skipped="0" time="4.467607">
+      <testcase name="test_authorized_pos_loads_presentation_once_without_changing_access_control" file="C:\Repos\FresaPOSBack\tests\Integration\PosPresentationHttpTest.php" line="10" class="Tests\Integration\PosPresentationHttpTest" classname="Tests.Integration.PosPresentationHttpTest" assertions="7" time="4.467607"/>
+    </testsuite>
+    <testsuite name="Tests\Integration\PosFinancePresentationHttpTest" file="C:\Repos\FresaPOSBack\tests\Integration\PosFinancePresentationHttpTest.php" tests="1" assertions="7" errors="0" failures="0" skipped="0" time="2.505132">
+      <testcase name="test_real_pos_keeps_access_control_and_loads_financial_styles_once" file="C:\Repos\FresaPOSBack\tests\Integration\PosFinancePresentationHttpTest.php" line="10" class="Tests\Integration\PosFinancePresentationHttpTest" classname="Tests.Integration.PosFinancePresentationHttpTest" assertions="7" time="2.505132"/>
+    </testsuite>
+    <testsuite name="Tests\Integration\CatalogPresentationHttpTest" file="C:\Repos\FresaPOSBack\tests\Integration\CatalogPresentationHttpTest.php" tests="1" assertions="13" errors="0" failures="0" skipped="0" time="1.870784">
+      <testcase name="test_authenticated_catalog_pages_load_each_local_resource_once" file="C:\Repos\FresaPOSBack\tests\Integration\CatalogPresentationHttpTest.php" line="12" class="Tests\Integration\CatalogPresentationHttpTest" classname="Tests.Integration.CatalogPresentationHttpTest" assertions="13" time="1.870784"/>
+    </testsuite>
+  </testsuite>
+</testsuites>
