@@ -11,6 +11,7 @@ use Illuminate\Support\MessageBag;
 use Illuminate\Support\ViewErrorBag;
 use Modules\Users\Infrastructure\Persistence\Models\User;
 use PHPUnit\Framework\Attributes\DataProvider;
+use Tests\Support\AccountPresentationContract;
 use Tests\TestCase;
 
 class AuthPresentationTest extends TestCase
@@ -30,7 +31,7 @@ class AuthPresentationTest extends TestCase
             $new = file_get_contents(base_path('Modules/Auth/resources/views/'.$name.'.blade.php'));
             // Child components are compared separately, without SQL or an authenticated session.
             $render = fn (string $source) => Blade::render(str_replace(['<livewire:auth.login />', '<livewire:auth.sessions />'], '', $source), $this->fixtureData());
-            $this->assertSame($this->contracts($render($old)), $this->contracts($render($new)), $name);
+            $this->assertSame(AccountPresentationContract::from($render($old)), AccountPresentationContract::from($render($new)), $name);
         }
     }
 

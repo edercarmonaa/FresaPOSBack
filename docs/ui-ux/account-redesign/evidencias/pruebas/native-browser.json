@@ -1,0 +1,75 @@
+{
+  "checks": [
+    {
+      "name": "Navigation and native expansion make no HTTP requests",
+      "passed": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "PIN remains protected text and accepts leading zero",
+      "passed": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Other forms do not receive copied credentials",
+      "passed": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "No credential attributes are serialized",
+      "passed": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "No credentials stored in browser storage",
+      "passed": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Enter preserves POST endpoint CSRF and leading zero",
+      "passed": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Mock submission does not fabricate success",
+      "passed": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Navigation and native expansion make no HTTP requests",
+      "passed": true,
+      "engine": "edge"
+    },
+    {
+      "name": "PIN remains protected text and accepts leading zero",
+      "passed": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Other forms do not receive copied credentials",
+      "passed": true,
+      "engine": "edge"
+    },
+    {
+      "name": "No credential attributes are serialized",
+      "passed": true,
+      "engine": "edge"
+    },
+    {
+      "name": "No credentials stored in browser storage",
+      "passed": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Enter preserves POST endpoint CSRF and leading zero",
+      "passed": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Mock submission does not fabricate success",
+      "passed": true,
+      "engine": "edge"
+    }
+  ],
+  "errors": []
+}

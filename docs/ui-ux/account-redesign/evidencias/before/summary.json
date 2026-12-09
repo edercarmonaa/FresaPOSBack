@@ -1,0 +1,6031 @@
+{
+  "phase": "before",
+  "scope": "Fixtures públicas ficticias. Sin SQL, credenciales reales ni operaciones.",
+  "checks": [
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": false,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "No horizontal page overflow",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All credential fields protected and empty",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "All controls have labels",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Fixture text escaped",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    },
+    {
+      "name": "Header above navigation",
+      "passed": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1
+    }
+  ],
+  "errors": [],
+  "measurements": [
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 2153,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2209.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1008,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 2153,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2209.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1008,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 2153,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2209.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1008,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 2153,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2209.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 828,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 2153,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2209.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 828,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 2153,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2209.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 828,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 2153,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2209.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 696,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 2153,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2209.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 696,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 2153,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2209.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 696,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 2201,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2257.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 696,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 2201,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2257.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 696,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 2201,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2257.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 696,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 2227,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 125,
+      "table": 1665,
+      "forms": [
+        {
+          "top": 416,
+          "height": 317
+        },
+        {
+          "top": 753,
+          "height": 156
+        },
+        {
+          "top": 443,
+          "height": 135
+        },
+        {
+          "top": 1117,
+          "height": 226
+        },
+        {
+          "top": 1472,
+          "height": 135
+        },
+        {
+          "top": 2230.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 952,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 149,
+      "forms": [
+        {
+          "top": 263,
+          "height": 317
+        },
+        {
+          "top": 600,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 2227,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 125,
+      "table": 1665,
+      "forms": [
+        {
+          "top": 416,
+          "height": 317
+        },
+        {
+          "top": 753,
+          "height": 156
+        },
+        {
+          "top": 443,
+          "height": 135
+        },
+        {
+          "top": 1117,
+          "height": 226
+        },
+        {
+          "top": 1472,
+          "height": 135
+        },
+        {
+          "top": 2230.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 952,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 149,
+      "forms": [
+        {
+          "top": 263,
+          "height": 317
+        },
+        {
+          "top": 600,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 2227,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 125,
+      "table": 1665,
+      "forms": [
+        {
+          "top": 416,
+          "height": 317
+        },
+        {
+          "top": 753,
+          "height": 156
+        },
+        {
+          "top": 443,
+          "height": 135
+        },
+        {
+          "top": 1117,
+          "height": 226
+        },
+        {
+          "top": 1472,
+          "height": 135
+        },
+        {
+          "top": 2230.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 952,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 149,
+      "forms": [
+        {
+          "top": 263,
+          "height": 317
+        },
+        {
+          "top": 600,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 2530,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 170,
+      "table": 1973.796875,
+      "forms": [
+        {
+          "top": 481.796875,
+          "height": 317
+        },
+        {
+          "top": 818.796875,
+          "height": 156
+        },
+        {
+          "top": 1114.796875,
+          "height": 135
+        },
+        {
+          "top": 1441.796875,
+          "height": 226
+        },
+        {
+          "top": 1780.796875,
+          "height": 135
+        },
+        {
+          "top": 2587.296875,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 772,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "forms": [
+        {
+          "top": 321.796875,
+          "height": 317
+        },
+        {
+          "top": 658.796875,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 2530,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 170,
+      "table": 1973.796875,
+      "forms": [
+        {
+          "top": 481.796875,
+          "height": 317
+        },
+        {
+          "top": 818.796875,
+          "height": 156
+        },
+        {
+          "top": 1114.796875,
+          "height": 135
+        },
+        {
+          "top": 1441.796875,
+          "height": 226
+        },
+        {
+          "top": 1780.796875,
+          "height": 135
+        },
+        {
+          "top": 2587.296875,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 772,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "forms": [
+        {
+          "top": 321.796875,
+          "height": 317
+        },
+        {
+          "top": 658.796875,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 2530,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 170,
+      "table": 1973.796875,
+      "forms": [
+        {
+          "top": 481.796875,
+          "height": 317
+        },
+        {
+          "top": 818.796875,
+          "height": 156
+        },
+        {
+          "top": 1114.796875,
+          "height": 135
+        },
+        {
+          "top": 1441.796875,
+          "height": 226
+        },
+        {
+          "top": 1780.796875,
+          "height": 135
+        },
+        {
+          "top": 2587.296875,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 772,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "forms": [
+        {
+          "top": 321.796875,
+          "height": 317
+        },
+        {
+          "top": 658.796875,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 2153,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2209.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1008,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 2153,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2209.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1008,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 2153,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2209.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1008,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 2153,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2209.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 828,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 2153,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2209.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 828,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 2153,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2209.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 828,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 2153,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2209.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 696,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 2153,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2209.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 696,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 2153,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2209.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 696,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 2201,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2257.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 696,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 2201,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2257.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 696,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 2201,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "table": 1692,
+      "forms": [
+        {
+          "top": 485,
+          "height": 317
+        },
+        {
+          "top": 822,
+          "height": 135
+        },
+        {
+          "top": 485,
+          "height": 135
+        },
+        {
+          "top": 1144,
+          "height": 226
+        },
+        {
+          "top": 1499,
+          "height": 135
+        },
+        {
+          "top": 2257.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 696,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 210,
+      "forms": [
+        {
+          "top": 324,
+          "height": 317
+        },
+        {
+          "top": 661,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 2227,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 125,
+      "table": 1665,
+      "forms": [
+        {
+          "top": 416,
+          "height": 317
+        },
+        {
+          "top": 753,
+          "height": 156
+        },
+        {
+          "top": 443,
+          "height": 135
+        },
+        {
+          "top": 1117,
+          "height": 226
+        },
+        {
+          "top": 1472,
+          "height": 135
+        },
+        {
+          "top": 2230.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 952,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 149,
+      "forms": [
+        {
+          "top": 263,
+          "height": 317
+        },
+        {
+          "top": 600,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 2227,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 125,
+      "table": 1665,
+      "forms": [
+        {
+          "top": 416,
+          "height": 317
+        },
+        {
+          "top": 753,
+          "height": 156
+        },
+        {
+          "top": 443,
+          "height": 135
+        },
+        {
+          "top": 1117,
+          "height": 226
+        },
+        {
+          "top": 1472,
+          "height": 135
+        },
+        {
+          "top": 2230.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 952,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 149,
+      "forms": [
+        {
+          "top": 263,
+          "height": 317
+        },
+        {
+          "top": 600,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 2227,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 125,
+      "table": 1665,
+      "forms": [
+        {
+          "top": 416,
+          "height": 317
+        },
+        {
+          "top": 753,
+          "height": 156
+        },
+        {
+          "top": 443,
+          "height": 135
+        },
+        {
+          "top": 1117,
+          "height": 226
+        },
+        {
+          "top": 1472,
+          "height": 135
+        },
+        {
+          "top": 2230.5,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 952,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 149,
+      "forms": [
+        {
+          "top": 263,
+          "height": 317
+        },
+        {
+          "top": 600,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 2530,
+      "theme": "light",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 170,
+      "table": 1973.796875,
+      "forms": [
+        {
+          "top": 481.796875,
+          "height": 317
+        },
+        {
+          "top": 818.796875,
+          "height": 156
+        },
+        {
+          "top": 1114.796875,
+          "height": 135
+        },
+        {
+          "top": 1441.796875,
+          "height": 226
+        },
+        {
+          "top": 1780.796875,
+          "height": 135
+        },
+        {
+          "top": 2587.296875,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 772,
+      "theme": "light",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "forms": [
+        {
+          "top": 321.796875,
+          "height": 317
+        },
+        {
+          "top": 658.796875,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 2530,
+      "theme": "dark",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 170,
+      "table": 1973.796875,
+      "forms": [
+        {
+          "top": 481.796875,
+          "height": 317
+        },
+        {
+          "top": 818.796875,
+          "height": 156
+        },
+        {
+          "top": 1114.796875,
+          "height": 135
+        },
+        {
+          "top": 1441.796875,
+          "height": 226
+        },
+        {
+          "top": 1780.796875,
+          "height": 135
+        },
+        {
+          "top": 2587.296875,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 772,
+      "theme": "dark",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "forms": [
+        {
+          "top": 321.796875,
+          "height": 317
+        },
+        {
+          "top": 658.796875,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 2530,
+      "theme": "auto",
+      "view": "account",
+      "state": "list",
+      "allow": 1,
+      "header": 170,
+      "table": 1973.796875,
+      "forms": [
+        {
+          "top": 481.796875,
+          "height": 317
+        },
+        {
+          "top": 818.796875,
+          "height": 156
+        },
+        {
+          "top": 1114.796875,
+          "height": 135
+        },
+        {
+          "top": 1441.796875,
+          "height": 226
+        },
+        {
+          "top": 1780.796875,
+          "height": 135
+        },
+        {
+          "top": 2587.296875,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 772,
+      "theme": "auto",
+      "view": "password",
+      "state": "list",
+      "allow": 1,
+      "header": 194,
+      "forms": [
+        {
+          "top": 321.796875,
+          "height": 317
+        },
+        {
+          "top": 658.796875,
+          "height": 44
+        }
+      ]
+    }
+  ],
+  "engines": [
+    {
+      "engine": "chrome",
+      "version": "158.0.8127.108"
+    },
+    {
+      "engine": "edge",
+      "version": "158.0.4370.61"
+    }
+  ]
+}
