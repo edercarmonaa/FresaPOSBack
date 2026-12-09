@@ -1,51 +1,83 @@
-/* Navegacion superior por disclosures nativos; sin interceptar enlaces o Livewire. */
+﻿/* Disclosures de presentación; no intercepta destinos, HTTP ni Livewire. */
 (() => {
     'use strict';
     const root = document.documentElement;
     const mobile = matchMedia('(max-width: 1023px)');
     let preferencesReturn;
-    const visible = node => !!node.getClientRects().length && getComputedStyle(node).visibility !== 'hidden';
-    const closeGroups = except => document.querySelectorAll('.ui-nav-group[open]').forEach(group => { if (group !== except) group.open = false; });
+    const visible = node => !!node?.getClientRects().length && getComputedStyle(node).visibility !== 'hidden';
+    const disclosures = () => document.querySelectorAll('.ui-app-header .ui-shell-disclosure');
+    const closeGroups = except => disclosures().forEach(group => { if (group !== except) group.open = false; });
     const sync = () => {
         const toggle = document.querySelector('[data-ui-menu-toggle]');
         const expanded = !mobile.matches || root.dataset.uiNavOpen === 'true';
         toggle?.setAttribute('aria-expanded', String(expanded));
-        toggle?.setAttribute('aria-label', expanded ? 'Cerrar menu principal' : 'Abrir menu principal');
+        toggle?.setAttribute('aria-label', expanded ? 'Cerrar menú principal' : 'Abrir menú principal');
+        disclosures().forEach(group => group.querySelector('summary')?.setAttribute('aria-expanded', String(group.open)));
     };
-    const closeNavigation = () => { closeGroups();root.dataset.uiNavOpen = 'false';sync(); };
+    const closeNavigation = () => { closeGroups(); root.dataset.uiNavOpen = 'false'; sync(); };
+    const syncAppearance = () => {
+        const label = `Apariencia: ${{ auto: 'Automático', light: 'Claro', dark: 'Oscuro' }[window.FresaUITheme.get()]}`;
+        const trigger = document.querySelector('[data-ui-appearance]>summary');
+        trigger?.setAttribute('aria-label', label);
+        trigger?.setAttribute('title', label);
+    };
     document.addEventListener('toggle', event => {
         const group = event.target;
-        if (group instanceof HTMLDetailsElement && group.classList.contains('ui-nav-group') && group.open) closeGroups(group);
+        if (group instanceof HTMLDetailsElement && group.classList.contains('ui-shell-disclosure')) {
+            if (group.open) closeGroups(group);
+            sync();
+        }
     }, true);
     document.addEventListener('click', event => {
         if (!(event.target instanceof Element)) return;
-        if (event.target.closest('[data-ui-menu-toggle]')) {
-            root.dataset.uiNavOpen = root.dataset.uiNavOpen === 'true' ? 'false' : 'true';
-            if (root.dataset.uiNavOpen !== 'true') closeGroups();
-            sync();
-        } else if (!event.target.closest('#ui-navigation')) closeGroups();
-        if (event.target.closest('[data-ui-open-preferences]')) {
-            const dialog = document.getElementById('ui-preferences');
-            if (dialog && !dialog.open) { preferencesReturn = document.activeElement;dialog.showModal(); }
+        const target = event.target;
+        if (target.closest('[data-ui-menu-toggle]')) {
+            const opening = root.dataset.uiNavOpen !== 'true';
+            closeGroups(); root.dataset.uiNavOpen = String(opening); sync();
+            if (opening) document.querySelector('#ui-navigation summary, #ui-navigation a')?.focus();
+        } else if (target.closest('[data-ui-menu-close]') || target.closest('#ui-navigation a')) {
+            closeNavigation();
+            if (target.closest('[data-ui-menu-close]')) document.querySelector('[data-ui-menu-toggle]')?.focus();
+        } else if (!target.closest('.ui-shell-disclosure')) {
+            closeGroups();
         }
-        if (event.target.closest('[data-ui-close-preferences]')) document.getElementById('ui-preferences')?.close();
-        if (event.target.closest('[data-ui-reset-preferences]')) window.FresaUIPreferences.reset();
+        if (target.closest('[data-ui-open-preferences]')) {
+            const dialog = document.getElementById('ui-preferences');
+            if (dialog && !dialog.open) {
+                preferencesReturn = target.closest('details')?.querySelector('summary') || document.activeElement;
+                closeNavigation(); dialog.showModal();
+            }
+        }
+        if (target.closest('[data-ui-close-preferences]')) document.getElementById('ui-preferences')?.close();
+        if (target.closest('[data-ui-reset-preferences]')) window.FresaUIPreferences.reset();
     });
     document.addEventListener('focusin', event => {
-        if (event.target instanceof Element && !event.target.closest('#ui-navigation')) closeGroups();
+        if (!(event.target instanceof Element)) return;
+        closeGroups(event.target.closest('.ui-shell-disclosure'));
+        if (mobile.matches && root.dataset.uiNavOpen === 'true' && !event.target.closest('#ui-navigation, [data-ui-menu-toggle]')) {
+            root.dataset.uiNavOpen = 'false'; sync();
+        }
     });
     document.addEventListener('keydown', event => {
         if (event.key !== 'Escape') return;
-        const group = document.querySelector('.ui-nav-group[open]');
-        if (group) { event.preventDefault();group.open = false;group.querySelector('summary')?.focus(); }
+        const group = document.querySelector('.ui-app-header .ui-shell-disclosure[open]');
+        if (group) { event.preventDefault(); group.open = false; group.querySelector('summary')?.focus(); sync(); }
         else if (mobile.matches && root.dataset.uiNavOpen === 'true') {
-            event.preventDefault();closeNavigation();document.querySelector('[data-ui-menu-toggle]')?.focus();
+            event.preventDefault(); closeNavigation(); document.querySelector('[data-ui-menu-toggle]')?.focus();
         }
     });
     document.getElementById('ui-preferences')?.addEventListener('close', () => {
         if (preferencesReturn?.isConnected && visible(preferencesReturn)) preferencesReturn.focus();
     });
+    const header = document.getElementById('ui-app-header');
+    if (header) new ResizeObserver(() => {
+        const height = `${header.getBoundingClientRect().height}px`;
+        header.style.setProperty('--ui-shell-height', height);
+        root.style.setProperty('--ui-shell-height', height);
+    }).observe(header);
     mobile.addEventListener('change', closeNavigation);
     document.addEventListener('livewire:navigated', closeNavigation);
+    document.addEventListener('ui:preferences', syncAppearance);
+    syncAppearance();
     sync();
 })();

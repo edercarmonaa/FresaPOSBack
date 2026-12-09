@@ -26,11 +26,6 @@
 <body class="ui-page" data-ui-context="{{ $uiContext }}">
     <a class="ui-skip-link" href="#ui-main">Saltar al contenido</a>
     @include('layouts.partials.header')
-    @if ($uiHasNavigation)
-        <div class="ui-navigation" id="ui-navigation" role="navigation" aria-label="Menú principal">
-            {!! $uiNavigation !!}
-        </div>
-    @endif
     <div class="ui-shell">
         <main id="ui-main" tabindex="-1" class="ui-content {{ $uiContext === 'pos' ? 'ui-legacy-light' : '' }} @yield('mainClass', 'mx-auto max-w-4xl p-8')">
             @yield('content')

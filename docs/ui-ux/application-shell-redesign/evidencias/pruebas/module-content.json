@@ -1,0 +1,213 @@
+{
+    "scope": "Contenido main de fixtures idénticas antes\/después; no CSS ni operaciones reales.",
+    "pages": [
+        {
+            "page": "account-real.html",
+            "identical": true,
+            "sha256": {
+                "before": "817e77a0d8d0d9b0d392df72739d6f4eed8e1fc2d2211b59ebdfb200b8664758",
+                "after": "817e77a0d8d0d9b0d392df72739d6f4eed8e1fc2d2211b59ebdfb200b8664758"
+            }
+        },
+        {
+            "page": "auth-account.html",
+            "identical": true,
+            "sha256": {
+                "before": "32ca00c5a2af4ef6f6b4424d1883744ec8c81f8f773497fb9322accb6e942ed4",
+                "after": "32ca00c5a2af4ef6f6b4424d1883744ec8c81f8f773497fb9322accb6e942ed4"
+            }
+        },
+        {
+            "page": "auth-admin.html",
+            "identical": true,
+            "sha256": {
+                "before": "32ca00c5a2af4ef6f6b4424d1883744ec8c81f8f773497fb9322accb6e942ed4",
+                "after": "32ca00c5a2af4ef6f6b4424d1883744ec8c81f8f773497fb9322accb6e942ed4"
+            }
+        },
+        {
+            "page": "auth-password.html",
+            "identical": true,
+            "sha256": {
+                "before": "32ca00c5a2af4ef6f6b4424d1883744ec8c81f8f773497fb9322accb6e942ed4",
+                "after": "32ca00c5a2af4ef6f6b4424d1883744ec8c81f8f773497fb9322accb6e942ed4"
+            }
+        },
+        {
+            "page": "cash-desk.html",
+            "identical": true,
+            "sha256": {
+                "before": "32ca00c5a2af4ef6f6b4424d1883744ec8c81f8f773497fb9322accb6e942ed4",
+                "after": "32ca00c5a2af4ef6f6b4424d1883744ec8c81f8f773497fb9322accb6e942ed4"
+            }
+        },
+        {
+            "page": "cash-real.html",
+            "identical": true,
+            "sha256": {
+                "before": "e7ca6994b2402ce2ba70c8f6fc771c6cbc263d433cb6ac2bec1c958b9a1c6f05",
+                "after": "e7ca6994b2402ce2ba70c8f6fc771c6cbc263d433cb6ac2bec1c958b9a1c6f05"
+            }
+        },
+        {
+            "page": "catalog-products.html",
+            "identical": true,
+            "sha256": {
+                "before": "32ca00c5a2af4ef6f6b4424d1883744ec8c81f8f773497fb9322accb6e942ed4",
+                "after": "32ca00c5a2af4ef6f6b4424d1883744ec8c81f8f773497fb9322accb6e942ed4"
+            }
+        },
+        {
+            "page": "guest.html",
+            "identical": true,
+            "sha256": {
+                "before": "befff2a03527943055c5b9b7c88887a4e8454dc572de9e5947b9a83e0e09d58f",
+                "after": "befff2a03527943055c5b9b7c88887a4e8454dc572de9e5947b9a83e0e09d58f"
+            }
+        },
+        {
+            "page": "long-name.html",
+            "identical": true,
+            "sha256": {
+                "before": "aec7b4b355d45444ba03f36ef9670fa09213e523a04db5c2c1f202b1a8cca707",
+                "after": "aec7b4b355d45444ba03f36ef9670fa09213e523a04db5c2c1f202b1a8cca707"
+            }
+        },
+        {
+            "page": "password-real.html",
+            "identical": true,
+            "sha256": {
+                "before": "934343ba08599af0760189ba1552cd5d2df6154903ad4c7aca2908e834c40cd2",
+                "after": "934343ba08599af0760189ba1552cd5d2df6154903ad4c7aca2908e834c40cd2"
+            }
+        },
+        {
+            "page": "permissions-cashier.html",
+            "identical": true,
+            "sha256": {
+                "before": "ca9fafc998cab113ae40b3f908ffce236864137c716da715c701dceaf683c125",
+                "after": "ca9fafc998cab113ae40b3f908ffce236864137c716da715c701dceaf683c125"
+            }
+        },
+        {
+            "page": "permissions-none.html",
+            "identical": true,
+            "sha256": {
+                "before": "ca9fafc998cab113ae40b3f908ffce236864137c716da715c701dceaf683c125",
+                "after": "ca9fafc998cab113ae40b3f908ffce236864137c716da715c701dceaf683c125"
+            }
+        },
+        {
+            "page": "permissions-reports.html",
+            "identical": true,
+            "sha256": {
+                "before": "ca9fafc998cab113ae40b3f908ffce236864137c716da715c701dceaf683c125",
+                "after": "ca9fafc998cab113ae40b3f908ffce236864137c716da715c701dceaf683c125"
+            }
+        },
+        {
+            "page": "pos-real.html",
+            "identical": true,
+            "sha256": {
+                "before": "1b47e57b7d359b937527eb7530ea543b16d1b06670c443b746c146d3fa242d3f",
+                "after": "1b47e57b7d359b937527eb7530ea543b16d1b06670c443b746c146d3fa242d3f"
+            }
+        },
+        {
+            "page": "report-cash-movements.html",
+            "identical": true,
+            "sha256": {
+                "before": "4c530b00cbe77b341c377760316530ab852c1f3a0df069dea4dcce79c4c58a88",
+                "after": "4c530b00cbe77b341c377760316530ab852c1f3a0df069dea4dcce79c4c58a88"
+            }
+        },
+        {
+            "page": "report-cash-reconciliations.html",
+            "identical": true,
+            "sha256": {
+                "before": "2a1dc29f73a021f3b77f682da6c969fe1958cdb213fcdabb5bf0d58792c02fc0",
+                "after": "2a1dc29f73a021f3b77f682da6c969fe1958cdb213fcdabb5bf0d58792c02fc0"
+            }
+        },
+        {
+            "page": "report-cash-sessions.html",
+            "identical": true,
+            "sha256": {
+                "before": "afa0519202538240b0c8999d668b6cf0274c1f96416df2ed097b9aa6a01e8e07",
+                "after": "afa0519202538240b0c8999d668b6cf0274c1f96416df2ed097b9aa6a01e8e07"
+            }
+        },
+        {
+            "page": "report-corrections.html",
+            "identical": true,
+            "sha256": {
+                "before": "f5aa7b67548fff216e12ec38ea26ab98c05267e631ca6c338ac93daa591ffc09",
+                "after": "f5aa7b67548fff216e12ec38ea26ab98c05267e631ca6c338ac93daa591ffc09"
+            }
+        },
+        {
+            "page": "report-discounts.html",
+            "identical": true,
+            "sha256": {
+                "before": "7d293cd3033b0c1ad5f37a456cedae6f82dd2da7e3a584edd80fc443b00000bb",
+                "after": "7d293cd3033b0c1ad5f37a456cedae6f82dd2da7e3a584edd80fc443b00000bb"
+            }
+        },
+        {
+            "page": "report-payments.html",
+            "identical": true,
+            "sha256": {
+                "before": "154bac4cde677f8b18cfcf5173685c94b130a57dba1a375d5ce9848dcf66c741",
+                "after": "154bac4cde677f8b18cfcf5173685c94b130a57dba1a375d5ce9848dcf66c741"
+            }
+        },
+        {
+            "page": "report-products.html",
+            "identical": true,
+            "sha256": {
+                "before": "4b4b19115b584fd98d4695d89457555fe2026a5bbcf101e75f90b1f48520003a",
+                "after": "4b4b19115b584fd98d4695d89457555fe2026a5bbcf101e75f90b1f48520003a"
+            }
+        },
+        {
+            "page": "report-sales.html",
+            "identical": true,
+            "sha256": {
+                "before": "699a3d9bb7e5c10868ab1d800b697e78774cb916f75e4b19c20309ad9e5b868a",
+                "after": "699a3d9bb7e5c10868ab1d800b697e78774cb916f75e4b19c20309ad9e5b868a"
+            }
+        },
+        {
+            "page": "report-summary.html",
+            "identical": true,
+            "sha256": {
+                "before": "1c782be096f7db54ccb4a261464d299447ccae441cfac6455db357e77f4859f7",
+                "after": "1c782be096f7db54ccb4a261464d299447ccae441cfac6455db357e77f4859f7"
+            }
+        },
+        {
+            "page": "reports-index.html",
+            "identical": true,
+            "sha256": {
+                "before": "32ca00c5a2af4ef6f6b4424d1883744ec8c81f8f773497fb9322accb6e942ed4",
+                "after": "32ca00c5a2af4ef6f6b4424d1883744ec8c81f8f773497fb9322accb6e942ed4"
+            }
+        },
+        {
+            "page": "sales-pos.html",
+            "identical": true,
+            "sha256": {
+                "before": "6a837bcca72a3d23f11e07d170f613be8031442b2c4e5886006a6f9d09aaf68d",
+                "after": "6a837bcca72a3d23f11e07d170f613be8031442b2c4e5886006a6f9d09aaf68d"
+            }
+        },
+        {
+            "page": "sales-reasons.html",
+            "identical": true,
+            "sha256": {
+                "before": "32ca00c5a2af4ef6f6b4424d1883744ec8c81f8f773497fb9322accb6e942ed4",
+                "after": "32ca00c5a2af4ef6f6b4424d1883744ec8c81f8f773497fb9322accb6e942ed4"
+            }
+        }
+    ]
+}

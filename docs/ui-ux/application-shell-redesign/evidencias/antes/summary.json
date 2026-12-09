@@ -1,0 +1,5347 @@
+{
+  "phase": "before",
+  "scope": "HTML Blade real, fixtures en memoria, sin SQL ni operaciones. Solicitudes externas y POST bloqueadas.",
+  "checks": [
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "account-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "catalog-products"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "pos-real"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "report-summary"
+    },
+    {
+      "name": "No page overflow",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "Main follows shell",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "account-real"
+    },
+    {
+      "name": "One brand and logout",
+      "pass": true,
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "account-real"
+    }
+  ],
+  "measurements": [
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "chrome",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "catalog-products",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "pos-real",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "report-summary",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "account-real",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "catalog-products",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "pos-real",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "report-summary",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "account-real",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "catalog-products",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "pos-real",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "report-summary",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "chrome",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "account-real",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1920,
+      "height": 1080,
+      "theme": "auto",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1440,
+      "height": 900,
+      "theme": "auto",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1366,
+      "height": 768,
+      "theme": "auto",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "light",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "dark",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 1024,
+      "height": 768,
+      "theme": "auto",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 133,
+      "mainTop": 133
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "dark",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "catalog-products",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "pos-real",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "report-summary",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "edge",
+      "width": 768,
+      "height": 1024,
+      "theme": "auto",
+      "screen": "account-real",
+      "header": 72,
+      "shellBottom": 72,
+      "mainTop": 72
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "catalog-products",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "pos-real",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "report-summary",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "screen": "account-real",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "catalog-products",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "pos-real",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "report-summary",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "screen": "account-real",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "catalog-products",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "pos-real",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "report-summary",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    },
+    {
+      "engine": "edge",
+      "width": 390,
+      "height": 844,
+      "theme": "auto",
+      "screen": "account-real",
+      "header": 125,
+      "shellBottom": 125,
+      "mainTop": 125
+    }
+  ],
+  "errors": [],
+  "engines": [
+    {
+      "engine": "chrome",
+      "version": "158.0.8127.108"
+    },
+    {
+      "engine": "edge",
+      "version": "158.0.4370.61"
+    }
+  ]
+}

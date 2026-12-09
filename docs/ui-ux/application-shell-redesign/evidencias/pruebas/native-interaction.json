@@ -1,0 +1,261 @@
+{
+  "scope": "Interacción nativa con Blade estático; GET resuelto en memoria, POST interceptado con 204; sin servidor operativo ni datos reales.",
+  "checks": [
+    {
+      "name": "Tab reaches first submenu link",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Opening another disclosure closes previous",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Active catalog persists while exploring sales",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Escape restores trigger focus",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Menu interaction makes no HTTP navigation",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Theme persists after reload: dark",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Theme trigger exposes selected mode: dark",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Theme persists after reload: light",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Theme trigger exposes selected mode: light",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Theme persists after reload: auto",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Theme trigger exposes selected mode: auto",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Preferences closes to visible appearance trigger",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "All non-theme preferences persist",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Reset keeps original defaults and storage key",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Sticky header remains above content",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Direct cash link performs native GET",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Touch opens temporary navigation",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Background scroll locked only while drawer open",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Close button restores focus and scrolling",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Backdrop closes navigation",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Keyboard leaving navigation closes panel",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Resize clears transient navigation state",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Long identity is escaped and fully available",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Native logout retains POST endpoint and CSRF",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Intercepted logout creates no fake success",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Tab reaches first submenu link",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Opening another disclosure closes previous",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Active catalog persists while exploring sales",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Escape restores trigger focus",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Menu interaction makes no HTTP navigation",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Theme persists after reload: dark",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Theme trigger exposes selected mode: dark",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Theme persists after reload: light",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Theme trigger exposes selected mode: light",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Theme persists after reload: auto",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Theme trigger exposes selected mode: auto",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Preferences closes to visible appearance trigger",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "All non-theme preferences persist",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Reset keeps original defaults and storage key",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Sticky header remains above content",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Direct cash link performs native GET",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Touch opens temporary navigation",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Background scroll locked only while drawer open",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Close button restores focus and scrolling",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Backdrop closes navigation",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Keyboard leaving navigation closes panel",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Resize clears transient navigation state",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Long identity is escaped and fully available",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Native logout retains POST endpoint and CSRF",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Intercepted logout creates no fake success",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "No JavaScript errors",
+      "pass": true,
+      "engine": "both"
+    }
+  ],
+  "errors": []
+}

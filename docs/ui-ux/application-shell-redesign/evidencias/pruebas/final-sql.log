@@ -1,0 +1,11 @@
+PHPUnit 12.5.43 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.3.36
+Configuration: C:\Repos\FresaPOSBack\phpunit.xml
+
+................................................................. 65 / 70 ( 92%)
+.....                                                             70 / 70 (100%)
+
+Time: 03:49.374, Memory: 96.00 MB
+
+[30;42mOK (70 tests, 659 assertions)[0m
