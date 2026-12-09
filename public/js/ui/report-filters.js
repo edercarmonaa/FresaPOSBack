@@ -17,8 +17,8 @@
 /* Aviso visual local: distingue selecciones modificadas del reporte aplicado. */
 (() => {
     'use strict';
-    const form = document.querySelector('.ui-report-commercial-page form.report-filters');
-    const notice = document.querySelector('.ui-report-commercial-page [data-report-draft]');
+    const form = document.querySelector(':is(.ui-report-commercial-page,.ui-report-cash-page) form.report-filters');
+    const notice = document.querySelector(':is(.ui-report-commercial-page,.ui-report-cash-page) [data-report-draft]');
     if (!form || !notice) return;
     const values = () => JSON.stringify([...new FormData(form)].sort(([a], [b]) => a.localeCompare(b)));
     const applied = values();

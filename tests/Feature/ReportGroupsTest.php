@@ -22,7 +22,7 @@ class ReportGroupsTest extends TestCase
         $groups = [
             'summary' => ['summary', []],
             'sales' => ['sales', ['sales' => 'Ventas', 'products' => 'Productos más vendidos', 'payments' => 'Métodos de pago']],
-            'cash' => ['cash-movements', ['cash-movements' => 'Movimientos de efectivo', 'cash-sessions' => 'Sesiones Cash', 'cash-reconciliations' => 'Arqueos y cierres', 'discounts' => 'Descuentos', 'corrections' => 'Correcciones']],
+            'cash' => ['cash-movements', ['cash-movements' => 'Movimientos de efectivo', 'cash-sessions' => 'Sesiones de caja', 'cash-reconciliations' => 'Arqueos y cierres', 'discounts' => 'Descuentos', 'corrections' => 'Correcciones']],
         ];
         $cases = [];
         foreach ($groups as $group => [$entry, $tabs]) {

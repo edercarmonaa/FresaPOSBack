@@ -12,7 +12,7 @@ use Modules\Reports\Domain\ReportDefinition;
 use Modules\Users\Infrastructure\Persistence\Models\User;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\Fixtures\ReportsRedesign\ReportFixture;
-use Tests\Support\CommercialReportContract;
+use Tests\Support\CashReportContract;
 use Tests\Support\ReportRedesignContract;
 use Tests\TestCase;
 
@@ -40,7 +40,7 @@ class ReportDashboardTest extends TestCase
         $values = ['data' => ReportFixture::make($report, $state), 'filterOptions' => ReportFixture::choices()];
         $before = Blade::render(file_get_contents(base_path('tests/Fixtures/ReportsRedesign/index-before.blade.php')), $values);
         $after = view('reports::index', $values)->render();
-        $this->assertSame(CommercialReportContract::from($before), CommercialReportContract::from($after));
+        $this->assertSame(CashReportContract::from($before), CashReportContract::from($after));
         $this->assertStringNotContainsString('<script>alert(', $after);
     }
 

@@ -11,7 +11,7 @@ use Modules\Reports\Domain\ReportDefinition;
 use Modules\Users\Infrastructure\Persistence\Models\User;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\Fixtures\UI05\ReportFixture;
-use Tests\Support\CommercialReportContract;
+use Tests\Support\CashReportContract;
 use Tests\Support\DecimalPresentationExpectations;
 use Tests\Support\ReportCriteriaExpectations;
 use Tests\Support\ReportFilterExpectations;
@@ -45,7 +45,7 @@ class ReportPresentationTest extends TestCase
             $expected = ReportFilterExpectations::html(ReportNavigationExpectations::html(DecimalPresentationExpectations::html($old), $report), $data['data']->filters);
             $expected = ReportCriteriaExpectations::html($expected);
             $expected = ThousandsExpectations::html($expected);
-            $this->assertSame(CommercialReportContract::from($expected), CommercialReportContract::from($new), $report.' total '.$total);
+            $this->assertSame(CashReportContract::from($expected), CashReportContract::from($new), $report.' total '.$total);
         }
     }
 

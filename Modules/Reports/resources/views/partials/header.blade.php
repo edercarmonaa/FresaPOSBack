@@ -1,7 +1,8 @@
 <header class="ui-report-heading report-header">
     <div>
         <p class="report-eyebrow">Reportes / {{ \Modules\Reports\Http\ReportNavigation::GROUPS[\Modules\Reports\Http\ReportNavigation::group($data->report)]['label'] }}</p>
-        <h1 class="ui-report-title">{{ $data->report === 'summary' ? 'Resumen de operaciones' : ($data->report === 'products' ? 'Productos más vendidos' : $data->title) }}</h1>
+        <h1 class="ui-report-title">{{ $data->report === 'summary' ? 'Resumen de operaciones' : ($data->report === 'products' ? 'Productos más vendidos' : ($data->report === 'cash-sessions' ? 'Sesiones de caja' : $data->title)) }}</h1>
+        @if($cashUi??false)<p class="report-description">{{ match($data->report){'cash-movements'=>'Entradas y salidas manuales; flujo separado de las ventas.','cash-sessions'=>'Aperturas, responsables y cierres de cada turno.','cash-reconciliations'=>'Instantáneas de cierres confirmados y diferencias firmadas.','discounts'=>'Descuentos confirmados y trazabilidad de sus autorizaciones.',default=>'Correcciones de operaciones originales y cambios confirmados.'} }}</p>@endif
         @if($commercial??false)<p class="report-description">{{ match($data->report){'sales'=>'Operaciones comerciales y sus importes confirmados.','products'=>'Unidades e importe bruto de productos; conserva nombres y categorías históricos.',default=>'Importes aplicados, pagos mixtos y conciliación de ventas con pagos.'} }}</p>@endif
         <p class="report-context"><span>{{ $filters['from'] }} al {{ $filters['until'] }}</span><span>{{ $data->timezone }}</span><span>Generado {{ $presentation::value($data->generatedAt,'datetime',$data->timezone) }}</span></p>
     </div>

@@ -10,12 +10,10 @@
         <div class="report-filter-main">
             <label>Período<select class="ui-select" name="range" data-report-range>@foreach(['today'=>'Hoy','yesterday'=>'Ayer','last_seven_days'=>'Últimos siete días','current_month'=>'Mes actual','previous_month'=>'Mes anterior','custom'=>'Personalizado'] as $value=>$label)<option value="{{ $value }}" @selected($value===$selectedPeriod)>{{ $label }}</option>@endforeach</select></label>
             @foreach($mainFields as $field)@include('reports::partials.filter-field')@endforeach
+            @if($cashUi??false)@include('reports::partials.date-fields')@endif
             <div class="report-filter-actions"><button class="report-action primary ui-button ui-button--primary" type="submit"><x-ui.icon name="search" />Consultar</button><a class="report-action ui-button ui-button--secondary" href="{{ route('reports.show',['report'=>$data->report]) }}">Limpiar</a></div>
         </div>
-        <div class="report-date-fields">
-            <label data-report-date-field @if($selectedPeriod!=='custom') hidden @endif>Desde<input class="ui-input" type="date" name="from" value="{{ $filters['from'] }}" data-report-date required @disabled($selectedPeriod!=='custom')></label>
-            <label data-report-date-field @if($selectedPeriod!=='custom') hidden @endif>Hasta<input class="ui-input" type="date" name="until" value="{{ $filters['until'] }}" data-report-date required @disabled($selectedPeriod!=='custom')></label>
-        </div>
+        @unless($cashUi??false)@include('reports::partials.date-fields')@endunless
         <details class="report-advanced" data-report-advanced @if($advancedActive || ($filters['sort']??'')!==$definitions::sorts($data->report)[0] || ($filters['direction']??'desc')!=='desc') open @endif>
             <summary><x-ui.icon name="settings" /><span>Filtros avanzados</span><span class="report-help">{{ count($advancedActive) ? count($advancedActive).' activos' : 'Opcionales' }}</span></summary>
             <div class="report-advanced-fields">
@@ -28,6 +26,6 @@
     @if($activeFields)
         <ul class="report-active-filters" aria-label="Filtros activos">@foreach($activeFields as $field)<li><span>{{ $selectLabels[$field]??$filterLabels[$field]??$field }}:</span> {{ $selects[$field][$filters[$field]]??$filters[$field] }}</li>@endforeach</ul>
     @endif
-    <p class="report-help report-filter-help">Hasta 366 días. El tipo de pago incluye ventas que usaron ese método, también en pagos mixtos.</p>
-    @if($commercial??false)<p class="report-draft" data-report-draft hidden role="status">Hay cambios sin consultar. Las exportaciones conservan los filtros del reporte aplicado.</p>@endif
+    <p class="report-help report-filter-help">Hasta 366 días.@if(!($cashUi??false) || in_array('payment_method',$filterFields,true)) El tipo de pago incluye ventas que usaron ese método, también en pagos mixtos.@endif</p>
+    @if(($commercial??false) || ($cashUi??false))<p class="report-draft" data-report-draft hidden role="status">Hay cambios sin consultar. Las exportaciones conservan los filtros del reporte aplicado.</p>@endif
 </section>

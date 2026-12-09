@@ -15,6 +15,7 @@ use Modules\Users\Infrastructure\Persistence\Models\User;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\Fixtures\ReportsRedesign\CommercialFixture;
 use Tests\Fixtures\ReportsRedesign\ReportFixture;
+use Tests\Support\CashReportContract;
 use Tests\Support\CommercialReportContract;
 use Tests\TestCase;
 
@@ -119,7 +120,7 @@ class CommercialReportPresentationTest extends TestCase
         View::addNamespace('commercial_before', base_path('tests/Fixtures/ReportsRedesign/CommercialBefore'));
         foreach (array_diff(array_keys(ReportDefinition::NAMES), ['sales', 'products', 'payments']) as $report) {
             $data = ReportFixture::make($report);
-            $this->assertSame(CommercialReportContract::from(view('commercial_before::index', compact('data'))->render()), CommercialReportContract::from(view('reports::index', compact('data'))->render()));
+            $this->assertSame(CashReportContract::from(view('commercial_before::index', compact('data'))->render()), CashReportContract::from(view('reports::index', compact('data'))->render()));
         }
     }
 
