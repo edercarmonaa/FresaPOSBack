@@ -22,6 +22,7 @@
             </div>
         </details>
         @auth('web')
+            @unless(request()->routeIs('login'))
             <details class="ui-shell-disclosure ui-user-menu" data-ui-user-menu>
                 <summary class="ui-user-trigger" aria-controls="ui-user-options" aria-label="Opciones de {{ auth('web')->user()->name }}" title="{{ auth('web')->user()->name }}">
                     <span class="ui-user-avatar" aria-hidden="true">{{ mb_strtoupper(mb_substr(auth('web')->user()->name, 0, 1)) }}</span>
@@ -35,6 +36,7 @@
                     </form>
                 </div>
             </details>
+            @endunless
         @endauth
     </div>
 </header>

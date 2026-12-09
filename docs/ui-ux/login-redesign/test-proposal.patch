@@ -1,0 +1,70 @@
+diff --git a/tests/Feature/BootstrapTest.php b/tests/Feature/BootstrapTest.php
+index 2edb638..8e315db 100644
+--- a/tests/Feature/BootstrapTest.php
++++ b/tests/Feature/BootstrapTest.php
+@@ -11,7 +11,8 @@ class BootstrapTest extends TestCase
+ {
+     public function test_application_and_layout_boot_with_local_livewire_assets(): void
+     {
+-        $response = $this->get('/');
++        $this->get('/')->assertRedirect(route('login'));
++        $response = $this->get('/login');
+ 
+         $response->assertOk()
+             ->assertSee('FresaPOS')
+diff --git a/tests/Feature/DesignSystemRenderingTest.php b/tests/Feature/DesignSystemRenderingTest.php
+index 206e92f..4c0852c 100644
+--- a/tests/Feature/DesignSystemRenderingTest.php
++++ b/tests/Feature/DesignSystemRenderingTest.php
+@@ -59,7 +59,8 @@ public function test_table_has_caption_and_keyboard_accessible_scroll_region():
+ 
+     public function test_existing_application_loads_the_local_design_system_in_ui03(): void
+     {
+-        $this->get('/')->assertOk()
++        $this->get('/')->assertRedirect(route('login'));
++        $this->get('/login')->assertOk()
+             ->assertSee('/css/ui/tokens.css', false)
+             ->assertSee('/css/ui/components.css', false)
+             ->assertSee('/css/ui/layouts.css', false)
+diff --git a/tests/Feature/LayoutNavigationTest.php b/tests/Feature/LayoutNavigationTest.php
+index 1bceb3a..2c7a65d 100644
+--- a/tests/Feature/LayoutNavigationTest.php
++++ b/tests/Feature/LayoutNavigationTest.php
+@@ -87,7 +87,8 @@ public function test_login_keeps_form_contract_and_auth_layout(): void
+ 
+     public function test_shared_layout_retains_livewire_and_accessible_preferences(): void
+     {
+-        $this->get('/')->assertOk()
++        $this->get('/')->assertRedirect(route('login'));
++        $this->get('/login')->assertOk()
+             ->assertSee('href="#ui-main"', false)
+             ->assertSee('id="ui-main"', false)
+             ->assertSee('aria-labelledby="ui-preferences-title"', false)
+diff --git a/tests/Feature/ApiConventionsTest.php b/tests/Feature/ApiConventionsTest.php
+index 941f1eb..18930fe 100644
+--- a/tests/Feature/ApiConventionsTest.php
++++ b/tests/Feature/ApiConventionsTest.php
+@@ -274,7 +274,8 @@ public function test_explicit_report_is_not_silenced_even_when_request_succeeds(
+     public function test_web_and_livewire_retain_native_behavior_but_json_errors_use_convention(): void
+     {
+         config(['app.debug' => false]);
+-        $this->get('/')->assertOk()->assertHeaderMissing('X-Request-Id')->assertSee('data-csrf', false);
++        $this->get('/')->assertRedirect(route('login'));
++        $this->get('/login')->assertOk()->assertHeaderMissing('X-Request-Id')->assertSee('data-csrf', false);
+         $this->get('/up')->assertOk()->assertHeaderMissing('X-Request-Id');
+         $this->get('/_test/web-error')->assertStatus(500)->assertHeaderMissing('X-Request-Id')->assertHeader('Content-Type', 'text/html; charset=utf-8');
+         $this->getJson('/_test/web-error')->assertStatus(500)->assertJsonPath('code', 'INTERNAL_ERROR')->assertHeaderMissing('X-Request-Id');
+diff --git a/tests/Feature/AdminComponentsTest.php b/tests/Feature/AdminComponentsTest.php
+index 34a2e7d..db65da8 100644
+--- a/tests/Feature/AdminComponentsTest.php
++++ b/tests/Feature/AdminComponentsTest.php
+@@ -40,7 +40,8 @@ public function test_assets_are_opt_in_and_pushed_once_for_multiple_components()
+         $html = Blade::render('<x-ui.filters>Filtros</x-ui.filters><x-ui.pagination>Controles</x-ui.pagination><x-ui.state title="Vacío" />@stack("styles")@stack("scripts")');
+         $this->assertSame(1, substr_count($html, '/css/ui/admin.css'));
+         $this->assertSame(1, substr_count($html, '/js/ui/admin.js'));
+-        $this->get('/')->assertOk()->assertDontSee('/css/ui/admin.css', false)->assertDontSee('/js/ui/admin.js', false);
++        $this->get('/')->assertRedirect(route('login'));
++        $this->get('/login')->assertOk()->assertDontSee('/css/ui/admin.css', false)->assertDontSee('/js/ui/admin.js', false);
+     }
+ 
+     public function test_pagination_and_filters_preserve_caller_actions_without_generating_them(): void

@@ -40,7 +40,8 @@ class AdminComponentsTest extends TestCase
         $html = Blade::render('<x-ui.filters>Filtros</x-ui.filters><x-ui.pagination>Controles</x-ui.pagination><x-ui.state title="Vacío" />@stack("styles")@stack("scripts")');
         $this->assertSame(1, substr_count($html, '/css/ui/admin.css'));
         $this->assertSame(1, substr_count($html, '/js/ui/admin.js'));
-        $this->get('/')->assertOk()->assertDontSee('/css/ui/admin.css', false)->assertDontSee('/js/ui/admin.js', false);
+        $this->get('/')->assertRedirect(route('login'));
+        $this->get('/login')->assertOk()->assertDontSee('/css/ui/admin.css', false)->assertDontSee('/js/ui/admin.js', false);
     }
 
     public function test_pagination_and_filters_preserve_caller_actions_without_generating_them(): void

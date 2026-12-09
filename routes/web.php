@@ -2,4 +2,5 @@
 
 use Illuminate\Support\Facades\Route;
 
-Route::view('/', 'welcome');
+Route::get('/', fn () => redirect()->route('auth.account'))
+    ->middleware(['auth.no-store', 'auth.access.web']);

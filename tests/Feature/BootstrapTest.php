@@ -11,7 +11,8 @@ class BootstrapTest extends TestCase
 {
     public function test_application_and_layout_boot_with_local_livewire_assets(): void
     {
-        $response = $this->get('/');
+        $this->get('/')->assertRedirect(route('login'));
+        $response = $this->get('/login');
 
         $response->assertOk()
             ->assertSee('FresaPOS')

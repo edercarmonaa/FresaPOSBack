@@ -1,0 +1,7 @@
+﻿{
+    "url":  "http://127.0.0.1:8080/",
+    "status":  302,
+    "location":  "http://127.0.0.1:8080/login",
+    "cacheControl":  "no-store, private",
+    "authentication":  "anonymous; no credentials"
+}

@@ -87,7 +87,8 @@ class LayoutNavigationTest extends TestCase
 
     public function test_shared_layout_retains_livewire_and_accessible_preferences(): void
     {
-        $this->get('/')->assertOk()
+        $this->get('/')->assertRedirect(route('login'));
+        $this->get('/login')->assertOk()
             ->assertSee('href="#ui-main"', false)
             ->assertSee('id="ui-main"', false)
             ->assertSee('aria-labelledby="ui-preferences-title"', false)

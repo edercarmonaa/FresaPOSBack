@@ -274,7 +274,8 @@ class ApiConventionsTest extends TestCase
     public function test_web_and_livewire_retain_native_behavior_but_json_errors_use_convention(): void
     {
         config(['app.debug' => false]);
-        $this->get('/')->assertOk()->assertHeaderMissing('X-Request-Id')->assertSee('data-csrf', false);
+        $this->get('/')->assertRedirect(route('login'));
+        $this->get('/login')->assertOk()->assertHeaderMissing('X-Request-Id')->assertSee('data-csrf', false);
         $this->get('/up')->assertOk()->assertHeaderMissing('X-Request-Id');
         $this->get('/_test/web-error')->assertStatus(500)->assertHeaderMissing('X-Request-Id')->assertHeader('Content-Type', 'text/html; charset=utf-8');
         $this->getJson('/_test/web-error')->assertStatus(500)->assertJsonPath('code', 'INTERNAL_ERROR')->assertHeaderMissing('X-Request-Id');

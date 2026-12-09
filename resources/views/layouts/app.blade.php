@@ -20,7 +20,7 @@
 </head>
 @php
     $uiContext = request()->routeIs('sales.pos') ? 'pos' : (request()->routeIs('login', 'auth.password') ? 'auth' : 'admin');
-    $uiNavigation = view('layouts.partials.navigation')->render();
+    $uiNavigation = request()->routeIs('login') ? '' : view('layouts.partials.navigation')->render();
     $uiHasNavigation = trim($uiNavigation) !== '';
 @endphp
 <body class="ui-page" data-ui-context="{{ $uiContext }}">

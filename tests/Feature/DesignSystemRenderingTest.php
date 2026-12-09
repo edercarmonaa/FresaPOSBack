@@ -59,7 +59,8 @@ class DesignSystemRenderingTest extends TestCase
 
     public function test_existing_application_loads_the_local_design_system_in_ui03(): void
     {
-        $this->get('/')->assertOk()
+        $this->get('/')->assertRedirect(route('login'));
+        $this->get('/login')->assertOk()
             ->assertSee('/css/ui/tokens.css', false)
             ->assertSee('/css/ui/components.css', false)
             ->assertSee('/css/ui/layouts.css', false)

@@ -20,6 +20,7 @@
         const trigger = document.querySelector('[data-ui-appearance]>summary');
         trigger?.setAttribute('aria-label', label);
         trigger?.setAttribute('title', label);
+        document.querySelectorAll('[data-ui-theme-option]').forEach(option => option.setAttribute('aria-pressed', String(option.dataset.uiThemeOption === window.FresaUITheme.get())));
     };
     document.addEventListener('toggle', event => {
         const group = event.target;
@@ -31,6 +32,8 @@
     document.addEventListener('click', event => {
         if (!(event.target instanceof Element)) return;
         const target = event.target;
+        const themeOption = target.closest('[data-ui-theme-option]');
+        if (themeOption) window.FresaUITheme.set(themeOption.dataset.uiThemeOption);
         if (target.closest('[data-ui-menu-toggle]')) {
             const opening = root.dataset.uiNavOpen !== 'true';
             closeGroups(); root.dataset.uiNavOpen = String(opening); sync();

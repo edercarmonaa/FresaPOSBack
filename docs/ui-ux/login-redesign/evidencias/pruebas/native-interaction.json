@@ -1,0 +1,171 @@
+{
+  "scope": "Credenciales sintéticas dentro del proceso, POST interceptado antes de servidor. Sin credenciales reales ni cuerpos de solicitud archivados.",
+  "checks": [
+    {
+      "name": "Dialog traps focus natively",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Keyboard selects theme immediately",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Every existing preference applies immediately",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Opening and using preferences never submits login",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Escape restores focus and scrolling",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Preferences preserve credentials without value attributes",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "No credentials stored in browser preferences or sessionStorage",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Enter sends exactly one original POST with CSRF and unchanged fields",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Intercepted submission does not fabricate authentication",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Theme density text and motion persist on reload",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Reset preserves defaults key and unrelated storage",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Short viewport allows scroll to password",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Short viewport keeps dialog actions accessible",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Background locked while preferences open",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Real anonymous root reaches login without a loop",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Real login is public and protected",
+      "pass": true,
+      "engine": "chrome"
+    },
+    {
+      "name": "Dialog traps focus natively",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Keyboard selects theme immediately",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Every existing preference applies immediately",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Opening and using preferences never submits login",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Escape restores focus and scrolling",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Preferences preserve credentials without value attributes",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "No credentials stored in browser preferences or sessionStorage",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Enter sends exactly one original POST with CSRF and unchanged fields",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Intercepted submission does not fabricate authentication",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Theme density text and motion persist on reload",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Reset preserves defaults key and unrelated storage",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Short viewport allows scroll to password",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Short viewport keeps dialog actions accessible",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Background locked while preferences open",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Real anonymous root reaches login without a loop",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "Real login is public and protected",
+      "pass": true,
+      "engine": "edge"
+    },
+    {
+      "name": "No JavaScript errors",
+      "pass": true,
+      "engine": "both"
+    }
+  ],
+  "errors": []
+}
