@@ -35,4 +35,5 @@
   }
   .ui-root[data-ui-density=compact]{--ui-table-row-padding:10px}
   .ui-root[data-ui-density=comfortable]{--ui-table-row-padding:22px}
+  .ui-root[data-ui-motion=reduced]{--ui-duration:0ms}
 }
