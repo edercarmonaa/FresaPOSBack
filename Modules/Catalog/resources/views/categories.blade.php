@@ -1,4 +1,5 @@
 @extends('layouts.app')
+@section('pageTitle', 'Categorías')
 @section('mainClass', 'ui-catalog-page')
 @push('styles')
     <link rel="stylesheet" href="{{ asset('css/ui/catalog.css') }}">

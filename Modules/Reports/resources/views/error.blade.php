@@ -1,4 +1,5 @@
 @extends('layouts.app')
+@section('pageTitle', 'Reporte no disponible')
 @section('mainClass', 'ui-report-page ui-report-admin-page')
 @push('styles')
     <link rel="stylesheet" href="{{ asset('css/ui/reports.css') }}">

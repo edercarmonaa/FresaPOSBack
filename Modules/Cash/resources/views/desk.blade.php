@@ -1,4 +1,5 @@
 @extends('layouts.app')
+@section('pageTitle', 'Caja')
 @section('mainClass', 'ui-cash-page')
 @push('styles')
     <link rel="stylesheet" href="{{ asset('css/ui/cash.css') }}">

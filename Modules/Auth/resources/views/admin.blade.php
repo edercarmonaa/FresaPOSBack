@@ -1,4 +1,5 @@
 @extends('layouts.app')
+@section('pageTitle', 'Administración de accesos')
 @section('mainClass', 'ui-auth-page')
 @push('styles')
     <link rel="stylesheet" href="{{ asset('css/ui/auth.css') }}">

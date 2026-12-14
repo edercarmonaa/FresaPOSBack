@@ -1,4 +1,14 @@
 @extends('layouts.app')
+@php
+    $reportPageTitle = match ($data->report) {
+        'summary' => 'Resumen de operaciones',
+        'sales' => 'Reporte de ventas',
+        'products' => 'Productos más vendidos',
+        'cash-sessions' => 'Sesiones de caja',
+        default => \Modules\Reports\Domain\ReportDefinition::NAMES[$data->report] ?? 'Reportes',
+    };
+@endphp
+@section('pageTitle', $reportPageTitle)
 @section('mainClass', 'ui-report-page ui-report-admin-page'.(in_array($data->report,['sales','products','payments'],true)?' ui-report-commercial-page report-'.$data->report:'').(in_array($data->report,['cash-movements','cash-sessions','cash-reconciliations','discounts','corrections'],true)?' ui-report-cash-page report-'.$data->report:''))
 @push('styles')
     <link rel="stylesheet" href="{{ asset('css/ui/reports.css') }}">

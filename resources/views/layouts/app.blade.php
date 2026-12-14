@@ -4,7 +4,11 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>{{ config('app.name') }}</title>
+    @php
+        $pageTitle = trim($__env->yieldContent('pageTitle', request()->routeIs('sales.pos') ? 'Punto de venta' : ''));
+    @endphp
+    <title>{{ $pageTitle === '' ? 'FresaPOS' : $pageTitle.' | FresaPOS' }}</title>
+    @include('layouts.partials.favicon')
     <script src="{{ asset('js/ui/theme.js') }}"></script>
     <link rel="preload" href="{{ asset('fonts/ui/InterVariable.woff2') }}" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="{{ asset('css/ui/tailwind.css') }}">
