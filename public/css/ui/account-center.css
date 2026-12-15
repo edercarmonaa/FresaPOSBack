@@ -43,26 +43,6 @@
 .ui-root :is(.ui-account-center,.ui-account-password) .ui-auth-form>.ui-button{justify-self:start;width:auto;padding:8px 14px;font-size:var(--ui-font-sm);min-height:42px;overflow-wrap:normal;white-space:normal}
 .ui-root :is(.ui-account-center,.ui-account-password) .account-sensitive{color:var(--ui-error);background:var(--ui-error-bg);border-color:var(--ui-error)}
 .ui-root :is(.ui-account-center,.ui-account-password) .account-sensitive:hover{background:var(--ui-error-bg);color:var(--ui-error)}
-.ui-root .ui-account-center .account-sessions .ui-auth-subtitle{margin-bottom:12px}
-.ui-root .ui-account-center .account-session-query{display:flex;gap:10px;align-items:flex-end;max-width:620px;margin:0 0 6px}
-.ui-root .ui-account-center .account-session-query label{flex:1;min-width:0}
-.ui-root .ui-account-center .account-sessions .ui-auth-table{margin:12px 0;max-height:440px;overflow:auto;scrollbar-width:thin}
-.ui-root .ui-account-center .account-sessions table{min-width:1100px;font-size:var(--ui-font-sm)}
-.ui-root .ui-account-center .account-sessions caption{padding:10px 12px;font-size:var(--ui-font-xs)}
-.ui-root .ui-account-center .account-sessions :is(th,td){padding:10px 12px;vertical-align:middle;overflow-wrap:normal;word-break:normal}
-.ui-root .ui-account-center .account-sessions th{position:sticky;top:0;z-index:1;font-size:var(--ui-font-xs);min-width:140px}
-.ui-root .ui-account-center .account-sessions :is(th,td):first-child{min-width:230px;max-width:300px;overflow-wrap:anywhere}
-.ui-root .ui-account-center .account-sessions tbody tr:hover{background:var(--ui-selected)}
-.ui-root .ui-account-center .account-sessions tbody tr:focus-within{outline:2px solid var(--ui-focus);outline-offset:-2px}
-.ui-root .ui-account-center .account-sessions td:last-child .ui-button{padding:7px 12px;min-height:40px;font-size:var(--ui-font-sm);white-space:nowrap;overflow-wrap:normal;color:var(--ui-error);border-color:var(--ui-error)}
-.ui-root .ui-account-center .account-session-date{position:relative;display:grid;gap:2px;white-space:nowrap;font-variant-numeric:tabular-nums}
-.ui-root .ui-account-center .account-session-date>span:nth-child(2){font-size:var(--ui-font-xs);color:var(--ui-muted)}
-.ui-root .ui-account-center .account-state{display:inline-flex;padding:3px 8px;border:1px solid var(--ui-line);border-radius:var(--ui-radius-sm);background:var(--ui-surface-soft);font-size:var(--ui-font-xs);color:var(--ui-muted);white-space:nowrap}
-.ui-root .ui-account-center .account-state--active{color:var(--ui-success);background:var(--ui-success-bg)}
-.ui-root .ui-account-center .account-sensitive-panel{border-top:1px solid var(--ui-line);padding-top:12px}
-.ui-root .ui-account-center .account-sensitive-panel h3{font-size:var(--ui-font-sm)}
-.ui-root .ui-account-center .account-sensitive-panel p{margin:5px 0 10px}
-.ui-root .ui-account-center .account-sensitive-panel .ui-button{font-size:var(--ui-font-sm);padding:8px 12px;width:auto}
 .ui-root :is(.ui-account-center,.ui-account-password) .account-logout{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-top:1px solid var(--ui-line)}
 .ui-root :is(.ui-account-center,.ui-account-password) .account-logout h2{font-size:var(--ui-font-sm)}
 .ui-root :is(.ui-account-center,.ui-account-password) .account-logout .ui-auth-form{margin:0;flex-shrink:0}
@@ -73,4 +53,4 @@
 .ui-root :is(.ui-account-center,.ui-account-password) :is(a,button,summary,input):focus-visible{outline:3px solid var(--ui-focus);outline-offset:3px}
 .ui-root :is(.ui-account-center,.ui-account-password) .ui-auth-errors:focus{outline:3px solid var(--ui-focus);outline-offset:3px}
 @media(max-width:1023px){.ui-root .ui-account-center .account-settings-grid{grid-template-columns:1fr}.ui-root .ui-account-center .account-identity{flex-wrap:wrap}.ui-root .ui-account-center .account-admin-link{margin-left:72px}}
-@media(max-width:767px){.ui-root :is(.ui-account-center,.ui-account-password) .ui-auth-card{padding:16px}.ui-root .ui-account-center .account-settings-grid{gap:12px}.ui-root :is(.ui-account-center,.ui-account-password) .account-logout{align-items:flex-start;flex-direction:column}.ui-root .ui-account-center .account-sessions .ui-auth-actions .ui-button{width:auto}.ui-root .ui-account-center .account-session-query{flex-wrap:wrap}.ui-root .ui-account-center .account-session-query label{flex-basis:100%}.ui-root :is(.ui-account-center,.ui-account-password) .ui-auth-title{font-size:1.65rem}.ui-root .ui-account-center .account-admin-link{margin-left:0}.ui-root .ui-account-center .account-identity-content{flex-basis:calc(100% - 72px)}}
+@media(max-width:767px){.ui-root :is(.ui-account-center,.ui-account-password) .ui-auth-card{padding:16px}.ui-root .ui-account-center .account-settings-grid{gap:12px}.ui-root :is(.ui-account-center,.ui-account-password) .account-logout{align-items:flex-start;flex-direction:column}.ui-root :is(.ui-account-center,.ui-account-password) .ui-auth-title{font-size:1.65rem}.ui-root .ui-account-center .account-admin-link{margin-left:0}.ui-root .ui-account-center .account-identity-content{flex-basis:calc(100% - 72px)}}

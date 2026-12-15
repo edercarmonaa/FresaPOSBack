@@ -40,7 +40,10 @@
 .ui-root .ui-pos-module .pos-free{border-left-color:var(--ui-success)}
 .ui-root .ui-pos-module .pos-occupied{border-left-color:var(--ui-primary);background:var(--ui-selected);color:var(--ui-selected-text)}
 .ui-root .ui-pos-module .pos-inactive{border-left-color:var(--ui-disabled-text)}
-.ui-root .ui-pos-module .pos-ticket{top:16px}
+@media(min-width:1024px){
+ .ui-root .ui-pos-module{padding-bottom:0}
+ .ui-root .ui-pos-module .pos-ticket{top:calc(var(--ui-shell-height,68px) + var(--ui-space-4));max-height:calc(100dvh - var(--ui-shell-height,68px) - var(--ui-space-4) - var(--ui-space-8))}
+}
 .ui-root .ui-pos-module .pos-quantity-controls button{min-width:44px}
 .ui-root .ui-pos-module .pos-badge:not(.ui-pos-financial *){color:var(--ui-selected-text);background:var(--ui-selected)}
 .ui-root .ui-pos-module :is(.pos-line,.pos-totals,.pos-future):not(.ui-pos-financial *){border-color:var(--ui-line)}
@@ -58,3 +61,12 @@
 @media(max-width:1023px){.ui-root .ui-pos-module .pos-ticket{inset:12px;top:12px;z-index:var(--ui-z-dialog);box-shadow:0 0 0 100vmax #030b1dc2}.ui-root .ui-pos-module .pos-mobile-ticket{background:var(--ui-primary)!important;color:var(--ui-on-primary)!important}}
 @media(max-width:767px){.ui-root .ui-content.ui-pos-page{padding:18px 16px}.ui-root .ui-pos-module h1{font-size:var(--ui-font-2xl)}.ui-root .ui-pos-module .pos-card{padding:20px}.ui-root .ui-pos-module .pos-heading{gap:16px}.ui-root .ui-pos-module .pos-employee{border-color:var(--ui-line)}}
 @media(max-width:480px){.ui-root .ui-pos-module .pos-card{padding:16px}.ui-root .ui-pos-module .pos-products{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.ui-root .ui-pos-module .pos-product-body{padding:10px}}
+
+@media(max-width:1023px){
+ .ui-root .ui-pos-module .pos-ticket{padding-block-start:0}
+ .ui-root .ui-pos-module .pos-ticket>.pos-row:first-child{
+  position:sticky;top:0;z-index:1;min-height:44px;padding-block:var(--ui-space-2);
+  border-bottom:1px solid var(--ui-line);background:var(--ui-surface);
+ }
+ .ui-root .ui-pos-module .pos-ticket :is(input,select,textarea,button){scroll-margin-top:96px}
+}

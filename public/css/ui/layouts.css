@@ -65,9 +65,9 @@ body[data-ui-context=auth] .ui-content{max-width:640px;padding:48px 32px}
 .ui-theme-light,.ui-theme-dark,.ui-theme-auto{display:none}
 .ui-root[data-ui-theme-mode=light] .ui-theme-light,.ui-root[data-ui-theme-mode=dark] .ui-theme-dark,.ui-root[data-ui-theme-mode=auto] .ui-theme-auto{display:block}
 @media(min-width:1024px){[data-ui-menu-toggle]{display:none}}
-@media(min-width:1024px) and (max-width:1279px){.ui-app-header--navigation{row-gap:4px}.ui-app-header--navigation .ui-navigation{grid-row:2;grid-column:1/-1}.ui-app-header--navigation .ui-header-actions{grid-row:1}}
+@media(min-width:1024px) and (max-width:1279px){.ui-app-header--navigation{row-gap:var(--ui-space-1);padding-block:var(--ui-space-2)}.ui-app-header--navigation .ui-navigation{grid-row:2;grid-column:1/-1}.ui-app-header--navigation .ui-header-actions{grid-row:1}}
 @media(max-width:1023px){
- .ui-app-header{padding:12px 16px;gap:8px}.ui-content{padding:24px}
+ .ui-app-header{min-height:60px;padding:var(--ui-space-2) var(--ui-space-4);gap:var(--ui-space-2)}.ui-content{padding:24px}
  .ui-navigation{display:none;position:fixed;top:var(--ui-shell-height);left:0;bottom:0;box-sizing:border-box;width:min(360px,calc(100% - 24px));padding:16px;overflow-y:auto;overscroll-behavior:contain;border-right:1px solid var(--ui-line);z-index:2;align-items:stretch}
  .ui-root[data-ui-nav-open=true]{overflow:hidden}
  .ui-root[data-ui-nav-open=true] .ui-navigation{display:flex;flex-direction:column}

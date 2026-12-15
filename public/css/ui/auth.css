@@ -1,5 +1,5 @@
 /* UI-04: presentación de Auth. No contiene controles de permisos o de acceso. */
-.ui-root .ui-content.ui-auth-page{max-width:1120px;min-width:0;display:grid;align-content:start;gap:24px}
+.ui-root .ui-content.ui-auth-page{max-width:1120px;min-width:0;display:grid;grid-template-columns:minmax(0,1fr);align-content:start;gap:24px}
 .ui-root [data-ui-context=auth] .ui-content.ui-auth-page{max-width:640px}
 .ui-root .ui-auth-page .ui-auth-card{min-width:0;padding:28px;background:var(--ui-surface);border:1px solid var(--ui-line);border-radius:var(--ui-radius-md);box-shadow:var(--ui-shadow)}
 .ui-root .ui-auth-page .ui-auth-title{margin:0 0 16px;font-size:var(--ui-font-3xl);font-weight:var(--ui-weight-strong);line-height:1.2;letter-spacing:-.025em}
@@ -32,3 +32,32 @@
  .ui-root .ui-auth-page .ui-auth-actions .ui-button{width:100%}
 }
 @media(max-width:359px){.ui-root .ui-auth-page .ui-auth-card{padding:16px}}
+/* Shared session table for account and access administration. */
+.ui-root .ui-auth-page .account-sessions .ui-auth-subtitle{margin-bottom:12px}
+.ui-root .ui-auth-page .account-session-query{display:flex;gap:10px;align-items:flex-end;max-width:620px;margin:0 0 6px}
+.ui-root .ui-auth-page .account-session-query label{flex:1;min-width:0}
+.ui-root .ui-auth-page .account-sessions .ui-auth-table{margin:12px 0;max-height:440px;overflow:auto;scrollbar-width:thin}
+.ui-root .ui-auth-page .account-sessions table{min-width:920px;font-size:var(--ui-font-sm)}
+.ui-root .ui-auth-page .account-sessions caption{padding:10px 12px;font-size:var(--ui-font-xs)}
+.ui-root .ui-auth-page .account-sessions :is(th,td){padding:10px 12px;vertical-align:middle;overflow-wrap:normal;word-break:normal}
+.ui-root .ui-auth-page .account-sessions th{position:sticky;top:0;z-index:1;font-size:var(--ui-font-xs);min-width:140px}
+.ui-root .ui-auth-page .account-sessions :is(th,td):first-child{min-width:164px;max-width:260px;overflow-wrap:anywhere}
+.ui-root .ui-auth-page .account-sessions tbody tr:hover{background:var(--ui-selected)}
+.ui-root .ui-auth-page .account-sessions tbody tr:focus-within{outline:2px solid var(--ui-focus);outline-offset:-2px}
+.ui-root .ui-auth-page .account-sessions td:last-child .ui-button{padding:7px 12px;min-height:40px;font-size:var(--ui-font-sm);white-space:nowrap;overflow-wrap:normal;color:var(--ui-error);border-color:var(--ui-error)}
+.ui-root .ui-auth-page .account-session-date{position:relative;display:grid;gap:2px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ui-root .ui-auth-page .account-session-date>span:nth-child(2){font-size:var(--ui-font-xs);color:var(--ui-muted)}
+.ui-root .ui-auth-page .account-state{display:inline-flex;padding:3px 8px;border:1px solid var(--ui-line);border-radius:var(--ui-radius-sm);background:var(--ui-surface-soft);font-size:var(--ui-font-xs);color:var(--ui-muted);white-space:nowrap}
+.ui-root .ui-auth-page .account-state--active{color:var(--ui-success);background:var(--ui-success-bg)}
+.ui-root .ui-auth-page .account-sensitive-panel{border-top:1px solid var(--ui-line);padding-top:12px}
+.ui-root .ui-auth-page .account-sensitive-panel h3{font-size:var(--ui-font-sm)}
+.ui-root .ui-auth-page .account-sensitive-panel p{margin:5px 0 10px}
+.ui-root .ui-auth-page .account-sensitive-panel .ui-button{font-size:var(--ui-font-sm);padding:8px 12px;width:auto}
+.ui-root .ui-auth-page .account-session-query input.ui-auth-input{min-width:0}
+.ui-root .ui-auth-page .account-session-query>.ui-button{width:auto;flex-shrink:0}
+.ui-root .ui-auth-page .account-sessions .ui-auth-actions .ui-button{min-height:44px}
+.ui-root .ui-auth-page .account-sessions table :is(th,td):last-child .ui-button{min-height:44px}
+@media(max-width:767px){
+ .ui-root .ui-auth-page .account-session-query{flex-wrap:wrap}
+ .ui-root .ui-auth-page .account-session-query label{flex-basis:100%}
+}

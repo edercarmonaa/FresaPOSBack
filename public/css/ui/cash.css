@@ -7,7 +7,12 @@
 .ui-root .ui-cash-tabs [role=tab][aria-selected=true]{background:var(--ui-surface);color:var(--ui-info);border-color:var(--ui-control-border);box-shadow:var(--ui-shadow)}
 .ui-root .ui-cash-tabs [role=tab]:hover{color:var(--ui-info)}
 .ui-root .ui-cash-tabs [role=tab]:focus-visible,.ui-root .ui-cash-panel[role=tabpanel]:focus-visible{outline:3px solid var(--ui-focus);outline-offset:3px}
-@media(max-width:480px){.ui-root .ui-cash-tabs [role=tab]{flex-basis:100%;padding:12px}}
+@media(max-width:480px){
+ .ui-root .ui-cash-tabs [role=tab]{flex-basis:0;padding:var(--ui-space-2);line-height:1.35}
+}
+@media(max-width:359px){
+ .ui-root .ui-cash-tabs [role=tab]{flex-basis:100%}
+}
 .ui-root .ui-cash-module *{min-width:0}
 .ui-root .ui-cash-module :is(p,h1,h2,h3,h4,dl,dd){margin:0}
 .ui-root .ui-cash-module header{display:grid;gap:12px}
@@ -74,6 +79,10 @@
 @media(max-width:1023px){.ui-root .ui-cash-history-grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:767px){.ui-root .ui-cash-details,.ui-root .ui-cash-form-grid,.ui-root .ui-cash-filter-grid,.ui-root .ui-cash-totals{grid-template-columns:minmax(0,1fr)}.ui-root .ui-cash-card,.ui-root .ui-cash-panel,.ui-root .ui-cash-receipt,.ui-root .ui-cash-history-card{padding:20px}}
 @media(max-width:640px){.ui-root .cash-movement-table thead{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.ui-root .cash-movement-table tr{display:block;border-bottom:1px solid var(--ui-line);padding:12px 0}.ui-root .cash-movement-table td{display:block;padding:8px 0;border:0}.ui-root .cash-movement-table td::before{content:attr(data-label) ': ';font-weight:var(--ui-weight-medium)}}
+@media(max-width:480px){
+ .ui-root .ui-cash-module,.ui-root .ui-cash-panel,.ui-root .ui-cash-details{gap:var(--ui-space-4)}
+ .ui-root .ui-cash-module .ui-cash-details>div{gap:var(--ui-space-1)}
+}
 @media(max-width:359px){.ui-root .ui-cash-card,.ui-root .ui-cash-panel,.ui-root .ui-cash-receipt,.ui-root .ui-cash-history-card{padding:16px}}
 
 .ui-root[data-cash-movement-open=true]{overflow:hidden}

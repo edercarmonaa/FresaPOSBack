@@ -1,0 +1,11 @@
+﻿PHPUnit 12.5.43 by Sebastian Bergmann and contributors.
+Runtime:       PHP 8.3.36
+Configuration: C:\Repos\FresaPOSBack\.tools\final-ui\baseline-head\phpunit.xml
+F                                                                   1 / 1 (100%)
+Time: 00:04.116, Memory: 64.00 MB
+There was 1 failure:
+1) Tests\Integration\PointOfSaleTest::test_pin_switch_rejects_snapshot_of_previous_employee_and_removes_admin_navigation
+' [UTF-8](length: 33890) does not contain "Administración" [UTF-8](length: 15).
+C:\Repos\FresaPOSBack\.tools\final-ui\baseline-head\tests\Integration\PointOfSaleTest.php:302
+FAILURES!
+Tests: 1, Assertions: 15, Failures: 1.
