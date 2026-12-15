@@ -1,4 +1,4 @@
-<section class="ui-finance-panel pos-spaced pos-editor pos-checkout" aria-label="Cobro de venta">
+<section class="ui-finance-panel pos-spaced pos-editor pos-checkout" aria-label="Cobro de venta" @if(!$opened && !$pending && !$submitted && $receipt === []) data-pos-checkout-ready-to-prepare @endif>
     <h3>Cobro de venta</h3>
     @if($pending)<p class="pos-notice" role="status">Cobro en proceso. Consulta el estado antes de reintentar.</p>@endif
     @if($status !== '')<p role="status" class="pos-success">{{ $status }}</p>@endif
@@ -21,7 +21,7 @@
                         <select id="checkout-method-{{ $index }}" wire:model.live="payments.{{ $index }}.payment_method_id" style="width:100%;min-height:44px"><option value="">Selecciona un método</option>@foreach($methods as $method)<option value="{{ $method->id }}">{{ $method->name }}</option>@endforeach</select>
                         <label class="pos-label" for="checkout-applied-{{ $index }}">Importe aplicado</label><input id="checkout-applied-{{ $index }}" wire:model="payments.{{ $index }}.applied_amount" inputmode="decimal" pattern="[0-9]{1,15}(\.[0-9]{1,2})?" maxlength="18" autocomplete="off">
                         @if(collect($methods)->firstWhere('id', $payment['payment_method_id'] ?? '')?->code === 'cash')
-                            <label class="pos-label" for="checkout-received-{{ $index }}">Efectivo recibido</label><input id="checkout-received-{{ $index }}" wire:model="payments.{{ $index }}.received_cash" inputmode="decimal" pattern="[0-9]{1,15}(\.[0-9]{1,2})?" maxlength="18" autocomplete="off">
+                            <label class="pos-label" for="checkout-received-{{ $index }}">Efectivo recibido</label><input id="checkout-received-{{ $index }}" data-pos-cash-received wire:model="payments.{{ $index }}.received_cash" inputmode="decimal" pattern="[0-9]{1,15}(\.[0-9]{1,2})?" maxlength="18" autocomplete="off">
                         @else
                             <label class="pos-label" for="checkout-reference-{{ $index }}">Referencia del comprobante</label><input id="checkout-reference-{{ $index }}" wire:model="payments.{{ $index }}.reference" maxlength="64" autocomplete="off" aria-describedby="checkout-reference-help">
                         @endif

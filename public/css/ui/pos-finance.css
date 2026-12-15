@@ -44,3 +44,9 @@
 .ui-root .ui-pos-module .ui-finance-panel[aria-label="Cobro de venta"] .pos-totals>div:first-child{
  font-weight:var(--ui-weight-strong);
 }
+
+.ui-root .ui-pos-module button[data-pos-cash-start="true"],
+.ui-root .ui-pos-module .pos-checkout [data-pos-cash-received],
+.ui-root .ui-pos-module .pos-checkout button[type=submit] {
+  min-height: 48px;
+}

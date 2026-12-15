@@ -27,6 +27,34 @@
         });
     }
 
+    const preparingCheckout = new WeakSet();
+
+    async function prepareCheckout(dialog) {
+        const panel = dialog.querySelector('[data-pos-checkout-ready-to-prepare]');
+        if (!dialog.open || !panel || preparingCheckout.has(dialog)) return;
+
+        const id = panel.getAttribute('wire:id');
+        const checkout = id && window.Livewire?.find(id);
+        if (!checkout) return;
+
+        const initialFocus = document.activeElement;
+        preparingCheckout.add(dialog);
+        try {
+            await checkout.$call('openCheckout');
+
+            const received = panel.querySelector('[data-pos-cash-received]:enabled');
+            if (dialog.open && dialog.contains(received) && document.activeElement === initialFocus) {
+                received.focus({preventScroll: true});
+                received.select();
+            }
+        } catch {
+            // El aviso de conexión y la preparación manual permiten retomar el cobro.
+        } finally {
+            preparingCheckout.delete(dialog);
+        }
+    }
+
+
     root.addEventListener('click', event => {
         const editor = event.target.closest('[data-pos-editor-request]');
         const sale = event.target.closest('[data-pos-selection]');
@@ -37,6 +65,9 @@
         const target = document.getElementById(trigger.dataset.uiDialogOpen);
         if (!target?.matches('.pos-dialog')) return;
         setOverlay(true);
+        if (trigger.dataset.posCashStart === 'true') {
+            requestAnimationFrame(() => void prepareCheckout(target));
+        }
         const receipt = target.querySelector('[data-pos-receipt-frame]');
         if (receipt) receipt.src = receipt.dataset.posReceiptFrame;
     }, true);
