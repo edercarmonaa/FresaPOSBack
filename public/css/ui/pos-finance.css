@@ -50,3 +50,40 @@
 .ui-root .ui-pos-module .pos-checkout button[type=submit] {
   min-height: 48px;
 }
+
+.ui-root .pos-checkout [data-pos-cash-quick] :is([data-pos-calculate], [data-pos-server-preview]),
+.ui-root .pos-checkout [data-pos-payment-edited] [data-pos-server-preview] {
+  display: none;
+}
+.ui-root .pos-checkout .pos-checkout-total div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--ui-space-2);
+}
+.ui-root .pos-checkout .pos-checkout-total dd {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-size: 1.375rem;
+  font-weight: var(--ui-weight-strong);
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+}
+.ui-root .pos-checkout .pos-cash-preview [role=status] {
+  font-weight: var(--ui-weight-strong);
+}
+.ui-root .pos-checkout [data-pos-exact-cash],
+.ui-root .pos-checkout .pos-checkout-capture :is(button, select) {
+  min-height: 48px;
+}
+.ui-root .pos-checkout [data-pos-cash-received][aria-invalid=true] {
+  border-color: var(--ui-error);
+}
+@media (min-width: 768px) and (min-height: 600px) {
+  .ui-root .pos-dialog .pos-checkout-summary {
+    position: sticky;
+    top: 0;
+  }
+}
+
+.ui-root .pos-dialog .pos-checkout-heading { display: none; }

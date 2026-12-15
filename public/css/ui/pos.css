@@ -101,7 +101,9 @@
  display:flex;flex-wrap:nowrap;max-width:100%;overflow-x:auto;gap:var(--ui-space-2);
  padding:4px 4px 8px;margin-block:var(--ui-space-3)
 }
-.ui-root .pos-categories button{flex:none}
+.ui-root .ui-pos-module .pos-categories button{flex:none;min-height:48px}
+.ui-root .pos-search-shortcut{display:none}
+@media (any-hover:hover){.ui-root .pos-search-shortcut{display:inline}}
 .ui-root .ui-pos-module .pos-products{gap:var(--ui-space-3);grid-template-columns:repeat(auto-fill,minmax(min(100%,156px),1fr))}
 .ui-root .ui-pos-module .pos-product img,.ui-root .ui-pos-module .pos-product-placeholder{height:92px}
 .ui-root .ui-pos-module .pos-product-placeholder .ui-icon{width:28px;height:28px}

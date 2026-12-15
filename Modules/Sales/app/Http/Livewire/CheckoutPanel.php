@@ -29,6 +29,7 @@ use Modules\Sales\Domain\SaleState;
 use Modules\Sales\Http\PosAccess;
 use Modules\Sales\Http\PosIntentRegistry;
 use Modules\Sales\Http\Resources\SaleResource;
+use Modules\Users\Contracts\UserSnapshot;
 use Symfony\Component\HttpKernel\Exception\HttpExceptionInterface;
 
 class CheckoutPanel extends Component
@@ -50,6 +51,9 @@ class CheckoutPanel extends Component
 
     #[Locked]
     public array $preview = [];
+
+    #[Locked]
+    public ?string $checkoutTotal = null;
 
     #[Locked]
     public bool $opened = false;
@@ -78,6 +82,7 @@ class CheckoutPanel extends Component
         }
         if ($saleId === $this->saleId && ! $this->submitted && $this->receipt === [] && $this->opened) {
             $this->opened = false;
+            $this->checkoutTotal = null;
             $this->preview = $this->payments = [];
             $this->revision = '';
             $this->status = 'La venta cambió. Prepara nuevamente el cobro para utilizar el total vigente.';
@@ -87,17 +92,17 @@ class CheckoutPanel extends Component
     public function mount(string $saleId): void
     {
         $this->saleId = $saleId;
-        $this->actorContext = $this->actor();
+        $this->actorContext = $this->actor()->id;
         $this->key = app(PosIntentRegistry::class)->key($this->actorContext, 'checkout.'.$saleId);
         $this->queryCheckout();
     }
 
-    private function actor(): string
+    private function actor(): UserSnapshot
     {
         $actor = app(PosAccess::class)->require('sales.close');
         abort_unless(in_array('cash.view', $actor->permissions, true) && ($this->actorContext === '' || $this->actorContext === $actor->id), 403);
 
-        return $actor->id;
+        return $actor;
     }
 
     private function attempt(Closure $operation): void
@@ -123,10 +128,10 @@ class CheckoutPanel extends Component
         }
     }
 
-    public function openCheckout(): void
+    public function openCheckout(bool $captureReceivedCash = false): void
     {
-        $actor = $this->actor();
-        $this->attempt(function () use ($actor): void {
+        $actor = $this->actor()->id;
+        $this->attempt(function () use ($actor, $captureReceivedCash): void {
             $this->queryCheckout();
             if ($this->pending || $this->receipt !== []) {
                 return;
@@ -152,11 +157,13 @@ class CheckoutPanel extends Component
                 throw new SalesConflict('Esta venta conserva fracciones históricas de centavo. Requiere una revisión autorizada antes de cobrar; no se redondeará el saldo silenciosamente.');
             }
             $capturedTotal = DecimalDisplay::format($sale->sale->total);
-            $this->payments = $sale->sale->total === '0.0000' ? [] : [['payment_method_id' => $defaultId, 'applied_amount' => $capturedTotal, 'received_cash' => isset($cash[0]) ? $capturedTotal : null, 'reference' => null]];
+            $this->checkoutTotal = $sale->sale->total;
+            $receivedCash = ! $captureReceivedCash && isset($cash[0]) ? $capturedTotal : null;
+            $this->payments = $sale->sale->total === '0.0000' ? [] : [['payment_method_id' => $defaultId, 'applied_amount' => $capturedTotal, 'received_cash' => $receivedCash, 'reference' => null]];
             $this->preview = ['total' => $sale->sale->total, 'change' => '0.0000', 'remaining' => $sale->sale->total];
             $this->opened = true;
             $this->submitted = false;
-            $this->status = 'Revisa los pagos y calcula el cambio antes de confirmar.';
+            $this->status = '';
         });
     }
 
@@ -183,7 +190,7 @@ class CheckoutPanel extends Component
         $this->preview = [];
         if (preg_match('/\Apayments\.([0-9]+)\.payment_method_id\z/', $property, $match) === 1) {
             $index = (int) $match[1];
-            $methods = app(PaymentMethods::class)->available($actor);
+            $methods = app(PaymentMethods::class)->available($actor->id);
             foreach ($methods as $method) {
                 if ($method->id === ($this->payments[$index]['payment_method_id'] ?? '') && $method->code !== 'cash') {
                     $this->payments[$index]['received_cash'] = null;
@@ -210,7 +217,7 @@ class CheckoutPanel extends Component
 
     public function calculate(): void
     {
-        $actor = $this->actor();
+        $actor = $this->actor()->id;
         $this->attempt(function () use ($actor): void {
             $sale = app(SalesOperations::class)->sale($actor, $this->saleId);
             SalesRevision::requireCurrent($sale, $this->revision);
@@ -227,7 +234,7 @@ class CheckoutPanel extends Component
 
     public function confirmCheckout(): void
     {
-        $actor = $this->actor();
+        $actor = $this->actor()->id;
         if ($this->written || $this->receipt !== []) {
             return;
         }
@@ -247,7 +254,7 @@ class CheckoutPanel extends Component
 
     public function queryCheckout(): void
     {
-        $actor = $this->actor();
+        $actor = $this->actor()->id;
         $this->attempt(function () use ($actor): void {
             $state = app(IdempotentOperations::class)->status(OperationIntent::context($actor), $this->key);
             $this->pending = $state->state === 'pending';
@@ -268,8 +275,9 @@ class CheckoutPanel extends Component
     public function render(): View
     {
         $actor = $this->actor();
-        $methods = app(PaymentMethods::class)->available($actor);
+        $methods = app(PaymentMethods::class)->available($actor->id);
+        $canViewTicket = in_array('tickets.view', $actor->permissions, true);
 
-        return view('sales::livewire.checkout-panel', compact('methods'));
+        return view('sales::livewire.checkout-panel', compact('methods', 'canViewTicket'));
     }
 }
