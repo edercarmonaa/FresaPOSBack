@@ -6,6 +6,7 @@
     <title>Ticket {{ $ticket->folio }}</title>
     <style>
         *{box-sizing:border-box}body{margin:0;background:#f1f5f9;color:#000;font-family:Arial,sans-serif}.receipt-controls{max-width:680px;margin:20px auto;padding:16px;line-height:1.5}.receipt-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.receipt-actions form{margin:0}.receipt-actions button,.receipt-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border:1px solid #334155;border-radius:6px;background:#fff;color:#172554;font:inherit;text-decoration:none;cursor:pointer}.receipt-actions button{background:#172554;color:#fff}.receipt-actions :focus-visible{outline:3px solid #2563eb;outline-offset:3px}.receipt{width:80mm;max-width:calc(100% - 16px);padding:3mm;margin:16px auto 32px;background:#fff;box-shadow:0 1px 8px #cbd5e1;font-size:9.5pt;line-height:1.35;overflow-wrap:anywhere}.receipt h1{font-size:12pt;margin:0 0 2mm}.receipt p{margin:1.5mm 0}.receipt-header{text-align:center}.receipt-section{border-top:1px dashed #000;margin-top:3mm;padding-top:2mm}.receipt-line{break-inside:avoid;page-break-inside:avoid;margin:2.5mm 0}.receipt-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2mm;align-items:start}.receipt-amount{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums;font-size:9pt}.receipt-note{white-space:pre-wrap;font-size:9pt}.receipt-total{font-size:12pt;font-weight:bold;border-top:1px solid #000;padding-top:2mm;margin-top:2mm}.receipt-total .receipt-amount{font-size:11pt}.receipt-small{font-size:8pt}.receipt-mark{text-align:center;font-weight:bold;letter-spacing:.4px}.receipt-items{list-style:none;padding:0;margin:0}.receipt-meta{margin:0}.receipt-meta dt{font-weight:bold}.receipt-meta dd{margin:0 0 1.5mm}
+        @media screen{.receipt-controls{margin:24px auto 12px;padding:18px 20px;background:#fff;border:1px solid #dbe3ef;border-radius:12px}.receipt-controls h1{margin:0 0 8px;color:#142137;font-size:1.3rem}.receipt-controls p{color:#45556e;margin:8px 0}.receipt-controls .receipt-actions{margin:12px 0}.receipt{border:1px solid #dbe3ef;box-shadow:0 8px 24px #14213714}@media(max-width:720px){.receipt-controls{margin:12px}}}
         @page{size:auto;margin:3mm}
         @media print{html,body{background:#fff;margin:0;padding:0;width:auto}.receipt-controls{display:none!important}.receipt{width:74mm;max-width:100%;margin:0;padding:0;border:0;box-shadow:none;overflow:visible}.receipt-section{break-inside:auto}.receipt-total{break-inside:avoid}a{color:#000;text-decoration:none}}
     </style>
@@ -23,7 +24,7 @@
         @else
             <p>Tu acceso permite consultar el ticket. Preparar una reimpresión requiere autorización.</p>
         @endif
-        <a href="{{ route('sales.pos', ['sale'=>$ticket->saleId]) }}">Regresar al POS</a>
+        <a href="{{ route('sales.pos', ['sale'=>$ticket->saleId]) }}" target="_top">Regresar al POS</a>
     </div>
     <p>Se registra la solicitud de reimpresión. El navegador no confirma que el papel se haya impreso.</p>
 </section>

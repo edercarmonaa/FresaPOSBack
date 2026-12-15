@@ -1,5 +1,6 @@
-<section class="ui-finance-panel pos-spaced pos-editor" aria-label="Cobro de venta">
+<section class="ui-finance-panel pos-spaced pos-editor pos-checkout" aria-label="Cobro de venta">
     <h3>Cobro de venta</h3>
+    @if($pending)<p class="pos-notice" role="status">Cobro en proceso. Consulta el estado antes de reintentar.</p>@endif
     @if($status !== '')<p role="status" class="pos-success">{{ $status }}</p>@endif
     @if($errors->any())<div class="pos-error" role="alert"><ul>@foreach($errors->all() as $message)<li>{{ $message }}</li>@endforeach</ul></div>@endif
     @if($receipt !== [])
@@ -9,9 +10,10 @@
             <div class="pos-line"><strong>{{ ['cash'=>'Efectivo','card'=>'Tarjeta','transfer'=>'Transferencia','other'=>'Otro autorizado'][$payment['method_code']] }}</strong><p>Aplicado: ${{ \Modules\Core\Contracts\DecimalDisplay::format($payment['applied_amount'], true) }}</p>@if($payment['received_cash'] !== null)<p>Recibido: ${{ \Modules\Core\Contracts\DecimalDisplay::format($payment['received_cash'], true) }} · Cambio: <strong>${{ \Modules\Core\Contracts\DecimalDisplay::format($payment['change_cash'], true) }}</strong></p>@endif</div>
         @empty<p>Venta totalmente descontada con autorización previa, sin pagos.</p>@endforelse
     @else
-        <button type="button" wire:click="openCheckout" wire:loading.attr="disabled" @disabled($pending)>{{ $submitted ? 'Preparar cobro' : 'Cobrar' }}</button>
+        <button type="button" wire:click="openCheckout" wire:loading.attr="disabled" @disabled($pending)>Preparar cobro</button>
         @if($opened)
-            <form wire:submit="confirmCheckout" class="pos-spaced">
+            <form wire:submit="confirmCheckout" class="pos-spaced pos-checkout-grid">
+                <div class="pos-checkout-capture"><h4>Captura de pagos</h4>
                 @foreach($payments as $index => $payment)
                     <fieldset class="pos-line" wire:key="checkout-payment-{{ $index }}" @disabled($submitted || $pending) style="min-width:0">
                         <legend>Pago {{ $index + 1 }}</legend>
@@ -29,9 +31,12 @@
                 <p id="checkout-reference-help" class="pos-muted pos-small">Transferencia y otro requieren referencia. No ingreses números de tarjeta, CVV o cuentas bancarias.</p>
                 @if(($preview['total'] ?? null)==='0.0000')<p>Descuento total autorizado. Este cierre genera folio, conserva la venta y no registra pagos, efectivo ni cambio.</p>@endif
                 <div class="pos-row"><button type="button" wire:click="addPayment" @disabled($submitted || $pending || ($preview['total'] ?? null)==='0.0000') wire:loading.attr="disabled">Agregar método</button><button type="button" wire:click="calculate" @disabled($submitted || $pending) wire:loading.attr="disabled">{{ ($preview['total'] ?? null)==='0.0000' ? 'Verificar cierre sin pago' : 'Calcular cambio' }}</button></div>
+                </div>
+                <div class="pos-checkout-summary"><h4>Resumen del cobro</h4>
                 @if($preview !== [])<dl class="pos-totals"><div><dt>Total vigente</dt><dd>${{ \Modules\Core\Contracts\DecimalDisplay::format($preview['total'], true) }}</dd></div><div><dt>Faltante</dt><dd>${{ \Modules\Core\Contracts\DecimalDisplay::format($preview['remaining'], true) }}</dd></div><div><dt>Cambio calculado</dt><dd>${{ \Modules\Core\Contracts\DecimalDisplay::format($preview['change'], true) }}</dd></div></dl>@endif
                 <p class="pos-muted pos-small">{{ ($preview['total'] ?? null)==='0.0000' ? 'Confirmar cierra esta venta con folio y sin pagos. Revisa el descuento autorizado.' : 'Confirmar registra los pagos y cierra financieramente esta venta. Revisa los importes.' }}</p>
                 <button type="submit" class="pos-primary" wire:loading.attr="disabled" @disabled($pending)>{{ ($preview['total'] ?? null)==='0.0000' ? 'Confirmar cierre sin pago' : 'Confirmar cobro' }}</button>
+                </div>
             </form>
         @endif
     @endif

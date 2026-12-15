@@ -27,9 +27,9 @@
 .ui-root .ui-pos-module .pos-main{gap:24px}
 .ui-root .ui-pos-module :is(.pos-tabs,.pos-categories) button[aria-pressed=true]{background:var(--ui-selected);color:var(--ui-selected-text);border-color:var(--ui-primary)}
 .ui-root .ui-pos-module .pos-tabs button{min-width:min(110px,100%)}
-.ui-root .ui-pos-module .pos-primary:not(.ui-pos-financial *){background:var(--ui-primary);color:var(--ui-on-primary);border-color:var(--ui-primary)}
-.ui-root .ui-pos-module .pos-primary:hover:not(:disabled):not(.ui-pos-financial *){background:var(--ui-primary-hover)}
-.ui-root .ui-pos-module .pos-primary:disabled:not(.ui-pos-financial *){background:var(--ui-disabled-bg);color:var(--ui-disabled-text);border-color:var(--ui-line)}
+.ui-root .ui-pos-module :is(.pos-primary,.ui-button--primary):not(.ui-pos-financial *){background:var(--ui-primary);color:var(--ui-on-primary);border-color:var(--ui-primary)}
+.ui-root .ui-pos-module :is(.pos-primary,.ui-button--primary):hover:not(:disabled):not(.ui-pos-financial *){background:var(--ui-primary-hover)}
+.ui-root .ui-pos-module :is(.pos-primary,.ui-button--primary):disabled:not(.ui-pos-financial *){background:var(--ui-disabled-bg);color:var(--ui-disabled-text);border-color:var(--ui-line)}
 .ui-root .ui-pos-module .pos-empty:not(.ui-pos-financial *){color:var(--ui-muted);border-color:var(--ui-control-border)}
 .ui-root .ui-pos-module .pos-products{grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));gap:16px}
 .ui-root .ui-pos-module .pos-product{border-color:var(--ui-line);border-radius:var(--ui-radius-md);background:var(--ui-surface)}
@@ -69,4 +69,108 @@
   border-bottom:1px solid var(--ui-line);background:var(--ui-surface);
  }
  .ui-root .ui-pos-module .pos-ticket :is(input,select,textarea,button){scroll-margin-top:96px}
+}
+
+/* Mostrador comercial: catálogo y venta activa comparten el espacio de trabajo. */
+.ui-root .ui-pos-module .pos-operating-bar{
+ display:flex;justify-content:space-between;gap:var(--ui-space-3);flex-wrap:wrap;
+ padding:var(--ui-space-3) var(--ui-space-4);margin-bottom:var(--ui-space-3);
+ background:var(--ui-surface);border:1px solid var(--ui-line);border-radius:var(--ui-radius-md)
+}
+.ui-root .ui-pos-module .pos-operating-bar h1{font-size:var(--ui-font-xl)}
+.ui-root .pos-operating-identity,.ui-root .ui-pos-module .pos-employee,.ui-root .pos-sale-toolbar,.ui-root .pos-cart-actions{
+ display:flex;align-items:center;flex-wrap:wrap;gap:var(--ui-space-2);min-width:0
+}
+.ui-root .pos-register-reference{position:relative;min-width:0;font-size:var(--ui-font-xs);color:var(--ui-info)}
+.ui-root .pos-register-reference summary{cursor:pointer;min-height:44px;display:flex;align-items:center;padding-inline:var(--ui-space-2)}
+.ui-root .pos-register-reference[open] .pos-id{
+ display:block;position:absolute;z-index:var(--ui-z-overlay);left:0;top:calc(100% - 8px);margin:0!important;
+ padding:var(--ui-space-2);width:max-content;max-width:calc(100vw - 48px);
+ background:var(--ui-surface);border:1px solid var(--ui-line);border-radius:var(--ui-radius-sm);box-shadow:var(--ui-shadow)
+}
+.ui-root .ui-pos-module .pos-employee{gap:var(--ui-space-3)}
+.ui-root .ui-pos-module .pos-employee a{display:flex;align-items:center;min-height:44px}
+.ui-root .pos-sale-toolbar{margin-block:var(--ui-space-3);gap:var(--ui-space-2)}
+.ui-root .pos-sale-toolbar>.pos-tabs{display:flex;flex:0 0 auto;flex-wrap:nowrap;min-width:max-content;margin:0 auto 0 0}
+.ui-root .pos-sale-toolbar .pos-tabs button{flex:0 0 auto}
+.ui-root .ui-pos-module .pos-feedback>.pos-success{padding-block:var(--ui-space-2);font-size:var(--ui-font-sm)}
+.ui-root .ui-pos-module .pos-feedback:not(:has(>p:not([wire\:loading\.delay]),>div:not([hidden]))) {margin:0}
+.ui-root .ui-pos-module .pos-card:not(.ui-pos-financial *){padding:var(--ui-space-4)}
+.ui-root .ui-pos-module .pos-main{align-self:start}
+.ui-root .ui-pos-module .pos-categories{
+ display:flex;flex-wrap:nowrap;max-width:100%;overflow-x:auto;gap:var(--ui-space-2);
+ padding:4px 4px 8px;margin-block:var(--ui-space-3)
+}
+.ui-root .pos-categories button{flex:none}
+.ui-root .ui-pos-module .pos-products{gap:var(--ui-space-3);grid-template-columns:repeat(auto-fill,minmax(min(100%,156px),1fr))}
+.ui-root .ui-pos-module .pos-product img,.ui-root .ui-pos-module .pos-product-placeholder{height:92px}
+.ui-root .ui-pos-module .pos-product-placeholder .ui-icon{width:28px;height:28px}
+.ui-root .ui-pos-module .pos-product-body{gap:var(--ui-space-2)}
+.ui-root .ui-pos-module .pos-product-body .pos-money{font-size:var(--ui-font-lg)}
+.ui-root .ui-pos-module .pos-ticket{display:flex;flex-direction:column;gap:var(--ui-space-2);min-width:0}
+.ui-root .ui-pos-module .pos-ticket .pos-cart-heading{flex:none}
+.ui-root .ui-pos-module .pos-ticket .pos-id{margin:2px 0!important}
+.ui-root .ui-pos-module .pos-ticket .pos-line{padding-block:var(--ui-space-2)}
+.ui-root .pos-lines{
+ flex:1 1 8rem;min-height:min(8rem,25dvh);margin:0;overflow:auto;padding:0 4px;
+ overscroll-behavior:contain;scrollbar-width:thin
+}
+.ui-root .pos-cart-footer{flex:none;background:var(--ui-surface);border-top:1px solid var(--ui-line);padding-top:var(--ui-space-2)}
+.ui-root .ui-pos-module .pos-cart-footer .pos-totals{border:0;padding:0;margin:0 0 var(--ui-space-2)}
+.ui-root .ui-pos-module .pos-cart-footer .pos-total{
+ padding-top:var(--ui-space-2);border-top:1px solid var(--ui-line);font-size:var(--ui-font-2xl)
+}
+.ui-root .ui-pos-module .pos-cart-footer .pos-spaced{margin-top:var(--ui-space-2)!important}
+.ui-root .ui-pos-module .pos-cart-actions{gap:var(--ui-space-2);margin-top:var(--ui-space-2)}
+.ui-root .pos-cart-actions .ui-button{flex:1 1 auto}
+.ui-root .pos-cart-actions .ui-button--primary{flex-basis:100%}
+.ui-root .ui-pos-module .pos-cart-footer .pos-ticket-link{color:var(--ui-info);text-decoration:none}
+.ui-root .ui-pos-module .pos-sale-reference{font-family:ui-monospace,monospace;overflow-wrap:anywhere}
+.ui-root:has(.pos-dialog[open]){overflow:hidden}
+.ui-root .ui-pos-module .pos-dialog{
+ width:min(520px,calc(100% - 24px));max-height:calc(100dvh - 24px);margin:auto;padding:0;overflow:hidden;
+ color:var(--ui-text);background:var(--ui-surface);border:1px solid var(--ui-control-border)
+}
+.ui-root .ui-pos-module .pos-dialog--wide{width:min(960px,calc(100% - 24px))}
+.ui-root .pos-dialog[open]{display:flex;flex-direction:column}
+.ui-root .pos-dialog .ui-admin-dialog-heading{
+ flex:none;align-items:center;padding:var(--ui-space-3) var(--ui-space-5);margin:0;border-bottom:1px solid var(--ui-line)
+}
+.ui-root .pos-dialog .ui-admin-dialog-body{
+ min-height:0;overflow:auto;overscroll-behavior:contain;padding:var(--ui-space-4) var(--ui-space-5);margin:0
+}
+.ui-root .ui-pos-module .pos-dialog .ui-finance-panel{margin-top:0!important}
+.ui-root .ui-pos-module .pos-dialog [data-pos-network]{
+ color:var(--ui-error);background:var(--ui-error-bg);border-color:var(--ui-error);margin-bottom:var(--ui-space-3)
+}
+.ui-root .pos-receipt-frame{
+ width:100%;height:min(65dvh,720px);display:block;margin-block-start:var(--ui-space-3);
+ border:1px solid var(--ui-line);border-radius:var(--ui-radius-sm);background:#f1f5f9
+}
+.ui-root .pos-dialog .pos-sale-list{max-height:none}
+.ui-root .pos-dialog .pos-search{flex-wrap:wrap}
+.ui-root .pos-dialog .pos-search label{flex-basis:100%}
+.ui-root .pos-dialog .pos-search input{flex:1 1 180px}
+.ui-root .pos-dialog .pos-checkout-grid{
+ display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:var(--ui-space-4);align-items:start
+}
+.ui-root .pos-checkout-summary{
+ background:var(--ui-surface);border:1px solid var(--ui-line);border-radius:var(--ui-radius-sm);padding:var(--ui-space-3)
+}
+.ui-root .pos-checkout-summary button[type=submit]{width:100%;margin-top:var(--ui-space-3)}
+.ui-root .pos-checkout-summary .pos-totals{margin-block:0}
+@media(min-width:1024px){
+ .ui-root .ui-pos-module .pos-workspace{grid-template-columns:minmax(0,2fr) minmax(310px,1fr);gap:var(--ui-space-4)}
+}
+@media(max-width:1023px){
+ .ui-root .ui-pos-module .pos-ticket:not(.pos-ticket-open){display:none}
+ .ui-root .ui-pos-module .pos-ticket.pos-ticket-open{display:flex;padding-top:0}
+}
+@media(max-width:767px){
+ .ui-root .ui-pos-module .pos-card:not(.ui-pos-financial *){padding:var(--ui-space-3)}
+ .ui-root .ui-pos-module .pos-products{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .ui-root .pos-dialog .pos-checkout-grid{grid-template-columns:minmax(0,1fr)}
+ .ui-root .pos-dialog :is(.ui-admin-dialog-heading,.ui-admin-dialog-body){padding-inline:var(--ui-space-3)}
+ .ui-root .pos-cart-actions .ui-button--primary{order:-1}
+ .ui-root .pos-operating-identity{gap:var(--ui-space-1)}
 }
