@@ -8,6 +8,8 @@ final class ReasonInput
 {
     public const OPERATIONS = ['sale_item_removal', 'sale_cancellation'];
 
+    public const SORT_FIELDS = ['code', 'name', 'operation', 'description', 'display_order', 'is_active'];
+
     public static function rules(string $action): array
     {
         return match ($action) {

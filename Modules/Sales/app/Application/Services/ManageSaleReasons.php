@@ -50,7 +50,8 @@ final class ManageSaleReasons implements SaleOperationReasons
         return $this->transactions->run(function () use ($actorId, $filters): array {
             $this->authorize($actorId, 'sales.view', true);
             $rules = ['operation' => 'sometimes|in:'.implode(',', ReasonInput::OPERATIONS), 'administration' => 'sometimes|boolean',
-                'is_active' => 'sometimes|boolean', 'page' => 'sometimes|integer|min:1|max:1000000', 'per_page' => 'sometimes|integer|in:10,25,50,100'];
+                'is_active' => 'sometimes|boolean', 'page' => 'sometimes|integer|min:1|max:1000000', 'per_page' => 'sometimes|integer|in:10,25,50,100',
+                'sort' => 'sometimes|string|in:'.implode(',', ReasonInput::SORT_FIELDS), 'direction' => 'sometimes|string|in:asc,desc'];
             if (array_diff(array_keys($filters), array_keys($rules)) !== []) {
                 throw ValidationException::withMessages(['filters' => 'Filtros no permitidos.']);
             }
@@ -59,6 +60,9 @@ final class ManageSaleReasons implements SaleOperationReasons
             if ($admin) {
                 $this->authorize($actorId, 'settings.update');
             } else {
+                if (isset($filters['sort']) || isset($filters['direction'])) {
+                    throw ValidationException::withMessages(['sort' => 'El ordenamiento solo está disponible en el catálogo administrativo.']);
+                }
                 if (! isset($filters['operation']) || isset($filters['is_active'])) {
                     throw ValidationException::withMessages(['operation' => 'Selecciona una operación; las consultas operativas muestran solo motivos activos.']);
                 }

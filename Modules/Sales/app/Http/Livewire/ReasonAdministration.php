@@ -11,6 +11,7 @@ use Livewire\Component;
 use Modules\Core\Contracts\IdempotentOperations;
 use Modules\Core\Contracts\OperationIntent;
 use Modules\Core\Contracts\OperationRejected;
+use Modules\Core\Contracts\TableOrder;
 use Modules\Sales\Contracts\SaleOperationReasons;
 use Modules\Sales\Domain\ReasonInput;
 use Modules\Sales\Http\PosAccess;
@@ -55,6 +56,12 @@ class ReasonAdministration extends Component
     public string $filterActive = '';
 
     public int $page = 1;
+
+    #[Locked]
+    public string $sort = 'display_order';
+
+    #[Locked]
+    public string $direction = 'asc';
 
     public string $status = '';
 
@@ -191,9 +198,16 @@ class ReasonAdministration extends Component
         }
     }
 
+    public function sortBy(string $field): void
+    {
+        $this->actor();
+        [$this->sort, $this->direction] = TableOrder::next($field, $this->sort, $this->direction, ReasonInput::SORT_FIELDS);
+        $this->page = 1;
+    }
+
     public function render(): View
     {
-        $filters = ['administration' => true, 'page' => $this->page, 'per_page' => 10];
+        $filters = ['administration' => true, 'page' => $this->page, 'per_page' => 10, 'sort' => $this->sort, 'direction' => $this->direction];
         if ($this->filterOperation !== '') {
             $filters['operation'] = $this->filterOperation;
         }

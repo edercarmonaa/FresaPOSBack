@@ -71,7 +71,14 @@ final class ReasonStore
         $page = (int) ($filters['page'] ?? 1);
         $size = (int) ($filters['per_page'] ?? 25);
         $total = $query->count();
-        $items = $query->orderBy('display_order')->orderBy('name')->orderBy('id')->forPage($page, $size)->get()->map(fn ($row) => $this->snapshot($row))->all();
+        $sort = $filters['sort'] ?? 'display_order';
+        $query->orderBy($sort, $filters['direction'] ?? 'asc');
+        foreach (['display_order', 'name', 'id'] as $tieBreaker) {
+            if ($tieBreaker !== $sort) {
+                $query->orderBy($tieBreaker);
+            }
+        }
+        $items = $query->forPage($page, $size)->get()->map(fn ($row) => $this->snapshot($row))->all();
 
         return ['items' => $items, 'total' => $total, 'page' => $page, 'per_page' => $size];
     }

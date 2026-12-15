@@ -2,6 +2,7 @@
 (() => {
     'use strict';
     const definitions = [
+        ['.ui-reasons-table table', {0:'code',1:'name',2:'operation',3:'description',4:'display_order',5:'is_active'}, 'display_order','asc'],
         ['.ui-catalog-module[aria-label="Administración de productos"] table', {1:'name',2:'category',3:'price',4:'is_active'}, 'name','asc'],
         ['.ui-catalog-module[aria-label="Administración de categorías"] table', {0:'name',1:'is_active',2:'display_order'}, 'display_order','asc'],
         ['.cash-movement-table', {0:'occurred_at',1:'amount',2:'concept'}, 'occurred_at','desc'],
