@@ -93,6 +93,84 @@
 .ui-root .ui-cash-movement-dialog .ui-cash-form-grid{margin:0}
 @media(max-width:767px){.ui-root .ui-cash-movement-dialog{padding:20px}}.ui-root[data-cash-count-open=true]{overflow:hidden}
 
-.ui-root [data-cash-count-dialog] form{grid-template-columns:minmax(0,1fr) auto;column-gap:12px}
-.ui-root [data-cash-count-dialog] form>:not(button){grid-column:1/-1}
-.ui-root [data-cash-count-dialog] form>button{justify-self:stretch;margin:0}
+
+/* Centro de operaciones. Los datos financieros conservan sus condiciones Blade. */
+.ui-root .ui-cash-module,.ui-root .ui-cash-panel{gap:var(--ui-space-4)}
+.ui-root .ui-cash-module header.ui-cash-header,.ui-root :is(.ui-cash-panel-heading,.ui-cash-session-actions,.ui-cash-header-actions,.ui-cash-recovery){
+ display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--ui-space-3)
+}
+.ui-root .ui-cash-header{
+ padding:var(--ui-space-4) var(--ui-space-5);border:1px solid var(--ui-line);border-radius:var(--ui-radius-md);background:var(--ui-surface)
+}
+.ui-root .ui-cash-header h1{margin:3px 0;font-size:var(--ui-font-2xl)}
+.ui-root .ui-cash-header-actions{justify-content:flex-end}
+.ui-root [data-cash-status]:empty{position:absolute}
+.ui-root .ui-cash-session,.ui-root .ui-cash-panel{padding:var(--ui-space-4) var(--ui-space-5);gap:var(--ui-space-4)}
+.ui-root .ui-cash-session-details{grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:var(--ui-space-3)}
+.ui-root .ui-cash-tabs{padding:var(--ui-space-1);gap:var(--ui-space-1)}
+.ui-root .ui-cash-tabs [role=tab]{min-height:44px}
+.ui-root .ui-cash-tabs [role=tab][aria-selected=true]{box-shadow:inset 0 -3px var(--ui-primary)}
+.ui-root .ui-cash-closing-component{display:contents}
+.ui-root .ui-cash-panel[data-cash-tab-panel=history]{padding-top:var(--ui-space-4);border-top:1px solid var(--ui-line)}
+.ui-root .ui-cash-totals>div{
+ padding:var(--ui-space-3);border:1px solid var(--ui-line);border-radius:var(--ui-radius-sm);background:var(--ui-surface-soft)
+}
+.ui-root .ui-cash-movement-history{padding-top:var(--ui-space-3);border-top:1px solid var(--ui-line)}
+.ui-root .cash-movement-table :is(th,td),.ui-root .ui-cash-history-table :is(th,td){padding:var(--ui-table-row-padding) var(--ui-space-3)}
+.ui-root .cash-movement-table .ui-badge{margin-bottom:var(--ui-space-1)}
+.ui-root .ui-cash-panel form.ui-cash-filter-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--ui-space-3)}
+.ui-root .ui-cash-history-footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:var(--ui-space-3)}
+.ui-root .ui-cash-module :is(.ui-cash-dialog-actions,.ui-cash-form-grid>.ui-cash-dialog-actions){
+ display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:var(--ui-space-2);grid-column:1/-1
+}
+.ui-root:has([data-cash-opening-dialog][open]){overflow:hidden}
+.ui-root .ui-cash-module .ui-cash-opening-dialog{
+ width:min(480px,calc(100% - 24px));max-height:calc(100dvh - 24px);padding:0;overflow:hidden
+}
+.ui-root .ui-cash-opening-dialog[open],.ui-root .ui-cash-count-dialog[open]{display:flex;flex-direction:column}
+.ui-root .ui-cash-module .ui-cash-opening-dialog :is(.ui-admin-dialog-heading,.ui-cash-dialog-fields,.ui-cash-dialog-actions),
+.ui-root .ui-cash-module .ui-cash-count-dialog :is(.ui-cash-operational-dialog-heading,.ui-cash-dialog-fields,.ui-cash-dialog-actions){padding:var(--ui-space-3) var(--ui-space-5);margin:0}
+.ui-root .ui-cash-opening-dialog .ui-admin-dialog-heading,.ui-root .ui-cash-count-dialog .ui-cash-operational-dialog-heading{border-bottom:1px solid var(--ui-line)}
+.ui-root .ui-cash-opening-dialog .ui-admin-dialog-body,.ui-root .ui-cash-module :is(.ui-cash-opening-form,.ui-cash-count-dialog form){
+ display:flex;flex-direction:column;min-height:0;gap:0;margin:0
+}
+.ui-root .ui-cash-opening-dialog .ui-admin-dialog-body{overflow:visible}
+.ui-root .ui-cash-module :is(.ui-cash-opening-form,.ui-cash-count-dialog form)>.ui-cash-dialog-fields{display:grid;gap:var(--ui-space-3);min-height:0;overflow:auto;overscroll-behavior:contain}
+.ui-root .ui-cash-module :is(.ui-cash-opening-dialog,.ui-cash-count-dialog) .ui-cash-dialog-actions{flex:none;border-top:1px solid var(--ui-line)}
+.ui-root .ui-cash-module .ui-cash-count-dialog{width:min(560px,calc(100% - 24px));max-height:calc(100dvh - 24px);padding:0;overflow:hidden}
+.ui-root .ui-cash-count-dialog header h2,.ui-root .ui-cash-movement-dialog .ui-cash-operational-dialog-heading h2{margin:0}
+.ui-root .ui-cash-movement-dialog .ui-cash-operational-dialog-heading{gap:var(--ui-space-1);margin-bottom:var(--ui-space-4)}
+.ui-root .ui-cash-module .ui-cash-count-dialog p.ui-cash-warning{color:var(--ui-warning)}
+.ui-root .ui-cash-summary-heading{margin-bottom:var(--ui-space-3)}
+.ui-root .ui-cash-summary-footer{margin-top:var(--ui-space-3);padding-top:var(--ui-space-3)}
+.ui-root .ui-cash-summary-dialog .ui-cash-receipt{padding:var(--ui-space-1);overscroll-behavior:contain;scrollbar-width:thin}
+.ui-root .ui-cash-receipt :is(h3,h4){font-weight:var(--ui-weight-strong)}
+.ui-root .ui-cash-receipt-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--ui-space-3)}
+.ui-root .ui-cash-kpi,.ui-root .ui-cash-receipt-block{
+ min-width:0;padding:var(--ui-space-3);border:1px solid var(--ui-line);border-radius:var(--ui-radius-sm);background:var(--ui-surface-soft)
+}
+.ui-root .ui-cash-receipt .ui-cash-kpi dd{font-size:clamp(1.2rem,3vw,2rem);font-weight:var(--ui-weight-strong)}
+.ui-root .ui-cash-kpi.ui-cash-kpi--success{background:var(--ui-success-bg);color:var(--ui-success)}
+.ui-root .ui-cash-kpi.ui-cash-kpi--warning{background:var(--ui-warning-bg);color:var(--ui-warning)}
+.ui-root .ui-cash-kpi.ui-cash-kpi--error{background:var(--ui-error-bg);color:var(--ui-error)}
+.ui-root .ui-cash-receipt-breakdown{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--ui-space-3)}
+.ui-root .ui-cash-receipt-block{display:grid;gap:var(--ui-space-2)}
+.ui-root .ui-cash-receipt-audit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:var(--ui-space-3)}
+.ui-root .ui-cash-module .ui-cash-receipt-list>div,.ui-root .ui-cash-receipt-payments>li{
+ display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--ui-space-2);padding-block:var(--ui-space-1)
+}
+.ui-root .ui-cash-receipt-list dd,.ui-root .ui-cash-receipt-payments strong{text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:1023px){.ui-root .ui-cash-panel form.ui-cash-filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:767px){
+ .ui-root .ui-cash-header,.ui-root .ui-cash-session,.ui-root .ui-cash-panel{padding:var(--ui-space-4)}
+ .ui-root .ui-cash-tabs [role=tab]{font-size:var(--ui-font-xs);padding:var(--ui-space-2) var(--ui-space-1)}
+ .ui-root .ui-cash-receipt-breakdown{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:480px){
+ .ui-root .ui-cash-panel form.ui-cash-filter-grid{grid-template-columns:minmax(0,1fr)}
+ .ui-root .ui-cash-kpi{padding:var(--ui-space-2)}
+ .ui-root .ui-cash-kpi dt{font-size:var(--ui-font-xs)}
+ .ui-root .ui-cash-receipt-kpis{gap:var(--ui-space-1)}
+ .ui-root .ui-cash-summary-dialog{padding:var(--ui-space-3)}
+ .ui-root .cash-movement-table :is(th,td){padding:var(--ui-space-2) 0}
+}

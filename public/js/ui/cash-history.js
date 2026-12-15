@@ -5,12 +5,14 @@
     let returnButton;
     let returnSession;
     let repairQueued = false;
-    const activatePanel = panel => {
-        const tab = [...document.querySelectorAll('.ui-cash-tabs [role="tab"]')].find(button => button.getAttribute('aria-controls') === panel?.id);
-        tab?.click();
+    const restoreFocus = () => {
+        const visible = button => button?.isConnected && !button.disabled && button.getClientRects().length;
+        const targets = [...document.querySelectorAll('[data-cash-history-summary]')];
+        const target = visible(returnButton) ? returnButton : targets.find(button => button.dataset.cashHistorySummary === returnSession && visible(button));
+        const fallback = document.querySelector('.ui-cash-tabs [aria-selected="true"]');
+        (target ?? fallback)?.focus({preventScroll: true});
     };
     const openSummary = dialog => {
-        activatePanel(dialog.closest('.cash-closing'));
         // Un nodo reemplazado puede conservar open sin pertenecer a la capa modal del navegador.
         if (!dialog.matches(':modal')) {
             if (dialog.open) dialog.close();
@@ -45,8 +47,7 @@
         dialog.addEventListener('close', () => {
             if (dialog.open) return;
             document.documentElement.removeAttribute('data-cash-summary-open');
-            const target = returnButton?.isConnected ? returnButton : [...document.querySelectorAll('[data-cash-history-summary]')].find(button => button.dataset.cashHistorySummary === returnSession);
-            if (target && target.getClientRects().length) target.focus({preventScroll:true});
+            restoreFocus();
         });
         });
     };
@@ -55,13 +56,21 @@
         const source = event.target instanceof Element ? event.target.closest('.cash-closing') : null;
         const panel = source?.isConnected ? source : document.querySelector('.cash-closing');
         const dialog = panel?.querySelector('[data-cash-summary-dialog]');
+        if (event.type === 'cash-session-closed') {
+            returnButton = null;
+            returnSession = null;
+        }
         if (dialog) openSummary(dialog);
     });
     document.addEventListener('click', event => {
         if (!(event.target instanceof Element)) return;
         const button = event.target.closest('[data-cash-history-summary]');
         if (button) { returnButton = button;returnSession = button.dataset.cashHistorySummary; }
-        event.target.closest('[data-cash-summary-close]')?.closest('dialog')?.close();
+        const dialog = event.target.closest('[data-cash-summary-close]')?.closest('dialog');
+        if (dialog) {
+            dialog.close();
+            restoreFocus();
+        }
     }, true);
     // Se emiten después de resolver el resumen o confirmar/recuperar el cierre.
     document.addEventListener('cash-closing-summary-ready', showSummary);

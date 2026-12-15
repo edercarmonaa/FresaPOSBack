@@ -51,7 +51,8 @@
         }
         const available = [
             ['movements', 'Movimientos de efectivo', '.cash-movements'],
-            ['closing', 'Arqueo y cierre de caja', '.cash-closing'],
+            ['closing', 'Arqueo y cierre', '.cash-closing > [data-cash-tab-panel="closing"]'],
+            ['history', 'Historial de cierres', '.cash-closing > [data-cash-tab-panel="history"]'],
         ].map(([key, label, selector]) => ({ key, label, panel: root.querySelector(`:scope > ${selector}`) })).filter(item => item.panel);
         if (!available.length) {
             state.tabs.remove();
@@ -77,7 +78,8 @@
             attribute(entry.button, 'aria-controls', entry.panel.id);
         }
         if (!state.entries.some(entry => entry.key === state.selected)) state.selected = state.entries[0].key;
-        if (state.tabs.nextElementSibling !== available[0].panel) root.insertBefore(state.tabs, available[0].panel);
+        const anchor = available[0].panel.closest('.cash-closing') ?? available[0].panel;
+        if (state.tabs.nextElementSibling !== anchor) root.insertBefore(state.tabs, anchor);
         paint(state);
     };
     const refresh = () => {
