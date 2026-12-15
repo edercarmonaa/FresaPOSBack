@@ -1,5 +1,6 @@
-<section id="account-sessions" class="ui-auth-card ui-auth-sessions account-sessions" aria-label="Administración de sesiones">
+<section id="account-session-list" class="ui-auth-card ui-auth-sessions account-sessions" aria-label="Administración de sesiones">
     <h2 class="ui-auth-subtitle">Administración de sesiones</h2>
+    <p class="account-muted">Consulta los accesos y revoca los que ya no necesites.</p>
     @can('users.status')
         <form class="ui-auth-form account-session-query" wire:submit="consult">
             <label>Identificador del usuario (ULID)
@@ -9,7 +10,7 @@
         </form>
         <p class="account-muted">Déjalo vacío para consultar tus accesos. La consulta de otro usuario requiere autorización.</p>
     @endcan
-    <p>Usuario: {{ $identity?->name ?? 'Usuario inactivo o eliminado' }}</p>
+    <p class="account-session-subject">Usuario consultado: {{ $identity?->name ?? 'Usuario inactivo o eliminado' }}</p>
     @error('userId')<p id="account-session-user-error" role="alert">{{ $message }}</p>@enderror
     @if ($status)<p class="ui-auth-status" role="status">{{ $status }}</p>@endif
     <div class="ui-auth-table" role="region" aria-label="Sesiones de acceso" tabindex="0">

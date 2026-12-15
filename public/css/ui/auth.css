@@ -36,11 +36,11 @@
 .ui-root .ui-auth-page .account-sessions .ui-auth-subtitle{margin-bottom:12px}
 .ui-root .ui-auth-page .account-session-query{display:flex;gap:10px;align-items:flex-end;max-width:620px;margin:0 0 6px}
 .ui-root .ui-auth-page .account-session-query label{flex:1;min-width:0}
-.ui-root .ui-auth-page .account-sessions .ui-auth-table{margin:12px 0;max-height:440px;overflow:auto;scrollbar-width:thin}
-.ui-root .ui-auth-page .account-sessions table{min-width:920px;font-size:var(--ui-font-sm)}
+.ui-root .ui-auth-page .account-sessions .ui-auth-table{margin:12px 0;overflow-x:auto;scrollbar-width:thin}
+.ui-root .ui-auth-page .account-sessions table{min-width:780px;font-size:var(--ui-font-sm)}
 .ui-root .ui-auth-page .account-sessions caption{padding:10px 12px;font-size:var(--ui-font-xs)}
-.ui-root .ui-auth-page .account-sessions :is(th,td){padding:10px 12px;vertical-align:middle;overflow-wrap:normal;word-break:normal}
-.ui-root .ui-auth-page .account-sessions th{position:sticky;top:0;z-index:1;font-size:var(--ui-font-xs);min-width:140px}
+.ui-root .ui-auth-page .account-sessions :is(th,td){min-width:0;padding:var(--ui-table-row-padding) var(--ui-space-3);vertical-align:middle;overflow-wrap:normal;word-break:normal}
+.ui-root .ui-auth-page .account-sessions th{font-size:var(--ui-font-xs);min-width:104px}
 .ui-root .ui-auth-page .account-sessions :is(th,td):first-child{min-width:164px;max-width:260px;overflow-wrap:anywhere}
 .ui-root .ui-auth-page .account-sessions tbody tr:hover{background:var(--ui-selected)}
 .ui-root .ui-auth-page .account-sessions tbody tr:focus-within{outline:2px solid var(--ui-focus);outline-offset:-2px}
@@ -49,6 +49,7 @@
 .ui-root .ui-auth-page .account-session-date>span:nth-child(2){font-size:var(--ui-font-xs);color:var(--ui-muted)}
 .ui-root .ui-auth-page .account-state{display:inline-flex;padding:3px 8px;border:1px solid var(--ui-line);border-radius:var(--ui-radius-sm);background:var(--ui-surface-soft);font-size:var(--ui-font-xs);color:var(--ui-muted);white-space:nowrap}
 .ui-root .ui-auth-page .account-state--active{color:var(--ui-success);background:var(--ui-success-bg)}
+.ui-root .ui-auth-page .account-state--revoked{color:var(--ui-error);background:var(--ui-error-bg)}
 .ui-root .ui-auth-page .account-sensitive-panel{border-top:1px solid var(--ui-line);padding-top:12px}
 .ui-root .ui-auth-page .account-sensitive-panel h3{font-size:var(--ui-font-sm)}
 .ui-root .ui-auth-page .account-sensitive-panel p{margin:5px 0 10px}

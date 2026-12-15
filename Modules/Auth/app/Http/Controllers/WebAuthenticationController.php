@@ -48,7 +48,7 @@ final class WebAuthenticationController
         $data = $request->validate(['current_password' => ['required', 'string', 'max:72'], 'password' => ['required', 'string', 'confirmed', 'max:72']], InputMessages::get());
         $authentication->changePassword($request, $data['current_password'], $data['password'], false);
 
-        return redirect()->route('auth.account');
+        return redirect()->route('auth.account')->with('status', 'Contraseña actualizada.');
     }
 
     public function pin(Request $request, EmployeeAccess $employees): RedirectResponse
