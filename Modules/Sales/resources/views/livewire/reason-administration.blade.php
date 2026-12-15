@@ -1,35 +1,97 @@
-<section class="reasons-admin ui-reasons-module" aria-labelledby="reasons-title">
-    <header><h1 id="reasons-title" class="ui-heading">Motivos autorizados de ventas</h1><p>Configura los motivos que podrán utilizar los empleados autorizados. El código y la operación se conservan para siempre.</p></header>
-    @if($status)<p role="status" class="ui-reasons-status">{{ $status }}</p>@endif
-    @if($errors->any())<div role="alert" class="ui-reasons-errors"><ul>@foreach($errors->all() as $error)<li>{{ $error }}</li>@endforeach</ul></div>@endif
-    <button class="ui-button ui-button--primary" type="button" wire:click="create" wire:loading.attr="disabled">Crear motivo</button>
-    @if($submitted)<button class="ui-button ui-button--secondary" type="button" wire:click="queryOperation" wire:loading.attr="disabled">Consultar estado de la operación</button>@endif
-    @if($formOpen)
-        <form wire:submit="save" class="ui-reasons-form" aria-label="Formulario de motivo">
-            @if($action==='status')
-                <p>Confirma {{ ($frozen['is_active'] ?? false) ? 'activar' : 'desactivar' }} el motivo <strong>{{ $name }}</strong>. Las operaciones históricas no se modifican.</p>
-            @else
-                <fieldset @disabled($submitted) class="ui-reasons-list">
-                    <label class="ui-field" for="reason-code">Código estable<input class="ui-input" id="reason-code" wire:model="code" maxlength="64" @disabled($action!=='create') autocomplete="off"></label>
-                    <label class="ui-field" for="reason-operation">Operación<select class="ui-select" id="reason-operation" wire:model="operation" @disabled($action!=='create')><option value="sale_item_removal">Retirar producto</option><option value="sale_cancellation">Cancelar venta no pagada</option></select></label>
-                    <label class="ui-field" for="reason-name">Nombre<input class="ui-input" id="reason-name" wire:model="name" maxlength="150" required></label>
-                    <label class="ui-field" for="reason-description">Descripción opcional<textarea class="ui-textarea" id="reason-description" wire:model="description" maxlength="500" rows="3"></textarea></label>
-                    <label class="ui-field" for="reason-order">Orden<input class="ui-input" id="reason-order" wire:model="displayOrder" type="number" min="0" max="2147483647" required></label>
-                </fieldset>
-                <p>Crear un motivo lo deja activo. Los cambios solo se aplican a operaciones nuevas.</p>
-            @endif
-            <button class="ui-button ui-button--primary" type="submit" wire:confirm="¿Confirmas este cambio del catálogo de motivos?" wire:loading.attr="disabled">Confirmar motivo</button>
-        </form>
+<section class="reasons-admin ui-reasons-module" aria-labelledby="reasons-title" data-reasons-module>
+    <header class="ui-reasons-header">
+        <div>
+            <p class="ui-reasons-breadcrumb">Administración / Motivos autorizados</p>
+            <h1 id="reasons-title" class="ui-heading">Motivos autorizados de ventas</h1>
+            <p>Gestiona los motivos disponibles para los empleados autorizados. El código y la operación son permanentes.</p>
+        </div>
+        <x-ui.button wire:click="create" wire:loading.attr="disabled" data-reasons-open aria-haspopup="dialog"><x-ui.icon name="plus" />Nuevo motivo</x-ui.button>
+    </header>
+
+    <aside class="ui-reasons-advisory" aria-label="Restricción operativa">
+        <x-ui.icon name="info" />
+        <p>Para retirar un producto o cancelar una venta no pagada se requiere un motivo activo compatible. Los cambios solo se aplican a operaciones nuevas.</p>
+    </aside>
+    @if(!$formOpen && $status)<p role="status" class="ui-reasons-status">{{ $status }}</p>@endif
+    @if(!$formOpen && $errors->any())
+        <div role="alert" class="ui-reasons-errors"><ul>@foreach($errors->all() as $error)<li>{{ $error }}</li>@endforeach</ul></div>
     @endif
-    <div class="ui-reasons-filters ui-admin-filter-fields">
-        <label for="reason-filter-operation">Operación<select class="ui-select" id="reason-filter-operation" wire:model.live="filterOperation"><option value="">Todas</option><option value="sale_item_removal">Retiro de producto</option><option value="sale_cancellation">Cancelación</option></select></label>
-        <label for="reason-filter-active">Estado<select class="ui-select" id="reason-filter-active" wire:model.live="filterActive"><option value="">Todos</option><option value="active">Activo</option><option value="inactive">Inactivo</option></select></label>
-    </div>
+    @if($submitted && !$formOpen)
+        <x-ui.button variant="secondary" class="ui-reasons-recover" wire:click="queryOperation" wire:loading.attr="disabled" data-reasons-open>Consultar estado de la operación</x-ui.button>
+    @endif
+
     <div class="ui-reasons-list">
-        @forelse($reasons['items'] as $reason)
-            <article class="ui-reasons-card" wire:key="reason-{{ $reason['id'] }}"><h2 class="ui-section-title">{{ $reason['name'] }}</h2><p><code>{{ $reason['code'] }}</code> · {{ $reason['operation']==='sale_item_removal' ? 'Retiro de producto' : 'Cancelación de venta' }}</p><p>{{ $reason['description'] }}</p><p>{{ $reason['is_active'] ? 'Activo' : 'Inactivo' }} · Orden {{ \Modules\Core\Contracts\IntegerDisplay::format($reason['display_order']) }}</p><div class="ui-admin-actions"><button class="ui-button ui-button--secondary" type="button" wire:click="edit('{{ $reason['id'] }}')" wire:loading.attr="disabled">Editar</button><button class="ui-button ui-button--secondary" type="button" wire:click="changeStatus('{{ $reason['id'] }}')" wire:loading.attr="disabled">{{ $reason['is_active'] ? 'Desactivar' : 'Activar' }}</button></div></article>
-        @empty<p class="ui-reasons-empty">No hay motivos configurados para estos filtros. Retiro y cancelación permanecen bloqueados sin un motivo activo compatible.</p>@endforelse
+        <div class="ui-reasons-filters" role="group" aria-label="Filtros de motivos">
+            <label for="reason-filter-operation">Operación
+                <select class="ui-select" id="reason-filter-operation" wire:model.live="filterOperation">
+                    <option value="">Todas</option><option value="sale_item_removal">Retiro de producto</option><option value="sale_cancellation">Cancelación</option>
+                </select>
+            </label>
+            <label for="reason-filter-active">Estado
+                <select class="ui-select" id="reason-filter-active" wire:model.live="filterActive">
+                    <option value="">Todos</option><option value="active">Activo</option><option value="inactive">Inactivo</option>
+                </select>
+            </label>
+        </div>
+        @if($reasons['items'] !== [])
+            <p class="ui-reasons-table-hint">Desliza la tabla para ver todas las columnas y acciones.</p>
+            <x-ui.table caption="Catálogo de motivos autorizados" class="ui-reasons-table">
+                <thead><tr>
+                    <th scope="col">Código estable</th><th scope="col">Nombre</th><th scope="col">Operación</th>
+                    <th scope="col">Descripción</th><th scope="col" class="ui-reasons-order">Orden</th>
+                    <th scope="col">Estado</th><th scope="col">Acciones</th>
+                </tr></thead>
+                <tbody>
+                    @foreach($reasons['items'] as $reason)
+                        <tr wire:key="reason-{{ $reason['id'] }}">
+                            <td><code>{{ $reason['code'] }}</code></td>
+                            <th scope="row">{{ $reason['name'] }}</th>
+                            <td class="ui-reasons-operation">{{ $reason['operation'] === 'sale_item_removal' ? 'Retiro de producto' : 'Cancelación de venta no pagada' }}</td>
+                            <td class="ui-reasons-description">{{ ($reason['description'] ?? '') !== '' ? $reason['description'] : '—' }}</td>
+                            <td class="ui-reasons-order">{{ \Modules\Core\Contracts\IntegerDisplay::format($reason['display_order']) }}</td>
+                            <td><x-ui.badge :tone="$reason['is_active'] ? 'success' : 'neutral'">{{ $reason['is_active'] ? 'Activo' : 'Inactivo' }}</x-ui.badge></td>
+                            <td>
+                                <div class="ui-reasons-row-actions">
+                                    <x-ui.button variant="secondary" wire:click="edit('{{ $reason['id'] }}')" wire:loading.attr="disabled"
+                                        data-reasons-open aria-haspopup="dialog" aria-label="Editar {{ $reason['code'] }}">Editar</x-ui.button>
+                                    <x-ui.button variant="secondary" wire:click="changeStatus('{{ $reason['id'] }}')" wire:loading.attr="disabled"
+                                        data-reasons-open aria-haspopup="dialog" aria-label="{{ $reason['is_active'] ? 'Desactivar' : 'Activar' }} {{ $reason['code'] }}">
+                                        {{ $reason['is_active'] ? 'Desactivar' : 'Activar' }}
+                                    </x-ui.button>
+                                </div>
+                            </td>
+                        </tr>
+                    @endforeach
+                </tbody>
+            </x-ui.table>
+        @else
+            <div class="ui-reasons-empty">
+                <x-ui.icon name="clipboard-check" />
+                @if($reasons['total'] > 0)
+                    <h2>No hay motivos en esta página</h2>
+                    <p>Usa la paginación para volver a los registros disponibles.</p>
+                @elseif($filterOperation !== '' || $filterActive !== '')
+                    <h2>Sin resultados para estos filtros</h2>
+                    <p>Cambia la operación o el estado para ampliar la búsqueda.</p>
+                @else
+                    <h2>No hay motivos configurados</h2>
+                    <p>Agrega un motivo para una de las operaciones disponibles.</p>
+                    <x-ui.button variant="secondary" wire:click="create" wire:loading.attr="disabled" data-reasons-open aria-haspopup="dialog">Nuevo motivo</x-ui.button>
+                @endif
+            </div>
+        @endif
+        <nav aria-label="Paginación de motivos" class="ui-reasons-pagination">
+            <span>Página {{ \Modules\Core\Contracts\IntegerDisplay::format($page) }} · {{ \Modules\Core\Contracts\IntegerDisplay::format($reasons['total']) }} {{ $reasons['total'] === 1 ? 'motivo' : 'motivos' }}</span>
+            <div class="ui-reasons-page-actions">
+                <x-ui.button variant="secondary" wire:click="$set('page', {{ max(1, $page - 1) }})" :disabled="$page <= 1">Anterior</x-ui.button>
+                <x-ui.button variant="secondary" wire:click="$set('page', {{ $page + 1 }})" :disabled="$page * 10 >= $reasons['total']">Siguiente</x-ui.button>
+            </div>
+        </nav>
     </div>
-    <nav aria-label="Paginación de motivos" class="ui-admin-actions ui-reasons-pagination"><button class="ui-button ui-button--secondary" type="button" wire:click="$set('page', {{ max(1,$page-1) }})" @disabled($page<=1)>Anteriores</button><span>Página {{ \Modules\Core\Contracts\IntegerDisplay::format($page) }} · {{ \Modules\Core\Contracts\IntegerDisplay::format($reasons['total']) }} motivos</span><button class="ui-button ui-button--secondary" type="button" wire:click="$set('page', {{ $page+1 }})" @disabled($page*10 >= $reasons['total'])>Siguientes</button></nav>
-    <p class="ui-reasons-pending" wire:loading role="status">Procesando… Conservamos la intención.</p><p class="ui-reasons-offline" wire:offline role="alert">Sin conexión. Consulta el estado antes de preparar otro cambio.</p>
+
+    @if($formOpen)
+        @include('sales::partials.reason-dialog')
+    @endif
+    <p class="ui-reasons-pending" wire:loading role="status">Procesando… Conservamos la intención.</p>
+    <p class="ui-reasons-offline" wire:offline role="alert">Sin conexión. Consulta el estado antes de preparar otro cambio.</p>
 </section>

@@ -1,34 +1,82 @@
-/* UI-07B: presentación de motivos. Las condiciones pertenecen a Livewire. */
+/* Motivos de ventas: presentación y densidad local. */
 .ui-root .ui-content.ui-reasons-page{max-width:1280px;min-width:0}
-.ui-root .ui-reasons-module{display:grid;gap:24px;min-width:0}
-.ui-root .ui-reasons-module *{min-width:0}
+.ui-root .ui-reasons-module{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--ui-space-4)}
 .ui-root .ui-reasons-module p{margin:0;overflow-wrap:anywhere}
-.ui-root .ui-reasons-module header{display:grid;gap:12px;max-width:900px}
-.ui-root .ui-reasons-module header p{color:var(--ui-muted)}
-.ui-root .ui-reasons-module .ui-heading{font-size:var(--ui-font-3xl)}
-.ui-root .ui-reasons-module>.ui-button{justify-self:start}
-.ui-root .ui-reasons-module .ui-button{max-width:100%;min-height:44px;white-space:normal;transition:border-color var(--ui-duration) var(--ui-ease)}
-.ui-root .ui-reasons-form,.ui-root .ui-reasons-filters,.ui-root .ui-reasons-card{box-sizing:border-box;padding:24px;border:1px solid var(--ui-line);border-radius:var(--ui-radius-md);background:var(--ui-surface)}
-.ui-root .ui-reasons-form{display:grid;gap:20px}
-.ui-root .ui-reasons-form>button{justify-self:start}
-.ui-root .ui-reasons-form fieldset{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:0;padding:0;border:0}
-.ui-root .ui-reasons-form label{display:grid;gap:8px;align-content:start;font-weight:var(--ui-weight-medium)}
-.ui-root .ui-reasons-form label:has(textarea){grid-column:1/-1}
-.ui-root .ui-reasons-filters label{display:grid;gap:8px;font-weight:var(--ui-weight-medium)}
-.ui-root .ui-reasons-module :is(input,select,textarea){max-width:100%;width:100%}
-.ui-root .ui-reasons-module :is(input,select,textarea):disabled{background:var(--ui-disabled-bg);color:var(--ui-disabled-text);cursor:not-allowed}
-.ui-root .ui-reasons-list{display:grid;gap:16px}
-.ui-root .ui-reasons-card{display:grid;gap:12px;border-left:4px solid var(--ui-primary)}
-.ui-root .ui-reasons-card h2{overflow-wrap:anywhere}
-.ui-root .ui-reasons-card code{display:inline;overflow-wrap:anywhere;font-size:.9em;color:var(--ui-info)}
-.ui-root .ui-reasons-card .ui-admin-actions{margin-top:4px}
-.ui-root .ui-reasons-status,.ui-root .ui-reasons-errors,.ui-root .ui-reasons-pending,.ui-root .ui-reasons-offline{box-sizing:border-box;padding:16px 20px;border:1px solid currentColor;border-radius:var(--ui-radius-sm)}
-.ui-root .ui-reasons-status{color:var(--ui-info);background:var(--ui-info-bg)}
+.ui-root .ui-reasons-header{
+ display:flex;justify-content:space-between;align-items:center;gap:var(--ui-space-4);
+ padding:var(--ui-space-5);border:1px solid var(--ui-line);border-radius:var(--ui-radius-md);background:var(--ui-surface)
+}
+.ui-root .ui-reasons-header .ui-heading{font-size:var(--ui-font-2xl);margin:4px 0}
+.ui-root .ui-reasons-header p{color:var(--ui-muted)}
+.ui-root .ui-reasons-header .ui-reasons-breadcrumb{color:var(--ui-info);font-size:var(--ui-font-xs);font-weight:var(--ui-weight-medium)}
+.ui-root .ui-reasons-header>.ui-button{flex:none}
+.ui-root .ui-reasons-row-actions,.ui-root .ui-reasons-page-actions,.ui-root .ui-reasons-dialog-actions{
+ display:flex;align-items:center;flex-wrap:wrap;gap:var(--ui-space-2)
+}
+.ui-root .ui-reasons-module .ui-button{min-height:44px;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.ui-root .ui-reasons-list{min-width:0;border:1px solid var(--ui-line);border-radius:var(--ui-radius-md);background:var(--ui-surface)}
+.ui-root .ui-reasons-filters{
+ display:grid;grid-template-columns:repeat(2,minmax(0,240px));gap:var(--ui-space-3);
+ padding:var(--ui-space-4);border-bottom:1px solid var(--ui-line)
+}
+.ui-root .ui-reasons-filters label,.ui-root .ui-reasons-form label{display:grid;gap:var(--ui-space-1);align-content:start;font-weight:var(--ui-weight-medium)}
+.ui-root .ui-reasons-filters select,.ui-root .ui-reasons-form :is(input,select,textarea){width:100%;max-width:100%;min-width:0}
+.ui-root .ui-reasons-table{max-width:100%;border:0;border-radius:0;overflow-x:auto}
+.ui-root .ui-reasons-table .ui-table{min-width:830px}
+.ui-root .ui-reasons-table caption{padding:var(--ui-space-3) var(--ui-space-4);text-align:left}
+.ui-root .ui-reasons-table :is(th,td){vertical-align:top;overflow-wrap:anywhere}
+.ui-root .ui-reasons-table tbody th{font-weight:var(--ui-weight-strong);background:transparent}
+.ui-root .ui-reasons-table code{color:var(--ui-info);font-size:.91em;font-variant-numeric:tabular-nums}
+.ui-root .ui-reasons-table .ui-reasons-operation{max-width:180px}
+.ui-root .ui-reasons-table .ui-reasons-description{max-width:288px;color:var(--ui-muted)}
+.ui-root .ui-reasons-table .ui-reasons-order{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ui-root .ui-reasons-table .ui-badge{white-space:nowrap}
+.ui-root .ui-reasons-table .ui-reasons-row-actions{min-width:180px}
+.ui-root .ui-reasons-pagination{
+ display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:var(--ui-space-2);
+ padding:var(--ui-space-3) var(--ui-space-4);border-top:1px solid var(--ui-line);color:var(--ui-muted)
+}
+.ui-root .ui-reasons-empty{
+ display:grid;justify-items:center;text-align:center;gap:var(--ui-space-2);padding:var(--ui-space-8) var(--ui-space-4)
+}
+.ui-root .ui-reasons-empty>.ui-icon{width:30px;height:30px;color:var(--ui-info)}
+.ui-root .ui-reasons-empty h2{margin:0;font-size:var(--ui-font-lg);font-weight:var(--ui-weight-strong)}
+.ui-root .ui-reasons-empty p,.ui-root .ui-reasons-help{color:var(--ui-muted);font-size:var(--ui-font-sm)}
+.ui-root .ui-reasons-empty .ui-button{margin-top:var(--ui-space-1)}
+.ui-root .ui-reasons-advisory{
+ display:flex;align-items:flex-start;gap:var(--ui-space-2);padding:var(--ui-space-3) var(--ui-space-4);
+ border-inline-start:3px solid var(--ui-info);background:var(--ui-info-bg);color:var(--ui-text);border-radius:var(--ui-radius-sm)
+}
+.ui-root .ui-reasons-advisory>.ui-icon{width:18px;height:18px;flex:none}
+.ui-root :is(.ui-reasons-status,.ui-reasons-errors,.ui-reasons-pending,.ui-reasons-offline){
+ padding:var(--ui-space-3);border:1px solid currentColor;border-radius:var(--ui-radius-sm)
+}
+.ui-root .ui-reasons-module > .ui-reasons-recover{justify-self:start}
+.ui-root :is(.ui-reasons-status,.ui-reasons-pending){color:var(--ui-info);background:var(--ui-info-bg)}
 .ui-root .ui-reasons-errors{color:var(--ui-error);background:var(--ui-error-bg)}
-.ui-root .ui-reasons-errors ul{margin:0;padding-left:20px;overflow-wrap:anywhere}
-.ui-root .ui-reasons-pending{color:var(--ui-info);background:var(--ui-info-bg)}
+.ui-root .ui-reasons-errors ul{margin:0;padding-inline-start:var(--ui-space-5);overflow-wrap:anywhere}
 .ui-root .ui-reasons-offline{color:var(--ui-warning);background:var(--ui-warning-bg)}
-.ui-root .ui-reasons-empty{padding:24px;border:1px dashed var(--ui-control-border);border-radius:var(--ui-radius-md);color:var(--ui-muted)}
-.ui-root .ui-reasons-pagination{padding-block:4px}
-@media(max-width:767px){.ui-root .ui-reasons-module .ui-heading{font-size:var(--ui-font-2xl)}.ui-root .ui-reasons-form fieldset{grid-template-columns:minmax(0,1fr)}.ui-root .ui-reasons-form,.ui-root .ui-reasons-filters,.ui-root .ui-reasons-card{padding:20px}}
-@media(max-width:359px){.ui-root .ui-reasons-form,.ui-root .ui-reasons-filters,.ui-root .ui-reasons-card{padding:16px}}
+.ui-root:has(.ui-reasons-dialog[open]){overflow:hidden}
+.ui-root .ui-reasons-dialog{width:min(608px,calc(100% - 24px));max-height:calc(100dvh - 24px);padding:0;overflow:hidden}
+.ui-root .ui-reasons-dialog[open]{display:flex;flex-direction:column}
+.ui-root .ui-reasons-dialog>.ui-admin-dialog-heading{align-items:center;margin:0;padding:var(--ui-space-3) var(--ui-space-5);border-bottom:1px solid var(--ui-line)}
+.ui-root .ui-reasons-dialog>.ui-admin-dialog-body,.ui-root .ui-reasons-form{display:flex;flex-direction:column;min-height:0;margin:0}
+.ui-root .ui-reasons-dialog-fields{display:grid;gap:var(--ui-space-3);min-height:0;overflow:auto;overscroll-behavior:contain;padding:var(--ui-space-4) var(--ui-space-5)}
+.ui-root .ui-reasons-form fieldset{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--ui-space-3);min-width:0;margin:0;padding:0;border:0}
+.ui-root .ui-reasons-dialog .ui-reasons-form .ui-field{margin:0}
+.ui-root .ui-reasons-wide{grid-column:1/-1}
+.ui-root .ui-reasons-form [aria-invalid=true]{border-color:var(--ui-error)}
+.ui-root .ui-reasons-errors:focus-visible{outline:3px solid var(--ui-focus);outline-offset:2px}
+.ui-root .ui-reasons-dialog-actions{
+ justify-content:flex-end;flex:none;padding:var(--ui-space-3) var(--ui-space-5);border-top:1px solid var(--ui-line)
+}
+@media(max-width:600px){
+ .ui-root .ui-reasons-header{align-items:flex-start;flex-direction:column;padding:var(--ui-space-4)}
+ .ui-root .ui-reasons-filters,.ui-root .ui-reasons-form fieldset{grid-template-columns:minmax(0,1fr)}
+ .ui-root :is(.ui-reasons-dialog>.ui-admin-dialog-heading,.ui-reasons-dialog-fields,.ui-reasons-dialog-actions){padding-inline:var(--ui-space-4)}
+}
+
+.ui-root .ui-reasons-table-hint{display:none}
+@media(max-width:960px){
+ .ui-root .ui-reasons-table-hint{display:block;padding:var(--ui-space-2) var(--ui-space-4);color:var(--ui-muted);font-size:var(--ui-font-xs)}
+}

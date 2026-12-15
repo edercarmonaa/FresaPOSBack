@@ -94,6 +94,7 @@ class ReasonAdministration extends Component
             return;
         }
         $this->resetErrorBag();
+        $this->status = '';
         $this->action = $action;
         $this->reasonId = $reason['id'] ?? null;
         $this->revision = $reason['revision'] ?? '';
@@ -126,6 +127,13 @@ class ReasonAdministration extends Component
         if (! $this->submitted) {
             $this->frozen = ['is_active' => ! $reason['is_active']];
         }
+    }
+
+    public function closeForm(): void
+    {
+        $this->actor();
+        $this->formOpen = false;
+        $this->resetErrorBag();
     }
 
     public function save(): void
@@ -178,6 +186,8 @@ class ReasonAdministration extends Component
         };
         if ($state->state === 'completed') {
             $this->formOpen = false;
+        } elseif (in_array($state->state, ['pending', 'not_found'], true)) {
+            $this->formOpen = true;
         }
     }
 
