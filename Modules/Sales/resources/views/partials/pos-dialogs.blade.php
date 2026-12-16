@@ -6,7 +6,14 @@
                     @if($counterState === 'closed')<form wire:submit="refreshSale" class="pos-spaced pos-search"><label for="pos-paid-folio" class="pos-label">Buscar venta pagada por folio (mostrador o mesa)</label><input id="pos-paid-folio" wire:model="paidFolio" maxlength="12" inputmode="numeric"><button type="submit" wire:loading.attr="disabled">Buscar folio</button></form>@endif
                     <div class="pos-sale-list">
                         @forelse($sales?->items ?? [] as $sale)
-                            <button type="button" class="pos-sale-choice" wire:key="sale-{{ $sale->id }}" wire:click="selectSale('{{ $sale->id }}')" data-pos-selection="{{ $sale->id }}" wire:loading.attr="disabled"><span><strong>{{ $sale->folio ?? ($sale->state->value === 'paused' ? 'Pausada' : 'Abierta') }}</strong><small>{{ $sale->type->value === 'table' ? 'Mesa' : 'Mostrador' }} · {{ $sale->id }}</small><small>{{ substr($sale->createdAt, 0, 16) }} UTC</small></span><strong class="pos-money">${{ \Modules\Core\Contracts\DecimalDisplay::format($sale->total, true) }}</strong></button>
+                            <div class="pos-sale-row" wire:key="sale-{{ $sale->id }}">
+                                <button type="button" class="pos-sale-choice" wire:click="selectSale('{{ $sale->id }}')" data-pos-selection="{{ $sale->id }}" wire:loading.attr="disabled"><span><strong>{{ $sale->folio ?? ($sale->state->value === 'paused' ? 'Pausada' : 'Abierta') }}</strong><small>{{ $sale->type->value === 'table' ? 'Mesa' : 'Mostrador' }} · {{ $sale->id }}</small><small>{{ substr($sale->closedAt ?? $sale->createdAt, 0, 16) }} UTC</small></span><strong class="pos-money">${{ \Modules\Core\Contracts\DecimalDisplay::format($sale->total, true) }}</strong></button>
+                                @if($sale->state->value === 'closed' && $sale->folio !== null && in_array('tickets.view', $actor->permissions, true))
+                                    <a class="ui-button ui-button--secondary pos-sale-ticket"
+                                        href="{{ route('tickets.preview', ['id' => $sale->id]) }}"
+                                        aria-label="Ver ticket {{ $sale->folio }}">Ver ticket</a>
+                                @endif
+                            </div>
                         @empty<p class="pos-empty">{{ match ($counterState) { 'paused' => 'No hay ventas pausadas de mostrador.', 'closed' => 'No hay ventas pagadas para esta consulta.', default => 'No hay ventas abiertas de mostrador.' } }}</p>@endforelse
                     </div>
                     @if($sales) @include('sales::partials.pagination', ['total'=>$sales->total, 'size'=>10, 'page'=>$salesPage, 'target'=>'salesPage', 'label'=>'ventas']) @endif

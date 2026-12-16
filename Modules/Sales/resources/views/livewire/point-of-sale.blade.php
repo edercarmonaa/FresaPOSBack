@@ -105,11 +105,12 @@
     </div>
     @if($showReceipt)
         <x-ui.dialog id="pos-receipt-dialog" title="Ticket de 80 mm" class="pos-dialog pos-dialog--wide" wire:ignore.self>
-            <p class="pos-muted pos-small">Vista histórica confirmada. Una corrección activa impide emitir el comprobante.</p>
-            <a href="{{ route('tickets.preview', ['id'=>$saleId]) }}" class="ui-button ui-button--secondary pos-ticket-link">Ver ticket / preparar impresión en página completa</a>
             <div wire:ignore wire:key="pos-receipt-preview-{{ $saleId }}">
                 <iframe class="pos-receipt-frame" data-pos-receipt-frame="{{ route('tickets.preview', ['id'=>$saleId]) }}" title="Vista previa del ticket" referrerpolicy="no-referrer"></iframe>
             </div>
+            <x-slot:footer>
+                <a href="{{ route('tickets.preview', ['id'=>$saleId]) }}" class="ui-button ui-button--secondary pos-ticket-link">Ver ticket / preparar impresión en página completa</a>
+            </x-slot:footer>
         </x-ui.dialog>
     @endif
     <button type="button" class="pos-mobile-ticket" x-ref="ticketButton" @click="ticket = true; $nextTick(() => setTimeout(() => $refs.panelHeading?.focus(), 30))" :aria-expanded="ticket" aria-controls="pos-cart-panel">Ver venta actual <strong>${{ \Modules\Core\Contracts\DecimalDisplay::format($currentSale['total'] ?? '0.0000', true) }}</strong></button>

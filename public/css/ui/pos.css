@@ -146,10 +146,17 @@
  color:var(--ui-error);background:var(--ui-error-bg);border-color:var(--ui-error);margin-bottom:var(--ui-space-3)
 }
 .ui-root .pos-receipt-frame{
- width:100%;height:min(65dvh,720px);display:block;margin-block-start:var(--ui-space-3);
- border:1px solid var(--ui-line);border-radius:var(--ui-radius-sm);background:#f1f5f9
+ width:100%;height:min(70dvh,740px);display:block;
+ border:1px solid var(--ui-line);border-radius:var(--ui-radius-sm);background:var(--ui-surface-soft);color-scheme:inherit
 }
 .ui-root .pos-dialog .pos-sale-list{max-height:none}
+.ui-root .pos-sale-row{display:flex;align-items:stretch;gap:var(--ui-space-2);min-width:0}
+.ui-root .pos-sale-row .pos-sale-choice{flex:1 1 auto;min-width:0}
+.ui-root .ui-pos-module .pos-sale-ticket{flex:0 0 auto;min-height:48px;text-decoration:none}
+@media(max-width:420px){
+ .ui-root .pos-sale-row{flex-direction:column}
+ .ui-root .pos-sale-row .pos-sale-ticket{align-self:flex-end}
+}
 .ui-root .pos-dialog .pos-search{flex-wrap:wrap}
 .ui-root .pos-dialog .pos-search label{flex-basis:100%}
 .ui-root .pos-dialog .pos-search input{flex:1 1 180px}
