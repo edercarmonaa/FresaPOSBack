@@ -83,7 +83,10 @@ final class EloquentSalesStore implements SalesStore
         if ($query->folio !== null) {
             $builder->where('folio', $query->folio);
         }
-        foreach (['status' => $query->state?->value, 'type' => $query->type?->value, 'table_id' => $query->tableId, 'created_by' => $query->createdBy] as $column => $value) {
+        if ($query->folioFragment !== null) {
+            $builder->where('folio', 'like', '%'.$query->folioFragment.'%');
+        }
+        foreach (['cash_session_id' => $query->cashSessionId, 'status' => $query->state?->value, 'type' => $query->type?->value, 'table_id' => $query->tableId, 'created_by' => $query->createdBy] as $column => $value) {
             if ($value !== null) {
                 $builder->where($column, $value);
             }
@@ -92,7 +95,7 @@ final class EloquentSalesStore implements SalesStore
             $from = CarbonImmutable::parse($query->date, 'UTC')->startOfDay();
             $builder->where('created_at', '>=', $from)->where('created_at', '<', $from->addDay());
         }
-        $page = $builder->orderBy('created_at', $query->order)->orderBy('id', $query->order)->paginate($query->perPage, ['*'], 'page', $query->page);
+        $page = $builder->orderBy($query->sort, $query->order)->orderBy('id', $query->order)->paginate($query->perPage, ['*'], 'page', $query->page);
 
         return new SalesPage($page->getCollection()->map(fn (Sale $sale) => $this->summary($sale))->all(), $page->total(), $query->page, $query->perPage);
     }

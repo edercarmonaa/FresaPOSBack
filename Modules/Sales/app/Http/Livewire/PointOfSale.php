@@ -50,7 +50,28 @@ class PointOfSale extends Component
     public string $mode = 'counter';
 
     #[Locked]
-    public string $counterState = 'open';
+    public string $counterState = '';
+
+    #[Locked]
+    public bool $managing = false;
+
+    #[Locked]
+    public ?string $paidId = null;
+
+    #[Locked]
+    public ?string $paidNumber = null;
+
+    #[Locked]
+    public string $sort = 'created_at';
+
+    #[Locked]
+    public string $direction = 'desc';
+
+    public string $saleType = '';
+
+    public string $saleDate = '';
+
+    public int $salesSize = 10;
 
     #[Locked]
     public ?string $saleId = null;
@@ -149,6 +170,10 @@ class PointOfSale extends Component
     public function updated(string $property): void
     {
         $this->actor();
+        if (in_array($property, ['saleType', 'saleDate', 'paidFolio', 'salesSize'], true)) {
+            $this->resetErrorBag('paidFolio');
+            $this->salesPage = 1;
+        }
         if ($property === 'search') {
             $this->productPage = 1;
         }
@@ -166,10 +191,33 @@ class PointOfSale extends Component
         app(PosIntentRegistry::class)->target($this->actor()->id, $mode, null);
     }
 
+    public function showManagement(bool $manage): void
+    {
+        $this->actor();
+        $this->managing = $manage;
+    }
+
+    public function sortBy(string $field): void
+    {
+        $this->actor();
+        abort_unless(in_array($field, SaleQuery::SORTS, true), 422);
+        $this->direction = $this->sort === $field && $this->direction === 'asc' ? 'desc' : 'asc';
+        $this->sort = $field;
+        $this->salesPage = 1;
+    }
+
+    public function clearSalesFilters(): void
+    {
+        $this->actor();
+        $this->resetErrorBag('paidFolio');
+        $this->reset('saleType', 'saleDate', 'paidFolio', 'counterState', 'salesPage', 'sort', 'direction');
+    }
+
     public function selectCounterState(string $state): void
     {
         $this->actor();
-        abort_unless(in_array($state, ['open', 'paused', 'closed'], true), 422);
+        abort_unless($state === '' || SaleState::tryFrom($state) !== null, 422);
+        $this->managing = true;
         $this->counterState = $state;
         $this->salesPage = 1;
     }
@@ -186,7 +234,7 @@ class PointOfSale extends Component
             return;
         }
         $this->intentPending = false;
-        $this->reset('saleId', 'tableId', 'currentSale', 'revision', 'productId', 'itemId', 'productName', 'quantity', 'itemNote', 'saleNote', 'status');
+        $this->reset('paidId', 'paidNumber', 'saleId', 'tableId', 'currentSale', 'revision', 'productId', 'itemId', 'productName', 'quantity', 'itemNote', 'saleNote', 'status');
         $this->openKey = app(PosIntentRegistry::class)->key($actor->id, 'open', true);
         app(PosIntentRegistry::class)->target($actor->id, $this->mode, null);
         $this->resetErrorBag();
@@ -197,7 +245,19 @@ class PointOfSale extends Component
         $actor = $this->actor();
         $this->attempt(function () use ($actor, $id): void {
             $sale = $this->sales()->sale($actor->id, SalesText::id($id));
-            $this->productId = $this->itemId = null;
+            if ($this->managing && ! app(SalesAvailability::class)->cash($actor->id, $sale->sale->cashSessionId)) {
+                throw new SalesConflict('La venta no pertenece a la sesión de caja activa.');
+            }
+            if ($sale->sale->state === SaleState::Closed) {
+                if (($this->currentSale['state'] ?? null) === 'cancelled') {
+                    $this->clearSale();
+                }
+                if ($this->saleId === null && ! $this->intentPending) {
+                    $this->currentSale = (new SaleResource($sale))->resolve(request());
+                }
+            } else {
+                $this->productId = $this->itemId = null;
+            }
             $this->capture($sale);
         });
     }
@@ -257,6 +317,9 @@ class PointOfSale extends Component
             if ($id !== null) {
                 $note = $this->saleId === null ? null : $this->saleNote;
                 $this->capture($this->sales()->sale($actor->id, $id));
+                if ($this->saleId === null) {
+                    return;
+                }
                 if ($note !== null) {
                     $this->saleNote = $note;
                 }
@@ -441,6 +504,9 @@ class PointOfSale extends Component
     private function mutate(string $name, array $payload, Closure $operation): void
     {
         $actor = $this->actor('sales.open.update');
+        if ($this->saleId === null && $this->paidId !== null) {
+            throw new SalesConflict('Una venta cobrada es de solo lectura.');
+        }
         abort_if($this->saleId === null, 422);
         if ($this->mutatedThisRequest) {
             $this->addError('operation', 'Espera la confirmación antes de enviar otra modificación.');
@@ -459,7 +525,24 @@ class PointOfSale extends Component
 
     private function capture(SaleSnapshot $sale, bool $replaceNote = true): void
     {
-        $this->saleId = $sale->sale->id;
+        $summary = $sale->sale;
+        if ($summary->state === SaleState::Closed) {
+            if ($this->saleId === $summary->id || ($this->saleId === null && app(PosIntentRegistry::class)->selection($this->actorContext)['sale_id'] === $summary->id)) {
+                $this->clearSale();
+                if ($this->intentPending) {
+                    return;
+                }
+                $this->dispatch('pos-cart-cleared');
+            }
+            $this->paidId = $summary->id;
+            $this->paidNumber = $summary->folio;
+
+            return;
+        }
+        $this->reset('paidId', 'paidNumber');
+        $this->managing = false;
+        $this->mode = $summary->type->value;
+        $this->saleId = $summary->id;
         app(PosIntentRegistry::class)->sale($this->actor()->id, $sale->sale->id);
         $this->tableId = $sale->sale->tableId;
         $this->revision = SalesRevision::of($sale);
@@ -533,17 +616,32 @@ class PointOfSale extends Component
             if ($this->intentPending) {
                 return;
             }
+            if ($this->managing) {
+                $cashSessionId = app(SalesAvailability::class)->activeId($actor->id);
+                $cash = $cashSessionId !== null;
+                $critical = $cash && app(SalesAvailability::class)->critical();
+                if ($cashSessionId === null) {
+                    return;
+                }
+                $folio = trim($this->paidFolio);
+                if ($folio !== '' && ! preg_match('/\A[0-9]{1,12}\z/', $folio)) {
+                    throw ValidationException::withMessages(['paidFolio' => 'Escribe hasta doce dígitos del folio.']);
+                }
+                abort_if($this->saleType !== '' && ! SaleType::tryFrom($this->saleType), 422);
+                $sales = $this->sales()->sales($actor->id, new SaleQuery(
+                    state: SaleState::tryFrom($this->counterState), type: SaleType::tryFrom($this->saleType),
+                    page: $this->salesPage, perPage: $this->salesSize, date: $this->saleDate ?: null,
+                    order: $this->direction, cashSessionId: $cashSessionId, sort: $this->sort,
+                    folioFragment: $folio === '' ? null : $folio,
+                ));
+
+                return;
+            }
             $catalog = app(CatalogAdministration::class);
             $products = $catalog->products($actor->id, new ProductQuery(name: $this->search, categoryId: $this->categoryFilter === '' ? null : $this->categoryFilter, page: $this->productPage, perPage: 10, availableForSale: true));
             $categories = $catalog->categories($actor->id, new CategoryQuery(isActive: true, page: $this->categoryPage, perPage: 10));
             if ($this->mode === 'table') {
                 $tables = $this->sales()->tables($actor->id, new TableQuery(page: $this->tablePage, perPage: 10));
-            } else {
-                $folio = trim($this->paidFolio);
-                if ($this->counterState === 'closed' && $folio !== '' && preg_match('/\A[0-9]{12}\z/', $folio) !== 1) {
-                    throw ValidationException::withMessages(['paidFolio' => 'Escribe el folio completo de doce dígitos.']);
-                }
-                $sales = $this->sales()->sales($actor->id, new SaleQuery(state: SaleState::from($this->counterState), type: $this->counterState === 'closed' ? null : SaleType::Counter, page: $this->salesPage, perPage: 10, folio: $this->counterState === 'closed' && $folio !== '' ? $folio : null));
             }
             $selected = $this->saleId === null ? null : $this->sales()->sale($actor->id, $this->saleId);
             $stale = $selected !== null && ! hash_equals($this->revision, SalesRevision::of($selected));

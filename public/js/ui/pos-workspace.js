@@ -166,6 +166,11 @@
     }, true);
 
     function sync() {
+        if (location.search.includes('sale=')) {
+            const url = new URL(location.href);
+            url.searchParams.delete('sale');
+            history.replaceState(history.state, '', url);
+        }
         const dialog = root.querySelector('#pos-product-dialog');
         const form = dialog?.querySelector('[data-pos-editor]');
         if (dialog?.open && !form) dialog.close();

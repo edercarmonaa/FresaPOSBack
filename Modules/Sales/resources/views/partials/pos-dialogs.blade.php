@@ -1,24 +1,7 @@
-<x-ui.dialog id="pos-sales-dialog" title="Gestionar ventas" class="pos-dialog pos-dialog--wide" wire:ignore.self>
-                @if($errors->any())<div class="pos-error" role="alert"><ul>@foreach($errors->all() as $message)<li>{{ $message }}</li>@endforeach</ul></div>@endif
-                @if($mode === 'counter')
-                    <div class="pos-row pos-spaced"><h2>Ventas de mostrador</h2></div>
-                    <div class="pos-tabs pos-small" aria-label="Estado de mostrador"><button type="button" wire:click="selectCounterState('open')" aria-pressed="{{ $counterState === 'open' ? 'true' : 'false' }}">Abiertas</button><button type="button" wire:click="selectCounterState('paused')" aria-pressed="{{ $counterState === 'paused' ? 'true' : 'false' }}">Pausadas</button><button type="button" wire:click="selectCounterState('closed')" aria-pressed="{{ $counterState === 'closed' ? 'true' : 'false' }}">Pagadas y correcciones</button></div>
-                    @if($counterState === 'closed')<form wire:submit="refreshSale" class="pos-spaced pos-search"><label for="pos-paid-folio" class="pos-label">Buscar venta pagada por folio (mostrador o mesa)</label><input id="pos-paid-folio" wire:model="paidFolio" maxlength="12" inputmode="numeric"><button type="submit" wire:loading.attr="disabled">Buscar folio</button></form>@endif
-                    <div class="pos-sale-list">
-                        @forelse($sales?->items ?? [] as $sale)
-                            <div class="pos-sale-row" wire:key="sale-{{ $sale->id }}">
-                                <button type="button" class="pos-sale-choice" wire:click="selectSale('{{ $sale->id }}')" data-pos-selection="{{ $sale->id }}" wire:loading.attr="disabled"><span><strong>{{ $sale->folio ?? ($sale->state->value === 'paused' ? 'Pausada' : 'Abierta') }}</strong><small>{{ $sale->type->value === 'table' ? 'Mesa' : 'Mostrador' }} · {{ $sale->id }}</small><small>{{ substr($sale->closedAt ?? $sale->createdAt, 0, 16) }} UTC</small></span><strong class="pos-money">${{ \Modules\Core\Contracts\DecimalDisplay::format($sale->total, true) }}</strong></button>
-                                @if($sale->state->value === 'closed' && $sale->folio !== null && in_array('tickets.view', $actor->permissions, true))
-                                    <a class="ui-button ui-button--secondary pos-sale-ticket"
-                                        href="{{ route('tickets.preview', ['id' => $sale->id]) }}"
-                                        aria-label="Ver ticket {{ $sale->folio }}">Ver ticket</a>
-                                @endif
-                            </div>
-                        @empty<p class="pos-empty">{{ match ($counterState) { 'paused' => 'No hay ventas pausadas de mostrador.', 'closed' => 'No hay ventas pagadas para esta consulta.', default => 'No hay ventas abiertas de mostrador.' } }}</p>@endforelse
-                    </div>
-                    @if($sales) @include('sales::partials.pagination', ['total'=>$sales->total, 'size'=>10, 'page'=>$salesPage, 'target'=>'salesPage', 'label'=>'ventas']) @endif
-                @else
-                    <h2 class="pos-spaced">Mesas</h2><p class="pos-muted">Selecciona una mesa ocupada para consultar su venta.</p>
+@if($mode === 'table')
+    <x-ui.dialog id="pos-sales-dialog" title="Mesas" class="pos-dialog pos-dialog--wide" wire:ignore.self>
+        @if($errors->any())<div class="pos-error" role="alert"><ul>@foreach($errors->all() as $message)<li>{{ $message }}</li>@endforeach</ul></div>@endif
+        <p class="pos-muted">Selecciona una mesa ocupada para consultar su venta.</p>
                     <div class="pos-table-grid">
                         @forelse($tables?->items ?? [] as $table)
                             <button type="button" class="pos-table {{ !$table->isActive ? 'pos-inactive' : ($table->isOccupied ? 'pos-occupied' : 'pos-free') }}" wire:key="table-{{ $table->id }}" wire:click="selectTable('{{ $table->id }}')" @if($table->activeSaleId) data-pos-selection="{{ $table->activeSaleId }}" @endif @disabled(!$table->isActive && !$table->isOccupied) wire:loading.attr="disabled"><strong>{{ $table->name }}</strong><span>{{ !$table->isActive ? 'Inactiva' : ($table->isOccupied ? 'Ocupada · Ver venta' : 'Libre · Seleccionar') }}</span></button>
@@ -26,9 +9,9 @@
                     </div>
                     @if($tables) @include('sales::partials.pagination', ['total'=>$tables->total, 'size'=>10, 'page'=>$tablePage, 'target'=>'tablePage', 'label'=>'mesas']) @endif
                     @if($tableId && !$saleId)<button type="button" class="pos-primary pos-spaced" wire:click="startSale" @disabled(!$critical || !in_array('sales.create', $actor->permissions, true)) wire:loading.attr="disabled" aria-describedby="pos-opening-help">Iniciar venta de mesa</button>@endif
-                @endif
-                <p id="pos-opening-help" class="pos-muted pos-small pos-spaced">{{ !$cash ? 'Apertura deshabilitada: no hay una sesión de caja válida.' : (!$critical ? 'Apertura deshabilitada: falta idempotencia durable.' : 'La apertura verifica caja y permisos en el servidor.') }}</p>
-            </x-ui.dialog>
+    </x-ui.dialog>
+@endif
+<span id="pos-opening-help" hidden>La apertura verifica caja y permisos en el servidor.</span>
 
 @if($saleId)<x-ui.dialog id="pos-note-dialog" title="Nota general" class="pos-dialog" wire:ignore.self><form wire:submit="saveSaleNote" class="pos-spaced"><label class="pos-label" for="pos-sale-note">Nota general</label><textarea id="pos-sale-note" wire:model="saleNote" maxlength="150" rows="2" @disabled(!$editable) aria-describedby="pos-sale-note-help pos-sale-note-error"></textarea><p id="pos-sale-note-help" class="pos-muted pos-small">Hasta 150 caracteres. {{ mb_strlen($saleNote) }}/150 guardados en el formulario.</p>@error('saleNote')<p id="pos-sale-note-error" class="pos-field-error">{{ $message }}</p>@else<span id="pos-sale-note-error" hidden></span>@enderror<button type="submit" @disabled(!$editable) wire:loading.attr="disabled">Guardar nota general</button><x-ui.button variant="secondary" data-ui-dialog-close>Cancelar</x-ui.button></form></x-ui.dialog>@endif
 <x-ui.dialog id="pos-product-dialog" title="Producto de la venta" class="pos-dialog" wire:ignore.self>@if($productId || $itemId)

@@ -183,3 +183,31 @@
  .ui-root .pos-cart-actions .ui-button--primary{order:-1}
  .ui-root .pos-operating-identity{gap:var(--ui-space-1)}
 }
+
+.ui-root .ui-pos-module .pos-sections{display:flex;align-items:center;gap:8px;margin:0;flex-wrap:wrap}
+.ui-root .ui-pos-module .pos-section-title{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ui-pos-module .pos-sections button{min-height:48px;min-width:90px}
+.ui-pos-module .pos-paid{margin-bottom:12px;padding:12px;background:var(--ui-success-bg);color:var(--ui-success);border-radius:12px;gap:8px}
+.ui-pos-module .pos-paid strong{margin-right:auto}
+.ui-pos-module .pos-sale-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));align-items:end;gap:12px;margin-block:18px}
+.ui-pos-module .pos-management label{font-size:.875rem;font-weight:600}
+.ui-pos-module .pos-management :is(input,select){min-height:46px;min-width:0;max-width:100%;border:1px solid var(--ui-control-border);border-radius:8px;background:var(--ui-field-bg);color:var(--ui-text);padding:8px}
+.ui-pos-module .pos-sale-filters :is(input,select){display:block;width:100%;margin-top:6px}
+.ui-pos-module .pos-sales-scroll{overflow:auto;border:1px solid var(--ui-line);border-radius:12px}
+.ui-pos-module .pos-sales-scroll table{width:100%;white-space:nowrap;text-align:left;font-size:.875rem;font-variant-numeric:tabular-nums}
+.ui-pos-module .pos-sales-scroll :is(th,td){padding:8px 12px;border-bottom:1px solid var(--ui-line)}
+.ui-pos-module .pos-sales-scroll :is(th,tr:hover){background:var(--ui-surface-soft)}
+.ui-pos-module .pos-sales-scroll small{display:block;color:var(--ui-muted)}
+.ui-pos-module .pos-sales-scroll .pos-money{text-align:right;font-weight:700}
+.ui-root .ui-pos-module .pos-sales-scroll button.ui-table-sort{background:transparent;border:0;padding:0;color:var(--ui-text);min-height:44px}
+.ui-root .ui-pos-module .pos-sales-scroll th:not([aria-sort="none"]) button.ui-table-sort{color:var(--ui-selected-text)}
+.ui-pos-module .pos-management .pos-pager{margin:0}
+@media(min-width:1024px) and (max-height:850px){
+ .ui-root .ui-pos-module .pos-ticket{gap:4px;padding-block:10px}
+ .ui-root .ui-pos-module .pos-ticket .pos-id{margin:2px 0!important}
+ .ui-root .ui-pos-module .pos-ticket .pos-lines{margin-top:4px;min-height:104px}
+ .ui-root .ui-pos-module .pos-ticket .pos-totals>div{margin-block:3px}
+ .ui-root .ui-pos-module .pos-ticket .pos-cart-heading h2{font-size:1rem}
+ .ui-root .ui-pos-module .pos-ticket .pos-cart-heading>div{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+ .ui-root .ui-pos-module .pos-feedback .pos-success{padding:6px 12px}
+}

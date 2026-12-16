@@ -261,6 +261,9 @@ class CheckoutPanel extends Component
             $this->submitted = in_array($state->state, ['pending', 'completed', 'failed'], true) || $this->submitted;
             $sale = app(SalesOperations::class)->sale($actor, $this->saleId);
             if ($sale->sale->state === SaleState::Closed) {
+                if ($this->receipt === [] && $this->submitted) {
+                    $this->dispatch('sale-checked-out', saleId: $this->saleId);
+                }
                 $this->receipt = (new SaleResource($sale))->resolve(request());
                 $this->opened = true;
                 $this->status = $sale->sale->total === '0.0000' ? 'Venta cerrada con descuento total. Resultado recuperado del servidor.' : 'Venta cobrada. Resultado recuperado del servidor.';
