@@ -1,0 +1,35 @@
+{
+    "heredado": [
+        {
+            "TEMP": true,
+            "TMP": true,
+            "sys_temp_dir": false,
+            "writable": true,
+            "tmpfile": true,
+            "tempnam": true
+        },
+        0
+    ],
+    "filtro_serve": [
+        {
+            "TEMP": false,
+            "TMP": false,
+            "sys_temp_dir": false,
+            "writable": false,
+            "tmpfile": false,
+            "tempnam": false
+        },
+        0
+    ],
+    "control_temporales": [
+        {
+            "TEMP": true,
+            "TMP": true,
+            "sys_temp_dir": false,
+            "writable": true,
+            "tmpfile": true,
+            "tempnam": true
+        },
+        0
+    ]
+}

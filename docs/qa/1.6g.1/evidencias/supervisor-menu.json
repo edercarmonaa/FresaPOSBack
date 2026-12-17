@@ -1,0 +1,26 @@
+[
+  [
+    "modal",
+    true,
+    []
+  ],
+  [
+    "supervisor-arqueo",
+    "/cash",
+    "visible"
+  ],
+  [
+    "menu-supervisor",
+    "/account",
+    "visible"
+  ],
+  [
+    "menu-reportes",
+    403
+  ],
+  [
+    "supervisor-reportes",
+    "/reports",
+    "visible"
+  ]
+]

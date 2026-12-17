@@ -1,0 +1,51 @@
+[
+  [
+    "historial",
+    "/cash",
+    "visible"
+  ],
+  [
+    "arqueo",
+    "TimeoutError",
+    "locator.waitFor: Timeout 8500ms exceeded."
+  ],
+  [
+    "movil",
+    "/account",
+    "visible"
+  ],
+  [
+    "controles",
+    [
+      "Consultar",
+      "Acceso↕",
+      "Inicio UTC↕",
+      "Última actividad UTC↕",
+      "Vigencia UTC↕",
+      "Estado↕",
+      "Revocar",
+      "Revocar",
+      "Revocar",
+      "Revocar",
+      "Revocar",
+      "Revocar",
+      "Revocar",
+      "Cerrar mis otros accesos",
+      "Revocar todos"
+    ]
+  ],
+  [
+    "sesiones",
+    "/admin",
+    "visible"
+  ],
+  [
+    "carrito",
+    0
+  ],
+  [
+    "cobro",
+    "/pos",
+    "visible"
+  ]
+]
