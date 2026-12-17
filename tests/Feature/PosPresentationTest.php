@@ -12,8 +12,6 @@ use Illuminate\Support\ViewErrorBag;
 use Modules\Users\Infrastructure\Persistence\Models\User;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\Fixtures\UI08A\FixtureData;
-use Tests\Support\DecimalPresentationExpectations;
-use Tests\Support\ThousandsExpectations;
 use Tests\TestCase;
 
 class PosPresentationTest extends TestCase
@@ -26,6 +24,7 @@ class PosPresentationTest extends TestCase
     #[DataProvider('states')]
     public function test_presentation_preserves_content_actions_bindings_and_guards(string $state): void
     {
+        view()->addNamespace('redesign', base_path('tests/Fixtures/Redesign'));
         foreach ([true, false] as $permissions) {
             foreach ([true, false] as $schema) {
                 Gate::swap(new AccessGate($this->app, fn () => new User));
@@ -47,7 +46,7 @@ class PosPresentationTest extends TestCase
                 $values = FixtureData::make($state, $permissions);
                 $old = Blade::render(FixtureData::source(true), $values);
                 $new = Blade::render(FixtureData::source(false), $values);
-                $this->assertSame($this->contract(ThousandsExpectations::html(DecimalPresentationExpectations::html($old))), $this->contract($new), $state);
+                $this->assertSame($this->contract($old), $this->contract($new), $state);
                 $this->assertStringNotContainsString('<script>alert(', $new);
                 $this->assertErrorTargets($new, $values['errors']);
             }
@@ -56,7 +55,7 @@ class PosPresentationTest extends TestCase
 
     public function test_operational_script_child_keys_and_shared_partials_are_byte_identical(): void
     {
-        $old = file_get_contents(base_path('tests/Fixtures/UI08A/point-of-sale.blade.php'));
+        $old = file_get_contents(base_path('tests/Fixtures/Redesign/point-of-sale.blade.php'));
         $new = file_get_contents(base_path('Modules/Sales/resources/views/livewire/point-of-sale.blade.php'));
         foreach (['/@script.*?@endscript/s', '/<livewire:[^>]+\/>/'] as $pattern) {
             preg_match_all($pattern, $old, $before);
@@ -66,23 +65,15 @@ class PosPresentationTest extends TestCase
         }
         foreach (['styles', 'pagination'] as $partial) {
             $current = file_get_contents(base_path('Modules/Sales/resources/views/partials/'.$partial.'.blade.php'));
-            $this->assertSame(file_get_contents(base_path('tests/Fixtures/UI08A/'.$partial.'.blade.php')), $partial === 'pagination' ? ThousandsExpectations::source($current) : $current);
+            $this->assertSame(file_get_contents(base_path('tests/Fixtures/Redesign/'.$partial.'.blade.php')), $current);
         }
     }
 
     public function test_only_explicit_presentation_changes_are_present_in_the_component_source(): void
     {
-        $old = file_get_contents(base_path('tests/Fixtures/UI08A/point-of-sale.blade.php'));
+        $old = file_get_contents(base_path('tests/Fixtures/Redesign/point-of-sale.blade.php'));
         $new = file_get_contents(base_path('Modules/Sales/resources/views/livewire/point-of-sale.blade.php'));
-        $expected = str_replace('<section class="pos"', '<section class="pos ui-pos-module"', $old);
-        $expected = str_replace("            @if(\$saleId && in_array('sales.close'", "            <div class=\"ui-pos-financial ui-legacy-light\">\n            @if(\$saleId && in_array('sales.close'", $expected);
-        $expected = str_replace('            <div class="pos-future pos-spaced">', "            </div>\n            <div class=\"pos-future pos-spaced\">", $expected);
-        $expected = str_replace('$nextTick(() => $refs.panelHeading?.focus())', '$nextTick(() => setTimeout(() => $refs.panelHeading?.focus(), 30))', $expected);
-        foreach (['saleNote' => 'pos-sale-note-error', 'quantity' => 'pos-quantity-error', 'itemNote' => 'pos-item-note-error'] as $field => $id) {
-            $before = "@error('".$field."')<p id=\"".$id.'" class="pos-field-error">{{ $message }}</p>@enderror';
-            $expected = str_replace($before, str_replace('@enderror', '@else<span id="'.$id.'" hidden></span>@enderror', $before), $expected);
-        }
-        $this->assertSame($expected, DecimalPresentationExpectations::withoutDisplayFormatting(ThousandsExpectations::source($new)));
+        $this->assertSame(str_replace('redesign::', 'sales::partials.', $old), $new);
     }
 
     private function assertErrorTargets(string $html, ViewErrorBag $errors): void

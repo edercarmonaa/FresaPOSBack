@@ -3,6 +3,7 @@
 namespace Modules\Users\Application\Services;
 
 use Closure;
+use Illuminate\Auth\Access\AuthorizationException;
 use Illuminate\Support\Facades\Gate;
 use Illuminate\Support\Facades\Validator;
 use Illuminate\Validation\Rule;
@@ -103,6 +104,7 @@ final class ManageUsers implements UserAdministration
             $user = $this->store->user($userId);
             $this->authorize($actorId, 'assignRoles', $user);
             $record = Role::query()->where('name', $role)->where('guard_name', 'web')->firstOrFail();
+            $this->checkScope($this->store->user($actorId), $record);
             if ($assign) {
                 $user->assignRole($record);
             } else {
@@ -113,6 +115,34 @@ final class ManageUsers implements UserAdministration
 
             return $this->snapshot($user);
         });
+    }
+
+    public function resetPassword(string $actorId, string $userId, #[\SensitiveParameter] string $password): void
+    {
+        $this->write(function () use ($actorId, $userId, $password): void {
+            $actor = $this->store->user($actorId);
+            Gate::forUser($actor)->authorize('users.password.reset');
+            $user = $this->store->user($userId);
+            if ($actor->is($user)) {
+                throw new AuthorizationException;
+            }
+            $this->checkScope($actor, $user);
+            $this->passwords->replace($user, $password);
+            $user->must_change_password = true;
+            $user->save();
+            event(new UserAccessChanged($userId, $actorId, 'password.reset'));
+            event(new SecurityEvent('password.changed', $actorId, $userId));
+        });
+    }
+
+    private function checkScope(User $actor, User|Role $target, array $requested = []): void
+    {
+        $permissions = $target instanceof User ? $target->getAllPermissions() : $target->permissions;
+        $critical = $target instanceof User ? $target->hasRole('admin', 'web') : $target->name === 'admin';
+        if (($critical && ! $actor->hasRole('admin', 'web'))
+            || array_diff([...$permissions->pluck('name')->all(), ...$requested], $actor->getAllPermissions()->pluck('name')->all()) !== []) {
+            throw new AuthorizationException;
+        }
     }
 
     public function delete(string $actorId, string $userId): void
@@ -162,6 +192,7 @@ final class ManageUsers implements UserAdministration
             if ($record->name === 'admin' && array_diff(config('users.security.protected_admin_permissions'), $permissions) !== []) {
                 throw new SecurityConflict('El rol administrador debe conservar la capacidad de administrar seguridad.');
             }
+            $this->checkScope($this->store->user($actorId), $record, $permissions);
             $records = Permission::query()->where('guard_name', 'web')->whereIn('name', $permissions)->get();
             $record->syncPermissions($records);
             event(new SecurityEvent('permissions.changed', $actorId, recordId: $record->id));
@@ -173,6 +204,9 @@ final class ManageUsers implements UserAdministration
     {
         $actor = $this->store->user($actorId);
         Gate::forUser($actor)->authorize($ability, $target ?? User::class);
+        if ($target && $ability !== 'view') {
+            $this->checkScope($actor, $target);
+        }
     }
 
     private function assertAdministratorRemains(): void

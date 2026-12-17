@@ -30,7 +30,7 @@
             <p class="ui-auth-status account-feedback" role="status">{{ session('status') }}</p>
         @endif
         @if($errors->any())
-            <ul class="ui-auth-errors" data-account-errors role="alert" tabindex="-1">
+            <ul class="ui-auth-errors" data-account-errors id="account-errors" autofocus role="alert" tabindex="-1">
                 @foreach($errors->all() as $message)<li>{{ $message }}</li>@endforeach
             </ul>
         @endif

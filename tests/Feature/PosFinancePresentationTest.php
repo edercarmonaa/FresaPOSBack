@@ -41,7 +41,12 @@ class PosFinancePresentationTest extends TestCase
         $data = FixtureData::make($panel, $state);
         $old = Blade::render(file_get_contents(base_path('tests/Fixtures/UI08B/'.$panel.'.blade.php')), $data);
         $new = view('sales::livewire.'.$panel, $data)->render();
-        $this->assertSame($this->contract(ThousandsExpectations::html(DecimalPresentationExpectations::html($old))), $this->contract($new));
+        if ($panel === 'checkout-panel') {
+            $old = Blade::render(file_get_contents(base_path('tests/Fixtures/Redesign/checkout-panel.blade.php')), $data);
+            $this->assertSame($this->contract($old), $this->contract($new));
+        } else {
+            $this->assertSame($this->contract(ThousandsExpectations::html(DecimalPresentationExpectations::html($old))), $this->contract($new));
+        }
         $this->assertStringNotContainsString('<script>alert(', $new);
     }
 
@@ -50,11 +55,13 @@ class PosFinancePresentationTest extends TestCase
         foreach (array_keys(FixtureData::CASES) as $panel) {
             $old = file_get_contents(base_path('tests/Fixtures/UI08B/'.$panel.'.blade.php'));
             $new = file_get_contents(base_path('Modules/Sales/resources/views/livewire/'.$panel.'.blade.php'));
-            $this->assertSame(preg_replace('/<section class="/', '<section class="ui-finance-panel ', DecimalPresentationExpectations::capture($old), 1), DecimalPresentationExpectations::withoutDisplayFormatting(ThousandsExpectations::source($new)));
+            if ($panel === 'checkout-panel') {
+                $this->assertSame(file_get_contents(base_path('tests/Fixtures/Redesign/checkout-panel.blade.php')), str_replace("\r\n", "\n", $new));
+            } else {
+                $this->assertSame(preg_replace('/<section class="/', '<section class="ui-finance-panel ', DecimalPresentationExpectations::capture($old), 1), DecimalPresentationExpectations::withoutDisplayFormatting(ThousandsExpectations::source($new)));
+            }
         }
-        $old = file_get_contents(base_path('tests/Fixtures/UI08B/pos.blade.php'));
-        $new = file_get_contents(base_path('Modules/Sales/resources/views/pos.blade.php'));
-        $this->assertSame($old, str_replace("\n    <link rel=\"stylesheet\" href=\"{{ asset('css/ui/pos-finance.css') }}\">", '', $new));
+        $this->assertSame(file_get_contents(base_path('tests/Fixtures/Redesign/pos.blade.php')), str_replace("\r\n", "\n", file_get_contents(base_path('Modules/Sales/resources/views/pos.blade.php'))));
     }
 
     private function contract(string $html): array

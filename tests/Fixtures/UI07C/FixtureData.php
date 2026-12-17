@@ -13,7 +13,7 @@ final class FixtureData
 
     public static function source(string $name, bool $legacy = false): string
     {
-        $path = $legacy ? 'tests/Fixtures/UI07C/'.$name.'.blade.php' : 'Modules/Cash/resources/views/livewire/'.$name.'.blade.php';
+        $path = $legacy ? 'tests/Fixtures/Redesign/'.$name.'.blade.php' : 'Modules/Cash/resources/views/livewire/'.$name.'.blade.php';
         $source = file_get_contents(base_path($path));
         // El render aislado no ejecuta el script operativo ni monta hijos Livewire.
         $source = preg_replace('/@script\s*<script>.*?<\/script>\s*@endscript/s', '', $source);

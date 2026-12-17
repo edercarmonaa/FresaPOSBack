@@ -641,7 +641,7 @@ class PointOfSale extends Component
             $products = $catalog->products($actor->id, new ProductQuery(name: $this->search, categoryId: $this->categoryFilter === '' ? null : $this->categoryFilter, page: $this->productPage, perPage: 10, availableForSale: true));
             $categories = $catalog->categories($actor->id, new CategoryQuery(isActive: true, page: $this->categoryPage, perPage: 10));
             if ($this->mode === 'table') {
-                $tables = $this->sales()->tables($actor->id, new TableQuery(page: $this->tablePage, perPage: 10));
+                $tables = $this->sales()->tables($actor->id, new TableQuery(page: $this->tablePage, perPage: 10, sort: 'display_order'));
             }
             $selected = $this->saleId === null ? null : $this->sales()->sale($actor->id, $this->saleId);
             $stale = $selected !== null && ! hash_equals($this->revision, SalesRevision::of($selected));

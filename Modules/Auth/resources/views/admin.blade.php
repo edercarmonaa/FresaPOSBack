@@ -6,8 +6,12 @@
 @endpush
 @section('content')
     <header class="ui-auth-card">
-    <h1 class="ui-auth-title">Acceso administrativo</h1>
+    <h1 class="ui-auth-title">Seguridad</h1>
+    <div class="ui-auth-actions">
+        @can('users.status')<a class="ui-button ui-button--secondary" href="{{ route('admin.users') }}">Buscar empleado</a>@endcan
+        @can('audit.view')<a class="ui-button ui-button--secondary" href="{{ route('audit.activity') }}">Actividad y auditoría</a>@endcan
+    </div>
     </header>
-    <livewire:auth.sessions />
+    <livewire:auth.sessions :employee="request()->query('employee')" />
     <a href="{{ route('auth.account') }}">Volver a tu acceso</a>
 @endsection

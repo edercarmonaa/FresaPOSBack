@@ -19,6 +19,8 @@
         'cash-register' => 'M4 13h16v8H4V13m1 0L6 3h11l2 10M8 6h7v4H8V6m0 11h2m4 0h2',
         'package' => 'm12 3 9 5v9l-9 5-9-5V8l9-5M3 8l9 5 9-5m-9 5v9M7.5 5.5l9 5',
         'categories' => 'M3 3h7v7H3V3m11 0h7v7h-7V3M3 14h7v7H3v-7m11 0h7v7h-7v-7',
+        'shield' => 'M12 2 3 6v5q0 7 9 11 9-4 9-11V6z M8 11l3 3 5-5',
+        'tables' => 'M3 6h18v5H3z M6 11v9m12-9v9M6 16h12',
         'users' => 'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m20 0v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75M13 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0',
         'account' => 'M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M16 9a4 4 0 1 1-8 0 4 4 0 0 1 8 0M5 19a7 7 0 0 1 14 0',
         'settings' => 'M3 7h8m4 0h6M3 17h12m4 0h2M11 4v6m4 4v6',

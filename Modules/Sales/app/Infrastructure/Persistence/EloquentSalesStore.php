@@ -140,7 +140,7 @@ final class EloquentSalesStore implements SalesStore
         if ($query->isOccupied !== null) {
             $builder->has('sales', $query->isOccupied ? '>=' : '<', 1, 'and', fn (Builder $sales) => $sales->whereIn('status', ['open', 'reopened']));
         }
-        $page = $builder->orderBy('name')->orderBy('id')->paginate($query->perPage, ['*'], 'page', $query->page);
+        $page = $builder->orderBy($query->sort, $query->direction)->orderBy('id')->paginate($query->perPage, ['*'], 'page', $query->page);
 
         return new SalesPage($page->getCollection()->map(fn (DiningTable $table) => $this->tableSnapshot($table))->all(), $page->total(), $query->page, $query->perPage);
     }

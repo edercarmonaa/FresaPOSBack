@@ -299,7 +299,7 @@ class PointOfSaleTest extends SalesSqlServerTestCase
         [$snapshot,$uri] = $this->protocol($this->web('GET', '/pos')->assertOk());
         $this->web('POST', '/auth/employee', ['username' => 'pos.pin', 'pin' => '0042'])->assertRedirect(route('auth.account'));
         $this->web('POST', $uri, $this->payload($snapshot), true)->assertForbidden();
-        $this->web('GET', '/pos')->assertOk()->assertSee('Empleado PIN POS')->assertDontSee('Administración');
+        $this->web('GET', '/pos')->assertOk()->assertSee('Empleado PIN POS')->assertDontSee(route('auth.admin').'"', false)->assertDontSee(route('admin.users'))->assertDontSee(route('admin.roles'))->assertDontSee(route('admin.tables'));
         $this->assertSame(0, $this->database->table('sales_sales')->count());
     }
 

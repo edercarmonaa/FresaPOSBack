@@ -20,7 +20,7 @@ class ReasonsPresentationTest extends TestCase
     public function test_presentation_preserves_text_controls_confirmations_and_disabled_fieldsets(string $state): void
     {
         $data = FixtureData::make($state);
-        $before = Blade::render(file_get_contents(base_path('tests/Fixtures/UI07B/reason-administration.blade.php')), $data);
+        $before = Blade::render(file_get_contents(base_path('tests/Fixtures/Redesign/reason-administration.blade.php')), $data);
         $after = view('sales::livewire.reason-administration', $data)->render();
         $this->assertSame($this->contract($before), $this->contract($after));
         $this->assertStringNotContainsString('<script>alert(', $after);

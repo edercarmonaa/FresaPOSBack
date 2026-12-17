@@ -4,6 +4,7 @@ namespace Tests\Feature;
 
 use Illuminate\Filesystem\Filesystem;
 use Illuminate\Support\Facades\Route;
+use Modules\Audit\Http\ActivityController;
 use Modules\Auth\Http\Controllers\ApiAuthenticationController;
 use Modules\Auth\Http\Controllers\WebAuthenticationController;
 use Modules\Cash\Http\Controllers\CashClosingController;
@@ -16,8 +17,10 @@ use Modules\Reports\Http\Controllers\ReportController;
 use Modules\Sales\Http\Controllers\CorrectionController;
 use Modules\Sales\Http\Controllers\ReasonController;
 use Modules\Sales\Http\Controllers\SaleController;
+use Modules\Sales\Http\Controllers\TableAdministrationController;
 use Modules\Sales\Http\Controllers\TableController;
 use Modules\Tickets\Http\Controllers\ReceiptController;
+use Modules\Users\Http\AdministrationController;
 use Tests\Support\ModuleDependencies;
 use Tests\TestCase;
 
@@ -50,6 +53,9 @@ class ModuleRegistrationTest extends TestCase
         });
         foreach ($moduleRoutes as $route) {
             $this->assertContains(explode('@', $route->getActionName())[0], [
+                AdministrationController::class,
+                TableAdministrationController::class,
+                ActivityController::class,
                 WebAuthenticationController::class,
                 ApiAuthenticationController::class,
                 CategoryController::class,

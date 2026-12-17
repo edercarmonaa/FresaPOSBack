@@ -119,7 +119,9 @@ class SaleCorrectionsWebTest extends CorrectionsSqlServerTestCase
         $paid = $this->settledSale();
         [$parent,$uri] = $this->protocol($this->web('GET', '/pos')->assertOk()->getContent(), 'sales.pos');
         $this->web('POST', $uri, $this->payload($parent, 'selectSale', [$paid->sale->id]), true)->assertOk();
-        [$snapshot,$uri] = $this->protocol($this->web('GET', '/pos')->assertOk()->getContent(), 'sales.corrections');
+        // La venta pagada se consulta explícitamente. Un TPV nuevo ya no conserva esa selección.
+        $this->web('GET', '/pos')->assertOk()->assertDontSee('id="pos-corrections-dialog"', false);
+        [$snapshot,$uri] = $this->protocol($this->web('GET', '/pos?sale='.$paid->sale->id)->assertOk()->getContent(), 'sales.corrections');
         $this->web('POST', '/auth/employee', ['username' => 'correction.pin', 'pin' => '0042'])->assertRedirect(route('auth.account'));
         $this->web('POST', $uri, $this->payload($snapshot, 'prepare', ['reopen']), true)->assertForbidden();
         $this->web('GET', '/pos')->assertOk();
@@ -150,6 +152,6 @@ class SaleCorrectionsWebTest extends CorrectionsSqlServerTestCase
         $row = $this->correction($row, 'edit', ['action' => 'quantity', 'item_id' => $paid->items[0]->id, 'quantity' => 2]);
         $this->correction($row, 'confirm', ['payments' => [$this->payment('cash', '180', '200')]]);
         $checkout->call('refreshTicket', $paid->sale->id)->assertHasNoErrors()->assertSet('receipt.total', '360.0000')->assertSet('receipt.folio', $paid->sale->folio)->assertSet('key', $key);
-        $this->assertCount(2,$checkout->get('receipt.payments'));
+        $this->assertCount(2, $checkout->get('receipt.payments'));
     }
 }

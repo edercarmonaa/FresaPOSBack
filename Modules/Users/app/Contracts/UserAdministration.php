@@ -21,6 +21,8 @@ interface UserAdministration
 
     public function removeRole(string $actorId, string $userId, string $role): UserSnapshot;
 
+    public function resetPassword(string $actorId, string $userId, #[\SensitiveParameter] string $password): void;
+
     public function delete(string $actorId, string $userId): void;
 
     /** @return list<string> */

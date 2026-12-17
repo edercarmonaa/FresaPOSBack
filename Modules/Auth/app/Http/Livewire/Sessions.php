@@ -4,6 +4,7 @@ namespace Modules\Auth\Http\Livewire;
 
 use Illuminate\Contracts\View\View;
 use Illuminate\Support\Facades\Auth;
+use Illuminate\Support\Str;
 use Livewire\Attributes\Locked;
 use Livewire\Component;
 use Modules\Auth\Application\SessionRegistry;
@@ -22,6 +23,15 @@ class Sessions extends Component
 
     #[Locked]
     public string $selectedUserId = '';
+
+    public function mount(mixed $employee = null): void
+    {
+        if ($employee !== null) {
+            abort_unless(is_string($employee) && Str::isUlid($employee), 404);
+            $this->userId = $employee;
+            $this->consult(app(SessionRegistry::class));
+        }
+    }
 
     public function consult(SessionRegistry $sessions): void
     {

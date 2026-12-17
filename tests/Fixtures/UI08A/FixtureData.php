@@ -40,14 +40,14 @@ final class FixtureData
             'cash' => $state !== 'no-cash', 'critical' => ! in_array($state, ['no-cash', 'no-critical', 'pending'], true), 'editable' => $permissions && ! in_array($state, ['read-only', 'stale', 'paused', 'closed', 'cancelled', 'no-cash', 'pending'], true),
             'stale' => $state === 'stale', 'images' => [$id => '/qa-image.svg'], 'cashSessionId' => $state === 'no-cash' ? null : $id, 'intentPending' => $state === 'pending', 'status' => '',
             'mode' => in_array($state, ['tables', 'table-selected'], true) ? 'table' : 'counter', 'counterState' => in_array($state, ['paused', 'closed'], true) ? $state : 'open', 'saleId' => $hasSale ? $id : null, 'tableId' => $state === 'table-selected' ? 'table-1' : null,
-            'search' => '', 'categoryFilter' => '', 'categoryName' => '', 'salesPage' => 1, 'tablePage' => 1, 'categoryPage' => 1, 'productPage' => 1, 'paidFolio' => '', 'saleNote' => 'Nota general ficticia',
+            'search' => '', 'categoryFilter' => '', 'categoryName' => '', 'salesPage' => 1, 'tablePage' => 1, 'categoryPage' => 1, 'productPage' => 1, 'paidId' => null, 'paidNumber' => '', 'managing' => false, 'checkoutId' => null, 'salesSize' => 10, 'paidFolio' => '', 'saleNote' => 'Nota general ficticia',
             'productId' => $state === 'add-editor' ? $id : null, 'itemId' => $state === 'item-editor' ? 'item-1' : null, 'productName' => $name, 'quantity' => 2, 'itemNote' => 'Nota de producto ficticia',
         ];
     }
 
     public static function source(bool $before): string
     {
-        $source = file_get_contents(base_path($before ? 'tests/Fixtures/UI08A/point-of-sale.blade.php' : 'Modules/Sales/resources/views/livewire/point-of-sale.blade.php'));
+        $source = file_get_contents(base_path($before ? 'tests/Fixtures/Redesign/point-of-sale.blade.php' : 'Modules/Sales/resources/views/livewire/point-of-sale.blade.php'));
         $source = preg_replace('/@script.*?@endscript/s', '', $source);
 
         return preg_replace('/<livewire:sales\.([a-z-]+)\s[^>]*\/>/', '<div data-ui08a-child="$1">Panel financiero fuera del alcance visual UI-08A</div>', $source);

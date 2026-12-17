@@ -30,7 +30,12 @@ class AuthPresentationTest extends TestCase
             $old = file_get_contents(base_path('tests/Fixtures/UI04/'.$name.'.blade.php'));
             $new = file_get_contents(base_path('Modules/Auth/resources/views/'.$name.'.blade.php'));
             // Child components are compared separately, without SQL or an authenticated session.
-            $render = fn (string $source) => Blade::render(str_replace(['<livewire:auth.login />', '<livewire:auth.sessions />'], '', $source), $this->fixtureData());
+            $render = fn (string $source) => Blade::render(str_replace(['<livewire:auth.login />', '<livewire:auth.sessions />', '<livewire:auth.sessions :employee="request()->query(\'employee\')" />'], '', $source), $this->fixtureData());
+            if ($name === 'admin') {
+                foreach (['admin.users', 'audit.activity'] as $link) {
+                    $this->assertSame($allowed, str_contains($render($new), route($link)));
+                }
+            }
             $this->assertSame(AccountPresentationContract::from($render($old)), AccountPresentationContract::from($render($new)), $name);
         }
     }

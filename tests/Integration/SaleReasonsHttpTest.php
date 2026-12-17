@@ -117,6 +117,9 @@ class SaleReasonsHttpTest extends ReasonsSqlServerTestCase
         $this->api('GET', '/reasons?operation=sale_cancellation')->assertOk()->assertJsonCount(0, 'data.reasons');
         $sale = $this->sale();
         $legacy = json_decode(json_encode($sale, JSON_THROW_ON_ERROR), true);
+        // El formato histórico de cuatro decimales precede al campo de escala.
+        $this->assertSame(4, $legacy['sale']['monetaryScale']);
+        unset($legacy['sale']['monetaryScale']);
         unset($legacy['sale']['reasonSnapshot']);
         unset($legacy['sale']['discountAuthorization']);
         foreach ($legacy['items'] as &$item) {

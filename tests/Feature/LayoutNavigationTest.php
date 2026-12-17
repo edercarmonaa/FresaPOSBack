@@ -61,7 +61,16 @@ class LayoutNavigationTest extends TestCase
                 if ($link === [route('auth.account'), 'Mi cuenta'] && in_array($link, $expectedLinks, true)) {
                     continue;
                 }
-                $expectedLinks[] = $link;
+                if ($link[0] !== route('auth.admin')) {
+                    $expectedLinks[] = $link;
+                }
+            }
+            if (in_array('users.view', $abilities, true)) {
+                $expectedLinks[] = [route('admin.users'), 'Usuarios'];
+                $expectedLinks[] = [route('auth.admin'), 'Seguridad'];
+            }
+            if (in_array('sales.view', $abilities, true) && in_array('settings.update', $abilities, true)) {
+                $expectedLinks[] = [route('admin.tables'), 'Mesas'];
             }
             sort($expectedLinks);
             $this->assertSame($expectedLinks, $this->links($current), $routeName.' / '.implode(',', $abilities));

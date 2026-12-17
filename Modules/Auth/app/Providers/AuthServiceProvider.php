@@ -84,7 +84,7 @@ class AuthServiceProvider extends ModuleServiceProvider
             if (Schema::hasTable('auth_access_sessions')) {
                 $this->app->make(TransactionManager::class)->run(function () use ($event): void {
                     $this->app->make(SessionRegistry::class)->revokeAll($event->userId, $event->actorId);
-                    if (in_array($event->reason, ['user.deactivated', 'user.deleted'], true)) {
+                    if (in_array($event->reason, ['user.deactivated', 'user.deleted', 'password.reset'], true)) {
                         EmployeePin::query()->whereKey($event->userId)->delete();
                         AccessSession::query()->where('terminal_owner_id', $event->userId)->whereNull('revoked_at')->update(['revoked_at' => now()]);
                     }

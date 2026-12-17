@@ -56,27 +56,27 @@ class AccountCenterPresentationTest extends TestCase
         $values = AccountFixture::make();
         $html = $this->renderCurrent('account', $values);
         $dom = $this->dom($html);
-        $identity = $dom->query('//*[@id="account-identity"]')->item(0);
+        $identity = $dom->query('//*[@id="account-identity-panel"]')->item(0);
         $this->assertStringContainsString('Ana Carmona', $identity->textContent);
         $this->assertStringContainsString('ana.fixture', $identity->textContent);
         $this->assertStringNotContainsString('Usuario autenticado de prueba', $identity->textContent);
         foreach ($values['identity']->roles as $role) {
             $this->assertStringContainsString($role, $identity->textContent);
         }
-        $this->assertSame(4, $dom->query('//*[@data-account-nav]')->length);
+        $this->assertSame(4, $dom->query('//*[@data-account-tab]')->length);
         $this->assertStringNotContainsString('Sesión actual', $html);
         $this->assertStringNotContainsString('PIN habilitado', $html);
         $this->assertStringNotContainsString('Terminal autorizada', $html);
     }
 
-    public function test_credential_errors_open_every_ambiguous_form_without_repopulating_secrets(): void
+    public function test_credential_errors_are_associated_inside_dialogs_without_repopulating_secrets(): void
     {
         $this->permissions(['cash.open']);
         session()->flashInput(['current_password' => 'do-not-render-sensitive-input', 'pin' => 'do-not-render-sensitive-input']);
         $html = $this->renderCurrent('account', AccountFixture::make('errors'));
         $dom = $this->dom($html);
-        $this->assertSame(4, $dom->query('//details[@data-account-settings][@open]')->length);
-        $this->assertSame(0, $dom->query('//details[@data-account-settings][not(@open)]')->length);
+        $this->assertSame(5, $dom->query('//dialog//form[@data-account-operation]')->length);
+        $this->assertSame(0, $dom->query('//dialog//input[@type="password"][@value]')->length);
         $this->assertStringNotContainsString('do-not-render-sensitive-input', $html);
         $this->assertGreaterThan(0, $dom->query('//*[@role="alert"]')->length);
     }
@@ -95,7 +95,7 @@ class AccountCenterPresentationTest extends TestCase
         $this->assertSame($expected, array_map(fn ($time) => $time->getAttribute('datetime'), $times));
         foreach ($times as $index => $time) {
             $this->assertStringContainsString($expected[$index], $time->textContent);
-            $this->assertStringContainsString(substr($expected[$index], 11, -1).' UTC', $time->textContent);
+            $this->assertStringContainsString(substr($expected[$index], 11, 8).' UTC', $time->textContent);
         }
         $this->assertSame(1, $dom->query('//button[starts-with(@*[name()="wire:click"],"revoke(")]')->length);
         $this->assertSame(['Activo', 'Expirado', 'Revocado'], array_map(fn ($state) => trim($state->textContent), iterator_to_array($dom->query('//*[contains(@class,"account-state--")]'))));
@@ -105,11 +105,11 @@ class AccountCenterPresentationTest extends TestCase
     {
         $this->permissions(['cash.open', 'users.status']);
         $html = $this->renderCurrent('account', AccountFixture::make());
-        $contract = AccountPresentationContract::from($html);
+        $contract = AccountPresentationContract::from($html, false);
         foreach (['[0-9]{4,6}' => '[0-9]{6}', 'current-password' => 'off', '/auth/pin' => '/auth/employee', 'type="password"' => 'type="text"'] as $from => $to) {
             $changed = str_replace($from, $to, $html);
             $this->assertNotSame($html, $changed);
-            $this->assertNotSame($contract, AccountPresentationContract::from($changed));
+            $this->assertNotSame($contract, AccountPresentationContract::from($changed, false));
         }
         $html = $this->renderCurrent('livewire-sessions', AccountFixture::make());
         $this->assertNotSame(AccountPresentationContract::from($html), AccountPresentationContract::from(str_replace('¿Revocar este acceso?', 'Sin confirmación', $html)));
@@ -122,7 +122,8 @@ class AccountCenterPresentationTest extends TestCase
             $this->assertSame(1, $dom->query('//*[@id="'.$id.'"][@role="alert"][@tabindex="-1"][@autofocus]')->length);
             foreach ($dom->query('//input[@name="current_password"]') as $input) {
                 $this->assertSame('true', $input->getAttribute('aria-invalid'));
-                $this->assertSame($id, $input->getAttribute('aria-describedby'));
+                $this->assertSame($input->getAttribute('id').'-error', $input->getAttribute('aria-describedby'));
+                $this->assertNotNull($dom->document->getElementById($input->getAttribute('aria-describedby')));
             }
         }
     }

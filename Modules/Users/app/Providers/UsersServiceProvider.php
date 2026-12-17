@@ -8,6 +8,7 @@ use Illuminate\Support\Facades\Gate;
 use Illuminate\Support\ServiceProvider;
 use Modules\Core\Contracts\ApiCode;
 use Modules\Core\Contracts\ApiExceptionMappings;
+use Modules\Core\Contracts\EmployeeNames;
 use Modules\Core\Contracts\ReportFilterOptions;
 use Modules\Users\Application\Ports\SecurityStore;
 use Modules\Users\Application\Services\ManageUsers;
@@ -45,6 +46,7 @@ class UsersServiceProvider extends ModuleServiceProvider
         $this->app->bind(UserAdministration::class, ManageUsers::class);
         $this->app->bind(IdentityAccess::class, UserIdentityAccess::class);
         $this->app->bind(IdentityLabels::class, ReadIdentityLabels::class);
+        $this->app->alias(IdentityLabels::class, EmployeeNames::class);
         $this->app->tag([ReadReportEmployeeOptions::class], ReportFilterOptions::class);
     }
 

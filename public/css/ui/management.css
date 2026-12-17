@@ -1,0 +1,28 @@
+.management{display:grid;gap:16px;min-width:0;grid-template-columns:minmax(0,1fr);color:var(--ui-text)}
+.management :is(h1,h2,p){margin:0;overflow-wrap:anywhere}
+.management h1{font-size:1.6rem;font-weight:750}
+.management h2,.management summary{font-size:1.08rem;font-weight:650}
+.management small{font-size:.8rem;letter-spacing:.04em;text-transform:uppercase}
+.management :is(header,article,details,.directory,[role=alert]){padding:20px;border:1px solid var(--ui-line);border-radius:var(--ui-radius-md);background:var(--ui-surface)}
+.management [role=alert]{border-left:5px solid #dc4343}
+.management :is(article,fieldset,form){display:grid;gap:14px;min-width:0}
+.management fieldset{border:0;margin:0;padding:0}
+.management :is(nav,.actions,.fields){display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.management .fields{align-items:flex-end}
+.management .fields label{flex:1 1 185px;min-width:0}
+.management label{display:grid;gap:6px;font-weight:550;overflow-wrap:anywhere}
+.management :is(input:not([type=checkbox]),select){padding:8px 12px;width:100%;min-width:0;min-height:44px;border:1px solid var(--ui-control-border);border-radius:var(--ui-radius-sm);background:var(--ui-surface);color:inherit;font:inherit}
+.management :is(summary,th a,.check){min-height:44px;cursor:pointer;align-content:center}
+.management th a,.management .check{display:flex;align-items:center;gap:8px}
+.management .permission-code{display:block;font-size:.82rem;font-weight:400}
+.management input[type=checkbox]{width:20px;height:20px;flex:none}
+.management details[open] summary{margin-bottom:16px}
+.management .directory{padding:0;overflow:auto}
+.management table{width:100%;border-collapse:collapse;white-space:nowrap}
+.management :is(th,td){padding:10px 16px;text-align:left;border-bottom:1px solid var(--ui-line)}
+.management th{padding-block:4px}
+.management :is(th,tr:hover){background:color-mix(in srgb,currentColor 4%,transparent)}
+.management .grid-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.management .grid-list article{align-content:start;gap:4px}
+.management :focus-visible{outline:3px solid var(--ui-control-border);outline-offset:2px}
+@media(max-width:640px){.management :is(header,article,details){padding:14px}}
