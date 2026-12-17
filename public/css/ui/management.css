@@ -26,3 +26,28 @@
 .management .grid-list article{align-content:start;gap:4px}
 .management :focus-visible{outline:3px solid var(--ui-control-border);outline-offset:2px}
 @media(max-width:640px){.management :is(header,article,details){padding:14px}}
+
+.management [hidden]{display:none!important}
+.management .employee-tabs{display:flex;gap:4px;padding:5px;border:1px solid var(--ui-line);border-radius:var(--ui-radius-md);background:var(--ui-surface)}
+.management .employee-tabs button,.management [data-permission-sort]{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;font:inherit;font-weight:650;color:inherit;border:0;background:transparent;cursor:pointer}
+.management .employee-tabs button{flex:1;padding:8px;border-radius:var(--ui-radius-sm);color:var(--ui-muted);flex-wrap:wrap}
+.management .employee-tabs button:hover{background:var(--ui-surface-soft)}
+.management .employee-tabs [aria-selected=true]{background:var(--ui-primary);color:var(--ui-on-primary)}
+.management .employee-panel{gap:20px}
+.management .employee-panel section{display:grid;gap:12px}
+.management .employee-panel :is(section+section,details){padding:18px 0 0;border:0;border-top:1px solid var(--ui-line);border-radius:0}
+.management .employee-panel summary{font-size:1rem}
+.management .permission-directory{max-height:65vh}
+.management .permission-directory table{white-space:normal}
+.management .permission-directory th{position:sticky;top:0;z-index:1;background:var(--ui-surface-soft)}
+.management .permission-directory td{padding-block:14px;overflow-wrap:anywhere}
+.management .permission-directory .permission-code{color:var(--ui-muted);margin-top:3px}
+.management .permission-directory [aria-sort]:not([aria-sort=none]) button{color:var(--ui-primary)}
+.management .permission-directory button{padding:0}
+.management .permission-directory td:last-child .ui-badge{margin:2px}
+.management .ui-admin-dialog-footer{margin-top:4px}
+@media(max-width:640px){
+    .management .permission-directory table{min-width:540px}
+    .management .employee-tabs button{font-size:var(--ui-font-sm)}
+    .management .ui-admin-dialog-footer .ui-button{flex:1}
+}

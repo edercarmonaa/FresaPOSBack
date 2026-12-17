@@ -3,15 +3,18 @@
 @section('content')
 <x-ui.management title="Usuarios" description="Busca empleados, consulta sus permisos y administra sus accesos.">
     @can('users.create')
-        <details @if($errors->any()) open @endif>
-            <summary>Crear usuario</summary>
+        <div><x-ui.button data-ui-dialog-open="create-user" aria-haspopup="dialog"><x-ui.icon name="plus" />Crear usuario</x-ui.button></div>
+        <x-ui.dialog id="create-user" title="Crear usuario" data-management-form>
             <form method="post" action="{{ route('admin.create') }}">
                 @csrf
                 @include('users::profile')
                 @include('users::password')
-                <div><x-ui.button type="submit">Crear usuario</x-ui.button></div>
+                <div class="ui-admin-actions ui-admin-dialog-footer">
+                    <x-ui.button variant="secondary" data-ui-dialog-close>Cancelar</x-ui.button>
+                    <x-ui.button type="submit">Crear usuario</x-ui.button>
+                </div>
             </form>
-        </details>
+        </x-ui.dialog>
     @endcan
     <article>
         <form class="fields" action="{{ route('admin.users') }}">
