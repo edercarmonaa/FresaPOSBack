@@ -23,19 +23,21 @@ final class ReportRenderer
     {
         $filename = 'report-'.$data->report.'-'.$data->filters['from'].'-'.$data->filters['until'].'.'.$format;
 
-        return match ($format) {
-            'pdf' => new GeneratedReport($this->pdf($data), 'application/pdf', $filename),
-            'xlsx' => new GeneratedReport($this->xlsx($data), 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', $filename),
+        return (new ReportWorkspace)->run(fn (string $path): GeneratedReport => match ($format) {
+            'pdf' => new GeneratedReport($this->pdf($data, $path), 'application/pdf', $filename),
+            'xlsx' => new GeneratedReport($this->xlsx($data, $path), 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', $filename),
             default => throw ValidationException::withMessages(['format' => 'Usa PDF o XLSX.']),
-        };
+        });
     }
 
-    private function pdf(ReportData $data): string
+    private function pdf(ReportData $data, string $path): string
     {
         if ($data->total > 300) {
             throw ValidationException::withMessages(['export' => 'PDF admite hasta 300 filas. Reduce el rango o usa Excel (hasta 1000).']);
         }
         $options = new Options;
+        $options->setTempDir($path);
+        $options->setFontCache($path);
         $options->setIsRemoteEnabled(false);
         $options->setIsPhpEnabled(false);
         $options->setIsJavascriptEnabled(false);
@@ -55,7 +57,7 @@ final class ReportRenderer
         return $pdf->output();
     }
 
-    private function xlsx(ReportData $data): string
+    private function xlsx(ReportData $data, string $path): string
     {
         $book = new Spreadsheet;
         $sheet = $book->getActiveSheet();
@@ -151,18 +153,21 @@ final class ReportRenderer
             $sheet->getColumnDimension(Coordinate::stringFromColumnIndex($i))->setWidth(in_array($i, [1, 3, 5], true) ? 34 : 25);
         }
         $sheet->getPageSetup()->setRowsToRepeatAtTopByStartAndEnd($header, $header)->setFitToWidth(1)->setFitToHeight(0)->setOrientation('landscape');
-        $stream = tmpfile();
+        $stream = @fopen($path.DIRECTORY_SEPARATOR.'report.xlsx', 'x+b');
         if ($stream === false) {
-            throw new \RuntimeException('No se pudo preparar el flujo temporal.');
+            $book->disconnectWorksheets();
+            throw new ReportStorageException;
         }
         try {
             $writer = new Xlsx($book);
             $writer->setPreCalculateFormulas(false);
             $writer->save($stream);
-            rewind($stream);
+            if (! fflush($stream) || ! rewind($stream)) {
+                throw new ReportStorageException;
+            }
             $contents = stream_get_contents($stream);
-            if ($contents === false) {
-                throw new \RuntimeException('No se pudo leer el documento.');
+            if ($contents === false || ! str_starts_with($contents, 'PK') || ! str_contains(substr($contents, -65557), "PK\x05\x06")) {
+                throw new ReportStorageException;
             }
 
             return $contents;
