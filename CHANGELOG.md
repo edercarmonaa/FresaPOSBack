@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## [1.0.0] — Preparada, sin publicar
+
+- Base funcional 1.6g.3 y preparación de Azure Linux, Azure SQL, Worker y Scheduler. [Validación pendiente](docs/entrega-1.7b.md).
+
 ## [Sin publicar] — Etapa 1.6f
 
 - Aceptación funcional con observaciones del Bloque05: 900 pruebas / 11625 aserciones, 74 operaciones / 683 respuestas actuales y concurrencia SQL real.

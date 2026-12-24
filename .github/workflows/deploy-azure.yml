@@ -1,0 +1,91 @@
+name: Publicar Azure
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Etiqueta estable autorizada (v1.0.0)
+        required: true
+        type: string
+      maintenance:
+        description: Mantenimiento persistente activo, SQL y recuperación verificados
+        required: true
+        type: boolean
+permissions:
+  contents: read
+concurrency:
+  group: azure-production
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && inputs.maintenance
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verificar y seleccionar versión
+        env:
+          TAG: ${{ inputs.tag }}
+          APPROVED: ${{ vars.AZURE_APPROVED_TAG }}
+        run: |
+          set -eu
+          [[ $TAG =~ ^v(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$ ]]
+          [[ "$TAG" == "$APPROVED" ]]
+          commit=$(git rev-parse --verify "refs/tags/$TAG^{commit}")
+          git merge-base --is-ancestor "$commit" origin/main
+          git checkout --detach "$commit"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: gd, exif, sqlsrv, pdo_sqlsrv, zip, mbstring, xml
+          tools: composer:v2
+          coverage: none
+      - env:
+          TAG: ${{ inputs.tag }}
+        run: |
+          bash deploy/azure/package.sh "$TAG"
+          cat VERSION >> "$GITHUB_STEP_SUMMARY"
+          git rev-parse HEAD >> "$GITHUB_STEP_SUMMARY"
+          cd "$RUNNER_TEMP"
+          sha256sum release.zip > release.sha256
+          cat release.sha256 >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release
+          path: |
+            ${{ runner.temp }}/release.zip
+            ${{ runner.temp }}/release.sha256
+          retention-days: 7
+  publish:
+    needs: build
+    environment: production
+    runs-on: ubuntu-24.04
+    permissions:
+      id-token: write
+      actions: read
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: release
+      - run: sha256sum -c release.sha256
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - name: Publicar sin abrir tráfico
+        env:
+          GROUP: ${{ vars.AZURE_RESOURCE_GROUP }}
+          APP: ${{ vars.AZURE_WEBAPP_NAME }}
+        run: |
+          set -eu
+          [[ $(az webapp show -g "$GROUP" -n "$APP" --query defaultHostName -o tsv) == fresapos-hqd3fpgsgdgagmbm.westus3-01.azurewebsites.net ]]
+          [[ $(az webapp config show -g "$GROUP" -n "$APP" --query linuxFxVersion -o tsv) == 'PHP|8.3' ]]
+          az webapp deploy -g "$GROUP" -n "$APP" --type zip --target-path /home/site/fresa --src-path release.zip --clean true --restart true --output none
+      - if: always()
+        env:
+          RESULT: ${{ job.status }}
+        run: |
+          unzip -p release.zip RELEASE >> "$GITHUB_STEP_SUMMARY"
+          echo "ZIP $RESULT. Pendiente validación operativa." >> "$GITHUB_STEP_SUMMARY"

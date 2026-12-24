@@ -1,5 +1,7 @@
 # FresaPOSBack
 
+Versión preparada **1.0.0** (etiqueta prevista `v1.0.0`). [Despliegue Azure](docs/despliegue-azure.md) · [Estado 1.7b](docs/entrega-1.7b.md). Azure sustituye toda referencia histórica a cPanel.
+
 La etapa [1.6e](docs/entrega-1.6e.md), aceptada localmente, incorpora [Reportes](http://127.0.0.1:8080/reports): resumen, ventas, productos, pagos, movimientos, sesiones, arqueos, descuentos y correcciones. Requiere acceso financiero administrativo vigente y permisos del módulo propietario. PDF y XLSX reales se generan con PHP, sin Node/Vite/colas en el hosting. Límites síncronos: 300 filas para PDF y 1000 para Excel. Consultar el informe para definiciones históricas, precisión, aislamiento y pendientes.
 
 La etapa [1.6b — Descuentos autorizados](docs/entrega-1.6b.md) está **aceptada localmente**: porcentaje entero e importe fijo por venta, sustitución/eliminación con auditoría y cierre con folio de ventas totalmente descontadas. **705 pruebas / 8212 aserciones**, 64 operaciones OpenAPI con 470 respuestas y [129 capturas aisladas](docs/qa/1.6b/README.md). Migración incremental aplicada con respaldo verificado; datos originales y diez archivos protegidos conservados. Se mantienen los permisos existentes. Disponible en [POS](http://127.0.0.1:8080/pos).

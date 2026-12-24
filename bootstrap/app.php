@@ -1,9 +1,11 @@
 <?php
 
+use App\Http\SchedulerTick;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Route;
 use Modules\Auth\Http\SensitiveErrors;
 use Modules\Core\Http\ApiExceptionHandler;
 use Modules\Core\Http\ApiRequestContext;
@@ -17,6 +19,9 @@ return Application::configure(basePath: dirname(__DIR__))
         apiPrefix: 'api',
         commands: __DIR__.'/../routes/console.php',
         health: '/up',
+        then: function (): void {
+            Route::post('/internal/scheduler', SchedulerTick::class);
+        },
     )
     ->withMiddleware(function (Middleware $middleware): void {
         $middleware->prepend(AssignApiRequestId::class);
