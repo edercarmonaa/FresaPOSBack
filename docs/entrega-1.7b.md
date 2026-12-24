@@ -1,6 +1,8 @@
 # Entrega 1.7b — preparación de v1.0.0
 
-**ETAPA 1.7b: BLOQUEADA.** Preparación local disponible. No autorizar producción con la regresión incompleta. [Procedimiento y fuentes](despliegue-azure.md).
+**ETAPA 1.7b: ACEPTADA LOCALMENTE — LISTA PARA VALIDACIÓN EN AZURE.**
+
+La aceptación se basa en una regresión completa y verificaciones dirigidas después de corregir dos fallos. No hay una ejecución completa posterior al último ajuste. Azure, GitHub Actions y Cloudflare siguen pendientes de validación real. [Procedimiento y fuentes](despliegue-azure.md).
 
 ## Cambios y diagnóstico
 
@@ -13,59 +15,61 @@
 
 ## Validación del 24 de diciembre de 2026
 
-Se partió de `1ef6384` en main, con el árbol limpio. La sesión disponible es Ubuntu 24.04. No tiene Windows, la instancia local `.\AUDITORIA`, autenticación integrada de ese equipo, PowerShell de Windows ni los ejecutables de `scripts/local.cmd`. Tampoco contiene `.env` o `.env.testing`. Se usaron herramientas temporales en /tmp, PHP 8.3.6, Composer 2.11.4 y SQLSRV y PDO_SQLSRV 5.13.3 NTS. Se respetaron los scripts Composer y las dependencias existentes.
+La revisión final parte de `01f1162` en main. Entorno local Ubuntu 24.04, PHP 8.3.6, Composer 2.11.4, SQLSRV y PDO_SQLSRV 5.13.3 NTS, Microsoft ODBC Driver 18.7.1.1 y SQL Server 17.0.5075.4. El paquete de servidor instalado está marcado como preview. Este entorno es independiente de la validación anterior en Windows.
 
-### Bloqueo de integración
+### Conexión y formato de fechas
 
-La regresión anterior de 1.7b registró 2005 pruebas, 1308 aprobadas, 8796 aserciones y 697 errores. Las 2001 pruebas y 20026 aserciones aprobadas de [1.6g.3](entrega-1.6g.3.md) corresponden a Windows. Ninguna de las dos ejecuciones acredita el cierre actual.
+La regresión anterior de 1.7b había registrado 697 errores sin conexión SQL. Se preparó `.env.testing` privado e ignorado por Git para `127.0.0.1:1433` con autenticación SQL. El preparador del proyecto creó únicamente `fresapos_test` y confirmó su nombre efectivo. Las protecciones de testing, la conexión separada y la comprobación previa a DDL permanecen activas.
 
-1. Se intentaron primero cuatro casos de integración sobre persistencia, sesión y CSRF, transporte HTTPS y compactación financiera. Con `TEST_DB_DATABASE=fresapos_test` y sin `TEST_DB_HOST`, el guardián detuvo los cuatro antes de SQL. Resultado de 4 errores y 0 aserciones.
-2. Con el host `.\AUDITORIA` y la base indicados solo en el proceso de diagnóstico, `TestDatabaseGuard::assertConnected` devolvió SQLSTATE IMSSP por ausencia del controlador Microsoft ODBC. Las extensiones de PHP cargan, pero no se alcanzó la autenticación ni se confirmó DB_NAME(). Una instancia local de Windows no está disponible desde este sistema Linux.
-3. Se verificó que la suite fuerza testing y sqlsrv_testing, retira la conexión operativa y exige comprobar el nombre efectivo antes de DDL. No se relajó ninguna protección. La única regresión final con `composer test` queda pendiente hasta que pasen las integraciones iniciales. Los 697 errores siguen sin cierre demostrado.
+En la primera selección con SQL, persistencia pasó y tres casos fallaron por SQLSTATE 22007 al cargar permisos. El servidor en español utilizaba día-mes-año. En esa sesión `TRY_CONVERT(datetime, '2026-12-24 10:15:00.000')` devolvió NULL. Se comprobó que el SET ejecutado mediante una sentencia preparada no persistía. El conector de `app/Database/SqlServerConnector.php`, registrado en AppServiceProvider, aplica `SET DATEFORMAT ymd` con PDO::exec al abrir cada conexión. La conversión devolvió la fecha esperada. Se conservan el idioma, el huso horario y los ajustes globales del servidor.
+
+Pasaron las cuatro pruebas dirigidas de persistencia, sesión y CSRF, HTTPS y compactación financiera (39 aserciones). También pasaron tres casos de concurrencia con procesos independientes (79 aserciones). Estos recuentos son previos a la regresión y no se suman a ella.
+
+### Regresión y resolución de interbloqueos
+
+- Se ejecutó una sola regresión completa con `COMPOSER_PROCESS_TIMEOUT=0 composer test -- --colors=never --log-junit .tools/validation-17b/final.xml --log-events-text .tools/validation-17b/events.log`. Duró 37 min 1.624 s, con 495 MB. Se ejecutaron 2005 pruebas y 20020 aserciones. Pasaron 2003, fallaron dos, sin errores ni omisiones. Los 697 errores por falta de acceso a SQL ya no aparecieron.
+- Fallaron los escenarios deadlock de SaleDiscountsConcurrencyTest y SaleReasonsConcurrencyTest. Se reprodujeron de forma aislada. El segundo proceso devolvía HTTP 500. Laravel reconocía SQLSTATE 40001 y el código nativo 1205, pero en el siguiente nivel de transacción recibía DeadlockException con código 0 y mensaje en español. Al intentar revertir a un punto de guardado que SQL Server ya había eliminado, el error 6401 ocultaba el original.
+- `app/Database/SqlServerConcurrencyErrorDetector.php` reconoce la combinación 40001 y 1205 en la causa PDO de esas excepciones anidadas. Para el resto delega en el detector de Laravel. Se conservan los límites y controles de reintento idempotente. No se cambiaron las expectativas de las pruebas.
+- Después del ajuste pasaron los siete casos de interbloqueo (131 aserciones) y las dos clases afectadas completas (25 pruebas, 484 aserciones). Ambos conjuntos se solapan. Los informes locales `final.xml`, `deadlocks.xml` y `affected.xml` en `.tools/validation-17b/` muestran un último resultado aprobado para las 2005 pruebas únicas y 20042 aserciones al sustituir por clase y nombre de caso. Este consolidado no representa una sola ejecución.
+- Al terminar se comprobó que fresapos_test tenía cero tablas de usuario. Tras desconectar y volver a conectar se mantuvieron el formato ymd y el idioma español.
 
 ### Correcciones y resultados
 
-Pint corrigió exclusivamente espacios tras comas en seis líneas de `tests/Integration/SaleCorrectionsConcurrencyTest.php`, `tests/Integration/SaleCorrectionsTest.php` y `tests/Fixtures/Finance/corrections-worker.php`. Coinciden los tokens PHP contra HEAD al excluir T_WHITESPACE. No cambiaron las aserciones, consultas ni condiciones.
+Pint corrigió exclusivamente espacios tras comas en seis líneas de `tests/Integration/SaleCorrectionsConcurrencyTest.php`, `tests/Integration/SaleCorrectionsTest.php` y `tests/Fixtures/Finance/corrections-worker.php`. Se comprobó la equivalencia de los tokens PHP al excluir T_WHITESPACE antes de integrar ese cambio. No cambiaron las aserciones, consultas ni condiciones.
 
 | Comprobación | Resultado de esta revisión |
 |---|---|
-| Composer | Pasaron lint, analyse (478 archivos), validate --strict y check-platform-reqs. La comprobación de plataforma no abre una conexión SQL |
+| Composer | Pasaron lint, analyse (480 archivos), validate --strict y check-platform-reqs. La comprobación de plataforma no abre una conexión SQL |
 | PHPUnit específico sin SQL | 23 pruebas y 142 aserciones aprobadas en AzureSchedulerTest, TestDatabaseGuardTest, LoginRedesignTest, ReportWorkspaceTest, GroupedNumberExportsTest y BootstrapTest. Incluye PDF y XLSX reales, limpieza y errores, validación de firma, replay, bloqueo ocupado y mantenimiento con ejecución de Artisan simulada |
-| OpenAPI 3.1 | 74 operaciones y 74 respuestas nuevas del kernel HTTP de pruebas, sin advertencias ni errores. Se obtuvieron 72 respuestas 401, una 422 y una 200. También pasaron por separado las 74 muestras históricas de UI-11. Los archivos de integración disponibles están vacíos. Faltan las respuestas autenticadas y el contraste con las 683 anteriores |
+| OpenAPI 3.1 | 74 operaciones y 683 respuestas verificadas en los 14 archivos de esta regresión. Cero errores y avisos. Se normalizaron métodos, parámetros de consulta y el nombre del marcador itemId. Se excluyó exclusivamente el caso negativo DELETE /sales/reasons/{id} con 405, operación inexistente. Informe local en .tools/validation-17b/api.json |
 | Infraestructura | 3 pruebas Python aprobadas. YAML, Bash de los pasos y scripts, control de versión, exclusiones y detección de ZIP incompleto. Worker probado con fetch simulado, cookies, IP, HTTPS, redirección, exclusión de caché y manejo de errores. git diff --check correcto |
-| Artefacto | Ensayo desde HEAD con identidad de prueba y copia aislada de vendor, instalación sin desarrollo desde lock y sin red. ZIP de 17 MB extraído en otra ruta. Pasaron config:cache, route:cache, view:cache y schedule:list. No se ejecutaron GitHub Actions, OIDC ni la publicación por etiqueta |
+| Artefacto | Ensayo local del código actualizado con identidad de prueba y copia aislada de vendor, instalación sin desarrollo desde lock y sin red. ZIP de 17 MB extraído en otra ruta. Se verificó que el contenedor resolvía el conector y el detector de concurrencia corregidos. Pasaron config:cache, route:cache, view:cache y schedule:list. No se ejecutaron GitHub Actions, OIDC ni la publicación por etiqueta |
 | Laravel en el ZIP | /up y /login devolvieron 200 desde el kernel. URL pública HTTPS, cookie de sesión Secure y HttpOnly y XSRF-TOKEN Secure. Lectura, escritura y eliminación de sondas en ambos discos externos al código. Se comprobó el archivo down persistente y la salida de mantenimiento en la copia aislada. Nginx se verificó en la revisión anterior, sin prueba remota |
 
 ## Scheduler horario en F1
 
 `php artisan schedule:list` y `routes/console.php` muestran una sola tarea, `operations:compact`, con expresión `0 * * * *` y withoutOverlapping. El modo hourly mantiene todas sus oportunidades programadas, incluidos días sin ventas. **Ninguna tarea registrada se retrasa por el filtro.** No hay otra programación de notificaciones, seguridad o recuperación que requiera llamadas entre horas.
 
-La compactación mantiene el límite de diez lotes de 50. Solo pone a NULL respuestas vencidas de operaciones completed o failed. Conserva las claves, referencias y pendientes. Se revisó el código, pero la prueba financiera con SQL sigue bloqueada. Se mantienen HMAC, vigencia de un minuto, marca de replay y bloqueo de ejecución.
+La compactación mantiene el límite de diez lotes de 50. Solo pone a NULL respuestas vencidas de operaciones completed o failed. Conserva las claves, referencias y pendientes. La prueba financiera de compactación pasó en SQL Server. Se mantienen HMAC, vigencia de un minuto, marca de replay y bloqueo de ejecución.
 
 La simulación de 2880 eventos de dos días produjo 48 solicitudes firmadas en el minuto 00. Un arranque frío que cruce el minuto puede hacer perder una ejecución. Revisar los logs de compactación además del HTTP 204. Medir CPU y arranques en F1 con uno y dos usuarios. La reducción de solicitudes no predice el ahorro de CPU. Si se añaden tareas más frecuentes, revisar el filtro y el disparador.
 
-## Integridad y cierre local pendiente
+## Integridad y reproducción en Ubuntu
 
-No se accedió a fresapos ni se ejecutaron migraciones operativas. No se modificaron datos, credenciales, archivos de entorno, interfaces o composer.lock. No se cotejaron las 28 tablas en esta sesión. No hubo cambios externos, commits, pushes, etiquetas ni despliegues.
+No se accedió a la base operativa fresapos ni se ejecutaron migraciones operativas. No se modificaron .env, usuarios operativos, interfaces ni composer.lock. La comparación de 28 tablas de Windows pertenece a [1.6g.3](entrega-1.6g.3.md). No se trasladaron datos desde el servidor de Windows. No hubo cambios externos, commits, pushes, etiquetas ni despliegues.
 
-En el equipo Windows del proyecto, comprobar primero la instancia, PHP 8.3, los dos drivers PHP y Microsoft ODBC. Revisar que .env.testing apunte exclusivamente a la instancia y base indicadas, con usuario y contraseña de pruebas vacíos para autenticación integrada. Si ya existe, el preparador conserva ese archivo. Usar el parámetro de instancia explícito porque el valor predeterminado es SQLEXPRESS.
+En este equipo, `.tools/linux-php83/activate` activa PHP, Composer y el registro ODBC del proyecto en Bash. La carpeta es local e ignorada por Git. En otra instalación hacen falta las dependencias equivalentes. Antes de cualquier nueva validación, confirmar que el usuario está autorizado para la base exclusiva de pruebas y que ningún otro proceso la utiliza.
 
-```powershell
-$ErrorActionPreference = 'Stop'
-Get-Service 'MSSQL$AUDITORIA'
-.\scripts\local.cmd composer check-platform-reqs
-if ($LASTEXITCODE -ne 0) { throw 'Revisar PHP y extensiones' }
-.\scripts\setup-test-db.cmd -SqlInstance '.\AUDITORIA' -Database fresapos_test
-if ($LASTEXITCODE -ne 0) { throw 'Revisar conexión de pruebas' }
-.\scripts\local.cmd php vendor/phpunit/phpunit/phpunit --filter 'test_connection_and_schema_use_native|test_web_login_rotates_id_and_csrf_cookie|test_production_transport_rejects_http|test_compaction_preserves_financial_history' tests/Integration
-if ($LASTEXITCODE -ne 0) { throw 'Detener antes de la regresión' }
-.\scripts\local.cmd composer test -- --log-junit .tools/final-17b.xml --colors=never
-if ($LASTEXITCODE -ne 0) { throw 'Revisar resultados de la única regresión' }
+```bash
+source .tools/linux-php83/activate
+composer check-platform-reqs
+php scripts/init-test-db.php
+php artisan schedule:list
 ```
 
-El preparador puede crear fresapos_test si falta. Validar las respuestas nuevas de esa ejecución mediante scripts/validate-openapi.py y conservar el recuento real. No aprobar con errores u omisiones.
+El preparador lee .env.testing y puede crear la base de pruebas si falta. La suite usa el script Composer con tiempo suficiente para la integración. No trasladar la confianza local del certificado a Azure.
 
-## Primer despliegue después de la aceptación
+## Primer despliegue pendiente de autorización
 
 VERSION, CHANGELOG.md y README.md concuerdan con 1.0.0 y la etiqueta prevista v1.0.0. El workflow manual comprueba etiqueta aprobada, ascendencia en main y coincidencia de VERSION. No existe etiqueta local v1.0.0. Ver el [procedimiento](despliegue-azure.md).
 
