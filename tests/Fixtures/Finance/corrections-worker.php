@@ -95,4 +95,4 @@ foreach ($handler->getRecords() as $record) {
 }
 $delivered = ! ($worker === 'first' && $mode === 'lost');
 file_put_contents($directory.'/'.$worker.'-result.json', json_encode(['status' => $response->getStatusCode(), 'body' => $delivered ? json_decode($response->getContent(), true) : null, 'delivered' => $delivered, 'codes' => $codes], JSON_THROW_ON_ERROR));
-$kernel->terminate($request,$response);
+$kernel->terminate($request, $response);

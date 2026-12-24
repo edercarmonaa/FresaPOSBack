@@ -197,7 +197,7 @@ class SaleCorrectionsConcurrencyTest extends CorrectionsSqlServerTestCase
             $this->assertTrue(FinancialIntegrity::inspect($this->database)['passed']);
             file_put_contents(base_path('.tools/corrections-race-'.$mode.'.json'), json_encode(['database' => 'fresapos_test', 'mode' => $mode, 'first_spid' => $spidA, 'second_spid' => $spidB, 'wait_type' => $wait->wait_type ?? null, 'pending_status' => $pending['status'] ?? null, 'first_status' => $a['status'], 'second_status' => $b['status'], 'folio_preserved' => true, 'first_close_preserved' => true, 'original_payments_preserved' => true, 'additional_payments' => $confirmed ? 1 : 0, 'correction_events' => $confirmed ? 1 : 0, 'expected_cash' => $balance, 'transient_sql_codes' => $b['codes'], 'passed' => true], JSON_PRETTY_PRINT | JSON_THROW_ON_ERROR));
         } finally {
-            file_put_contents($directory.'/release','release');
+            file_put_contents($directory.'/release', 'release');
             foreach (array_filter([$first, $second, $retry]) as $process) {
                 if ($process->isRunning()) {
                     $process->stop(1);

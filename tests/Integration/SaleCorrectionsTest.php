@@ -512,12 +512,12 @@ class SaleCorrectionsTest extends CorrectionsSqlServerTestCase
             $this->addToAssertionCount(1);
         }
         try {
-            $this->correction($discounted,'confirm',['payments' => []]);
+            $this->correction($discounted, 'confirm', ['payments' => []]);
             $this->fail('Revoked discount author confirmed');
         } catch (OperationRejected $e) {
-            $this->assertSame('CONFLICT',$e->apiCode->value);
+            $this->assertSame('CONFLICT', $e->apiCode->value);
         }
-        $this->assertEquals($paid,app(SalesOperations::class)->sale($this->actor,$paid->sale->id));
-        $this->assertSame(1,$this->database->table('sales_payments')->count());
+        $this->assertEquals($paid, app(SalesOperations::class)->sale($this->actor, $paid->sale->id));
+        $this->assertSame(1, $this->database->table('sales_payments')->count());
     }
 }
