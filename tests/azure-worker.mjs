@@ -37,3 +37,22 @@ await worker.scheduled({scheduledTime: 121000}, env)
 globalThis.fetch = async () => new Response(null, {status: 503})
 await assert.rejects(worker.scheduled({scheduledTime: 121000}, env), /HTTP 503/)
 assert.equal((await worker.fetch(new Request(domain + '/internal/scheduler'), env)).status, 403)
+
+// Fin de semana local completo, incluido el cambio de fecha UTC.
+const start = Date.parse('2026-12-26T00:00:00-06:00')
+const calls = []
+const hourly = {...env, SCHEDULER_MODE: 'hourly'}
+globalThis.fetch = async (url, options) => {
+  assert.equal(url, origin + '/internal/scheduler')
+  const stamp = options.headers['X-Tick']
+  assert.equal(options.headers['X-Signature'], createHmac('sha256', env.SCHEDULER_SECRET)
+    .update('POST\n/internal/scheduler\n' + stamp).digest('hex'))
+  calls.push(Number(stamp))
+  return new Response(null, {status: 204})
+}
+for (let minute = 0; minute < 48 * 60; minute++) {
+  await worker.scheduled({scheduledTime: start + minute * 60000}, hourly)
+}
+assert.deepEqual(calls, Array.from({length: 48}, (_, hour) => start / 1000 + hour * 3600))
+await assert.rejects(worker.scheduled({scheduledTime: start}, {...env, SCHEDULER_MODE: 'typo'}), /Invalid/)
+assert.equal(calls.length, 48)

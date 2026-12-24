@@ -29,6 +29,10 @@ Ubuntu 24.04, PHP 8.3.6, extensiones Microsoft 5.13.3 NTS. Herramientas temporal
 | OpenAPI | scripts/export-api-routes.php y scripts/validate-openapi.py con dependencias fijadas. 74 operaciones, cero errores y avisos. Sin nuevas muestras de respuestas. Las 683 de referencia no se revalidaron |
 | git diff --check | Correcto |
 
+## Ensayo local de frecuencia para F1
+
+El modo opcional `SCHEDULER_MODE=hourly` conserva la tarea horaria todos los días. En la simulación del Worker se generaron 48 llamadas firmadas al minuto 00 de 2880 eventos de sábado y domingo. Las tres pruebas de infraestructura también pasaron. No hubo solicitudes a Azure ni mediciones de CPU, ventas o concurrencia reales. El procedimiento de ensayo para uno y dos usuarios está en la guía. No se cambió la configuración remota.
+
 ## Pendientes
 
 No hubo acceso a fresapos, traslado de datos, modificación de credenciales ni cambios en Azure, Cloudflare o GitHub. No se comparó el contenido de las 28 tablas. Las cifras de 1.6g.3 son antecedentes del propietario.

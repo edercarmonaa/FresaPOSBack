@@ -33,6 +33,10 @@ export default {
   },
 
   async scheduled(event, env) {
+    // Permite conservar un Cron por minuto compartido con otras tareas del Worker.
+    const mode = env.SCHEDULER_MODE ?? 'minute'
+    if (mode !== 'minute' && mode !== 'hourly') throw new Error('Invalid SCHEDULER_MODE')
+    if (mode === 'hourly' && new Date(event.scheduledTime).getUTCMinutes() !== 0) return
     const stamp = String(Math.floor(event.scheduledTime / 60000) * 60)
     const encode = text => new TextEncoder().encode(text)
     const key = await crypto.subtle.importKey('raw', encode(env.SCHEDULER_SECRET),
