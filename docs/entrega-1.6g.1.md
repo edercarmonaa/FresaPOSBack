@@ -2,7 +2,7 @@
 
 **ETAPA 1.6g.1: AUDITORÍA COMPLETADA CON LIMITACIONES**
 
-Ejecución del 16 de diciembre de 2026 y cierre documental y técnico del 17. [Índice de evidencias](qa/1.6g.1/README.md) · [Matriz maestra](qa/1.6g.1/matriz-funcional.md) · [Plan de corrección](qa/1.6g.1/plan-correctivo.md)
+Ejecución del 16 de diciembre de 2026 y cierre documental y técnico del 17. [Índice de evidencias](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6g.1/README.md) · [Matriz maestra](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6g.1/matriz-funcional.md) · [Plan de corrección](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6g.1/plan-correctivo.md)
 
 ## A. Resumen ejecutivo
 
@@ -46,7 +46,7 @@ Se interrumpió el avance del Bloque 06 para investigar seis obstáculos del uso
 
 ## D. Documentación histórica
 
-El [índice](qa/1.6g.1/historia.md) rastrea 216 archivos Markdown mediante búsqueda textual. Se contrastaron las entregas de arquitectura, usuarios, autenticación, catálogo, ventas, caja y reportes con código registrado y pruebas de esta auditoría. El barrido no implica revalidación individual de cada informe.
+El [índice](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6g.1/historia.md) rastrea 216 archivos Markdown mediante búsqueda textual. Se contrastaron las entregas de arquitectura, usuarios, autenticación, catálogo, ventas, caja y reportes con código registrado y pruebas de esta auditoría. El barrido no implica revalidación individual de cada informe.
 
 |Origen|Objetivo e implementación documentada|Estado al corte|
 |---|---|---|
@@ -61,15 +61,15 @@ El [índice](qa/1.6g.1/historia.md) rastrea 216 archivos Markdown mediante búsq
 
 ## E. Módulos
 
-[Inventario de módulos](qa/1.6g.1/modulos.md). Audit, Auth, Cash, Catalog, Core, Reports, Sales, Tickets y Users tienen responsabilidades implementadas. Devices, Notifications, Settings y System conservan estructura inicial sin flujo propio registrado. Los 13 aparecen habilitados. No hay módulo deshabilitado que explique los accesos que faltan.
+[Inventario de módulos](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6g.1/modulos.md). Audit, Auth, Cash, Catalog, Core, Reports, Sales, Tickets y Users tienen responsabilidades implementadas. Devices, Notifications, Settings y System conservan estructura inicial sin flujo propio registrado. Los 13 aparecen habilitados. No hay módulo deshabilitado que explique los accesos que faltan.
 
 ## F. Rutas
 
-[Inventario por método, URI, acción y middleware](qa/1.6g.1/rutas.md). Se registraron 109 entradas, 74 bajo /api/v1 y 35 restantes, incluidas nueve de Livewire y otras técnicas. Sin duplicados exactos de método y URI ni referencias literales de menú sin destino. Los 74 pares de método y plantilla de URI coinciden con docs/openapi.yaml. Esta comparación textual no valida los esquemas ni reproduce las 683 respuestas históricas. No se probó cada combinación de autorización de los 109 registros.
+[Inventario por método, URI, acción y middleware](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6g.1/rutas.md). Se registraron 109 entradas, 74 bajo /api/v1 y 35 restantes, incluidas nueve de Livewire y otras técnicas. Sin duplicados exactos de método y URI ni referencias literales de menú sin destino. Los 74 pares de método y plantilla de URI coinciden con docs/openapi.yaml. Esta comparación textual no valida los esquemas ni reproduce las 683 respuestas históricas. No se probó cada combinación de autorización de los 109 registros.
 
 ## G. Interfaces
 
-[108 archivos de vistas y componentes](qa/1.6g.1/interfaces.md). La matriz identifica el límite de cada pantalla. Un botón visible no prueba una operación financiera. La prueba por perfil distingue acceso permitido, rechazo y ausencia de ruta.
+[108 archivos de vistas y componentes](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6g.1/interfaces.md). La matriz identifica el límite de cada pantalla. Un botón visible no prueba una operación financiera. La prueba por perfil distingue acceso permitido, rechazo y ausencia de ruta.
 
 ## H. Dashboard
 
@@ -85,11 +85,11 @@ El catálogo operativo tiene admin, supervisor, cashier y waiter, todos web. Se 
 
 ## K. Permisos
 
-[44 permisos y asociaciones](qa/1.6g.1/permisos.md). Admin tiene 44, supervisor 18, cajero 13 y mesero 6. No se encontraron asignaciones directas ni discrepancias con las listas iniciales. Los servicios aplican requisitos acumulativos. reports.export sirve para los dos formatos y settings.update es el control de mantenimiento de mesas. No se alteraron permisos ni se reinició caché operativa.
+[44 permisos y asociaciones](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6g.1/permisos.md). Admin tiene 44, supervisor 18, cajero 13 y mesero 6. No se encontraron asignaciones directas ni discrepancias con las listas iniciales. Los servicios aplican requisitos acumulativos. reports.export sirve para los dos formatos y settings.update es el control de mantenimiento de mesas. No se alteraron permisos ni se reinició caché operativa.
 
 ## L. Seguridad
 
-El centro personal, PIN, terminal, cambio de contraseña, accesos web y tokens API existen en distintos niveles. Para consultar accesos se puede entrar desde Mi cuenta → Acceso administrativo o Ventas → Administración. /admin exige users.view. Gestionar accesos de terceros exige users.status. El formulario depende del identificador del usuario. [Diagnóstico de seguridad](qa/1.6g.1/diagnostico.md).
+El centro personal, PIN, terminal, cambio de contraseña, accesos web y tokens API existen en distintos niveles. Para consultar accesos se puede entrar desde Mi cuenta → Acceso administrativo o Ventas → Administración. /admin exige users.view. Gestionar accesos de terceros exige users.status. El formulario depende del identificador del usuario. [Diagnóstico de seguridad](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6g.1/diagnostico.md).
 
 ## M. Cuenta administradora
 
@@ -129,11 +129,11 @@ Vista previa, solicitud de reimpresión autorizada, evento y llamada de impresi�
 
 ## V. Reports
 
-[Pruebas por consulta, filtro y formato](qa/1.6g.1/exportaciones.md). Resumen, ventas, productos, pagos, movimientos, sesiones, arqueos, descuentos y correcciones devolvieron 200 como administrador. En las 46 combinaciones por canal hubo 42 descargas correctas y cuatro bloqueos de límite. El supervisor ve la opción y recibe 403 por la condición adicional de administración de caja.
+[Pruebas por consulta, filtro y formato](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6g.1/exportaciones.md). Resumen, ventas, productos, pagos, movimientos, sesiones, arqueos, descuentos y correcciones devolvieron 200 como administrador. En las 46 combinaciones por canal hubo 42 descargas correctas y cuatro bloqueos de límite. El supervisor ve la opción y recibe 403 por la condición adicional de administración de caja.
 
 ## W. PDF
 
-Con temporales disponibles se abrieron 45 PDF entre canales y pruebas adicionales. La muestra de 300 ventas produjo 15 páginas. A partir de 301 filas el rechazo es intencional. En el fallo inducido la creación del temporal de fuente falló antes del envío. [Prueba y cadena técnica](qa/1.6g.1/diagnostico.md).
+Con temporales disponibles se abrieron 45 PDF entre canales y pruebas adicionales. La muestra de 300 ventas produjo 15 páginas. A partir de 301 filas el rechazo es intencional. En el fallo inducido la creación del temporal de fuente falló antes del envío. [Prueba y cadena técnica](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6g.1/diagnostico.md).
 
 ## X. XLSX
 
@@ -153,11 +153,11 @@ Existen registro persistente, eventos y suscriptor interno. No hay visor identif
 
 ## AB. Pruebas por rol
 
-[Resultados por perfil](qa/1.6g.1/roles.md). Ingreso Web y API comprobado en cuatro perfiles con el catálogo real reproducido sin privilegios adicionales. Se verificaron rutas permitidas y rechazadas. Los casos no cubren todas las mutaciones negativas de cada perfil.
+[Resultados por perfil](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6g.1/roles.md). Ingreso Web y API comprobado en cuatro perfiles con el catálogo real reproducido sin privilegios adicionales. Se verificaron rutas permitidas y rechazadas. Los casos no cubren todas las mutaciones negativas de cada perfil.
 
 ## AC. Navegador
 
-Chrome real en 127.0.0.1:18761, 59 capturas en [evidencias](qa/1.6g.1/evidencias/). Se examinaron escritorio 1440 × 900, tablet 1024 × 768 y 768 × 1024, y móvil 390 × 844. No se detectó desbordamiento horizontal global en las muestras medidas. No todas las pantallas se recorrieron en cada combinación.
+Chrome real en 127.0.0.1:18761, 59 capturas en [evidencias](https://github.com/edercarmonaa/FresaPOSBack/tree/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6g.1/evidencias). Se examinaron escritorio 1440 × 900, tablet 1024 × 768 y 768 × 1024, y móvil 390 × 844. No se detectó desbordamiento horizontal global en las muestras medidas. No todas las pantallas se recorrieron en cada combinación.
 
 ## AD. Regresión y límites de cobertura
 
@@ -170,19 +170,19 @@ Chrome real en 127.0.0.1:18761, 59 capturas en [evidencias](qa/1.6g.1/evidencias
 |Suite Integration y regresión total|No ejecutadas por uso de migraciones en la preparación. El encargo las excluye.|
 |Pruebas auxiliares|SQL y Chrome sobre fresapos_test. Sin migraciones. No sustituyen la regresión de restricciones y concurrencia.|
 
-[Detalle de pruebas](qa/1.6g.1/regresion.md). Dieciséis errores de PosPresentationTest indican que la vista de prueba no recibe paidId. El restante intenta leer un nodo ausente de cuenta. Los 123 fallos se reparten entre cuenta, caja, motivos, POS y autenticación. Deben separarse los contratos HTML antiguos de regresiones reales antes de cambiar expectativas. No se modificó el runner ni se reiteró la suite para obtener un resultado verde.
+[Detalle de pruebas](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6g.1/regresion.md). Dieciséis errores de PosPresentationTest indican que la vista de prueba no recibe paidId. El restante intenta leer un nodo ausente de cuenta. Los 123 fallos se reparten entre cuenta, caja, motivos, POS y autenticación. Deben separarse los contratos HTML antiguos de regresiones reales antes de cambiar expectativas. No se modificó el runner ni se reiteró la suite para obtener un resultado verde.
 
 ## AE. Hallazgos
 
-No se demostró P0. Los P1 afectan al directorio y las autorizaciones, la administración de mesas y las exportaciones cuando el temporal no es utilizable. P2 abarca localización de sesiones, navegación inconsistente, configuración y regresión. P3 corresponde a orientación inicial. La severidad y las condiciones de verificación están en el [registro H01–H09](qa/1.6g.1/plan-correctivo.md).
+No se demostró P0. Los P1 afectan al directorio y las autorizaciones, la administración de mesas y las exportaciones cuando el temporal no es utilizable. P2 abarca localización de sesiones, navegación inconsistente, configuración y regresión. P3 corresponde a orientación inicial. La severidad y las condiciones de verificación están en el [registro H01–H09](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6g.1/plan-correctivo.md).
 
 ## AF. Integridad
 
-[Comparativa SQL y archivos protegidos](qa/1.6g.1/integridad.md). Los diez SHA-256 coincidieron. El día 16 cambiaron dos tablas de acceso durante actividad concurrente. Se observó una sesión adicional y eventos de login, logout y revocación. No se atribuyó identidad ni se revirtió actividad. Las tablas financieras y el esquema comparado permanecieron iguales. El día 17 coincidieron las 28 tablas con el cierre anterior. La auditoría utilizó consultas de solo lectura en fresapos. La base de prueba regresó a cero tablas.
+[Comparativa SQL y archivos protegidos](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6g.1/integridad.md). Los diez SHA-256 coincidieron. El día 16 cambiaron dos tablas de acceso durante actividad concurrente. Se observó una sesión adicional y eventos de login, logout y revocación. No se atribuyó identidad ni se revirtió actividad. Las tablas financieras y el esquema comparado permanecieron iguales. El día 17 coincidieron las 28 tablas con el cierre anterior. La auditoría utilizó consultas de solo lectura en fresapos. La base de prueba regresó a cero tablas.
 
 ## AG. Próxima etapa recomendada
 
-Priorizar **1.6g.5** para contrastar el arranque real y restablecer exportaciones antes de ampliar administración. Después, 1.6g.2, 1.6g.3, 1.6g.4, 1.6g.6 y 1.6g.7. [Objetivos, dependencias, exclusiones y criterios de salida](qa/1.6g.1/plan-correctivo.md). No se inició ninguna corrección.
+Priorizar **1.6g.5** para contrastar el arranque real y restablecer exportaciones antes de ampliar administración. Después, 1.6g.2, 1.6g.3, 1.6g.4, 1.6g.6 y 1.6g.7. [Objetivos, dependencias, exclusiones y criterios de salida](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6g.1/plan-correctivo.md). No se inició ninguna corrección.
 
 ## AH. Conclusión
 

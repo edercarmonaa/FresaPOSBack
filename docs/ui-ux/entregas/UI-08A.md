@@ -18,11 +18,11 @@ Repositorio limpio, HEAD 299c69a862e75494431411ab9b20cd7779502b23. Laravel 13.42
 
 ## 5. Estado inicial y final de Git
 
-HEAD e índice permanecen sin cambios; 4440 archivos iniciales inventariados. Inicio limpio, sin staging. Cambian tres archivos existentes y se agregan únicamente archivos de UI-08A. Sin commits, pushes, ramas ni despliegues. [Integridad](../qa/ui-08a/source-integrity.json).
+HEAD e índice permanecen sin cambios; 4440 archivos iniciales inventariados. Inicio limpio, sin staging. Cambian tres archivos existentes y se agregan únicamente archivos de UI-08A. Sin commits, pushes, ramas ni despliegues. [Integridad](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-08a/source-integrity.json).
 
 ## 6. Archivos creados
 
-`public/css/ui/pos.css`; `tests/Feature/PosPresentationTest.php`; `tests/Integration/PosPresentationHttpTest.php`; cuatro copias originales, FixtureData y README bajo `tests/Fixtures/UI08A/`; [guía](../pos-ui08a.md), informe, QA y evidencias. El [manifiesto](../qa/ui-08a/manifest.json) contiene el inventario con SHA-256.
+`public/css/ui/pos.css`; `tests/Feature/PosPresentationTest.php`; `tests/Integration/PosPresentationHttpTest.php`; cuatro copias originales, FixtureData y README bajo `tests/Fixtures/UI08A/`; [guía](../pos-ui08a.md), informe, QA y evidencias. El [manifiesto](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-08a/manifest.json) contiene el inventario con SHA-256.
 
 ## 7. Archivos modificados
 
@@ -34,7 +34,7 @@ Tokens, Inter local, espacio y foco consistentes; objetivos táctiles de 44 px; 
 
 ## 9. Evidencias visuales
 
-91 capturas PNG, 54 combinaciones de matriz y estados adicionales. [Antes](../evidencias/ui-08a/before-open-1366.png), [después](../evidencias/ui-08a/after-open-1366.png), [oscuro](../evidencias/ui-08a/chrome-open-dark-1366.png), [mesas móviles](../evidencias/ui-08a/chrome-tables-light-390.png), [panel móvil](../evidencias/ui-08a/chrome-panel-dark-390.png). Son datos ficticios y paneles financieros sustituidos solo en QA; no son capturas de ventas operativas. Las capturas completas pueden mostrar contenido más allá del viewport detrás del diálogo fijo.
+91 capturas PNG, 54 combinaciones de matriz y estados adicionales. [Antes](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-08a/before-open-1366.png), [después](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-08a/after-open-1366.png), [oscuro](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-08a/chrome-open-dark-1366.png), [mesas móviles](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-08a/chrome-tables-light-390.png), [panel móvil](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-08a/chrome-panel-dark-390.png). Son datos ficticios y paneles financieros sustituidos solo en QA; no son capturas de ventas operativas. Las capturas completas pueden mostrar contenido más allá del viewport detrás del diálogo fijo.
 
 ## 10. Resultados de pruebas
 
@@ -49,7 +49,7 @@ Comandos ejecutados desde PowerShell en la raíz usando `.\scripts\local.cmd` an
 | `composer validate --strict` | Pasa | Pasa |
 | `composer check-platform-reqs` | Pasa | Pasa |
 
-Integración: PointOfSaleTest, PosIdempotencyTest, CheckoutLivewireTest, SaleReasonsWebTest, SaleDiscountsWebTest, SaleCorrectionsWebTest, SaleReceiptsWebTest y PosPresentationHttpTest, todos en `tests/Integration/`. Resultado final sin errores, fallos ni omisiones. [JUnit y logs](../qa/ui-08a/README.md). Los tiempos concurrentes no se utilizan como benchmark. Las pruebas nuevas comparan 64 pares de estados, permisos y disponibilidad de esquema; verifican script y claves byte a byte, parciales, escape, paginación y fuente completa con cambios visuales enumerados. La regresión SQL cubre acciones e idempotencia existentes y el montaje real de componentes.
+Integración: PointOfSaleTest, PosIdempotencyTest, CheckoutLivewireTest, SaleReasonsWebTest, SaleDiscountsWebTest, SaleCorrectionsWebTest, SaleReceiptsWebTest y PosPresentationHttpTest, todos en `tests/Integration/`. Resultado final sin errores, fallos ni omisiones. [JUnit y logs](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-08a/README.md). Los tiempos concurrentes no se utilizan como benchmark. Las pruebas nuevas comparan 64 pares de estados, permisos y disponibilidad de esquema; verifican script y claves byte a byte, parciales, escape, paginación y fuente completa con cambios visuales enumerados. La regresión SQL cubre acciones e idempotencia existentes y el montaje real de componentes.
 
 ## 11. Accesibilidad
 
@@ -57,11 +57,11 @@ Integración: PointOfSaleTest, PosIdempotencyTest, CheckoutLivewireTest, SaleRea
 
 ## 12. Responsive
 
-Chrome: 2560×1440, 1920×1080, 1366×768, 1024×768, 768×1024, 390×844 y 320×844. Edge: 1366×768 y 390×844. Venta, mesas y vacío en ambos temas: 54 combinaciones, sin desbordamiento global detectado. Paneles móviles y trece estados adicionales revisados en ambos temas. Se mantiene el breakpoint 1024; imágenes y nombres largos se adaptan sin recortar importes. [Matriz CSV](../qa/ui-08a/responsive.csv).
+Chrome: 2560×1440, 1920×1080, 1366×768, 1024×768, 768×1024, 390×844 y 320×844. Edge: 1366×768 y 390×844. Venta, mesas y vacío en ambos temas: 54 combinaciones, sin desbordamiento global detectado. Paneles móviles y trece estados adicionales revisados en ambos temas. Se mantiene el breakpoint 1024; imágenes y nombres largos se adaptan sin recortar importes. [Matriz CSV](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-08a/responsive.csv).
 
 ## 13. Rendimiento frontend
 
-Primera muestra concurrente con SQL, cinco recargas por fase: mediana LCP 292→344 ms, CLS 0. Se conserva este resultado, sin atribuir causalidad al CSS. Segunda medición aislada, diez muestras calientes por fase, alternando el orden, Chrome 1366×768: antes mín./mediana/máx. 112/128.0/144 ms; después 160/176.0/228 ms; CLS máximo 0. [Muestras y resumen](../qa/ui-08a/performance-summary.json). No representa tráfico autenticado ni demuestra una mejora causal. Una hoja CSS nueva, sin dependencias nuevas de hosting; el único cambio Alpine de producto es la temporización de foco.
+Primera muestra concurrente con SQL, cinco recargas por fase: mediana LCP 292→344 ms, CLS 0. Se conserva este resultado, sin atribuir causalidad al CSS. Segunda medición aislada, diez muestras calientes por fase, alternando el orden, Chrome 1366×768: antes mín./mediana/máx. 112/128.0/144 ms; después 160/176.0/228 ms; CLS máximo 0. [Muestras y resumen](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-08a/performance-summary.json). No representa tráfico autenticado ni demuestra una mejora causal. Una hoja CSS nueva, sin dependencias nuevas de hosting; el único cambio Alpine de producto es la temporización de foco.
 
 ## 14. Integridad
 
@@ -73,7 +73,7 @@ ESTADO.md contenía marcadores de merge ya comprometidos y estados atrasados res
 
 ## 16. Incidencias y correcciones
 
-Se corrigieron referencias con saltos de línea distintos, ancho de controles de cantidad, arranque Alpine de la fixture, secuencia del ensayo de diálogo y retorno de foco. La primera comparación de contraste seleccionaba un control deshabilitado: se corrigió la selección a un control activo conservando los tokens compartidos. La comparación DOM se adaptó únicamente a la diferencia explícita de foco, con prueba adicional de fuente completa. Algunas rutas y patrones de inspección fueron corregidos sin mutaciones. [Registro](../qa/ui-08a/incidents.json). Los intentos intermedios no se presentan como aprobados; se conservan logs definitivos y el registro de incidencias, no cada log intermedio.
+Se corrigieron referencias con saltos de línea distintos, ancho de controles de cantidad, arranque Alpine de la fixture, secuencia del ensayo de diálogo y retorno de foco. La primera comparación de contraste seleccionaba un control deshabilitado: se corrigió la selección a un control activo conservando los tokens compartidos. La comparación DOM se adaptó únicamente a la diferencia explícita de foco, con prueba adicional de fuente completa. Algunas rutas y patrones de inspección fueron corregidos sin mutaciones. [Registro](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-08a/incidents.json). Los intentos intermedios no se presentan como aprobados; se conservan logs definitivos y el registro de incidencias, no cada log intermedio.
 
 ## 17. Riesgos
 

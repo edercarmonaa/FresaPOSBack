@@ -58,12 +58,8 @@ class ReportWorkspaceTest extends TestCase
         }
     }
 
-    public function test_windows_serve_preserves_temporary_directory_variables(): void
+    public function test_serve_does_not_forward_database_password_by_default(): void
     {
-        if (PHP_OS_FAMILY === 'Windows') {
-            $this->assertContains('TEMP', ServeCommand::$passthroughVariables);
-            $this->assertContains('TMP', ServeCommand::$passthroughVariables);
-        }
         $this->assertNotContains('DB_PASSWORD', ServeCommand::$passthroughVariables);
     }
 }

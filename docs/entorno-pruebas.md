@@ -1,27 +1,16 @@
 # Pruebas de persistencia en SQL Server
 
-## Preparación independiente
+## Preparación independiente en Ubuntu
 
-Windows x64, PHP 8.3.36 NTS con sqlsrv/pdo_sqlsrv y ODBC Driver 18 x64. Se reutiliza la instalación portátil y la autenticación Windows existente. No se usa Docker, SQLite, sa ni servicios nuevos.
+Usa el [entorno de desarrollo](entorno-desarrollo.md). Copia la plantilla sin sobrescribir credenciales existentes.
 
-Desde la raíz del repositorio, con la cuenta Windows autorizada:
-
-```powershell
-.\scripts\setup-test-db.cmd -SqlInstance '.\AUDITORIA'
-.\scripts\local.cmd composer test
-.\scripts\local.cmd composer lint
-.\scripts\local.cmd composer analyse
+```bash
+cp -n .env.testing.example .env.testing
 ```
 
-El preparador crea `.env.testing` solo si no existe, a partir del ejemplo versionado y la instancia indicada. No copia ni modifica `.env`. El nombre predeterminado de integración es **fresapos_test**. La conexión `sqlsrv_testing` usa exclusivamente TEST_DB_*: no hereda DB_DATABASE, host ni credenciales locales o de despliegue. PHPUnit fuerza DB_CONNECTION=sqlsrv_testing y APP_ENV=testing. Laravel carga `.env.testing` sin afectar la instancia web de otro proceso.
+Configura TEST_DB_USERNAME y TEST_DB_PASSWORD para la cuenta de pruebas local. Confirma TEST_DB_HOST=127.0.0.1, TEST_DB_PORT=1433 y TEST_DB_DATABASE=fresapos_test. PHPUnit inyecta una clave de prueba. Para comandos Artisan independientes usa una clave privada de prueba distinta de producción.
 
-El preparador valida el nombre y host local antes de conectarse. Usa master solo para consultar existencia y crear la base permitida si falta; después verifica la base efectiva de la conexión de pruebas. No elimina una base existente ni cambia sus usuarios/permisos. Si faltan permisos de creación, detenerse y entregar `scripts/create-test-database.sql` al administrador. Ese archivo se puede ejecutar así, una vez autorizado:
-
-```powershell
-sqlcmd -S '.\AUDITORIA' -E -C -d master -b -i .\scripts\create-test-database.sql
-```
-
-Repetir el preparador conserva `.env.testing`; sus parámetros no sobrescriben un archivo existente. No se ejecutan migraciones sobre fresapos ni hay operaciones de borrado general de bases.
+Si la base no existe, usa `php scripts/init-test-db.php` con una cuenta autorizada para crearla o pide al administrador local ejecutar scripts/create-test-database.sql en master. No se copia ni se modifica .env. Consulta los [comandos de validación](validacion-local.md).
 
 ## Salvaguardas que abortan la integración
 
@@ -54,12 +43,12 @@ La suite no usa DatabaseTransactions ni RefreshDatabase alrededor de los casos: 
 - Migración técnica reversible sin migraciones permanentes.
 - Commit, rollback, callbacks anidados tras commit exterior y rechazo de callback fuera de transacción.
 - Eventos nativos posteriores al commit; descarte en rollback y persistencia de datos pese a fallo secundario.
-- Configuración DSN para Express/Azure sin conectar a Azure, y salvaguardas negativas.
+- Configuración DSN para SQL Server local y Azure sin conectar a Azure, y salvaguardas negativas.
 
 Para ejecutar solo integración:
 
-```powershell
-.\scripts\local.cmd php vendor/phpunit/phpunit/phpunit --testsuite Integration
+```bash
+php vendor/phpunit/phpunit/phpunit --testsuite Integration
 ```
 
 La suite completa mantiene las pruebas modulares, web y Livewire. El [informe 1.2b](entrega-1.2b.md) registra comandos, resultados y pendientes.

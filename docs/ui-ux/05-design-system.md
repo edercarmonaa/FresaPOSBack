@@ -1,6 +1,6 @@
 # Design System FresaPOS UI 1.0 — UI-02
 
-26/11/2026 · Pendiente de aceptación. Implementa la base visual de la propuesta UI-01 aceptada por el responsable. [Catálogo](catalogo/ui-02/README.md), [tokens](06-design-tokens.md), [componentes](07-componentes.md), [QA](qa/ui-02/README.md).
+26/11/2026 · Pendiente de aceptación. Implementa la base visual de la propuesta UI-01 aceptada por el responsable. [Catálogo](catalogo/ui-02/README.md), [tokens](06-design-tokens.md), [componentes](07-componentes.md), [QA](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-02/README.md).
 
 ## Alcance implementado
 

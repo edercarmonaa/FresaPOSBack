@@ -16,3 +16,9 @@
 /auth.json
 /.idea/
 /.vscode/
+
+# Local QA output and historical screenshots
+/docs/qa/
+/docs/ui-ux/qa/
+/docs/ui-ux/evidencias/
+/docs/ui-ux/prototipos/

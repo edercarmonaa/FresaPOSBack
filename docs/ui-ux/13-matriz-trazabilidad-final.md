@@ -62,6 +62,6 @@
 | `resources/views/layouts/partials/preferences.blade.php` | Layout / navegación compartida | UI-03, UI-09, UI-10; temas, permisos de navegación, teclado y CSS |
 | `resources/views/welcome.blade.php` | / | Inicio público en Chrome y Edge, claro/oscuro/automático |
 
-[Matriz por pantalla y requisito](qa/ui-11/traceability.csv) · [Inventario con hashes](qa/ui-11/view-inventory.json).
+[Matriz por pantalla y requisito](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-11/traceability.csv) · [Inventario con hashes](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-11/view-inventory.json).
 
 UI-11 añade 22 comprobaciones Auth autenticadas en SQL independiente: login Livewire, lectura de Mi cuenta, Administración y Cambio de contraseña, temas y logout. No equivale a enviar esos formularios ni a un flujo financiero autenticado.

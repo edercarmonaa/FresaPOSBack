@@ -4,18 +4,18 @@ Las capturas corresponden a Chrome con usuarios y sesiones de prueba en SQL Serv
 
 | Pestaña | Captura |
 | --- | --- |
-| Mi cuenta | [Empleado activo, roles y acceso administrativo](capturas/01-mi-cuenta.png) |
-| Seguridad | [Contraseña, PIN y deshabilitación](capturas/02-seguridad.png) |
-| Terminal | [Autorización y cambio de empleado](capturas/03-terminal.png) |
-| Sesiones | [Consulta, tabla y revocaciones](capturas/04-sesiones.png) |
+| Mi cuenta | [Empleado activo, roles y acceso administrativo](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/account-redesign/definitivo/capturas/01-mi-cuenta.png) |
+| Seguridad | [Contraseña, PIN y deshabilitación](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/account-redesign/definitivo/capturas/02-seguridad.png) |
+| Terminal | [Autorización y cambio de empleado](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/account-redesign/definitivo/capturas/03-terminal.png) |
+| Sesiones | [Consulta, tabla y revocaciones](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/account-redesign/definitivo/capturas/04-sesiones.png) |
 
 | Diálogo | Captura |
 | --- | --- |
-| Cambiar contraseña | [Contraseña](capturas/05-password.png) |
-| Configurar PIN | [PIN personal](capturas/06-pin.png) |
-| Deshabilitar PIN | [Deshabilitación de PIN](capturas/07-disable-pin.png) |
-| Autorizar terminal | [Autorización](capturas/08-authorize-terminal.png) |
-| Cambiar empleado | [Cambio de empleado](capturas/09-employee.png) |
+| Cambiar contraseña | [Contraseña](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/account-redesign/definitivo/capturas/05-password.png) |
+| Configurar PIN | [PIN personal](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/account-redesign/definitivo/capturas/06-pin.png) |
+| Deshabilitar PIN | [Deshabilitación de PIN](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/account-redesign/definitivo/capturas/07-disable-pin.png) |
+| Autorizar terminal | [Autorización](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/account-redesign/definitivo/capturas/08-authorize-terminal.png) |
+| Cambiar empleado | [Cambio de empleado](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/account-redesign/definitivo/capturas/09-employee.png) |
 
 ## Implementación
 
@@ -34,4 +34,4 @@ Las capturas corresponden a Chrome con usuarios y sesiones de prueba en SQL Serv
 | Confirmación de contraseña | WebAuthenticationController.php |
 | Cobertura nueva | AccountDialogPresentationTest.php |
 
-Las comprobaciones y limitaciones se detallan en los registros de [Chrome](navegador.log), [integración SQL](integracion-sql.log) y [suite general](phpunit-resumen.log).
+Las comprobaciones y limitaciones se detallan en los registros de [Chrome](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/account-redesign/definitivo/navegador.log), [integración SQL](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/account-redesign/definitivo/integracion-sql.log) y [suite general](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/account-redesign/definitivo/phpunit-resumen.log).

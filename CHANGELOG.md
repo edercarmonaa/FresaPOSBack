@@ -9,7 +9,7 @@
 - Aceptación funcional con observaciones del Bloque05: 900 pruebas / 11625 aserciones, 74 operaciones / 683 respuestas actuales y concurrencia SQL real.
 - Diagnóstico de excepciones sin objetos/mensajes sensibles; nombres largos del POS contenidos sin solaparse, con regresiones específicas.
 - Cinco diferencias históricas reconstruidas en memoria; 28 tablas y diez archivos protegidos intactos durante 1.6f. Sin migraciones, dependencias, datos operativos, commits, pushes o despliegues nuevos.
-- [Informe A–AA](docs/entrega-1.6f.md) y [evidencia actual](docs/qa/1.6f/README.md). Pendientes externos explícitos.
+- [Informe A–AA](docs/entrega-1.6f.md) y [evidencia actual](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6f/README.md). Pendientes externos explícitos.
 
 ## [Sin publicar] — Etapa 1.6e
 
@@ -50,7 +50,7 @@
 - Retiro histórico de líneas y cancelación no financiera de ventas abiertas/pausadas; permisos reales, Cash original, revisión y UUID v4 Core, auditoría atómica y protección SQL.
 - Recuperación del deadlock SQL anidado de Laravel y sincronización del panel POS después de actualizar el ticket.
 - Doce carreras SQL/HTTP, cuatro resoluciones Chrome, doble clic, respuesta perdida y cambio por PIN; 48 pruebas nuevas sin eliminar las 593 anteriores.
-- [Informe A–R y resultados definitivos](docs/entrega-1.6a.md), [evidencia](docs/qa/1.6a/README.md) y OpenAPI de 62 operaciones. Sin commits, pushes ni despliegues externos.
+- [Informe A–R y resultados definitivos](docs/entrega-1.6a.md), [evidencia](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6a/README.md) y OpenAPI de 62 operaciones. Sin commits, pushes ni despliegues externos.
 
 ## [Sin publicar] — Etapa 1.5d.5
 
@@ -58,7 +58,7 @@
 - Cuatro pruebas adicionales de ciclo financiero, revocación, compactación y consultas; 593 pruebas / 6832 aserciones, Pint y Larastan nivel 5 (349 archivos) correctos.
 - Sonda CLI de solo lectura para invariantes financieras; 26 tablas operativas y diez archivos protegidos idénticos, sin migraciones nuevas.
 - OpenAPI: 57 operaciones, 388 respuestas reales de las 57; 33 reportes de carreras financieras actuales y 76 capturas en cuatro resoluciones.
-- [Informe](docs/entrega-1.5d.5.md) y [evidencia](docs/qa/1.5d.5/README.md). Scheduler del sistema, Azure SQL/cPanel y observaciones visuales no bloqueantes documentados. Sin commits, pushes o despliegues.
+- [Informe](docs/entrega-1.5d.5.md) y [evidencia](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.5d.5/README.md). Scheduler del sistema, Azure SQL/cPanel y observaciones visuales no bloqueantes documentados. Sin commits, pushes o despliegues.
 
 ## [Sin publicar] — Etapa 1.5d.4
 
@@ -68,7 +68,7 @@
 - 589 pruebas / 6425 aserciones; doce carreras SQL, controles de calidad correctos y 38 capturas Chrome aisladas en cuatro resoluciones. Normalización histórica final verificada con 24/146 y 6/47 focalizadas.
 - OpenAPI: 57 operaciones y 315 respuestas reales validadas, sin errores ni advertencias.
 - Respaldo con checksum verificado, migraciones 000013/14 lote 12 y 24 tablas de datos previas/diez archivos protegidos intactos. Sin cierres operativos de prueba.
-- [Informe](docs/entrega-1.5d.4.md) y [evidencia](docs/qa/1.5d.4/README.md). Sin commits/pushes ni avance a 1.5d.5.
+- [Informe](docs/entrega-1.5d.4.md) y [evidencia](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.5d.4/README.md). Sin commits/pushes ni avance a 1.5d.5.
 
 ## [Sin publicar] — Etapa 1.5d.3
 

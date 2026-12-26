@@ -158,7 +158,7 @@ Computer-use falló dos veces al iniciar kernel (`trusted Node process exited un
 
 **22 capturas**: formulario/POS sin caja y Cash/POS con caja en 1440×900, 1024×768, 768×1024, 390×844; además caja sin aprovisionar, error conservando fondo, confirmación, mesero sin fondo/acceso y sesión revocada. Cero errores JS, desbordamientos horizontales o botones visibles menores de 44 px. Inspección visual de escritorio/móvil.
 
-Apertura QA: una sesión, fondo 125.5000 y un evento de éxito. Venta POS preparada mediante servicio de dominio real/Cash real en esa misma fixture; apertura UI/API siguió bloqueada por idempotencia Sales. Mesero ve referencia operativa, nunca fondo; /cash 403. Revocación SQL real produce aviso genérico en Livewire. [Evidencias](qa/1.5d.1/README.md). Procesos cerrados/fixtures retiradas; cero tablas antes de regresión. No es auditoría exhaustiva de accesibilidad.
+Apertura QA: una sesión, fondo 125.5000 y un evento de éxito. Venta POS preparada mediante servicio de dominio real/Cash real en esa misma fixture; apertura UI/API siguió bloqueada por idempotencia Sales. Mesero ve referencia operativa, nunca fondo; /cash 403. Revocación SQL real produce aviso genérico en Livewire. [Evidencias](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.5d.1/README.md). Procesos cerrados/fixtures retiradas; cero tablas antes de regresión. No es auditoría exhaustiva de accesibilidad.
 
 ## M. Integridad
 

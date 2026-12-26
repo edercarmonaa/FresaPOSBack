@@ -16,4 +16,4 @@ No ingresar credenciales: los campos de acceso son de solo lectura. Productos y 
 
 Archivos: `index.html`, `prototype.css`, `prototype.js`, fuente local y licencia en `assets/fonts/`. Código fuente de la aplicación intacto. La barra de identificación, los selectores de pantallas y la guía pertenecen a la revisión y no al futuro producto.
 
-Ver [propuesta](../../04-propuesta-visual.md), [informe](../../entregas/UI-01.md) y [QA](../../qa/ui-01/README.md). Aceptar este prototipo no significa que esté integrado ni que se haya validado toda la aplicación con esta apariencia.
+Ver [propuesta](../../04-propuesta-visual.md), [informe](../../entregas/UI-01.md) y [QA](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-01/README.md). Aceptar este prototipo no significa que esté integrado ni que se haya validado toda la aplicación con esta apariencia.

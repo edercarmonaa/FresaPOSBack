@@ -13,14 +13,14 @@ Se conserva la selección previa de menú lateral en el almacenamiento local por
 - Layout y parciales: `resources/views/layouts/app.blade.php` y `partials/header.blade.php`, `navigation.blade.php`, `preferences.blade.php`.
 - Nuevo componente: `resources/views/components/ui/nav-group.blade.php`.
 - Presentación e interacción: `public/css/ui/layouts.css`, `public/js/ui/layout.js`.
-- [Procedimiento y evidencias](qa/navbar-01/README.md).
+- [Procedimiento y evidencias](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/navbar-01/README.md).
 
 ## Validación ejecutada
 
 - `scripts/local.cmd php vendor/phpunit/phpunit/phpunit --testsuite Feature,Architecture`: **445 pruebas, 2496 aserciones**, sin fallos. Incluye las comparaciones existentes de destinos y permisos en doce perfiles y tres contextos, el contrato de login y preferencias y las pruebas de presentación de módulos. Una primera ejecución también pasó; coincidió temporalmente con la edición y no se considera una línea base aislada. El resultado indicado corresponde a la repetición posterior al cambio.
 - Pint: código 0. El nuevo exportador de QA se formateó por separado antes de la comprobación final.
 - Larastan: código 0, sin errores.
-- Chrome y Edge: **36 estados** entre tres contextos, tres anchos (320, 768 y 1366 px) y dos temas. Apertura, exclusión entre submenús, teclado, foco, cierre móvil y ausencia de desbordamiento horizontal. Sin errores JavaScript. [Resultado](qa/navbar-01/browser-results.json).
+- Chrome y Edge: **36 estados** entre tres contextos, tres anchos (320, 768 y 1366 px) y dos temas. Apertura, exclusión entre submenús, teclado, foco, cierre móvil y ausencia de desbordamiento horizontal. Sin errores JavaScript. [Resultado](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/navbar-01/browser-results.json).
 - Aplicación local: `GET http://127.0.0.1:8080/up`, HTTP 200.
 
 Las comprobaciones de navegador usan el layout Blade real renderizado con identidad y permisos ficticios en memoria, sin consultas SQL. No constituyen una prueba de sesión autenticada ni de operaciones financieras. La suite SQL completa no se repitió para este ajuste exclusivamente de navegación. No se modificaron pruebas existentes, dependencias, rutas, permisos, servicios ni datos operativos. Los avisos y pendientes del cierre UI-11 conservan su vigencia.

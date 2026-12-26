@@ -14,11 +14,11 @@ Dos vistas de Motivos, una hoja CSS local, pruebas nuevas, fixtures y documentac
 
 ## 4. Estado inicial
 
-UI-06 y UI-07A sin commit. Motivos usaba CSS inline y superficies blancas. Feature + Architecture: 319 pruebas / 1.349 aserciones, 77,234 s, 92 MB. Pint, Larastan, Composer strict y requisitos de plataforma pasaron. Integración SQL no ejecutada antes de editar. [Resultados reales](../qa/ui-07b/quality.json).
+UI-06 y UI-07A sin commit. Motivos usaba CSS inline y superficies blancas. Feature + Architecture: 319 pruebas / 1.349 aserciones, 77,234 s, 92 MB. Pint, Larastan, Composer strict y requisitos de plataforma pasaron. Integración SQL no ejecutada antes de editar. [Resultados reales](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07b/quality.json).
 
 ## 5. Estado inicial y final de Git
 
-HEAD permanece `be38e26ae54e928f8567a8260ea09bfda193fd2d`, rama main. Sin staging, commits, pushes, ramas ni despliegues. Se preservan los cambios previos y los archivos no versionados de UI-06 y UI-07A. El inventario inicial de 3.678 archivos y sus hashes se comparan contra el cierre. [Integridad](../qa/ui-07b/source-integrity.json).
+HEAD permanece `be38e26ae54e928f8567a8260ea09bfda193fd2d`, rama main. Sin staging, commits, pushes, ramas ni despliegues. Se preservan los cambios previos y los archivos no versionados de UI-06 y UI-07A. El inventario inicial de 3.678 archivos y sus hashes se comparan contra el cierre. [Integridad](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07b/source-integrity.json).
 
 ## 6. Archivos creados
 
@@ -34,7 +34,7 @@ Reutilizar clases de controles y acciones sin transformar sus elementos HTML; re
 
 ## 9. Evidencias visuales
 
-151 PNG, incluidas capturas históricas y adicionales. Matriz principal: 126 combinaciones; revisión final del mensaje informativo: 18. [Antes](../evidencias/ui-07b/before-list-1366.png), [después](../evidencias/ui-07b/after-list-1366.png), [edición oscura](../evidencias/ui-07b/chrome-edit-dark-1366.png), [estado enviado final móvil](../evidencias/ui-07b/review-chrome-submitted-light-390.png). Datos ficticios explícitos. [Matriz](../qa/ui-07b/responsive.csv).
+151 PNG, incluidas capturas históricas y adicionales. Matriz principal: 126 combinaciones; revisión final del mensaje informativo: 18. [Antes](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-07b/before-list-1366.png), [después](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-07b/after-list-1366.png), [edición oscura](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-07b/chrome-edit-dark-1366.png), [estado enviado final móvil](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-07b/review-chrome-submitted-light-390.png). Datos ficticios explícitos. [Matriz](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07b/responsive.csv).
 
 ## 10. Resultados de pruebas
 
@@ -50,7 +50,7 @@ Todos los comandos se ejecutaron en PowerShell desde la raíz, usando `.\scripts
 | `composer validate --strict` | Pasa | Pasa |
 | `composer check-platform-reqs` | Pasa | Pasa |
 
-No hubo errores, fallos ni omisiones en las ejecuciones PHPUnit indicadas. Se incluyen los nueve estados de presentación, escape, atributos de controles, labels, fieldsets, confirmaciones, recuperación, middleware, permisos y carga única de recursos. [Logs y JUnit](../qa/ui-07b/README.md).
+No hubo errores, fallos ni omisiones en las ejecuciones PHPUnit indicadas. Se incluyen los nueve estados de presentación, escape, atributos de controles, labels, fieldsets, confirmaciones, recuperación, middleware, permisos y carga única de recursos. [Logs y JUnit](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07b/README.md).
 
 ## 11. Accesibilidad
 
@@ -58,7 +58,7 @@ Se conservan asociaciones de labels y roles nativos status/alert. Tab desde nomb
 
 ## 12. Responsive
 
-Chrome: 2560×1440, 1920×1080, 1366×768, 1024×768, 768×1024, 390×844 y 320×844. Edge: 1366×768 y 390×844. Ambos temas. Sin desbordamiento global ni controles pequeños detectados en las 144 combinaciones principales y de revisión. Textos de 64/150/500 caracteres sin cortes de página a 320 px. [Detalle](../qa/ui-07b/browser-summary.json).
+Chrome: 2560×1440, 1920×1080, 1366×768, 1024×768, 768×1024, 390×844 y 320×844. Edge: 1366×768 y 390×844. Ambos temas. Sin desbordamiento global ni controles pequeños detectados en las 144 combinaciones principales y de revisión. Textos de 64/150/500 caracteres sin cortes de página a 320 px. [Detalle](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07b/browser-summary.json).
 
 ## 13. Rendimiento
 

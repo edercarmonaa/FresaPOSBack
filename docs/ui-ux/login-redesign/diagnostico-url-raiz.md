@@ -29,6 +29,6 @@ Al proteger también la raíz se ejecuta la actualización normal de actividad d
 
 Ocho casos SQL nuevos, **71 aserciones**, aprobados antes del rediseño y en la regresión posterior. Usan SQL Server y `fresapos_test` con su salvaguarda; no credenciales operativas. Roles cashier/waiter y bootstrap admin reales del proyecto; se verifican expiración/revocación y terminal/cambio de empleado. Las credenciales de fixtures permanecen solo en pruebas, nunca en la evidencia de navegador.
 
-La solicitud HTTP anónima final a `127.0.0.1:8080/` con seguimiento desactivado confirma **302**, Location local `/login`, Cache-Control privado no almacenable: [root-after.json](evidencias/pruebas/root-after.json). Chrome y Edge, en contextos anónimos separados, navegaron desde la raíz real hasta el formulario de login sin bucles ni errores JavaScript.
+La solicitud HTTP anónima final a `127.0.0.1:8080/` con seguimiento desactivado confirma **302**, Location local `/login`, Cache-Control privado no almacenable: [root-after.json](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/login-redesign/evidencias/pruebas/root-after.json). Chrome y Edge, en contextos anónimos separados, navegaron desde la raíz real hasta el formulario de login sin bucles ni errores JavaScript.
 
 Las cinco pruebas que esperaban 200 en raíz se adaptaron únicamente tras autorización expresa. Conservan todas las comprobaciones del documento público sobre `/login` y añaden redirección de raíz. No se eliminaron ni redujeron aserciones para esconder fallos.

@@ -61,14 +61,14 @@ En este caso el contenido se reduce 273 px y la gráfica comienza 557 px antes. 
 
 ## Evidencias
 
-- [Capturas y mediciones anteriores](evidencias/antes/summary.json).
-- [Capturas y mediciones posteriores](evidencias/despues/summary.json).
+- [Capturas y mediciones anteriores](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/reports-redesign/evidencias/antes/summary.json).
+- [Capturas y mediciones posteriores](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/reports-redesign/evidencias/despues/summary.json).
 - Capturas PNG comparables en `evidencias/antes/` y `evidencias/despues/`; registros y XML en `evidencias/pruebas/`.
 - QA visual con datos ficticios y vistas actuales; comprobaciones SQL/HTTP por separado contra `fresapos_test`. No se introducen datos ficticios en producción.
 
 ## Estado final de Git
 
-Rama `main`; HEAD conservado en `a594fe8fdafc9e0a6ec86aab1caf17190f74e72a`. Cuatro archivos existentes modificados: vista, CSS y las dos pruebas autorizadas. Pendientes nuevos: parciales, clase de pruebas, helper, fixtures y documentación. [Estado registrado](evidencias/pruebas/git-status.txt). Sin commits, pushes, merges, publicaciones ni despliegues.
+Rama `main`; HEAD conservado en `a594fe8fdafc9e0a6ec86aab1caf17190f74e72a`. Cuatro archivos existentes modificados: vista, CSS y las dos pruebas autorizadas. Pendientes nuevos: parciales, clase de pruebas, helper, fixtures y documentación. [Estado registrado](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/reports-redesign/evidencias/pruebas/git-status.txt). Sin commits, pushes, merges, publicaciones ni despliegues.
 
 ## Riesgos y observaciones
 

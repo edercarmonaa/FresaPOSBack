@@ -14,7 +14,7 @@ No se encontró `AGENTS.md` en raíz, ancestros consultados ni en el inventario 
 
 Monolito Laravel 13.42.0, PHP 8.3.36, `nwidart/laravel-modules` 13.3.0 y 13 módulos habilitados. SQL Server Express con autenticación integrada existente; las pruebas usan exclusivamente `sqlsrv_testing`/`fresapos_test`, con verificación de entorno y nombre efectivo antes del DDL. No se reconfiguró la conexión.
 
-Blade renderiza la Web; Livewire 4.4.8 administra componentes e interacciones, con directivas Alpine en el POS. Sanctum 4.4.0 y Spatie Permission 8.5.0 existen en backend y quedan intactos. PHPUnit 12.5.43, Pint 1.32.2 y Larastan 3.14.0 nivel 5 forman la calidad actual. [Versiones extraídas del lock](qa/ui-00/versions.json).
+Blade renderiza la Web; Livewire 4.4.8 administra componentes e interacciones, con directivas Alpine en el POS. Sanctum 4.4.0 y Spatie Permission 8.5.0 existen en backend y quedan intactos. PHPUnit 12.5.43, Pint 1.32.2 y Larastan 3.14.0 nivel 5 forman la calidad actual. [Versiones extraídas del lock](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-00/versions.json).
 
 El único layout principal propio es `resources/views/layouts/app.blade.php`. Integra navegación de Sales, Cash, Catalog, motivos y Reports, con condiciones de ruta/autorización. Auth, administración y operación comparten ese layout; POS cambia ancho y oculta parte de la navegación. No hay layouts especializados independientes todavía.
 
@@ -22,7 +22,7 @@ El layout carga `@tailwindcss/browser@4.1.18` desde jsDelivr y assets Livewire l
 
 ## Presentación y recursos
 
-- Estilos distribuidos entre utilidades Tailwind y bloques inline propios de POS, Cash, correcciones y Reports. [Conteos y colores literales](qa/ui-00/inventory.json). No hay tokens semánticos centralizados ni hoja de estilos de aplicación en `public`.
+- Estilos distribuidos entre utilidades Tailwind y bloques inline propios de POS, Cash, correcciones y Reports. [Conteos y colores literales](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-00/inventory.json). No hay tokens semánticos centralizados ni hoja de estilos de aplicación en `public`.
 - POS ya contiene catálogo/resumen lateral, objetivos táctiles, importes tabulares, imágenes lazy con dimensiones, fallback sin imagen, panel móvil con `x-trap.inert.noscroll`, Escape, foco y retorno explícito. Es una base que debe preservarse.
 - Catalog ya ofrece formularios con errores asociados, listados con caption, filtros, paginación, imágenes y papelera. Reports adapta sus tablas y muestra indicadores/serie de datos reales.
 - No hay selector de tema, persistencia visual centralizada, densidad de tablas ni tamaño de texto configurable. La preferencia oscura del sistema no cambia el fondo de login en la sonda actual.
@@ -39,7 +39,7 @@ Se inventariaron tickets para delimitar el alcance, pero `Modules/Tickets/resour
 
 ### Referencia histórica, separada de la evidencia actual
 
-Se contrastaron [1.6f y su galería QA](../qa/1.6f/README.md) y el [cierre de 1.7a](../entrega-1.7a.md). Se revisaron como referencia el [POS histórico](../qa/1.6f/screens/01-pos-ticket-1440.png) y [Categorías móvil](../qa/1.6f/screens/03-categories-390.png). Muestran la organización operativa y el desplazamiento controlado de tablas ya existentes; no son capturas de UI-00 ni validación actual de estados autenticados. La galería de 1.6f advierte que algunas imágenes iniciales conservan rechazos de su primer recorrido: no se clasifican automáticamente como defectos actuales. No se copiaron, alteraron o reemplazaron esas evidencias.
+Se contrastaron [1.6f y su galería QA](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6f/README.md) y el [cierre de 1.7a](../entrega-1.7a.md). Se revisaron como referencia el [POS histórico](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6f/screens/01-pos-ticket-1440.png) y [Categorías móvil](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6f/screens/03-categories-390.png). Muestran la organización operativa y el desplazamiento controlado de tablas ya existentes; no son capturas de UI-00 ni validación actual de estados autenticados. La galería de 1.6f advierte que algunas imágenes iniciales conservan rechazos de su primer recorrido: no se clasifican automáticamente como defectos actuales. No se copiaron, alteraron o reemplazaron esas evidencias.
 
 ## Clasificación y límites de autorización
 
@@ -49,7 +49,7 @@ Se contrastaron [1.6f y su galería QA](../qa/1.6f/README.md) y el [cierre de 1.
 | 2 | Clases Livewire, vistas con scripts o preparación de datos, composer/lock y configuración de QA | Análisis individual y autorización expresa; las partes de negocio, permisos o seguridad no se modifican |
 | 3 | Backend, rutas, migraciones, consultas, contratos, configuración operativa, pruebas funcionales e historia documental | Prohibido modificar durante el rediseño; tickets/PDF/XLSX excluidos |
 
-La clasificación completa está en [file-classification.csv](qa/ui-00/file-classification.csv). En una plantilla de nivel 1 siguen siendo inmutables `wire:*`, `x-*` funcionales, IDs referenciados, `@can`, condiciones de permiso, `@disabled`, rutas, campos, CSRF, campos ocultos, validaciones, textos de seguridad y confirmaciones. La clasificación no autoriza editar automáticamente un archivo.
+La clasificación completa está en [file-classification.csv](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-00/file-classification.csv). En una plantilla de nivel 1 siguen siendo inmutables `wire:*`, `x-*` funcionales, IDs referenciados, `@can`, condiciones de permiso, `@disabled`, rutas, campos, CSRF, campos ocultos, validaciones, textos de seguridad y confirmaciones. La clasificación no autoriza editar automáticamente un archivo.
 
 Archivos efectivamente autorizados para esta etapa: nuevos documentos y evidencias bajo `docs/ui-ux/`; auxiliares privados de captura/lectura en `.tools/`. Ningún archivo fuente existente, dependencia, configuración, prueba o documento histórico se modifica.
 

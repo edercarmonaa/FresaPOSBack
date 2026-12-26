@@ -24,7 +24,7 @@ Dos correcciones productivas: `ExceptionDiagnostic` publica metadatos técnicos 
 
 ## D. Matriz de aceptación
 
-Cada escenario utiliza fixtures reconocibles, usuarios y caja de prueba; ninguna venta operativa. Evidencia de ejecución actual en [QA](qa/1.6f/README.md) y JUnit privado. El resultado de cada fila está vinculado a casos concretos y a la conciliación compuesta, no a una lista genérica de módulos.
+Cada escenario utiliza fixtures reconocibles, usuarios y caja de prueba; ninguna venta operativa. Evidencia de ejecución actual en [QA](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6f/README.md) y JUnit privado. El resultado de cada fila está vinculado a casos concretos y a la conciliación compuesta, no a una lista genérica de módulos.
 
 | Requisito | Origen | Módulos | Servicio/endpoint | Escenario | Datos `_test` | Esperado | Real | Evidencia actual | Estado |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -140,7 +140,7 @@ Lectura/exportación puede completar con una versión coherente o responder 503 
 
 Referencia: `.tools/reports-projection-before.json`, capturada el 20/11/2026 alrededor de 17:22:44 UTC. Es un **manifiesto por tabla de columnas, conteo y SHA-256 de filas JSON ordenadas**, con IDs de migraciones. No es respaldo ni almacena imágenes anteriores por fila. No prueba por sí solo qué fila cambió ni la identidad física de quien operó.
 
-La investigación selecciona las columnas originales y reconstruye únicamente candidatos **en memoria PHP**. Si el SHA-256 completo vuelve a coincidir con el manifiesto, se identifica exactamente la diferencia de valores respecto de esa referencia, sin escribir/revertir datos. [Verificador](../scripts/inspect-block05-history.php), dos archivos privados de entrada y salida agregada sin secretos. El historial criptográfico no sustituye la autenticidad/origen de la referencia.
+La investigación selecciona las columnas originales y reconstruye únicamente candidatos **en memoria PHP**. Si el SHA-256 completo vuelve a coincidir con el manifiesto, se identifica exactamente la diferencia de valores respecto de esa referencia, sin escribir/revertir datos. [Verificador](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/scripts/inspect-block05-history.php), dos archivos privados de entrada y salida agregada sin secretos. El historial criptográfico no sustituye la autenticidad/origen de la referencia.
 
 | Tabla | Diferencia exacta comprobada | Evidencia y certeza | Riesgo y acción |
 | --- | --- | --- | --- |
@@ -156,7 +156,7 @@ Esquema actual: restricciones, claves, unicidad, huérfanos, importes, pagos, fo
 
 Comparación inicio/final: **28/28 tablas** con conteos, columnas proyectadas y SHA idénticos; los metadatos capturados de columnas/índices/restricciones y las 17 filas de migraciones coinciden. El JSON de integridad enumera el alcance; no se compararon íntegramente los cuerpos de todos los objetos DDL. DBCC sin infracciones; FinancialIntegrity aprobado en sus 28 controles y 64 columnas ULID. Se conservaron las 59 entradas históricas de columnas de índices disponibles, sin extrapolar a definiciones históricas ausentes. Catálogo operativo de motivos: cero. Todos los fixtures retirados de `_test`, con comprobación de cero tablas. Salud de 8080: veinte comprobaciones aprobadas, sin iniciar sesión ni escribir datos operativos.
 
-Contraste adicional de solo lectura entre `fresapos` y el esquema creado por las 17 migraciones en `fresapos_test`: **todos los grupos coinciden**. Incluye atributos de columnas, identidad, defaults/computadas, PK/índices únicos y demás índices, columnas de FK con acciones/estado/confianza, CHECK y triggers con sus cuerpos/opciones; se consulta también la presencia de rutinas SQL adicionales. Se excluye únicamente la tabla del historial de migraciones, que se verifica por separado. Se normalizan nombres automáticos de restricciones, saltos de línea y el verbo CREATE/ALTER del encabezado; no se reemplaza el cuerpo de las reglas. Conteos y SHA de cada grupo en [esquema actual](qa/1.6f/current-schema.json). Este resultado actual no demuestra cómo eran todos los cuerpos DDL el 20/11.
+Contraste adicional de solo lectura entre `fresapos` y el esquema creado por las 17 migraciones en `fresapos_test`: **todos los grupos coinciden**. Incluye atributos de columnas, identidad, defaults/computadas, PK/índices únicos y demás índices, columnas de FK con acciones/estado/confianza, CHECK y triggers con sus cuerpos/opciones; se consulta también la presencia de rutinas SQL adicionales. Se excluye únicamente la tabla del historial de migraciones, que se verifica por separado. Se normalizan nombres automáticos de restricciones, saltos de línea y el verbo CREATE/ALTER del encabezado; no se reemplaza el cuerpo de las reglas. Conteos y SHA de cada grupo en [esquema actual](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6f/current-schema.json). Este resultado actual no demuestra cómo eran todos los cuerpos DDL el 20/11.
 
 Alcance temporal: la comparación inicio/final conserva los atributos capturados de columnas/índices y el nombre/tipo/tabla de las restricciones. La captura complementaria contrasta las definiciones actuales contra las migraciones, incluidos CHECK y cuerpos de triggers. No existe una referencia histórica completa de esos cuerpos para probar su evolución anterior. DBCC y los controles financieros no sustituyen un historial completo de DDL ni prueban por sí solos la autoría de cambios externos.
 
@@ -181,7 +181,7 @@ No se restauran archivos ni se ocultan los cambios autorizados. Inventarios inic
 
 Dompdf 3.1.6 y PhpSpreadsheet 5.11.0, incorporados con aprobación en 1.6e. Comparación contra HEAD: once paquetes añadidos necesarios para PDF/XLSX y sus transitivos, cero actualizaciones/eliminaciones de paquetes existentes. No se actualizan o instalan paquetes en 1.6f. Compatibilidad local PHP 8.3/plataforma/lock comprobada por Composer; no certifica el SAPI de hosting.
 
-Transitivas añadidas en esa autorización: `composer/pcre` 3.4.0, `dompdf/php-font-lib` 1.0.2, `dompdf/php-svg-lib` 1.0.2, `maennchen/zipstream-php` 3.2.2, `markbaker/complex` 3.0.2, `markbaker/matrix` 3.0.1, `masterminds/html5` 2.12.0, `phpoffice/wmf` 0.2.1 y `sabberworm/php-css-parser` 9.5.0. El [delta del lock](qa/1.6f/dependency-delta.json) enumera los dos paquetes directos y estas nueve transitivas, sin actualizaciones ni eliminaciones.
+Transitivas añadidas en esa autorización: `composer/pcre` 3.4.0, `dompdf/php-font-lib` 1.0.2, `dompdf/php-svg-lib` 1.0.2, `maennchen/zipstream-php` 3.2.2, `markbaker/complex` 3.0.2, `markbaker/matrix` 3.0.1, `masterminds/html5` 2.12.0, `phpoffice/wmf` 0.2.1 y `sabberworm/php-css-parser` 9.5.0. El [delta del lock](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6f/dependency-delta.json) enumera los dos paquetes directos y estas nueve transitivas, sin actualizaciones ni eliminaciones.
 
 ## T. API y OpenAPI
 

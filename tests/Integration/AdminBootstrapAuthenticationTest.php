@@ -23,7 +23,7 @@ class AdminBootstrapAuthenticationTest extends AuthSqlServerTestCase
         $input = new ArrayInput(['command' => 'users:provision-admin']);
         $input->setInteractive(true);
         $buffer = new BufferedOutput;
-        // Sustituir solo el dispositivo de entrada: hiddeninput.exe ignora los streams en Windows.
+        // Sustituir solo la entrada interactiva para comprobar las preguntas ocultas.
         $output = new class($input, $buffer) extends OutputStyle
         {
             private array $answers = ['Console Admin', 'console.admin', 'ConsoleInitial!123', 'ConsoleInitial!123'];

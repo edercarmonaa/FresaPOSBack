@@ -86,7 +86,7 @@ Producto/categoría seleccionan ventas para totales y líneas correspondientes p
 
 Dompdf sin PHP/JavaScript/recursos remotos; Blade escapado, DejaVu Sans, A4/A3 horizontal según columnas, máximo **300 filas**, encabezados repetidos y páginas numeradas. Render fuera de locks, entrega en memoria sin archivo público persistido.
 
-**10 PDF / 15 páginas** de muestras finales: nueve reportes y un cierre adicional. Se validaron veinte descargas en Chrome y se regeneraron veinte por HTTP API real después del ajuste final de Excel. Pypdf/Pdfplumber comprobaron contenido/márgenes; Poppler renderizó todas las páginas y se inspeccionaron. [Evidencias](qa/1.6e/README.md).
+**10 PDF / 15 páginas** de muestras finales: nueve reportes y un cierre adicional. Se validaron veinte descargas en Chrome y se regeneraron veinte por HTTP API real después del ajuste final de Excel. Pypdf/Pdfplumber comprobaron contenido/márgenes; Poppler renderizó todas las páginas y se inspeccionaron. [Evidencias](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6e/README.md).
 
 ## N. Excel
 
@@ -122,7 +122,7 @@ Login, filtros/páginas, vacío, errores, rol denegado y descargas probados por 
 
 Parametrización, agregación/paginación SQL y ausencia de NOLOCK. Una transacción SNAPSHOT si ya está habilitado, SERIALIZABLE en la instancia local. SET como lote directo dentro de BEGIN antes de leer: la primera carrera mostró que la forma preparada no conservaba el aislamiento efectivo. Sin activar SNAPSHOT/RCSI globalmente.
 
-Deadlock LOW, espera de bloqueo cinco segundos y restauración de opciones en finally. 1205/1222 cancelan con 503 sin datos parciales; render fuera de locks. La carrera de SPID distintos observó LCK_M_X; se verifica lectura coherente o cancelación segura y consulta posterior con ingreso 360/unidades 2. No se promete ausencia de contención o límite de CPU total de cinco segundos. [Resultado](qa/1.6e/concurrency.json).
+Deadlock LOW, espera de bloqueo cinco segundos y restauración de opciones en finally. 1205/1222 cancelan con 503 sin datos parciales; render fuera de locks. La carrera de SPID distintos observó LCK_M_X; se verifica lectura coherente o cancelación segura y consulta posterior con ingreso 360/unidades 2. No se promete ausencia de contención o límite de CPU total de cinco segundos. [Resultado](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6e/concurrency.json).
 
 El capturador inicial no encontró de forma estable el plan en caché y produjo el único error de la primera regresión. Se sustituyó por **SHOWPLAN_XML de una consulta equivalente con literales escapados por PDO, en modo directo y exclusivamente en fresapos_test**. Es un plan estimado: no se presenta como plan real del parametrizado de producción. El modo directo y SHOWPLAN se restauran en finally. Las mediciones sí ejecutan la consulta parametrizada del servicio.
 
@@ -135,7 +135,7 @@ Benchmark final con 1001 ventas homogéneas creadas por los servicios reales (ve
 
 Totales de todas las 1001 ventas: 180180.0000, 1001 pagadas. Páginas sin IDs repetidos y orden repetible; las exportaciones de más de 1000 filas se rechazan. Las 26 sentencias incluyen seguridad, metadatos y restauración: no crecen de 10 a 100 filas; nombres por lotes, sin N+1. Pico global de PHPUnit 102 MiB, incluyendo fixtures, no memoria incremental del reporte. Medición única y orden/caché diferentes; no se deduce que 100 filas sean intrínsecamente más rápidas. No se extrapola a producción o distribuciones distintas.
 
-Sin índices o migraciones nuevos: el volumen local medido no justificó una modificación de esquema. Plan privado conservado y resumen saneado en [performance.json](qa/1.6e/performance.json). Faltan estadísticas/volúmenes y planes de Azure/hosting reales.
+Sin índices o migraciones nuevos: el volumen local medido no justificó una modificación de esquema. Plan privado conservado y resumen saneado en [performance.json](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6e/performance.json). Faltan estadísticas/volúmenes y planes de Azure/hosting reales.
 
 Fuentes primarias: [driver directo/preparado](https://learn.microsoft.com/en-us/sql/connect/php/direct-statement-execution-prepared-statement-execution-pdo-sqlsrv-driver), [deadlock](https://learn.microsoft.com/sql/t-sql/statements/set-deadlock-priority-transact-sql), [LOCK_TIMEOUT](https://learn.microsoft.com/en-us/sql/t-sql/statements/set-lock-timeout-transact-sql).
 
@@ -154,7 +154,7 @@ Fuentes primarias: [driver directo/preparado](https://learn.microsoft.com/en-us/
 | Dependencias | composer validate | exit 0 |
 | Plataforma | composer check-platform-reqs | exit 0 |
 
-La repetición focalizada valida también el último ajuste ISO 8601 UTC de created_at/closed_at; no se suma a 891 para inventar más casos únicos. Las columnas comerciales mantienen offset y compañero _utc. [Resultados](qa/1.6e/quality.json).
+La repetición focalizada valida también el último ajuste ISO 8601 UTC de created_at/closed_at; no se suma a 891 para inventar más casos únicos. Las columnas comerciales mantienen offset y compañero _utc. [Resultados](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6e/quality.json).
 
 Fallos detectados/corregidos: texto de fecha SQL con seis fracciones, cero decimal del driver, foreach Blade, conversión binaria a JSON, respuesta Symfony sin métodos Laravel, SET preparado sin aislamiento efectivo, capturador de planes y tres detalles de Pint. Se repitieron casos afectados. Sin supresiones ni ampliación del baseline de Larastan. No quedan pruebas locales requeridas sin ejecutar.
 
@@ -162,7 +162,7 @@ No ejecutadas: impresora física, Excel de escritorio y despliegues/compatibilid
 
 ## U. OpenAPI
 
-**74 operaciones reales**, dos nuevas; validación formal 3.1 y comprobación bearer/auth.access.api extendida a Reports. Contraste final: **609 respuestas / 74 operaciones**, cero errores y advertencias. Respuestas anteriores conservadas; éxitos binarios verificados como archivos, no JSON inventado. Los cuerpos autenticados permanecen privados. [Resultado final](qa/1.6e/openapi-final.json).
+**74 operaciones reales**, dos nuevas; validación formal 3.1 y comprobación bearer/auth.access.api extendida a Reports. Contraste final: **609 respuestas / 74 operaciones**, cero errores y advertencias. Respuestas anteriores conservadas; éxitos binarios verificados como archivos, no JSON inventado. Los cuerpos autenticados permanecen privados. [Resultado final](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6e/openapi-final.json).
 
 ## V. Visual
 
@@ -176,7 +176,7 @@ Ocho archivos con hash idéntico: .env, .env.testing, config/database.php, confi
 
 Comparación con 20/11 no idéntica en cinco tablas: Audit 68→71, acceso 15→15 con cambios, conciliaciones 2→3, sesiones Cash 3→4, idempotencia 17→18. Audit registra cierre/arqueo **20/11 17:27:55 UTC** y apertura **17:28:30 UTC**, después de referencia 17:22:44 y antes de retoma del 23. Otras 23 tablas, incluidas ventas/líneas/pagos/folios, idénticas. No se atribuye actividad a una persona sin evidencia ni se revierte para forzar igualdad. No se afirma igualdad absoluta de toda la base.
 
-Comparación final ejecutada: las mismas cinco tablas presentan diferencias frente al 20/11; las otras 23 permanecen idénticas. No hubo migraciones o escrituras de negocio operativas en esta entrega; se conservó la actividad existente. Las comprobaciones operativas fueron de lectura. [Resumen de integridad](qa/1.6e/integrity.json), [protección e inventario](qa/1.6e/protected-and-tests.json), [salud](qa/1.6e/health.json).
+Comparación final ejecutada: las mismas cinco tablas presentan diferencias frente al 20/11; las otras 23 permanecen idénticas. No hubo migraciones o escrituras de negocio operativas en esta entrega; se conservó la actividad existente. Las comprobaciones operativas fueron de lectura. [Resumen de integridad](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6e/integrity.json), [protección e inventario](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6e/protected-and-tests.json), [salud](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6e/health.json).
 
 ## X. Pendientes
 

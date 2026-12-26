@@ -8,4 +8,4 @@ El breakpoint m?vil sigue siendo 1024 px. El panel mantiene Alpine, di?logo, tra
 
 Los paneles de cobro, operaciones, descuentos, correcciones y comprobante se agrupan en `ui-pos-financial ui-legacy-light`. Sus condiciones, claves y componentes se conservan; sus estilos y plantillas no se modifican. Su modernizaci?n corresponde a UI-08B, pendiente de autorizaci?n.
 
-[Informe](entregas/UI-08A.md) ? [Reproducci?n QA](qa/ui-08a/README.md) ? [Estado](ESTADO.md).
+[Informe](entregas/UI-08A.md) ? [Reproducci?n QA](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-08a/README.md) ? [Estado](ESTADO.md).

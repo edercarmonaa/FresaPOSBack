@@ -81,7 +81,7 @@ Medición con el mismo estado normal ficticio, Chrome claro a **1366 × 768**:
 
 Los KPI principales caben en la primera pantalla del caso medido. La reducción de altura es de 59 px en Ventas y 8 px en las otras dos vistas; es modesta y no se extrapola a otros datos o estados. En Pagos la tabla comienza 2.33 px más abajo aunque el contenido total disminuye; no se afirma una mejora de esa posición.
 
-Capturas y JSON en [antes](evidencias/before/summary.json) y [después](evidencias/after/summary.json), con datos ficticios: 12 capturas iniciales y 72 posteriores, incluidos 12 pares normales comparables. La matriz ampliada comprende vacíos, filtros activos, página parcial, ceros, diferencias positivas/negativas, no disponible, participaciones inválidas, cifras grandes y permiso de exportación. Se revisaron visualmente las tres vistas de escritorio, Pagos claro/oscuro y Productos en móvil con página parcial.
+Capturas y JSON en [antes](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/reports-redesign/commercial/evidencias/before/summary.json) y [después](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/reports-redesign/commercial/evidencias/after/summary.json), con datos ficticios: 12 capturas iniciales y 72 posteriores, incluidos 12 pares normales comparables. La matriz ampliada comprende vacíos, filtros activos, página parcial, ceros, diferencias positivas/negativas, no disponible, participaciones inválidas, cifras grandes y permiso de exportación. Se revisaron visualmente las tres vistas de escritorio, Pagos claro/oscuro y Productos en móvil con página parcial.
 
 ## Temas, responsividad y accesibilidad
 

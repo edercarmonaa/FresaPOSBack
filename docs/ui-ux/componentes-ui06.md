@@ -59,4 +59,4 @@ Notificaciones persistentes por defecto: `dismissible=false`, `floating=false`, 
 
 Texto de props y expresiones Blade escapado. El consumidor conserva escape y validación de sus slots. Nunca enviar HTML sin confianza. Los IDs se resuelven con `getElementById`, sin evaluación de código ni selectores derivados. El script no usa fetch, almacenamiento, rutas de negocio, importes ni credenciales; las preferencias siguen a cargo del controlador existente.
 
-Se preservan ocho componentes previos y todos los módulos. [Catálogo](catalogo/ui-06/README.md), [QA](qa/ui-06/README.md), [informe](entregas/UI-06.md). Los documentos históricos permanecen como registro de sus etapas.
+Se preservan ocho componentes previos y todos los módulos. [Catálogo](catalogo/ui-06/README.md), [QA](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-06/README.md), [informe](entregas/UI-06.md). Los documentos históricos permanecen como registro de sus etapas.

@@ -17,8 +17,8 @@ if (! $app->environment('testing') || ! is_file($app->environmentFilePath())) {
 $manager = $app->make(DatabaseManager::class);
 $connection = $manager->connection('sqlsrv_testing');
 $database = TestDatabaseGuard::assertConfigured($connection);
-$server = explode('\\', strtolower((string) $connection->getConfig('host')));
-if (count($server) > 2 || ! in_array($server[0], ['.', '(local)', 'localhost', '127.0.0.1'], true)) {
+$server = strtolower((string) $connection->getConfig('host'));
+if (! in_array($server, ['localhost', '127.0.0.1'], true)) {
     throw new RuntimeException('Este script solo aprovisiona una instancia SQL local.');
 }
 $adminConfig = $connection->getConfig();

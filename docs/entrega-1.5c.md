@@ -109,7 +109,7 @@ Interacciones adicionales: **cinco capturas**, total **29**: guardado con contro
 
 En la primera comprobación de revocación, Livewire 4 redirigía al login porque su petición no pedía JSON. Se añadió Accept: application/json únicamente al interceptor del POS; la comprobación posterior recibió el rechazo de sesión y mostró el aviso, conservando el formulario. La sesión estuvo protegida también antes del ajuste. Cero errores JavaScript, desbordamientos o botones visibles menores de 44 px en las 29 mediciones. La revisión visual no sustituye una auditoría completa de accesibilidad.
 
-El primer seed visual rechazó una key de imagen fuera del patrón SQL; se limpió solo la fixture guardada en fresapos_test y se usó el patrón válido, sin relajar CHECKs. El primer selector CSS del sondeo se corrigió conforme al DOM. El sondeo 419 de navegador queda inconcluyente; el caso 419 de PHPUnit con protocolo real sí pasó. Servidor QA y Chrome se cerraron, y la base de pruebas se limpió antes de la regresión completa. Capturas y reportes sin secretos en [docs/qa/1.5c](qa/1.5c/README.md).
+El primer seed visual rechazó una key de imagen fuera del patrón SQL; se limpió solo la fixture guardada en fresapos_test y se usó el patrón válido, sin relajar CHECKs. El primer selector CSS del sondeo se corrigió conforme al DOM. El sondeo 419 de navegador queda inconcluyente; el caso 419 de PHPUnit con protocolo real sí pasó. Servidor QA y Chrome se cerraron, y la base de pruebas se limpió antes de la regresión completa. Capturas y reportes sin secretos en [docs/qa/1.5c](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.5c/README.md).
 
 ## L. Integridad
 

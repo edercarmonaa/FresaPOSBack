@@ -14,11 +14,11 @@ Dos páginas y sus vistas Livewire, paginación y mensajes de campo. Presentaci�
 
 ## 4. Estado inicial
 
-UI-06 disponible pero sin commit. Catálogo usaba controles y clases anteriores. Línea base Feature + Architecture: 312 / 1.287; Pint, Larastan y Composer pasan. No se ejecutó integración SQL antes de cambios. [Resultados](../qa/ui-07a/quality.json).
+UI-06 disponible pero sin commit. Catálogo usaba controles y clases anteriores. Línea base Feature + Architecture: 312 / 1.287; Pint, Larastan y Composer pasan. No se ejecutó integración SQL antes de cambios. [Resultados](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07a/quality.json).
 
 ## 5. Estado Git
 
-HEAD `be38e26`, main. Se preservan modificaciones y archivos no versionados de UI-06: huellas de 3.436 archivos al inicio. Sin staging, commits, pushes, ramas o despliegue. [Integridad](../qa/ui-07a/source-integrity.json).
+HEAD `be38e26`, main. Se preservan modificaciones y archivos no versionados de UI-06: huellas de 3.436 archivos al inicio. Sin staging, commits, pushes, ramas o despliegue. [Integridad](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07a/source-integrity.json).
 
 ## 6. Archivos creados
 
@@ -34,11 +34,11 @@ Reutilizar controles, filtros, tabla y paginación; uniformar jerarquía, errore
 
 ## 9. Evidencias visuales
 
-155 PNG. [Antes](../evidencias/ui-07a/before-products-edit-1366.png), [edición final](../evidencias/ui-07a/review-chrome-products-edit-light-1366x768.png), [categorías oscuras móviles](../evidencias/ui-07a/review-chrome-categories-edit-dark-390x844.png). Fixtures ficticias explícitas, sin sesión ni operaciones. [Matriz](../qa/ui-07a/responsive.csv).
+155 PNG. [Antes](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-07a/before-products-edit-1366.png), [edición final](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-07a/review-chrome-products-edit-light-1366x768.png), [categorías oscuras móviles](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-07a/review-chrome-categories-edit-dark-390x844.png). Fixtures ficticias explícitas, sin sesión ni operaciones. [Matriz](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07a/responsive.csv).
 
 ## 10. Resultados de pruebas
 
-Baseline 312 / 1.287, 22,169 s, 90 MB. Final Feature + Architecture 319 / 1.349, 29,266 s, 90 MB, cero fallos/errores/omitidas. Integración final 49 / 858, 150,645 s, 82 MB, pasa. Nueva comparación 7 / 62 incluida. Pint, Larastan, Composer y plataforma: código cero. Primer intento SQL: 48 / 839, un fallo corregido conservando una clase. [Comandos y todos los intentos](../qa/ui-07a/README.md).
+Baseline 312 / 1.287, 22,169 s, 90 MB. Final Feature + Architecture 319 / 1.349, 29,266 s, 90 MB, cero fallos/errores/omitidas. Integración final 49 / 858, 150,645 s, 82 MB, pasa. Nueva comparación 7 / 62 incluida. Pint, Larastan, Composer y plataforma: código cero. Primer intento SQL: 48 / 839, un fallo corregido conservando una clase. [Comandos y todos los intentos](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07a/README.md).
 
 ## 11. Accesibilidad
 

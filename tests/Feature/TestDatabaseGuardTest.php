@@ -14,7 +14,7 @@ class TestDatabaseGuardTest extends TestCase
     {
         foreach (['fresapos', 'FRESAPOS', 'master', 'fresapos_testing', '', null, 'CHANGE_ME_test', 'other_test;USE fresapos', 'other_test ', 'other.test'] as $name) {
             $connection = new Connection(fn () => throw new LogicException('No debe abrir PDO.'), '', '', [
-                'driver' => 'sqlsrv', 'host' => '.\AUDITORIA', 'database' => $name,
+                'driver' => 'sqlsrv', 'host' => '127.0.0.1', 'database' => $name,
             ]);
             try {
                 TestDatabaseGuard::assertConnected($connection);
@@ -35,7 +35,7 @@ class TestDatabaseGuardTest extends TestCase
             public function __construct()
             {
                 parent::__construct(fn () => throw new LogicException('No debe abrir PDO.'), '', '', [
-                    'driver' => 'sqlsrv', 'host' => '.\AUDITORIA', 'database' => 'fresapos_test',
+                    'driver' => 'sqlsrv', 'host' => '127.0.0.1', 'database' => 'fresapos_test',
                 ]);
             }
 

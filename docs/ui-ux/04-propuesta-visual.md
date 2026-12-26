@@ -34,7 +34,7 @@ Primitivos conservados: marino #0F172A, azul corporativo #2563EB y azul claro #D
 
 Inter variable local, peso 100–900 disponible; el diseño usa pesos moderados para jerarquía. Base 14 px, interlineado 1.5, títulos principales 2.15 rem en escritorio; números tabulares para importes. Preferencia de texto ampliado: factor 1.12. Alternativa: fuentes de sistema si la fuente local no carga.
 
-Fuente original sin modificar: [repositorio Inter](https://github.com/rsms/inter), revisión 353b61b9f4430d5f420d56605a6e7993e0941470. Se incluyen [licencia SIL OFL 1.1](prototipos/ui-01/assets/fonts/OFL.txt) y [procedencia y SHA](prototipos/ui-01/assets/fonts/provenance.json). WOFF2: 352240 bytes. No hay proveedor de fuentes ni CDN en tiempo de ejecución.
+Fuente original sin modificar: [repositorio Inter](https://github.com/rsms/inter), revisión 353b61b9f4430d5f420d56605a6e7993e0941470. Se incluyen [licencia SIL OFL 1.1](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/prototipos/ui-01/assets/fonts/OFL.txt) y [procedencia y SHA](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/prototipos/ui-01/assets/fonts/provenance.json). WOFF2: 352240 bytes. No hay proveedor de fuentes ni CDN en tiempo de ejecución.
 
 Espaciado con ritmo de 4/8 px y ajustes ópticos, tarjetas de radio 12 px, campos de radio 7 px, bordes finos y sombras contenidas. Barra lateral de 232 px o 80 px colapsada; las superficies crecen con el ancho disponible. Controles activos de referencia: mínimo 44×44 px. La densidad altera el relleno de filas (10/16/22 px), conservando controles accesibles.
 
@@ -64,7 +64,7 @@ Las tablas mantienen estructura y cabeceras semánticas, con desplazamiento hori
 
 ## Responsive y revisión
 
-Chrome: cinco vistas × siete tamaños × dos temas. Tamaños: 2560×1440, 1920×1080, 1366×768, 1024×768, 768×1024, 390×844 y 320×844. Edge: cinco vistas × dos tamaños (1366×768, 390×844) × dos temas. Resultado y capturas en [QA](qa/ui-01/README.md).
+Chrome: cinco vistas × siete tamaños × dos temas. Tamaños: 2560×1440, 1920×1080, 1366×768, 1024×768, 768×1024, 390×844 y 320×844. Edge: cinco vistas × dos tamaños (1366×768, 390×844) × dos temas. Resultado y capturas en [QA](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-01/README.md).
 
 Se revisaron visualmente muestras de escritorio/móvil, claro/oscuro, acceso, POS y resumen móvil. Sin errores de página/consola, solicitudes externas o envíos detectados. WCAG 2.2 AA sigue siendo objetivo: faltan lector de pantalla, dispositivos físicos, zoom real integral y evaluación completa de accesibilidad.
 

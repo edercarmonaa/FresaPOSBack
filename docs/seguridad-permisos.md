@@ -74,8 +74,8 @@ Mínimo ocho caracteres Unicode; mayúscula, minúscula, número y puntuación/s
 
 El seeder nunca crea usuarios ni contraseñas. Tras migrar y sembrar roles, el propietario puede ejecutar desde una consola privada e interactiva:
 
-```powershell
-.\scripts\local.cmd php artisan users:provision-admin
+```bash
+php artisan users:provision-admin
 ```
 
 Se solicitan nombre, username, contraseña y confirmación, sin recibir claves por argumentos ni registrarlas. Si la terminal no permite ocultar la entrada, no se usa una entrada visible como fallback. Sin interacción se rechaza. El comando solo puede crear el primer usuario cuando no existen cuentas, incluyendo eliminadas; nunca sobreescribe usuarios ni actúa como recuperación. Marca cambio obligatorio, cuyo flujo corresponde a 1.3b. No se ejecutó para crear una cuenta operativa durante esta entrega: el propietario debe elegir las credenciales.

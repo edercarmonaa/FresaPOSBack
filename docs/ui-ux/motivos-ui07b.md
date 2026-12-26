@@ -14,4 +14,4 @@ La ruta existente `/admin/sales/reasons` utiliza los tokens, controles y prefere
 
 Los campos deshabilitados siguen usando los mecanismos nativos (`fieldset disabled` y `disabled` de código/operación). La presentación distingue esos estados sin habilitarlos. No hay nuevas acciones, cancelaciones, consultas, validaciones ni cambios en la recuperación idempotente.
 
-QA usa datos ficticios, sin SQL ni sesión operativa. La integración real corre exclusivamente en `fresapos_test`, con sus salvaguardas existentes. [Informe](entregas/UI-07B.md), [reproducción](qa/ui-07b/README.md), [resultados](qa/ui-07b/quality.json).
+QA usa datos ficticios, sin SQL ni sesión operativa. La integración real corre exclusivamente en `fresapos_test`, con sus salvaguardas existentes. [Informe](entregas/UI-07B.md), [reproducción](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07b/README.md), [resultados](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07b/quality.json).

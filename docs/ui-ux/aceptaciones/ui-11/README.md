@@ -14,7 +14,7 @@ El [informe final](../../14-informe-final.md), la [entrega UI-11](../../entregas
 - Navegador: 36 comprobaciones públicas y 22 de Auth autenticado aislado aprobadas.
 - Composer audit: código 1 por cinco avisos preexistentes en tres paquetes Symfony.
 
-Son resultados de la entrega UI-11, no ejecuciones nuevas durante este registro documental. Se conserva el [detalle verificable](../../qa/ui-11/delivery-check.json).
+Son resultados de la entrega UI-11, no ejecuciones nuevas durante este registro documental. Se conserva el [detalle verificable](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-11/delivery-check.json).
 
 ## Observaciones conservadas
 
@@ -22,7 +22,7 @@ Siguen pendientes la corrección controlada de los cinco avisos de dependencias,
 
 ## Integridad del registro
 
-El índice recibido contenía otra vez marcadores de merge y estados anteriores al cierre. Se conserva una [copia exacta](estado-recibido.md.txt) antes de reconstruir únicamente el índice vivo con los estados ya acreditados y esta aceptación. Las entregas y evidencias históricas permanecen intactas.
+El índice recibido contenía otra vez marcadores de merge y estados anteriores al cierre. Se conserva una [copia exacta](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/aceptaciones/ui-11/estado-recibido.md.txt) antes de reconstruir únicamente el índice vivo con los estados ya acreditados y esta aceptación. Las entregas y evidencias históricas permanecen intactas.
 
 HEAD recibido: `f21617d37359007cdbc17dbf2ae5f37642d55a96`.
 

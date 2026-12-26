@@ -1,6 +1,6 @@
 # Precisión monetaria y captura
 
-Decisión autorizada el 01/12/2026. Evidencia y permisos: [decimal-06](ui-ux/qa/decimal-06/authorization.md).
+Decisión autorizada el 01/12/2026. Evidencia y permisos: [decimal-06](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/decimal-06/authorization.md).
 
 ## Operaciones nuevas
 
@@ -30,10 +30,10 @@ Caja, POS, catálogo, correcciones, tickets, reportes web y PDF muestran dos dec
 
 El almacenamiento SQL continúa siendo `decimal(19,4)` y los contratos JSON conservan sus cadenas canónicas de cuatro posiciones. Por ejemplo, un pago de la versión 2 puede serializarse como `1.0400`, pero no admite un valor significativo `1.0401`. Las APIs históricas y el catálogo conservan su contrato técnico; la restricción textual de captura a dos dígitos se aplica a los formularios web. No se reduce la escala de columnas ni se convierten los registros existentes.
 
-La migración se aplica de forma específica con PowerShell:
+En un entorno autorizado, el comando para aplicar solo esta migración es el siguiente.
 
-```powershell
-.\scripts\local.cmd php artisan migrate --path=Modules/Sales/database/migrations/2026_12_01_000020_version_sale_monetary_precision.php
+```bash
+php artisan migrate --path=Modules/Sales/database/migrations/2026_12_01_000020_version_sale_monetary_precision.php
 ```
 
 No usar rollback sobre `fresapos`. El método `down` está restringido a bases `_test` y además rechaza eliminar la versión si existen ventas de centavos. Las suites SQL históricas que construyen deliberadamente el esquema anterior siguen ejercitando la versión 4; `CentPrecisionSqlServerTest` instala la migración nueva y comprueba la versión 2 y su convivencia con la historia.

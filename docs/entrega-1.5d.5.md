@@ -34,7 +34,7 @@ Resultados contrastados contra la regresión final **593/6832**, las respuestas 
 | Web | Auth/Catalog/Sales/Cash | Chrome, cuatro resoluciones | Ciclo completo usable | Automatización CDP + SQL | 76 capturas únicas, sin overflow/errores JS; observación de tamaños Login/Catalog | visual-report.json; sql-evidence.json |
 | Rendimiento | Catalog/Sales/Cash | 26 ventas/mesas, 27 productos | Páginas acotadas y sin N+1 | FinancialQueryTest | Seis consultas con páginas 10 y 25 en los tres listados | query-measurements.json |
 
-Los nombres de log abreviados corresponden a `.tools/acceptance-*`; las imágenes y JSON seguros se publican en [QA 1.5d.5](qa/1.5d.5/README.md). Los 33 reportes financieros publicados proceden de la ejecución final actual; conservan los nombres de archivo emitidos por sus clases originales.
+Los nombres de log abreviados corresponden a `.tools/acceptance-*`; las imágenes y JSON seguros se publican en [QA 1.5d.5](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.5d.5/README.md). Los 33 reportes financieros publicados proceden de la ejecución final actual; conservan los nombres de archivo emitidos por sus clases originales.
 
 ## C. Apertura Cash
 
@@ -115,11 +115,11 @@ Ejecutado con Chrome **157.0.8103.79** real, perfil privado y servidor QA 8084 c
 
 Recorrido real desde login y apertura sin sesión previa hasta dos cierres: productos/notas, pausa/recuperación, efectivo insuficiente, cambio, tarjeta, transferencia, otro, mesa/mixto, pérdida deliberada de una respuesta HTTP 200 después de commit y recuperación por recarga, movimientos y arqueo ciego. Doble clic en apertura/cobros/movimientos, Tab y latencia 1500 ms con botones deshabilitados en cierre. SQL: cinco ventas cerradas, seis pagos, dos movimientos, dos sesiones/arqueos/cierres, cero pending y eventos únicos. Primer cierre: fondo 100 + 30 − 10 + efectivo 260 = **380**, vendido **900**; segundo turno vacío: cero. Los 21 recibos completed y uno failed por insuficiencia son coherentes con las acciones; failed no crea pago.
 
-Sin desbordamiento horizontal o excepciones JavaScript en las capturas. Controles financieros de al menos 44 px. Se conserva una observación en ocho capturas Login/Catalog: controles no financieros menores de 44 px, incluido Entrar de 40 px. El primer intento había reutilizado indiscriminadamente el umbral del sondeo Cash; se delimitó la comprobación financiera y se mantuvo el hallazgo visible en el informe. No se presenta como certificación completa de accesibilidad ni se modifica una pantalla estable por preferencia de estilo. [Capturas y límites](qa/1.5d.5/README.md).
+Sin desbordamiento horizontal o excepciones JavaScript en las capturas. Controles financieros de al menos 44 px. Se conserva una observación en ocho capturas Login/Catalog: controles no financieros menores de 44 px, incluido Entrar de 40 px. El primer intento había reutilizado indiscriminadamente el umbral del sondeo Cash; se delimitó la comprobación financiera y se mantuvo el hallazgo visible en el informe. No se presenta como certificación completa de accesibilidad ni se modifica una pantalla estable por preferencia de estilo. [Capturas y límites](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.5d.5/README.md).
 
 Se inspeccionaron visualmente capturas representativas de cada resolución. Chrome y el servidor QA se detuvieron, y la limpieza guardada confirmó **cero tablas** de fixtures antes de la regresión final.
 
-CDP registró cero excepciones de ejecución y un error de recurso de red esperado `ERR_CONNECTION_CLOSED` al perder deliberadamente el HTTP 200 de checkout. Cero errores de consola inesperados. Se conserva el evento en [browser-errors.json](qa/1.5d.5/browser-errors.json).
+CDP registró cero excepciones de ejecución y un error de recurso de red esperado `ERR_CONNECTION_CLOSED` al perder deliberadamente el HTTP 200 de checkout. Cero errores de consola inesperados. Se conserva el evento en [browser-errors.json](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.5d.5/browser-errors.json).
 
 ## Q. Rendimiento
 
@@ -140,7 +140,7 @@ Medición producida por la ejecución final, con 26 ventas/mesas y 27 productos:
 | Resumen histórico | 9 | 33.965 |
 | Historial paginado | 7 | 23.010 |
 
-Sin crecimiento N+1 detectado al pasar de 10 a 25 filas en esos listados. Los repositorios inspeccionados usan paginación SQL e índices existentes; no se demuestra selección de planes óptimos con este volumen ni se establece un umbral de latencia productiva. Las carreras financieras comprueban esperas SQL reales controladas, no ausencia absoluta de bloqueo. [Medidas completas, incluido tiempo SQL](qa/1.5d.5/query-measurements.json).
+Sin crecimiento N+1 detectado al pasar de 10 a 25 filas en esos listados. Los repositorios inspeccionados usan paginación SQL e índices existentes; no se demuestra selección de planes óptimos con este volumen ni se establece un umbral de latencia productiva. Las carreras financieras comprueban esperas SQL reales controladas, no ausencia absoluta de bloqueo. [Medidas completas, incluido tiempo SQL](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.5d.5/query-measurements.json).
 
 ## R. Regresiones
 
@@ -152,7 +152,7 @@ Primer filtro `--filter Financial`: **49 pruebas / 608 aserciones, 1:22.558, 84 
 
 Baseline aprobada: **589/6426, 13:32.342, 164 MB**. Regresión final aprobada: **593 pruebas / 6832 aserciones, 14:08.380, 166 MB, exit 0**, sin fallos, errores u omisiones. Diferencia observada: **+4 pruebas / +406 aserciones, +36.038 s y +2 MB**, conservando los 589 casos anteriores. Pint y Composer correctos; Larastan mantiene nivel 5, **349 archivos**, cero errores, frente a 348 iniciales por la nueva CLI de inspección. Sin dependencias nuevas.
 
-OpenAPI final se reconstruye desde las ocho exportaciones HTTP de la suite recién ejecutada: **57 operaciones / 388 respuestas reales / 57 operaciones con muestras**, cero errores o advertencias. La verificación de cierre confirmó 26 huellas de tablas idénticas, diez hashes protegidos intactos, cero tablas en fresapos_test y nueve comprobaciones HTTP correctas. [Resultados seguros](qa/1.5d.5/test-results.json). Logs privados `.tools/acceptance-*`. El timeout de Composer se amplía solo en el proceso y se restaura en finally; no se edita Composer o el entorno.
+OpenAPI final se reconstruye desde las ocho exportaciones HTTP de la suite recién ejecutada: **57 operaciones / 388 respuestas reales / 57 operaciones con muestras**, cero errores o advertencias. La verificación de cierre confirmó 26 huellas de tablas idénticas, diez hashes protegidos intactos, cero tablas en fresapos_test y nueve comprobaciones HTTP correctas. [Resultados seguros](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.5d.5/test-results.json). Logs privados `.tools/acceptance-*`. El timeout de Composer se amplía solo en el proceso y se restaura en finally; no se edita Composer o el entorno.
 
 | Comando PowerShell desde la raíz | Resultado registrado |
 | --- | --- |
@@ -175,7 +175,7 @@ Para la suite completa se usa COMPOSER_PROCESS_TIMEOUT=1800 únicamente en el pr
 
 ## T. Integridad
 
-Comparación final ejecutada: **26/26 tablas idénticas**, incluidos migrations, usuarios, roles/permisos, catálogo, Sales, Cash, recibos y Audit; **10/10 archivos protegidos intactos**. Se conserva un administrador activo, tres sesiones Cash y sus dos arqueos previos; la sesión operativa abierta no se cerró. `.env`, `.env.testing`, conexión/autenticación Windows, credenciales y Composer permanecen intactos. [Informe sin hashes ni datos de filas](qa/1.5d.5/integrity-report.json).
+Comparación final ejecutada: **26/26 tablas idénticas**, incluidos migrations, usuarios, roles/permisos, catálogo, Sales, Cash, recibos y Audit; **10/10 archivos protegidos intactos**. Se conserva un administrador activo, tres sesiones Cash y sus dos arqueos previos; la sesión operativa abierta no se cerró. `.env`, `.env.testing`, conexión/autenticación Windows, credenciales y Composer permanecen intactos. [Informe sin hashes ni datos de filas](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.5d.5/integrity-report.json).
 
 Las 21 comprobaciones de invariantes volvieron a pasar sobre fresapos al finalizar, sin reparaciones. Todas las escrituras de escenarios se dirigieron a fresapos_test con TestDatabaseGuard y sin conexión operativa registrada. La comprobación final de esa base informó **cero tablas**. Chrome/servidor QA detenidos; app local 8080 sigue disponible. No hubo migración operativa ni una necesidad que justificara aplicar cambios de esquema o generar otro respaldo en esta entrega. Los respaldos previos no se sobrescribieron.
 

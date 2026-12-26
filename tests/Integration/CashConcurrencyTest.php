@@ -106,7 +106,7 @@ class CashConcurrencyTest extends CashSqlServerTestCase
 
     private function waitForFile(string $file, Process $process): void
     {
-        // Windows puede demorar el arranque del kernel; no cambia la espera de lock de 6 s.
+        // El arranque del kernel puede demorarse, no cambia la espera de lock de 6 s.
         $deadline = microtime(true) + 30;
         while (! is_file($file) && $process->isRunning() && microtime(true) < $deadline) {
             usleep(20000);

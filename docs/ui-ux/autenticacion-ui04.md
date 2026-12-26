@@ -20,7 +20,7 @@ No se han modificado servicios, controladores, middleware, clases Livewire, perm
 
 ## Evidencias y límites
 
-Véanse el [informe de entrega](entregas/UI-04.md), [procedimiento QA](qa/ui-04/README.md), [resultados](qa/ui-04/quality.json), [integridad](qa/ui-04/source-integrity.json) y [matriz responsive](qa/ui-04/responsive.csv).
+Véanse el [informe de entrega](entregas/UI-04.md), [procedimiento QA](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-04/README.md), [resultados](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-04/quality.json), [integridad](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-04/source-integrity.json) y [matriz responsive](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-04/responsive.csv).
 
 Las comparativas «antes» renderizan el contenido anterior de Auth dentro del layout compartido de UI-03 que se conserva. Son reconstrucciones desde Git, con datos ficticios, no capturas de sesiones reales. Las vistas protegidas se revisan como fixtures con conexiones SQL eliminadas de su configuración; las operaciones se verifican mediante la regresión de integración existente en `fresapos_test`.
 

@@ -14,11 +14,11 @@ Completar el refinamiento visual administrativo de las nueve variantes y los err
 
 ## 4. Estado inicial
 
-Repositorio limpio tras un merge nuevo, con entregas UI-06 a UI-07C presentes. Reportes ya tenía tokens, indicadores y estilos de UI-05. Línea base Feature + Architecture: 358 pruebas / 1.433 aserciones, 48,685 s y 96 MB. Pint, Larastan, Composer strict y requisitos de plataforma pasaron. Integración SQL no ejecutada antes de editar. [Resultados](../qa/ui-07d/quality.json).
+Repositorio limpio tras un merge nuevo, con entregas UI-06 a UI-07C presentes. Reportes ya tenía tokens, indicadores y estilos de UI-05. Línea base Feature + Architecture: 358 pruebas / 1.433 aserciones, 48,685 s y 96 MB. Pint, Larastan, Composer strict y requisitos de plataforma pasaron. Integración SQL no ejecutada antes de editar. [Resultados](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07d/quality.json).
 
 ## 5. Estado inicial y final de Git
 
-HEAD permanece `6e837359751a00f356ffb6a24bd3234cd951c24e`, rama main, merge existente al iniciar. Inventario inicial: 4.169 archivos. Índice sin cambios y sin staging. Esta tarea no crea commits, pushes, ramas ni despliegues. Los commits y el merge observados al inicio son ajenos a esta subetapa. [Integridad](../qa/ui-07d/source-integrity.json).
+HEAD permanece `6e837359751a00f356ffb6a24bd3234cd951c24e`, rama main, merge existente al iniciar. Inventario inicial: 4.169 archivos. Índice sin cambios y sin staging. Esta tarea no crea commits, pushes, ramas ni despliegues. Los commits y el merge observados al inicio son ajenos a esta subetapa. [Integridad](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07d/source-integrity.json).
 
 ## 6. Archivos creados
 
@@ -34,7 +34,7 @@ Ordenar las nueve opciones con distribución estable, uniformar controles y foco
 
 ## 9. Evidencias visuales
 
-177 PNG: 162 combinaciones de la matriz, estados adicionales, comparación antes/después, fuente al doble, producto largo y una captura intermedia de navegación. [Antes](../evidencias/ui-07d/before-sales-1366.png), [después](../evidencias/ui-07d/after-sales-1366.png), [resumen móvil](../evidencias/ui-07d/chrome-summary-light-390.png), [ventas oscuras](../evidencias/ui-07d/chrome-sales-dark-2560.png), [error](../evidencias/ui-07d/error-validation-light-390.png). Fixtures con datos ficticios, separadas de la aplicación operativa. [Matriz](../qa/ui-07d/responsive.csv).
+177 PNG: 162 combinaciones de la matriz, estados adicionales, comparación antes/después, fuente al doble, producto largo y una captura intermedia de navegación. [Antes](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-07d/before-sales-1366.png), [después](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-07d/after-sales-1366.png), [resumen móvil](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-07d/chrome-summary-light-390.png), [ventas oscuras](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-07d/chrome-sales-dark-2560.png), [error](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-07d/error-validation-light-390.png). Fixtures con datos ficticios, separadas de la aplicación operativa. [Matriz](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07d/responsive.csv).
 
 ## 10. Resultados de pruebas
 
@@ -50,7 +50,7 @@ Comandos ejecutados desde PowerShell en la raíz, usando `.\scripts\local.cmd` a
 | `composer validate --strict` | Pasa | Pasa |
 | `composer check-platform-reqs` | Pasa | Pasa |
 
-Las ejecuciones PHPUnit indicadas no tienen errores, fallos ni omisiones. Las pruebas nuevas comparan 162 pares de render anterior/actual: nueve variantes, dos estados del permiso de exportación y nueve escenarios de filas/paginación/rango. Incluyen fronteras 300/301 y 1000/1001, contenido financiero, atributos SVG, formularios, escape y script byte por byte. La regresión existente comprueba lectura sin mutaciones, permisos vigentes, SQL saneado y exportaciones reales sin modificar los exportadores. Los tiempos de la ejecución final de PHPUnit coincidieron con QA de navegador y no son un benchmark comparable con la línea base. [Logs y JUnit](../qa/ui-07d/README.md).
+Las ejecuciones PHPUnit indicadas no tienen errores, fallos ni omisiones. Las pruebas nuevas comparan 162 pares de render anterior/actual: nueve variantes, dos estados del permiso de exportación y nueve escenarios de filas/paginación/rango. Incluyen fronteras 300/301 y 1000/1001, contenido financiero, atributos SVG, formularios, escape y script byte por byte. La regresión existente comprueba lectura sin mutaciones, permisos vigentes, SQL saneado y exportaciones reales sin modificar los exportadores. Los tiempos de la ejecución final de PHPUnit coincidieron con QA de navegador y no son un benchmark comparable con la línea base. [Logs y JUnit](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07d/README.md).
 
 ## 11. Accesibilidad
 
@@ -58,7 +58,7 @@ Las ejecuciones PHPUnit indicadas no tienen errores, fallos ni omisiones. Las pr
 
 ## 12. Responsive
 
-Chrome: 2560×1440, 1920×1080, 1366×768, 1024×768, 768×1024, 390×844 y 320×844. Edge: 1366×768 y 390×844. Nueve reportes y ambos temas: 162 combinaciones sin desbordamiento global ni controles pequeños detectados. El scroll horizontal en escritorio queda contenido en la región de resultados; las celdas móviles conservan todos sus valores. Producto continuo de 200 caracteres sin desbordamiento global a 320 px. [Resumen](../qa/ui-07d/browser-summary.json).
+Chrome: 2560×1440, 1920×1080, 1366×768, 1024×768, 768×1024, 390×844 y 320×844. Edge: 1366×768 y 390×844. Nueve reportes y ambos temas: 162 combinaciones sin desbordamiento global ni controles pequeños detectados. El scroll horizontal en escritorio queda contenido en la región de resultados; las celdas móviles conservan todos sus valores. Producto continuo de 200 caracteres sin desbordamiento global a 320 px. [Resumen](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07d/browser-summary.json).
 
 ## 13. Rendimiento frontend
 

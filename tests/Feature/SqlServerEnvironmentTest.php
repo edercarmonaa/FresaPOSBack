@@ -17,9 +17,9 @@ class SqlServerEnvironmentTest extends TestCase
             }
         };
         $common = ['database' => 'probe_test', 'encrypt' => 'yes'];
-        $local = $connector->dsn($common + ['host' => '.\AUDITORIA', 'port' => '', 'trust_server_certificate' => 'yes']);
+        $local = $connector->dsn($common + ['host' => '127.0.0.1', 'port' => '1433', 'trust_server_certificate' => 'yes']);
         $azure = $connector->dsn($common + ['host' => 'CHANGE_ME.database.windows.net', 'port' => '1433', 'trust_server_certificate' => 'no']);
-        $this->assertStringContainsString('Server=.\AUDITORIA;', $local);
+        $this->assertStringContainsString('Server=127.0.0.1,1433;', $local);
         $this->assertStringContainsString('Encrypt=yes;TrustServerCertificate=yes', $local);
         $this->assertStringContainsString('Server=CHANGE_ME.database.windows.net,1433;', $azure);
         $this->assertStringContainsString('Encrypt=yes;TrustServerCertificate=no', $azure);

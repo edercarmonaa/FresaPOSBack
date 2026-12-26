@@ -10,15 +10,15 @@ Las capturas se hicieron en Chrome con datos ficticios. Antes del cambio, el for
 
 | Escenario | Antes | Después |
 | --- | --- | --- |
-| Sin sesión abierta | [Antes](antes/01-cerrada.png) | [Después](despues/01-cerrada.png) |
-| Caja abierta | [Antes](antes/02-abierta.png) | [Después](despues/02-abierta.png) |
-| Apertura | [Antes](antes/03-apertura.png) | [Después](despues/03-apertura.png) |
-| Movimientos | [Antes](antes/04-movimientos.png) | [Después](despues/04-movimientos.png) |
-| Arqueo ciego | [Antes](antes/05-arqueo.png) | [Después](despues/05-arqueo.png) |
-| Historial | [Antes](antes/06-historial.png) | [Después](despues/06-historial.png) |
-| Resumen financiero | [Antes](antes/07-resumen.png) | [Después](despues/07-resumen.png) |
-| Tema oscuro | [Antes](antes/08-oscuro.png) | [Después](despues/08-oscuro.png) |
-| Móvil | [Antes](antes/09-movil.png) | [Después](despues/09-movil.png) |
+| Sin sesión abierta | [Antes](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/antes/01-cerrada.png) | [Después](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/despues/01-cerrada.png) |
+| Caja abierta | [Antes](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/antes/02-abierta.png) | [Después](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/despues/02-abierta.png) |
+| Apertura | [Antes](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/antes/03-apertura.png) | [Después](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/despues/03-apertura.png) |
+| Movimientos | [Antes](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/antes/04-movimientos.png) | [Después](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/despues/04-movimientos.png) |
+| Arqueo ciego | [Antes](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/antes/05-arqueo.png) | [Después](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/despues/05-arqueo.png) |
+| Historial | [Antes](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/antes/06-historial.png) | [Después](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/despues/06-historial.png) |
+| Resumen financiero | [Antes](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/antes/07-resumen.png) | [Después](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/despues/07-resumen.png) |
+| Tema oscuro | [Antes](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/antes/08-oscuro.png) | [Después](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/despues/08-oscuro.png) |
+| Móvil | [Antes](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/antes/09-movil.png) | [Después](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/despues/09-movil.png) |
 
 ## Archivos
 
@@ -28,8 +28,8 @@ Las capturas se hicieron en Chrome con datos ficticios. Antes del cambio, el for
 
 ## Resultados
 
-- **Chrome con Livewire y SQL Server.** Apertura cero, precisión, cancelación, entrada, salida, protección del conteo, cierre con faltante, filtros, ordenamiento, teclado, cinco resoluciones y tres temas. [Registro](navegador.log)
-- **SQL Server aislado.** 69 pruebas y 945 aserciones sobre apertura, movimientos, arqueo, recuperación, historial, conciliación y ciclo financiero. [Integración](sql.log) · [Verificación de limpieza](sql-limpieza.log)
-- **Presentación.** 35 pruebas y 365 aserciones sobre apertura, diálogos, historial, protección del conteo y componentes compartidos. [Registro](presentacion.log)
-- **Análisis.** [Pint](pint.log) · [Larastan](larastan.log)
-- **Pendiente.** La prueba histórica CashPresentationTest compara el marcado anterior con exactitud y 24 de sus 30 casos requieren actualizar esa expectativa. Pasaron 30 de 30 casos al ejecutar la vista inicial en una copia aislada. Las pruebas en dispositivos físicos quedan pendientes. [Línea base](linea-base-presentacion.log)
+- **Chrome con Livewire y SQL Server.** Apertura cero, precisión, cancelación, entrada, salida, protección del conteo, cierre con faltante, filtros, ordenamiento, teclado, cinco resoluciones y tres temas. [Registro](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/navegador.log)
+- **SQL Server aislado.** 69 pruebas y 945 aserciones sobre apertura, movimientos, arqueo, recuperación, historial, conciliación y ciclo financiero. [Integración](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/sql.log) · [Verificación de limpieza](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/sql-limpieza.log)
+- **Presentación.** 35 pruebas y 365 aserciones sobre apertura, diálogos, historial, protección del conteo y componentes compartidos. [Registro](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/presentacion.log)
+- **Análisis.** [Pint](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/pint.log) · [Larastan](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/larastan.log)
+- **Pendiente.** La prueba histórica CashPresentationTest compara el marcado anterior con exactitud y 24 de sus 30 casos requieren actualizar esa expectativa. Pasaron 30 de 30 casos al ejecutar la vista inicial en una copia aislada. Las pruebas en dispositivos físicos quedan pendientes. [Línea base](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/cash-center/linea-base-presentacion.log)

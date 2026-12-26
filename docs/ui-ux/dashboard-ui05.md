@@ -20,7 +20,7 @@ El JavaScript inline existente de rangos de fecha y exclusión de filtros vacío
 
 ## Validación y revisión
 
-[Informe de entrega](entregas/UI-05.md), [QA y comandos](qa/ui-05/README.md), [resultados](qa/ui-05/quality.json), [integridad](qa/ui-05/source-integrity.json), [matriz responsive](qa/ui-05/responsive.csv).
+[Informe de entrega](entregas/UI-05.md), [QA y comandos](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-05/README.md), [resultados](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-05/quality.json), [integridad](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-05/source-integrity.json), [matriz responsive](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-05/responsive.csv).
 
 Aplicación real: http://127.0.0.1:8080/reports, con un acceso existente que tenga permiso. QA visual separado: http://127.0.0.1:8095/after-summary.html. Sus datos se identifican como ficticios; no hay sesión autenticada, conexión SQL ni operaciones. Las versiones anteriores se reconstruyen desde Git y recuperan su límite cromático claro original dentro del layout compartido.
 

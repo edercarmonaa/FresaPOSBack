@@ -6,7 +6,7 @@ Fecha: 30/11/2026. Este documento consolida las entregas; no reemplaza sus evide
 
 El monolito conserva Laravel, Livewire, SQL Server y las rutas existentes. La interfaz incorpora Design System, recursos locales, preferencias de claro/oscuro/automático, navegación compartida y presentación de las superficies que ya existían: acceso, administración de sesiones, catálogo, motivos, caja, reportes y POS. No se agregan funciones de negocio ni pantallas para módulos sin interfaz existente.
 
-La comparación Git entre el commit inicial de UI-00 y el HEAD recibido en UI-11 no registra cambios en `app/`, `bootstrap/`, `config/`, `routes/` ni lógica de módulos. Las diferencias en módulos corresponden a sus vistas. Los archivos Composer y de calidad protegidos permanecen iguales en esa comparación. El único test que ya existía antes de UI-00 y aparece modificado es BootstrapTest, por la excepción de UI-10; las pruebas visuales nuevas y sus excepciones posteriores tienen su propio historial. [Ámbito de fuentes](qa/ui-11/modernization-source-scope.json).
+La comparación Git entre el commit inicial de UI-00 y el HEAD recibido en UI-11 no registra cambios en `app/`, `bootstrap/`, `config/`, `routes/` ni lógica de módulos. Las diferencias en módulos corresponden a sus vistas. Los archivos Composer y de calidad protegidos permanecen iguales en esa comparación. El único test que ya existía antes de UI-00 y aparece modificado es BootstrapTest, por la excepción de UI-10; las pruebas visuales nuevas y sus excepciones posteriores tienen su propio historial. [Ámbito de fuentes](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-11/modernization-source-scope.json).
 
 ## Entregas y evidencias
 
@@ -19,9 +19,9 @@ La comparación Git entre el commit inicial de UI-00 y el HEAD recibido en UI-11
 | UI-08A / UI-08B | POS y presentación de controles financieros | [POS](pos-ui08a.md), [finanzas](finanzas-pos-ui08b.md) |
 | UI-09 | Responsive, texto ampliado, teclado y correcciones ARIA | [Informe](entregas/UI-09.md) |
 | UI-10 | CSS local con Tailwind ya generado y benchmark comparable | [Informe](entregas/UI-10.md) |
-| UI-11 | Auditoría final, regresión ampliada e inventario consolidado | [Informe de cierre](entregas/UI-11.md), [QA](qa/ui-11/README.md) |
+| UI-11 | Auditoría final, regresión ampliada e inventario consolidado | [Informe de cierre](entregas/UI-11.md), [QA](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-11/README.md) |
 
-Las 57 vistas Blade figuran en el [inventario final](13-matriz-trazabilidad-final.md), con rutas, alcance y exclusiones. La [matriz detallada](qa/ui-11/traceability.csv) conserva requisito, pantalla, archivo, riesgo, prueba, evidencia y estado. El estado de las aceptaciones se registra exclusivamente en el [índice vivo](ESTADO.md).
+Las 57 vistas Blade figuran en el [inventario final](13-matriz-trazabilidad-final.md), con rutas, alcance y exclusiones. La [matriz detallada](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-11/traceability.csv) conserva requisito, pantalla, archivo, riesgo, prueba, evidencia y estado. El estado de las aceptaciones se registra exclusivamente en el [índice vivo](ESTADO.md).
 
 ## Resultado de la auditoría final
 
@@ -43,7 +43,7 @@ No se instala Node/Vite en el hosting ni se introduce una compilación de Tailwi
 
 ## Hallazgos y pendientes de aceptación
 
-`composer audit` finaliza con código 1: cinco avisos en tres dependencias Symfony preexistentes. Los avisos oficiales se corroboraron; no se probó explotación efectiva ni se verificó toda su aplicabilidad en este despliegue. [Revisión y fuentes](qa/ui-11/security-review.md). Corresponde un trabajo separado de actualización y regresión; el rediseño no actualizó esas dependencias.
+`composer audit` finaliza con código 1: cinco avisos en tres dependencias Symfony preexistentes. Los avisos oficiales se corroboraron; no se probó explotación efectiva ni se verificó toda su aplicabilidad en este despliegue. [Revisión y fuentes](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-11/security-review.md). Corresponde un trabajo separado de actualización y regresión; el rediseño no actualizó esas dependencias.
 
 Permanecen pendientes la experiencia con lector de pantalla, certificación WCAG, INP de campo, Lighthouse, hardware de capacidad limitada físico, flujo financiero completo autenticado en navegador y operación integral offline con servidor desconectado. Los estados genéricos 403/419/500 no se declaran auditados visualmente de extremo a extremo. Tickets, PDF y Excel se preservan y permanecen excluidos del rediseño; sus pruebas funcionales no constituyen una revisión visual de impresión.
 

@@ -19,4 +19,4 @@ Los botones de exportación siguen siendo inaccesibles cuando el usuario no tien
 
 El JavaScript de filtros es idéntico: los períodos predefinidos deshabilitan fechas; Personalizado las habilita; los campos opcionales vacíos se omiten al enviar. La prueba de navegador compara FormData antes y después, previniendo el envío real. El gráfico conserva las barras y valores proporcionados; no se crea una serie nueva ni indicadores ficticios en la aplicación.
 
-[Informe](entregas/UI-07D.md), [QA reproducible](qa/ui-07d/README.md), [integridad](qa/ui-07d/source-integrity.json).
+[Informe](entregas/UI-07D.md), [QA reproducible](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07d/README.md), [integridad](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07d/source-integrity.json).

@@ -8,4 +8,4 @@ Se uniforman campos, confirmaciones, controles de 44 px, foco, advertencias e im
 
 Las pruebas de presentación comparan 48 escenarios de las cuatro vistas y una prueba verifica las fuentes completas: solo cambian las clases raíz y la carga de CSS. Las referencias de reapertura sustituyen la consulta de lectura del contrato por un DTO ficticio, sin SQL. La regresión de integración usa los servicios y componentes reales en `fresapos_test` con su salvaguarda.
 
-[Informe](entregas/UI-08B.md) · [QA](qa/ui-08b/README.md) · [Estado](ESTADO.md).
+[Informe](entregas/UI-08B.md) · [QA](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-08b/README.md) · [Estado](ESTADO.md).

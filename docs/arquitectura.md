@@ -93,11 +93,11 @@ Las capas se crean **solo con contenido real** bajo `app/`:
 
 La prueba arquitectónica analiza las sentencias PHP `use`, incluidos aliases, imports agrupados, funciones y constantes, y nombres plenamente cualificados. Usa PHP-Parser ya instalado por las herramientas de desarrollo; no añade paquetes ni Deptrac. Ignora comentarios, capturas `use` de closures y archivos de tests al construir el grafo productivo. Incluye casos negativos de accesos privados, dependencia prohibida de Core, módulos desconocidos y ciclos directos/indirectos.
 
-Límites pendientes de validación semántica: referencias construidas dinámicamente, llamadas HTTP cuyo destino se calcula, acceso indirecto por SQL, complejidad financiera y efectos de eventos secundarios. Ningún análisis de imports demuestra esos comportamientos. Se revisarán con pruebas de casos reales y revisión de código cuando exista negocio. Hoy no existen tales operaciones y no se declaran verificadas artificialmente.
+Límites pendientes de validación semántica: referencias construidas dinámicamente, llamadas HTTP cuyo destino se calcula, acceso indirecto por SQL, complejidad financiera y efectos de eventos secundarios. Ningún análisis de imports demuestra esos comportamientos. Consultar las pruebas de integración y los informes de entrega para los casos de negocio.
 
 ## Ejecución y alcance
 
-Se mantiene Windows nativo, PHP 8.3.36, SQL Express AUDITORIA con autenticación Windows y servidor de desarrollo en 127.0.0.1:8080. Livewire y la conexión SQL no se cambian. Requisitos y comandos: [entorno-desarrollo.md](entorno-desarrollo.md). Los archivos Docker son históricos.
+El entorno de [desarrollo](entorno-desarrollo.md) utiliza Ubuntu, PHP 8.3 y SQL Server por TCP. La aplicación se sirve localmente en 127.0.0.1:8080 y en [Azure App Service Linux](despliegue-azure.md).
 
 La etapa 1.2b añade ULID nativo verificado, transacciones, base independiente de pruebas y perfiles de entorno. La etapa 1.2c añade los contratos API y su transporte en Http, sin cambiar las dependencias entre módulos. Los contratos públicos ApiResponder, ApiCode y ApiExceptionMappings se resuelven en Core; los detalles Http siguen siendo privados. La raíz compone las rutas de módulos habilitados bajo api/v1 y solo Core aporta ping. Véase [api.md](api.md) y el [informe consolidado](entrega-1.2c.md).
 

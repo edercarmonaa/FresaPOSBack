@@ -10,7 +10,7 @@ Usar tokens de `tokens.css` y componentes existentes antes de agregar reglas esp
 
 ## CSS local y tipografía
 
-Tailwind 4.1.18 se distribuye ya generado en `public/css/ui/tailwind.css`. La aplicación no carga el compilador CDN ni necesita Node/Vite en el hosting. [Procedencia y regeneración](qa/ui-10/README.md). Al incorporar utilidades, escribir sus nombres completos, regenerar deliberadamente con las herramientas de QA y revisar la diferencia; una clase construida por concatenación puede quedar fuera de la extracción.
+Tailwind 4.1.18 se distribuye ya generado en `public/css/ui/tailwind.css`. La aplicación no carga el compilador CDN ni necesita Node/Vite en el hosting. [Procedencia y regeneración](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-10/README.md). Al incorporar utilidades, escribir sus nombres completos, regenerar deliberadamente con las herramientas de QA y revisar la diferencia; una clase construida por concatenación puede quedar fuera de la extracción.
 
 Inter variable sigue local, con licencia y procedencia en `public/fonts/ui/`. Conservar cobertura de glifos y pesos, precarga y `font-display: swap`. No reemplazarla por una dependencia remota sin evaluar accesibilidad, disponibilidad y rendimiento.
 

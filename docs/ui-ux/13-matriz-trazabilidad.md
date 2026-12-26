@@ -1,6 +1,6 @@
 # UI-00 — Matriz de trazabilidad
 
-Los identificadores R remiten a los apartados del encargo; UI00-S al inventario de pantallas. Ningún cambio visual funcional se implementó. La matriz detallada incluye componente, riesgo, prueba, evidencia, observaciones y estado en [traceability.csv](qa/ui-00/traceability.csv). Las etapas futuras son propuestas sin autorización.
+Los identificadores R remiten a los apartados del encargo; UI00-S al inventario de pantallas. Ningún cambio visual funcional se implementó. La matriz detallada incluye componente, riesgo, prueba, evidencia, observaciones y estado en [traceability.csv](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-00/traceability.csv). Las etapas futuras son propuestas sin autorización.
 
 | Requisito | Etapa | Pantalla/ámbito | Ruta | Archivo | Resultado | Estado |
 | --- | --- | --- | --- | --- | --- | --- |

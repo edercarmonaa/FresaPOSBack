@@ -19,4 +19,4 @@ Los mensajes generales son informativos, los errores usan el tono de error y los
 
 El conteo mantiene la advertencia de cierre definitivo y la observación obligatoria. No se muestran el fondo inicial ni el panel de movimientos del turno durante el arqueo ciego. El historial autorizado de turnos anteriores conserva su comportamiento. Los bloqueos y permisos siguen perteneciendo al servidor.
 
-[Informe de 22 apartados](entregas/UI-07C.md), [QA reproducible](qa/ui-07c/README.md), [integridad](qa/ui-07c/source-integrity.json).
+[Informe de 22 apartados](entregas/UI-07C.md), [QA reproducible](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07c/README.md), [integridad](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07c/source-integrity.json).

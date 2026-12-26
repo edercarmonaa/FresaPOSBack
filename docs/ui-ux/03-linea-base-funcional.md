@@ -23,7 +23,7 @@ Todos los comandos se ejecutaron con el lanzador `.\scripts\local.cmd`, sin inst
 | `composer validate --strict` | 0 |
 | `composer check-platform-reqs` | 0 |
 
-Larastan conserva su alcance configurado y nivel 5; no evalúa accesibilidad ni ejecución de JavaScript. Pint no se ejecutó en modo de escritura. No se cambió, omitió o debilitó ninguna prueba existente. [Resultados de calidad](qa/ui-00/quality.json).
+Larastan conserva su alcance configurado y nivel 5; no evalúa accesibilidad ni ejecución de JavaScript. Pint no se ejecutó en modo de escritura. No se cambió, omitió o debilitó ninguna prueba existente. [Resultados de calidad](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-00/quality.json).
 
 ## Navegador y capturas
 
@@ -53,14 +53,14 @@ No se extrapola a POS, equipos lentos, caché fría, usuarios reales o producci�
 
 ## Incidencias y verificaciones pendientes
 
-CUA falló dos veces al inicializarse; la alternativa nativa también falló por sandbox/helper. No hubo interacción de escritorio. Playwright estaba instalado pero sus ejecutables bundled no; se usaron Chrome/Edge del sistema, sin descargas. Una sonda adicional de accesibilidad agotó 30 s esperando load. El segundo intento explícito esperó DOM y estilos con el mismo límite y pasó; el primero se conserva, sin atribuir su demora a red, SQL o CPU. [Registro de incidencias](qa/ui-00/tooling-incidents.json).
+CUA falló dos veces al inicializarse; la alternativa nativa también falló por sandbox/helper. No hubo interacción de escritorio. Playwright estaba instalado pero sus ejecutables bundled no; se usaron Chrome/Edge del sistema, sin descargas. Una sonda adicional de accesibilidad agotó 30 s esperando load. El segundo intento explícito esperó DOM y estilos con el mismo límite y pasó; el primero se conserva, sin atribuir su demora a red, SQL o CPU. [Registro de incidencias](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-00/tooling-incidents.json).
 
 No se ejecutaron flujos autenticados, cobros, altas, exportaciones ni cambios de contraseña/PIN desde el navegador. La regresión PHPUnit sí ejecuta sus flujos reales en fresapos_test; eso no sustituye E2E visual ni teclado/AT. No se volvió a ejecutar el validador formal OpenAPI en UI-00; el contrato y rutas quedan sin cambios por SHA y la suite conserva sus pruebas API existentes. No se verificaron datos operativos mediante hashes de filas: la auditoría no emite DML operativo y prueba preservación de fuentes/configuración, pero no presenta una comparación de registros que no se realizó.
 
 ## Evidencia
 
-[Inventario](02-inventario-pantallas.md), [capturas](evidencias/ui-00/README.md), [mediciones crudas](evidencias/ui-00/browser-baseline.json), [accesibilidad de login](evidencias/ui-00/accessibility-login.json), [resumen de rendimiento](qa/ui-00/performance-summary.json), [integridad](qa/ui-00/repository-integrity.json). JUnit y log completos permanecen privados en `.tools/ui00-baseline-*`; el resumen documental registra sus SHA-256.
+[Inventario](02-inventario-pantallas.md), [capturas](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-00/README.md), [mediciones crudas](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-00/browser-baseline.json), [accesibilidad de login](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-00/accessibility-login.json), [resumen de rendimiento](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-00/performance-summary.json), [integridad](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-00/repository-integrity.json). JUnit y log completos permanecen privados en `.tools/ui00-baseline-*`; el resumen documental registra sus SHA-256.
 
 ## Comprobaciones al cierre
 
-/up: 200, /api/v1/ping: 200. Base de pruebas validada fresapos_test: 0 tablas de usuario y 0 sesiones de usuario ajenas a la sonda. Solo SELECT; ninguna limpieza adicional. [Salud](qa/ui-00/health.json) y [base de pruebas](qa/ui-00/testing-database.json).
+/up: 200, /api/v1/ping: 200. Base de pruebas validada fresapos_test: 0 tablas de usuario y 0 sesiones de usuario ajenas a la sonda. Solo SELECT; ninguna limpieza adicional. [Salud](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-00/health.json) y [base de pruebas](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-00/testing-database.json).

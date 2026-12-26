@@ -15,4 +15,4 @@ Cambiar Apariencia, recorrer controles con Tab, activar un botón de muestra y c
 
 `catalog.blade.php` es la fuente; `index.html` es su exportación. Al modificar un componente debe regenerarse el HTML antes de revisar. `catalog.css` y `catalog.js` contienen únicamente la distribución e interacciones de esta documentación, no los futuros layouts del producto. No requieren compilación o paquetes nuevos.
 
-[Diseño](../../05-design-system.md) · [Tokens](../../06-design-tokens.md) · [Componentes](../../07-componentes.md) · [QA](../../qa/ui-02/README.md).
+[Diseño](../../05-design-system.md) · [Tokens](../../06-design-tokens.md) · [Componentes](../../07-componentes.md) · [QA](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-02/README.md).

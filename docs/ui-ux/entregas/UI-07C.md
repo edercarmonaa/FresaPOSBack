@@ -14,11 +14,11 @@ Página de Caja y sus tres vistas Livewire, CSS local, pruebas nuevas y evidenci
 
 ## 4. Estado inicial
 
-CSS inline, superficies blancas y estilos anteriores en Caja. UI-06, UI-07A y UI-07B seguían sin commit. Línea base Feature + Architecture: 328 pruebas / 1.367 aserciones, 85,648 s y 92 MB. Pint, Larastan, Composer strict y requisitos de plataforma pasaron. No se ejecutó integración SQL antes de editar. [Calidad](../qa/ui-07c/quality.json).
+CSS inline, superficies blancas y estilos anteriores en Caja. UI-06, UI-07A y UI-07B seguían sin commit. Línea base Feature + Architecture: 328 pruebas / 1.367 aserciones, 85,648 s y 92 MB. Pint, Larastan, Composer strict y requisitos de plataforma pasaron. No se ejecutó integración SQL antes de editar. [Calidad](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07c/quality.json).
 
 ## 5. Estado inicial y final de Git
 
-HEAD permanece `be38e26ae54e928f8567a8260ea09bfda193fd2d`, rama main. Inventario inicial: 3.907 archivos con seguimiento y sin seguimiento, incluidos los cambios de etapas previas. Al cerrar se detectó staging concurrente de 608 archivos correspondientes a esos cambios anteriores; su origen no se atribuye desde esta tarea. Los cuatro archivos de Caja permanecen sin preparar y el índice vivo tiene diferencias preparadas y no preparadas. Se registró el contenido del índice y se verificó que permaneciera igual desde la observación. Esta tarea no ejecutó staging, reset, commits, pushes, ramas ni despliegues. [Registro del índice](../qa/ui-07c/concurrent-index.json), [integridad](../qa/ui-07c/source-integrity.json).
+HEAD permanece `be38e26ae54e928f8567a8260ea09bfda193fd2d`, rama main. Inventario inicial: 3.907 archivos con seguimiento y sin seguimiento, incluidos los cambios de etapas previas. Al cerrar se detectó staging concurrente de 608 archivos correspondientes a esos cambios anteriores; su origen no se atribuye desde esta tarea. Los cuatro archivos de Caja permanecen sin preparar y el índice vivo tiene diferencias preparadas y no preparadas. Se registró el contenido del índice y se verificó que permaneciera igual desde la observación. Esta tarea no ejecutó staging, reset, commits, pushes, ramas ni despliegues. [Registro del índice](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07c/concurrent-index.json), [integridad](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07c/source-integrity.json).
 
 ## 6. Archivos creados
 
@@ -34,7 +34,7 @@ Retirar CSS inline y utilizar tokens de tema, controles compartidos, superficies
 
 ## 9. Evidencias visuales
 
-171 PNG: 162 combinaciones de la matriz, comparativa antes/después, estados de red, fuente al doble, concepto largo, vacíos y una captura histórica de la incidencia de QA. [Antes](../evidencias/ui-07c/before-open-1366.png), [después](../evidencias/ui-07c/after-open-1366.png), [arqueo móvil](../evidencias/ui-07c/chrome-blind-light-390.png), [faltante en oscuro](../evidencias/ui-07c/chrome-closed-dark-1366.png). Datos ficticios rotulados y sin hidratación Livewire. [Matriz](../qa/ui-07c/responsive.csv).
+171 PNG: 162 combinaciones de la matriz, comparativa antes/después, estados de red, fuente al doble, concepto largo, vacíos y una captura histórica de la incidencia de QA. [Antes](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-07c/before-open-1366.png), [después](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-07c/after-open-1366.png), [arqueo móvil](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-07c/chrome-blind-light-390.png), [faltante en oscuro](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/evidencias/ui-07c/chrome-closed-dark-1366.png). Datos ficticios rotulados y sin hidratación Livewire. [Matriz](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07c/responsive.csv).
 
 ## 10. Resultados de pruebas
 
@@ -50,7 +50,7 @@ Ejecutados desde PowerShell en la raíz con `.\scripts\local.cmd` antes de los c
 | `composer validate --strict` | Pasa | Pasa |
 | `composer check-platform-reqs` | Pasa | Pasa |
 
-Las ejecuciones PHPUnit finales indicadas no tienen errores, fallos ni omisiones. Se conserva el primer intento de pruebas nuevas: 30 pruebas, 29 errores por helper Mockery no disponible, corregido sin instalar dependencias. La ejecución final de Feature/Architecture coincidió con QA de navegador; su duración no constituye un benchmark comparable con la línea base. [Logs y JUnit](../qa/ui-07c/README.md).
+Las ejecuciones PHPUnit finales indicadas no tienen errores, fallos ni omisiones. Se conserva el primer intento de pruebas nuevas: 30 pruebas, 29 errores por helper Mockery no disponible, corregido sin instalar dependencias. La ejecución final de Feature/Architecture coincidió con QA de navegador; su duración no constituye un benchmark comparable con la línea base. [Logs y JUnit](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07c/README.md).
 
 ## 11. Accesibilidad
 
@@ -58,7 +58,7 @@ Las ejecuciones PHPUnit finales indicadas no tienen errores, fallos ni omisiones
 
 ## 12. Responsive
 
-Chrome en 2560×1440, 1920×1080, 1366×768, 1024×768, 768×1024, 390×844 y 320×844. Edge en 1366×768 y 390×844. Nueve estados y ambos temas: 162 combinaciones sin desbordamiento global ni controles pequeños detectados. Fuente raíz al 200 % y concepto de 200 caracteres continuos revisados a 320 px. [Resumen](../qa/ui-07c/browser-summary.json).
+Chrome en 2560×1440, 1920×1080, 1366×768, 1024×768, 768×1024, 390×844 y 320×844. Edge en 1366×768 y 390×844. Nueve estados y ambos temas: 162 combinaciones sin desbordamiento global ni controles pequeños detectados. Fuente raíz al 200 % y concepto de 200 caracteres continuos revisados a 320 px. [Resumen](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/ui-ux/qa/ui-07c/browser-summary.json).
 
 ## 13. Rendimiento frontend
 

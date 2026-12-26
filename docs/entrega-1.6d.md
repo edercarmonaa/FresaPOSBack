@@ -103,7 +103,7 @@ Comandos de referencia, ejecutados con el PHP local mediante PowerShell:
 .\scripts\local.cmd composer check-platform-reqs
 ```
 
-Resultado final: **821 pruebas / 9736 aserciones**, **19:13.303**, **240.00 MB**, exit 0, sin fallos ni avisos. Se conservan las 769 pruebas anteriores y se añaden 52. [Resumen ejecutado](qa/1.6d/tests-summary.json). Para esa ejecución se amplió únicamente la variable del proceso `COMPOSER_PROCESS_TIMEOUT` a 3600 y se restauró al terminar; no cambió composer.json.
+Resultado final: **821 pruebas / 9736 aserciones**, **19:13.303**, **240.00 MB**, exit 0, sin fallos ni avisos. Se conservan las 769 pruebas anteriores y se añaden 52. [Resumen ejecutado](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6d/tests-summary.json). Para esa ejecución se amplió únicamente la variable del proceso `COMPOSER_PROCESS_TIMEOUT` a 3600 y se restauró al terminar; no cambió composer.json.
 
 Resultados intermedios conservados:
 
@@ -117,11 +117,11 @@ Resultados intermedios conservados:
 - Se amplió únicamente la coordinación del arnés Cash: disponibilidad del trabajador de 12 a 30 s, límite total del proceso de 35 a 90 s y espera del trabajador por el coordinador de 20 a 60 s. Se añadió un mensaje explícito al fallo de disponibilidad. No se alteraron los seis segundos para observar el bloqueo SQL ni sus aserciones financieras, trabajadores independientes o lógica productiva. Se modificaron `tests/Integration/CashConcurrencyTest.php` y `tests/Fixtures/Cash/concurrent.php`; ambos son soporte de pruebas existente. La clase volvió a pasar con el ajuste: **6 pruebas / 92 aserciones**, **12.016 s**, **64 MB**. La regresión completa posterior pasó sobre ese estado final, como se consigna al inicio de esta sección.
 - Pint pidió ordenar imports en el nuevo caso; se aplicó el formato y la comprobación posterior pasó. Larastan nivel 5 comprobó **397 archivos sin errores**. Composer validate y check-platform-reqs terminaron con exit 0.
 
-No se eliminan pruebas anteriores ni se reduce el nivel de análisis. El inventario y los códigos de salida están en [evidencias QA](qa/1.6d/README.md).
+No se eliminan pruebas anteriores ni se reduce el nivel de análisis. El inventario y los códigos de salida están en [evidencias QA](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6d/README.md).
 
 ## O. OpenAPI
 
-**72 operaciones**: las 70 anteriores y dos consultas de comprobantes. La validación formal y la correspondencia con rutas reales pasaron sin errores ni advertencias. La primera validación de respuestas reales pasó con **552 respuestas / 72 operaciones**, sin errores ni advertencias. Validación final después de la regresión: **553 respuestas / 72 operaciones**, sin errores ni advertencias, incluido el caso de parámetros no admitidos. [Resultado final](qa/1.6d/openapi-final.json). Los cuerpos reales que contienen sesiones o tokens se mantienen privados; se publica únicamente el resultado saneado del validador.
+**72 operaciones**: las 70 anteriores y dos consultas de comprobantes. La validación formal y la correspondencia con rutas reales pasaron sin errores ni advertencias. La primera validación de respuestas reales pasó con **552 respuestas / 72 operaciones**, sin errores ni advertencias. Validación final después de la regresión: **553 respuestas / 72 operaciones**, sin errores ni advertencias, incluido el caso de parámetros no admitidos. [Resultado final](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6d/openapi-final.json). Los cuerpos reales que contienen sesiones o tokens se mantienen privados; se publica únicamente el resultado saneado del validador.
 
 ## P. Visual
 
@@ -135,7 +135,7 @@ El botón explícito llamó la función nativa `window.print()` **una vez** y em
 
 **Impresión validada desde navegador; impresora física no comprobada.** No se envió un trabajo a una impresora real ni se instalaron controladores. La evidencia SQL visual conserva ocho tablas financieras idénticas, 12 eventos de checkout, 13 solicitudes de reimpresión (incluida una repetición de QA), ninguna afirmación de éxito físico y atribución correcta al empleado actual tras el PIN. Las 28 invariantes financieras resultaron sin violaciones. El navegador y el servidor QA se cerraron y sus fixtures se retiraron antes de iniciar la regresión final.
 
-Índice, capturas, mediciones, carreras SQL y muestra PDF: [docs/qa/1.6d](qa/1.6d/README.md).
+Índice, capturas, mediciones, carreras SQL y muestra PDF: [docs/qa/1.6d](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6d/README.md).
 
 ## Q. Integridad
 
@@ -145,7 +145,7 @@ La primera comparación final detectó dos adiciones legítimas durante la ejecu
 
 La sonda financiera operativa comprobó **64 columnas ULID y 28 invariantes**, todas sin violaciones. Las **16 comprobaciones HTTP** sobre 127.0.0.1:8080 pasaron, incluidas Web, Livewire, API, POS, Cash y las nuevas rutas protegidas de comprobantes. Tras una interrupción externa del proceso local se restableció artisan serve con la misma configuración; se deja disponible en el puerto 8080. Al terminar la regresión se comprobó **fresapos_test con cero tablas**; no fue necesaria limpieza adicional. Los fixtures se retiraron mediante el ciclo normal de las pruebas.
 
-Evidencia saneada: [integridad operativa](qa/1.6d/operative-integrity.json). Los hashes privados de filas, credenciales y cuerpos autenticados no se publican.
+Evidencia saneada: [integridad operativa](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.6d/operative-integrity.json). Los hashes privados de filas, credenciales y cuerpos autenticados no se publican.
 
 ## R. Pendientes
 

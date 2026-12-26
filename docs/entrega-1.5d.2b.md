@@ -100,7 +100,7 @@ Cinco operaciones nuevas, con Sanctum/auth.access.api y no-store, bajo /api/v1/c
 
 Resources solo presentan DTOs y el sobre Core existente, X-Request-Id y meta.request_id. La primera escritura y su replay devuelven 201 para el mismo recurso confirmado. Errores 400 clave inválida, 401/403, 404, 409 saldo/sesión/clave/progreso, 422 datos, 429 y 500/503 saneados. No hay endpoint para cobrar ni modificar métodos o historial.
 
-OpenAPI final: **51 operaciones, ocho Cash; 255 respuestas reales de 41 operaciones contrastadas contra el contrato; cero errores y cero advertencias**. La comprobación formal incluye las 51 operaciones; no se inventan muestras para las diez sin respuesta exportada. Informe: [QA](qa/1.5d.2b/finance-1.5d2b-openapi-final.json).
+OpenAPI final: **51 operaciones, ocho Cash; 255 respuestas reales de 41 operaciones contrastadas contra el contrato; cero errores y cero advertencias**. La comprobación formal incluye las 51 operaciones; no se inventan muestras para las diez sin respuesta exportada. Informe: [QA](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.5d.2b/finance-1.5d2b-openapi-final.json).
 
 ## L. Interfaz Web
 
@@ -142,7 +142,7 @@ Fallos intermedios conservados: un assertSame comparaba identidad de DTOs nuevos
 
 ## O. Revisión visual
 
-Revisión ejecutada en **Chrome 157 real, modo headless mediante CDP**, sobre fresapos_test, en 1440×900, 1024×768, 768×1024 y 390×844. El motor Windows falló dos veces al iniciar; la alternativa permitió completar la revisión, sin instalar software. Evidencia: [23 capturas y reportes](qa/1.5d.2b/README.md).
+Revisión ejecutada en **Chrome 157 real, modo headless mediante CDP**, sobre fresapos_test, en 1440×900, 1024×768, 768×1024 y 390×844. El motor Windows falló dos veces al iniciar; la alternativa permitió completar la revisión, sin instalar software. Evidencia: [23 capturas y reportes](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.5d.2b/README.md).
 
 Se comprobaron caja sin sesión, formulario, historial, vista de solo lectura y rechazo 403 del mesero; doble clic físico, foco de teclado, latencia con indicador y botones deshabilitados, rechazo por saldo insuficiente y recuperación de respuesta perdida. Chrome descartó una respuesta después del HTTP 200 del servidor; al recargar se reconciliaron estado y saldo sin duplicar. No se confunde esa pérdida de respuesta con una caída SQL: esta última tiene su prueba independiente descrita en H.
 
@@ -152,7 +152,7 @@ Resultado SQL del fixture: fondo 100.0000 + entrada 25.5000 − salida 5.1250 = 
 
 Comparación final satisfactoria de las **veinte tablas de datos originales**, por recuento y SHA-256 de sus filas completas, las nueve filas anteriores de migrations y diez archivos protegidos. Cero tablas anteriores o archivos protegidos modificados. Se conservan una venta real y sus dos líneas/precios, tres recibos previos, un administrador activo, cuatro roles, 44 permisos, dos categorías, dos productos, una caja y una sesión Cash. Las referencias confiables SQL continúan habilitadas.
 
-Los métodos iniciales son configuración real nueva; se verificaron **cero movimientos y cero pagos** operativos. Conexión Windows, credenciales, .env/.env.testing, composer.json/lock y configuración protegida permanecen idénticos. [Informe de integridad](qa/1.5d.2b/finance-1.5d2b-final-integrity-report.json). Git conserva el trabajo previo sin commits/pushes.
+Los métodos iniciales son configuración real nueva; se verificaron **cero movimientos y cero pagos** operativos. Conexión Windows, credenciales, .env/.env.testing, composer.json/lock y configuración protegida permanecen idénticos. [Informe de integridad](https://github.com/edercarmonaa/FresaPOSBack/blob/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs/qa/1.5d.2b/finance-1.5d2b-final-integrity-report.json). Git conserva el trabajo previo sin commits/pushes.
 
 Después de migrar se comprobó por HTTP real en 127.0.0.1:8080: /, /up, /api/v1/ping, /login y JavaScript Livewire responden 200; /cash, /pos y catálogo administrativo redirigen al login (302 sin sesión); los dos listados API financieros rechazan acceso anónimo con 401. No se utilizaron credenciales operativas para crear sesiones o movimientos de demostración.
 

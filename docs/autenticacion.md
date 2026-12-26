@@ -6,11 +6,11 @@ La autenticación vive en Auth; identidad, estados y contraseñas siguen en User
 
 El comando existente se reutiliza, sin crear otro alias ni cuentas automáticas:
 
-```powershell
-.\scripts\local.cmd php artisan users:provision-admin
+```bash
+php artisan users:provision-admin
 ```
 
-Ejecutarlo manualmente en una consola privada con entrada oculta. Solicita nombre, username, contraseña y confirmación; no admite claves por argumentos ni entrada visible como fallback. Comprueba que no existen usuarios, incluyendo eliminados, y que el rol admin conserva los permisos administrativos requeridos. No repara ni sobreescribe una cuenta existente. Se verificó el flujo del comando en fresapos_test sustituyendo solo el dispositivo de preguntas y comprobando que las dos preguntas de contraseña son ocultas y sin fallback; no se simuló una consola física de Windows ni se eligieron credenciales operativas.
+Ejecutarlo manualmente en una consola privada con entrada oculta. Solicita nombre, username, contraseña y confirmación; no admite claves por argumentos ni entrada visible como fallback. Comprueba que no existen usuarios, incluyendo eliminados, y que el rol admin conserva los permisos administrativos requeridos. No repara ni sobreescribe una cuenta existente. Se verificó el flujo del comando en fresapos_test sustituyendo solo el dispositivo de preguntas y comprobando que las dos preguntas de contraseña son ocultas y sin fallback; no se simuló una consola interactiva real ni se eligieron credenciales operativas.
 
 La primera cuenta queda con cambio obligatorio. Abrir `/login`, autenticarse y elegir una contraseña distinta en `/auth/password`. Se aplica la política e historial de las últimas tres claves de 1.3a. No se requiere email. No hay recuperación de cuentas ni reset administrativo en esta entrega.
 
@@ -107,7 +107,7 @@ Las pruebas positivas usan SQL Server en fresapos_test con las salvaguardas exis
 
 El [informe 1.3b](entrega-1.3b.md) contiene resultados, migración operativa e integridad. [OpenAPI](openapi.yaml) se actualizó manualmente; en 1.3c se comprobó sintaxis YAML y referencias internas con Ruby/Psych; sigue pendiente validar el esquema OpenAPI. No se instalaron dependencias para ese fin.
 
-La implementación 1.3c y sus límites de verificación están descritos en [entrega-1.3c.md](entrega-1.3c.md). La aceptación local se verificó ejecutando la suite y los controles funcionales en Windows/SQL Server el 12 de noviembre de 2026. Azure SQL y cPanel requieren sus comprobaciones reales de TLS, red, drivers/ODBC y PHP web. No se conectó a Azure ni se desplegó en hosting.
+La [entrega 1.3c](entrega-1.3c.md) registra las comprobaciones originales. Para las pruebas actuales de TLS, red, drivers y PHP web consulta la [guía de Azure](despliegue-azure.md).
 
 Referencias primarias consultadas: [Sanctum para Laravel 13](https://laravel.com/docs/13.x/sanctum) y [manifest oficial](https://github.com/laravel/sanctum/blob/4.x/composer.json); se inspeccionó también el código instalado de Laravel, Sanctum y Livewire.
 
