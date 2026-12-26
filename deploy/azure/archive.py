@@ -4,7 +4,7 @@ import zipfile
 
 required = {'artisan', 'public/index.php', 'public/css/ui/tailwind.css',
             'public/js/ui/layout.js', 'vendor/autoload.php', 'deploy/azure/start.sh',
-            'deploy/azure/open.sh', 'deploy/azure/check.php', 'deploy/azure/nginx.conf',
+            'deploy/azure/gd.sh', 'deploy/azure/open.sh', 'deploy/azure/check.php', 'deploy/azure/nginx.conf',
             'RELEASE', 'VERSION', 'composer.lock', 'bootstrap/app.php', 'modules_statuses.json',
             'config/azure.php', 'app/Http/SchedulerTick.php'}
 
