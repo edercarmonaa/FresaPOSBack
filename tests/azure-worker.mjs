@@ -56,3 +56,34 @@ for (let minute = 0; minute < 48 * 60; minute++) {
 assert.deepEqual(calls, Array.from({length: 48}, (_, hour) => start / 1000 + hour * 3600))
 await assert.rejects(worker.scheduled({scheduledTime: start}, {...env, SCHEDULER_MODE: 'typo'}), /Invalid/)
 assert.equal(calls.length, 48)
+
+// Sesiones, API y descargas. La prueba no hace solicitudes a Azure.
+const headers = {'CF-Connecting-IP': '192.0.2.4', 'X-CSRF-TOKEN': 'test-csrf',
+  Authorization: 'Bearer test-only', 'X-Tick': 'ignored', 'X-Real-IP': 'spoof'}
+const cookies = ['session=a; Secure; HttpOnly', 'XSRF-TOKEN=b; Secure']
+const bytes = new Uint8Array([0, 1, 127, 128, 255])
+for (const [extension, mime] of [['pdf', 'application/pdf'],
+  ['xlsx', 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet']]) {
+  const file = '/reports/export.' + extension + '?page=2'
+  const disposition = 'attachment; filename="export.' + extension + '"'
+  globalThis.fetch = async (upstream, options) => {
+    assert.equal(upstream.url, origin + file)
+    assert.equal(options.cache, 'no-store')
+    assert.equal(upstream.headers.get('Authorization'), headers.Authorization)
+    assert.equal(upstream.headers.get('X-CSRF-TOKEN'), 'test-csrf')
+    assert(!upstream.headers.has('X-Tick'))
+    assert(!upstream.headers.has('X-Real-IP'))
+    const reply = new Response(bytes, {headers: {'Content-Type': mime, 'Content-Disposition': disposition}})
+    for (const cookie of cookies) reply.headers.append('Set-Cookie', cookie)
+    return reply
+  }
+  const download = await worker.fetch(new Request(domain + file, {headers}), env)
+  assert.equal(download.headers.get('Content-Disposition'), disposition)
+  assert.equal(download.headers.get('Content-Type'), mime)
+  assert.deepEqual(download.headers.getSetCookie(), cookies)
+  assert.deepEqual(new Uint8Array(await download.arrayBuffer()), bytes)
+}
+globalThis.fetch = async () => assert.fail('No debe contactar el origen')
+assert.equal((await worker.fetch(new Request(domain, {headers}), {})).status, 503)
+assert.equal((await worker.fetch(new Request(domain), env)).status, 503)
+assert.equal((await worker.fetch(new Request('https://invalid.example', {headers}), env)).status, 403)

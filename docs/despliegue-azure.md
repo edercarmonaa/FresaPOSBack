@@ -430,6 +430,8 @@ PHP
 
 Crear el entorno [production](https://github.com/edercarmonaa/FresaPOSBack/settings/environments) antes de usar el workflow. En [las opciones de protección](https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments), activar Required reviewers y añadir al propietario. Si será la única persona que inicia y aprueba, dejar Prevent self-review desactivado. Desactivar el bypass de administradores. En Deployment branches and tags seleccionar Selected branches and tags y crear una sola regla de tipo Branch para main. No añadir una regla de tipo Tag. El workflow se lanza desde main y selecciona la etiqueta autorizada durante la compilación. Proteger main y las etiquetas v* contra cambios o borrado no autorizado. Si la única persona autorizada inicia el despliegue, comprobar que las reglas no impidan su aprobación. No crear una etiqueta antes de autorizar el SHA que se va a publicar.
 
+En [Rulesets](https://github.com/edercarmonaa/FresaPOSBack/settings/rules) importar por separado [proteger-main.json](proteger-main.json) y [proteger-versiones.json](proteger-versiones.json). Confirmar Active y lista de excepciones vacía antes de crear cada regla. La primera impide borrar main o forzar su historial y conserva los envíos normales. La segunda permite crear etiquetas v* y bloquea su modificación y eliminación. Comprobar ambas antes de publicar la versión.
+
 GitHub confirmó `use_default=true` y `use_immutable_subject=true`. Registrar en Entra una credencial federada personalizada con los siguientes valores exactos, respetando mayúsculas. El sujeto anterior sin identificadores no corresponde a este repositorio. Ver [formato OIDC inmutable](https://docs.github.com/en/actions/reference/security/oidc) y [federación con Azure](https://docs.github.com/en/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-azure).
 
 ```json
@@ -441,9 +443,37 @@ GitHub confirmó `use_default=true` y `use_immutable_subject=true`. Registrar en
 }
 ```
 
+Para el alta inicial autorizada en Cloud Shell Bash, ejecutar [azure-oidc.py](azure-oidc.py) con Python 3. Si ya existe una identidad con el nombre previsto o el proceso se interrumpe, revisar los objetos creados antes de continuar. No duplicar aplicaciones. El alta no prueba el intercambio de tokens de GitHub. Validarlo al ejecutar el workflow autorizado.
+
 Asignar a la identidad dedicada el rol [Website Contributor](https://learn.microsoft.com/en-us/azure/app-service/deploy-github-actions) exclusivamente sobre SITE, sin acceso SQL ni al grupo completo. No usar un client secret. En production definir como variables de Actions AZURE_CLIENT_ID, AZURE_TENANT_ID, AZURE_SUBSCRIPTION_ID, AZURE_RESOURCE_GROUP y AZURE_WEBAPP_NAME. Los dos últimos corresponden a RG y APP. Definir AZURE_APPROVED_TAG=v1.0.0 como variable **del repositorio**, pues el job build se ejecuta fuera del entorno. No guardar APP_KEY, credenciales SQL ni secretos de proxy en GitHub. El job publish recibe id-token:write y actions:read. Revisar SHA y hash del ZIP al aprobar.
 
+### Variables de production
+
+Desde la misma suscripción en Cloud Shell Bash, consultar los identificadores en privado. No pegar la salida en informes ni en el chat. El identificador de cliente es appId, distinto del identificador de objeto.
+
+```bash
+(
+  set -eu
+  cliente=$(az ad app list --display-name FresaPOS-GitHub-Deploy --query "[?displayName=='FresaPOS-GitHub-Deploy'].appId" -o tsv)
+  [[ $cliente =~ ^[0-9a-fA-F-]{36}$ ]] || { echo "Revisar identidad"; exit 1; }
+  echo "AZURE_CLIENT_ID=$cliente"
+  az account show --query '{AZURE_TENANT_ID:tenantId,AZURE_SUBSCRIPTION_ID:id}' -o json
+)
+```
+
+En Settings → Environments → production → Environment variables, registrar las tres claves anteriores y AZURE_RESOURCE_GROUP y AZURE_WEBAPP_NAME, ambas con el valor fresapos. El workflow las consulta mediante vars. AZURE_APPROVED_TAG se gestiona por separado cuando se autorice la versión.
+
 ## Cloudflare
+
+### Primer aprovisionamiento de secretos
+
+Desde el escritorio de Ubuntu, con el historial y la sincronización del portapapeles desactivados, ejecutar una sola vez `/usr/bin/python3 docs/secretos-worker.py` (GTK 3 y PyGObject). Conservar la misma ventana hasta terminar. El asistente genera dos valores distintos de 32 bytes aleatorios en hexadecimal. El comando para Cloud Shell contiene huellas de verificación. Pegar los secretos únicamente en las entradas ocultas correspondientes. Si Azure ya tiene un valor diferente, detenerse sin sobrescribirlo. La escritura de ajustes puede reiniciar App Service.
+
+Tras confirmar la verificación de Azure, en fresapos-proxy → Production → Settings → Variables and Secrets comprobar que los nombres no estén ocupados. Añadir ambos como Secret con los mismos botones. Guardar juntos sin editar el código, las rutas ni el Cron. Limpiar el portapapeles y cerrar el asistente al terminar. Si se cierra prematuramente, recuperar los valores de App Service por un canal privado antes de continuar. No generar sustitutos de forma independiente.
+
+### Integración del proxy
+
+Conservar el [Worker original](worker-original.mjs) y su versión activa en Cloudflare. Revisar las rutas, bindings y disparadores. Si comparte dominios con otros servicios, aislar la ruta de FresaPOS antes de aplicar la validación estricta del host. Verificar compatibilidad con [cache: no-store](https://developers.cloudflare.com/workers/configuration/compatibility-flags/), habilitada por defecto desde 2024-11-11 salvo desactivación explícita. Con autorización, configurar secretos coincidentes en ambos extremos antes de activar el proxy nuevo. No activar Cron hasta verificar el origen. Si se revierte el Worker original con Nginx protegido, mantener el cierre y coordinar la restauración, pues sin la cabecera de origen se recibe 403.
 
 Integrar manualmente [worker.mjs](../deploy/azure/worker.mjs) en el Worker actual conservando bindings y rutas. CNAME proxied fresapos hacia fresapos-hqd3fpgsgdgagmbm.westus3-01.azurewebsites.net, ruta fresapos.karedit.com.mx/*, HTTPS obligatorio, Full (strict), bypass de caché para todo el dominio y purga inicial. Guardar los dos secretos como Worker Secrets. Deshabilitar workers.dev y evitar otras rutas que permitan inyectar CF-Connecting-IP. El Worker descarta cabeceras de proxy y cron del navegador. Nginx exige el secreto incluso en ficheros y fija host, HTTPS e IP antes de PHP. No activar trustProxies('*'). El origen sigue accesible por red. Evitar registrar cabeceras, tokens y cookies.
 
