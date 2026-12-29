@@ -41,13 +41,11 @@ final class ReadReportSnapshot
             $db->unprepared('SET LOCK_TIMEOUT 5000');
             $db->unprepared('SET DEADLOCK_PRIORITY LOW');
 
-            return $this->transactions->run(function () use ($db, $level, $read): mixed {
-                // Lote directo: un SET preparado puede quedar limitado al alcance RPC.
-                // Se ejecuta después de BEGIN y antes de cualquier lectura de datos.
-                $db->unprepared('SET TRANSACTION ISOLATION LEVEL '.$level);
+            // SQL Server exige iniciar la transacción en SNAPSHOT (error 3951).
+            // El lote directo conserva el SET en la sesión fuera del alcance RPC.
+            $db->unprepared('SET TRANSACTION ISOLATION LEVEL '.$level);
 
-                return $read($level);
-            });
+            return $this->transactions->run(fn () => $read($level));
         } catch (QueryException $exception) {
             if (in_array((int) ($exception->errorInfo[1] ?? 0), [1205, 1222], true)) {
                 throw new OperationRejected(ApiCode::SERVICE_UNAVAILABLE);

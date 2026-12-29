@@ -1,8 +1,12 @@
 # Registro de cambios
 
-## [1.0.0] — Preparada, sin publicar
+## [1.0.1] — Candidata, sin publicar
 
-- Base funcional 1.6g.3 y preparación de Azure Linux, Azure SQL, Worker y Scheduler. [Validación pendiente](docs/entrega-1.7b.md).
+- Reportes configura el aislamiento de la conexión antes de iniciar la transacción para evitar el error 3951 en Azure SQL. Conserva la alternativa SERIALIZABLE y restaura las opciones al terminar. Sin migraciones ni cambios de permisos.
+
+## [1.0.0] — Publicada el 29 de diciembre de 2026
+
+- Base funcional 1.6g.3 y preparación de Azure Linux, Azure SQL, Worker y Scheduler. [Validación en Azure](docs/entrega-1.7c.md).
 
 ## [Sin publicar] — Etapa 1.6f
 
