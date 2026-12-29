@@ -1,6 +1,6 @@
 # FresaPOSBack
 
-Versión preparada **1.0.0** (etiqueta prevista `v1.0.0`). Aplicación web y API REST para ventas de mostrador y mesas, caja, catálogo, tickets, reportes, usuarios y auditoría. El despliegue en Azure está [pendiente de validación](docs/entrega-1.7c.md).
+Versión desplegada en Azure **[v1.0.1](https://github.com/edercarmonaa/FresaPOSBack/tree/v1.0.1)**. Aplicación web y API REST para ventas de mostrador y mesas, caja, catálogo, tickets, reportes, usuarios y auditoría. El despliegue inicial está cerrado. Sigue pendiente la [aceptación operativa de la etapa 1.7c](docs/entrega-1.7c.md).
 
 ## Desarrollo en Ubuntu
 
@@ -21,10 +21,12 @@ Abre [Iniciar sesión](http://127.0.0.1:8080/login). La raíz redirige a la cuen
 
 ## Guías
 
+- [Publicar, actualizar y recuperar FresaPOS en Azure](docs/despliegue-azure.md) · [Preparación inicial de los servicios](docs/preparacion-azure.md) · [Primera instalación de SQL](docs/primera-instalacion-sql.md).
+- [Lista de comprobación del primer fin de semana](docs/entrega-1.7c.md#primer-fin-de-semana-de-operación).
 - [Validación local y OpenAPI](docs/validacion-local.md) y [base exclusiva de pruebas](docs/entorno-pruebas.md).
 - [Arquitectura](docs/arquitectura.md), [módulos](docs/modulos.md), [interfaz](docs/frontend.md) y [permisos](docs/seguridad-permisos.md).
 - [API](docs/api.md) y [contrato OpenAPI 3.1](docs/openapi.yaml).
-- [SQL Server y Azure SQL](docs/base-datos-azure.md), [despliegue y recuperación](docs/despliegue-azure.md) y [seguridad](SECURITY.md).
+- [SQL Server y Azure SQL](docs/base-datos-azure.md) y [seguridad](SECURITY.md).
 - [Historial de entregas](CHANGELOG.md) y [aceptación local 1.7b](docs/entrega-1.7b.md).
 
 Los informes históricos describen el entorno de cada entrega. Las capturas, prototipos y salidas de QA anteriores se conservan en el [árbol histórico de Git](https://github.com/edercarmonaa/FresaPOSBack/tree/05502a26ed0a3fd9f1e8a7bab45d04229af864cf/docs). Para recuperar un archivo sin cambiar la rama, usa `git show 05502a26:ruta/del/archivo > /tmp/copia`.

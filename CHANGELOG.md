@@ -1,8 +1,8 @@
 # Registro de cambios
 
-## [1.0.1] — Candidata, sin publicar
+## [1.0.1] — Publicada el 29 de diciembre de 2026
 
-- Reportes configura el aislamiento de la conexión antes de iniciar la transacción para evitar el error 3951 en Azure SQL. Conserva la alternativa SERIALIZABLE y restaura las opciones al terminar. Sin migraciones ni cambios de permisos.
+- Reportes configura el aislamiento de la conexión antes de iniciar la transacción para evitar el error 3951 en Azure SQL. Conserva la alternativa SERIALIZABLE y restaura las opciones al terminar. Sin migraciones ni cambios de permisos. [Ejecución en GitHub Actions](https://github.com/edercarmonaa/FresaPOSBack/actions/runs/52481414764) y [validación de Reportes](docs/entrega-1.7c.md#reportes-tras-la-reapertura).
 
 ## [1.0.0] — Publicada el 29 de diciembre de 2026
 
